@@ -1,0 +1,452 @@
+[
+  {
+    "csv_file": "accelerate_110_uphill__vehicle_speed.csv",
+    "source_mat": "scenario_accelerate_110_uphill.mat",
+    "scenario": "accelerate_110_uphill",
+    "signal": "vehicle_speed",
+    "rows": 1583,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 200
+  },
+  {
+    "csv_file": "accelerate_110_uphill__speed_reference.csv",
+    "source_mat": "scenario_accelerate_110_uphill.mat",
+    "scenario": "accelerate_110_uphill",
+    "signal": "speed_reference",
+    "rows": 1583,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 200
+  },
+  {
+    "csv_file": "accelerate_110_uphill__battery_soc.csv",
+    "source_mat": "scenario_accelerate_110_uphill.mat",
+    "scenario": "accelerate_110_uphill",
+    "signal": "battery_soc",
+    "rows": 401,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 200
+  },
+  {
+    "csv_file": "accelerate_110_uphill__engine_power.csv",
+    "source_mat": "scenario_accelerate_110_uphill.mat",
+    "scenario": "accelerate_110_uphill",
+    "signal": "engine_power",
+    "rows": 1583,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 200
+  },
+  {
+    "csv_file": "accelerate_110_uphill__mg1_power.csv",
+    "source_mat": "scenario_accelerate_110_uphill.mat",
+    "scenario": "accelerate_110_uphill",
+    "signal": "mg1_power",
+    "rows": 1583,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 200
+  },
+  {
+    "csv_file": "accelerate_110_uphill__mg2_power.csv",
+    "source_mat": "scenario_accelerate_110_uphill.mat",
+    "scenario": "accelerate_110_uphill",
+    "signal": "mg2_power",
+    "rows": 1583,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 200
+  },
+  {
+    "csv_file": "accelerate_110_uphill__battery_power.csv",
+    "source_mat": "scenario_accelerate_110_uphill.mat",
+    "scenario": "accelerate_110_uphill",
+    "signal": "battery_power",
+    "rows": 1583,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 200
+  },
+  {
+    "csv_file": "accelerate_110_uphill__brake_command.csv",
+    "source_mat": "scenario_accelerate_110_uphill.mat",
+    "scenario": "accelerate_110_uphill",
+    "signal": "brake_command",
+    "rows": 1583,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 200
+  },
+  {
+    "csv_file": "accelerate_110_uphill__regen_command.csv",
+    "source_mat": "scenario_accelerate_110_uphill.mat",
+    "scenario": "accelerate_110_uphill",
+    "signal": "regen_command",
+    "rows": 401,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 200
+  },
+  {
+    "csv_file": "accelerate_90__vehicle_speed.csv",
+    "source_mat": "scenario_accelerate_90.mat",
+    "scenario": "accelerate_90",
+    "signal": "vehicle_speed",
+    "rows": 1452,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 200
+  },
+  {
+    "csv_file": "accelerate_90__speed_reference.csv",
+    "source_mat": "scenario_accelerate_90.mat",
+    "scenario": "accelerate_90",
+    "signal": "speed_reference",
+    "rows": 1452,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 200
+  },
+  {
+    "csv_file": "accelerate_90__battery_soc.csv",
+    "source_mat": "scenario_accelerate_90.mat",
+    "scenario": "accelerate_90",
+    "signal": "battery_soc",
+    "rows": 401,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 200
+  },
+  {
+    "csv_file": "accelerate_90__engine_power.csv",
+    "source_mat": "scenario_accelerate_90.mat",
+    "scenario": "accelerate_90",
+    "signal": "engine_power",
+    "rows": 1452,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 200
+  },
+  {
+    "csv_file": "accelerate_90__mg1_power.csv",
+    "source_mat": "scenario_accelerate_90.mat",
+    "scenario": "accelerate_90",
+    "signal": "mg1_power",
+    "rows": 1452,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 200
+  },
+  {
+    "csv_file": "accelerate_90__mg2_power.csv",
+    "source_mat": "scenario_accelerate_90.mat",
+    "scenario": "accelerate_90",
+    "signal": "mg2_power",
+    "rows": 1452,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 200
+  },
+  {
+    "csv_file": "accelerate_90__battery_power.csv",
+    "source_mat": "scenario_accelerate_90.mat",
+    "scenario": "accelerate_90",
+    "signal": "battery_power",
+    "rows": 1452,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 200
+  },
+  {
+    "csv_file": "accelerate_90__brake_command.csv",
+    "source_mat": "scenario_accelerate_90.mat",
+    "scenario": "accelerate_90",
+    "signal": "brake_command",
+    "rows": 1452,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 200
+  },
+  {
+    "csv_file": "accelerate_90__regen_command.csv",
+    "source_mat": "scenario_accelerate_90.mat",
+    "scenario": "accelerate_90",
+    "signal": "regen_command",
+    "rows": 401,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 200
+  },
+  {
+    "csv_file": "downhill__vehicle_speed.csv",
+    "source_mat": "scenario_downhill.mat",
+    "scenario": "downhill",
+    "signal": "vehicle_speed",
+    "rows": 6313,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 200
+  },
+  {
+    "csv_file": "downhill__speed_reference.csv",
+    "source_mat": "scenario_downhill.mat",
+    "scenario": "downhill",
+    "signal": "speed_reference",
+    "rows": 6313,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 200
+  },
+  {
+    "csv_file": "downhill__battery_soc.csv",
+    "source_mat": "scenario_downhill.mat",
+    "scenario": "downhill",
+    "signal": "battery_soc",
+    "rows": 401,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 200
+  },
+  {
+    "csv_file": "downhill__engine_power.csv",
+    "source_mat": "scenario_downhill.mat",
+    "scenario": "downhill",
+    "signal": "engine_power",
+    "rows": 6313,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 200
+  },
+  {
+    "csv_file": "downhill__mg1_power.csv",
+    "source_mat": "scenario_downhill.mat",
+    "scenario": "downhill",
+    "signal": "mg1_power",
+    "rows": 6313,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 200
+  },
+  {
+    "csv_file": "downhill__mg2_power.csv",
+    "source_mat": "scenario_downhill.mat",
+    "scenario": "downhill",
+    "signal": "mg2_power",
+    "rows": 6313,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 200
+  },
+  {
+    "csv_file": "downhill__battery_power.csv",
+    "source_mat": "scenario_downhill.mat",
+    "scenario": "downhill",
+    "signal": "battery_power",
+    "rows": 6313,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 200
+  },
+  {
+    "csv_file": "downhill__brake_command.csv",
+    "source_mat": "scenario_downhill.mat",
+    "scenario": "downhill",
+    "signal": "brake_command",
+    "rows": 6313,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 200
+  },
+  {
+    "csv_file": "downhill__regen_command.csv",
+    "source_mat": "scenario_downhill.mat",
+    "scenario": "downhill",
+    "signal": "regen_command",
+    "rows": 401,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 200
+  },
+  {
+    "csv_file": "nominal__vehicle_speed.csv",
+    "source_mat": "scenario_nominal.mat",
+    "scenario": "nominal",
+    "signal": "vehicle_speed",
+    "rows": 3302,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 200
+  },
+  {
+    "csv_file": "nominal__speed_reference.csv",
+    "source_mat": "scenario_nominal.mat",
+    "scenario": "nominal",
+    "signal": "speed_reference",
+    "rows": 3302,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 200
+  },
+  {
+    "csv_file": "nominal__battery_soc.csv",
+    "source_mat": "scenario_nominal.mat",
+    "scenario": "nominal",
+    "signal": "battery_soc",
+    "rows": 401,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 200
+  },
+  {
+    "csv_file": "nominal__engine_power.csv",
+    "source_mat": "scenario_nominal.mat",
+    "scenario": "nominal",
+    "signal": "engine_power",
+    "rows": 3302,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 200
+  },
+  {
+    "csv_file": "nominal__mg1_power.csv",
+    "source_mat": "scenario_nominal.mat",
+    "scenario": "nominal",
+    "signal": "mg1_power",
+    "rows": 3302,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 200
+  },
+  {
+    "csv_file": "nominal__mg2_power.csv",
+    "source_mat": "scenario_nominal.mat",
+    "scenario": "nominal",
+    "signal": "mg2_power",
+    "rows": 3302,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 200
+  },
+  {
+    "csv_file": "nominal__battery_power.csv",
+    "source_mat": "scenario_nominal.mat",
+    "scenario": "nominal",
+    "signal": "battery_power",
+    "rows": 3302,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 200
+  },
+  {
+    "csv_file": "nominal__brake_command.csv",
+    "source_mat": "scenario_nominal.mat",
+    "scenario": "nominal",
+    "signal": "brake_command",
+    "rows": 3302,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 200
+  },
+  {
+    "csv_file": "nominal__regen_command.csv",
+    "source_mat": "scenario_nominal.mat",
+    "scenario": "nominal",
+    "signal": "regen_command",
+    "rows": 401,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 200
+  },
+  {
+    "csv_file": "uphill__vehicle_speed.csv",
+    "source_mat": "scenario_uphill.mat",
+    "scenario": "uphill",
+    "signal": "vehicle_speed",
+    "rows": 3453,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 200
+  },
+  {
+    "csv_file": "uphill__speed_reference.csv",
+    "source_mat": "scenario_uphill.mat",
+    "scenario": "uphill",
+    "signal": "speed_reference",
+    "rows": 3453,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 200
+  },
+  {
+    "csv_file": "uphill__battery_soc.csv",
+    "source_mat": "scenario_uphill.mat",
+    "scenario": "uphill",
+    "signal": "battery_soc",
+    "rows": 401,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 200
+  },
+  {
+    "csv_file": "uphill__engine_power.csv",
+    "source_mat": "scenario_uphill.mat",
+    "scenario": "uphill",
+    "signal": "engine_power",
+    "rows": 3453,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 200
+  },
+  {
+    "csv_file": "uphill__mg1_power.csv",
+    "source_mat": "scenario_uphill.mat",
+    "scenario": "uphill",
+    "signal": "mg1_power",
+    "rows": 3453,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 200
+  },
+  {
+    "csv_file": "uphill__mg2_power.csv",
+    "source_mat": "scenario_uphill.mat",
+    "scenario": "uphill",
+    "signal": "mg2_power",
+    "rows": 3453,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 200
+  },
+  {
+    "csv_file": "uphill__battery_power.csv",
+    "source_mat": "scenario_uphill.mat",
+    "scenario": "uphill",
+    "signal": "battery_power",
+    "rows": 3453,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 200
+  },
+  {
+    "csv_file": "uphill__brake_command.csv",
+    "source_mat": "scenario_uphill.mat",
+    "scenario": "uphill",
+    "signal": "brake_command",
+    "rows": 3453,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 200
+  },
+  {
+    "csv_file": "uphill__regen_command.csv",
+    "source_mat": "scenario_uphill.mat",
+    "scenario": "uphill",
+    "signal": "regen_command",
+    "rows": 401,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 200
+  }
+]

@@ -3,16 +3,229 @@
   "task_id": "XAUTO-07",
   "collection": "XAUTO",
   "materialization": "local_importer",
-  "exported_at": "2026-12-25T06:48:56.424047Z",
-  "elapsed_seconds": 90.13,
-  "status": "EXPORT_FAILED",
-  "reference_G": null,
-  "reference_total": null,
-  "reference_groups": {},
-  "failure_reasons": [
-    "TimeoutExpired: Command '['/Applications/MATLAB_R2025b.app/bin/matlab', '-batch', \"addpath('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/src/simuverity/runtime/matlab','-begin');simuverity_prepare_importer('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XAUTO-07/reference/importer_recipe.json','/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XAUTO-07/reference/transform.m','transform','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XAUTO-07-7807v1ik/materialized_files','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XAUTO-07-7807v1ik/import_receipt.json');\"]' timed out after 90 seconds"
+  "reference_model": "IPMSMAxleDriveEV_SimuVerityReference.slx",
+  "exported_at": "2026-12-26T02:38:11.541732Z",
+  "elapsed_seconds": 533.21,
+  "status": "SCORED",
+  "reference_G": true,
+  "reference_total": 96.076153839,
+  "reference_groups": {
+    "A": 0.95364197558,
+    "Q": 0.87150193602,
+    "M": 0.99607966828,
+    "C": 1.0,
+    "R": 0.8743577161899999,
+    "D": 1.0
+  },
+  "failure_reasons": [],
+  "waveform_csv_count": 20,
+  "waveforms": [
+    {
+      "csv_file": "moderate_cycle__driver_input.csv",
+      "source_mat": "scenario_data/moderate_cycle.mat",
+      "scenario": "moderate_cycle",
+      "signal": "driver_input",
+      "rows": 7,
+      "channels": 2,
+      "t_start": 0,
+      "t_end": 5
+    },
+    {
+      "csv_file": "moderate_cycle__torque_Nm.csv",
+      "source_mat": "scenario_data/moderate_cycle.mat",
+      "scenario": "moderate_cycle",
+      "signal": "torque_Nm",
+      "rows": 20000,
+      "channels": 4,
+      "t_start": 0,
+      "t_end": 5
+    },
+    {
+      "csv_file": "moderate_cycle__phase_currents_A.csv",
+      "source_mat": "scenario_data/moderate_cycle.mat",
+      "scenario": "moderate_cycle",
+      "signal": "phase_currents_A",
+      "rows": 20000,
+      "channels": 3,
+      "t_start": 0,
+      "t_end": 5
+    },
+    {
+      "csv_file": "moderate_cycle__vehicle_speed_kph.csv",
+      "source_mat": "scenario_data/moderate_cycle.mat",
+      "scenario": "moderate_cycle",
+      "signal": "vehicle_speed_kph",
+      "rows": 20000,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 5
+    },
+    {
+      "csv_file": "nominal_start_stop__driver_input.csv",
+      "source_mat": "scenario_data/nominal_start_stop.mat",
+      "scenario": "nominal_start_stop",
+      "signal": "driver_input",
+      "rows": 7,
+      "channels": 2,
+      "t_start": 0,
+      "t_end": 5
+    },
+    {
+      "csv_file": "nominal_start_stop__torque_Nm.csv",
+      "source_mat": "scenario_data/nominal_start_stop.mat",
+      "scenario": "nominal_start_stop",
+      "signal": "torque_Nm",
+      "rows": 20000,
+      "channels": 4,
+      "t_start": 0,
+      "t_end": 5
+    },
+    {
+      "csv_file": "nominal_start_stop__phase_currents_A.csv",
+      "source_mat": "scenario_data/nominal_start_stop.mat",
+      "scenario": "nominal_start_stop",
+      "signal": "phase_currents_A",
+      "rows": 20000,
+      "channels": 3,
+      "t_start": 0,
+      "t_end": 5
+    },
+    {
+      "csv_file": "nominal_start_stop__vehicle_speed_kph.csv",
+      "source_mat": "scenario_data/nominal_start_stop.mat",
+      "scenario": "nominal_start_stop",
+      "signal": "vehicle_speed_kph",
+      "rows": 20000,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 5
+    },
+    {
+      "csv_file": "reduced_acceleration__driver_input.csv",
+      "source_mat": "scenario_data/reduced_acceleration.mat",
+      "scenario": "reduced_acceleration",
+      "signal": "driver_input",
+      "rows": 7,
+      "channels": 2,
+      "t_start": 0,
+      "t_end": 5
+    },
+    {
+      "csv_file": "reduced_acceleration__torque_Nm.csv",
+      "source_mat": "scenario_data/reduced_acceleration.mat",
+      "scenario": "reduced_acceleration",
+      "signal": "torque_Nm",
+      "rows": 20000,
+      "channels": 4,
+      "t_start": 0,
+      "t_end": 5
+    },
+    {
+      "csv_file": "reduced_acceleration__phase_currents_A.csv",
+      "source_mat": "scenario_data/reduced_acceleration.mat",
+      "scenario": "reduced_acceleration",
+      "signal": "phase_currents_A",
+      "rows": 20000,
+      "channels": 3,
+      "t_start": 0,
+      "t_end": 5
+    },
+    {
+      "csv_file": "reduced_acceleration__vehicle_speed_kph.csv",
+      "source_mat": "scenario_data/reduced_acceleration.mat",
+      "scenario": "reduced_acceleration",
+      "signal": "vehicle_speed_kph",
+      "rows": 20000,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 5
+    },
+    {
+      "csv_file": "reduced_braking__driver_input.csv",
+      "source_mat": "scenario_data/reduced_braking.mat",
+      "scenario": "reduced_braking",
+      "signal": "driver_input",
+      "rows": 7,
+      "channels": 2,
+      "t_start": 0,
+      "t_end": 5
+    },
+    {
+      "csv_file": "reduced_braking__torque_Nm.csv",
+      "source_mat": "scenario_data/reduced_braking.mat",
+      "scenario": "reduced_braking",
+      "signal": "torque_Nm",
+      "rows": 20000,
+      "channels": 4,
+      "t_start": 0,
+      "t_end": 5
+    },
+    {
+      "csv_file": "reduced_braking__phase_currents_A.csv",
+      "source_mat": "scenario_data/reduced_braking.mat",
+      "scenario": "reduced_braking",
+      "signal": "phase_currents_A",
+      "rows": 20000,
+      "channels": 3,
+      "t_start": 0,
+      "t_end": 5
+    },
+    {
+      "csv_file": "reduced_braking__vehicle_speed_kph.csv",
+      "source_mat": "scenario_data/reduced_braking.mat",
+      "scenario": "reduced_braking",
+      "signal": "vehicle_speed_kph",
+      "rows": 20000,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 5
+    },
+    {
+      "csv_file": "strong_motoring_light_brake__driver_input.csv",
+      "source_mat": "scenario_data/strong_motoring_light_brake.mat",
+      "scenario": "strong_motoring_light_brake",
+      "signal": "driver_input",
+      "rows": 7,
+      "channels": 2,
+      "t_start": 0,
+      "t_end": 5
+    },
+    {
+      "csv_file": "strong_motoring_light_brake__torque_Nm.csv",
+      "source_mat": "scenario_data/strong_motoring_light_brake.mat",
+      "scenario": "strong_motoring_light_brake",
+      "signal": "torque_Nm",
+      "rows": 20000,
+      "channels": 4,
+      "t_start": 0,
+      "t_end": 5
+    },
+    {
+      "csv_file": "strong_motoring_light_brake__phase_currents_A.csv",
+      "source_mat": "scenario_data/strong_motoring_light_brake.mat",
+      "scenario": "strong_motoring_light_brake",
+      "signal": "phase_currents_A",
+      "rows": 20000,
+      "channels": 3,
+      "t_start": 0,
+      "t_end": 5
+    },
+    {
+      "csv_file": "strong_motoring_light_brake__vehicle_speed_kph.csv",
+      "source_mat": "scenario_data/strong_motoring_light_brake.mat",
+      "scenario": "strong_motoring_light_brake",
+      "signal": "vehicle_speed_kph",
+      "rows": 20000,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 5
+    }
   ],
-  "traceback": "ne 203, in run_one_task\n    imp = subprocess.run(\n          ^^^^^^^^^^^^^^^\n  File \"/opt/anaconda3/envs/simuverity/lib/python3.12/subprocess.py\", line 550, in run\n    stdout, stderr = process.communicate(input, timeout=timeout)\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/anaconda3/envs/simuverity/lib/python3.12/subprocess.py\", line 1209, in communicate\n    stdout, stderr = self._communicate(input, endtime, timeout)\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/anaconda3/envs/simuverity/lib/python3.12/subprocess.py\", line 2116, in _communicate\n    self._check_timeout(endtime, orig_timeout, stdout, stderr)\n  File \"/opt/anaconda3/envs/simuverity/lib/python3.12/subprocess.py\", line 1253, in _check_timeout\n    raise TimeoutExpired(\nsubprocess.TimeoutExpired: Command '['/Applications/MATLAB_R2025b.app/bin/matlab', '-batch', \"addpath('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/src/simuverity/runtime/matlab','-begin');simuverity_prepare_importer('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XAUTO-07/reference/importer_recipe.json','/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XAUTO-07/reference/transform.m','transform','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XAUTO-07-7807v1ik/materialized_files','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XAUTO-07-7807v1ik/import_receipt.json');\"]' timed out after 90 seconds\n",
-  "waveform_csv_count": 0,
-  "waveforms": []
+  "portable_files": {
+    "evaluation_result": "evaluation_result.json",
+    "evidence": "evidence.json",
+    "official_scenarios": "official_scenarios.json",
+    "public_spec": "public_spec.json",
+    "waveforms_dir": "waveforms"
+  }
 }

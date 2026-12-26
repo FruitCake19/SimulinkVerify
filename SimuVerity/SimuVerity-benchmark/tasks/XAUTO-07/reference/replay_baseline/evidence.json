@@ -1,0 +1,639 @@
+{
+  "schema": "simuverity.f90-xauto07-fixed-evidence.v1",
+  "task_id": "F90-XAUTO-07",
+  "generation_run_id": "refexp_7679abec207746",
+  "candidate_path": "sealed_candidate/IPMSMAxleDriveEV_SimuVerityReference.slx",
+  "candidate_file_presence": "present",
+  "adapter": "f90_xauto07_reference_native_authority",
+  "reference_native_authority": true,
+  "reference_native_authority_source": "preserved exact R2025a official logsout and simlog",
+  "reference_native_authority_extractor_file_presence": "present",
+  "reference_native_authority_resampled": false,
+  "load_pass": true,
+  "update_pass": true,
+  "compile_pass": true,
+  "simulate_pass": true,
+  "all_official_evidence_valid": true,
+  "runtime_model_unchanged": true,
+  "score_inputs_valid": true,
+  "diagnostics_valid": true,
+  "evidence_freeze_candidate": true,
+  "EVIDENCE_COMPLETE": true,
+  "evidence_complete": true,
+  "model_closed_without_save": true,
+  "reference_wrapper_file_presence": "present",
+  "reference_source_model_file_presence": "present",
+  "scenarios": [
+    {
+      "id": "nominal_start_stop",
+      "inputs": {
+        "acceleration_scale": 1,
+        "brake_scale": 1
+      },
+      "requested_inputs": {
+        "acceleration_scale": 1,
+        "brake_scale": 1
+      },
+      "stop_time_s": 5,
+      "scenario_application_pass": true,
+      "simulation_pass": true,
+      "required_evidence_pass": true,
+      "valid": true,
+      "success": true,
+      "simulate_pass": true,
+      "simulate_s": 53.69911525,
+      "logs": {
+        "driver_input": {
+          "channels": 2,
+          "samples": 7,
+          "units": [
+            "1",
+            "1"
+          ]
+        },
+        "motor_torque": {
+          "channels": 4,
+          "samples": 100001,
+          "units": [
+            "N*m",
+            "N*m",
+            "N*m",
+            "N*m"
+          ]
+        },
+        "phase_currents": {
+          "channels": 3,
+          "samples": 500001,
+          "units": [
+            "A",
+            "A",
+            "A"
+          ]
+        },
+        "vehicle_speed": {
+          "channels": 1,
+          "samples": 500001,
+          "units": [
+            "km/h"
+          ]
+        }
+      },
+      "metrics": {
+        "driver_sample_count": 7,
+        "torque_sample_count": 100001,
+        "phase_current_sample_count": 500001,
+        "vehicle_sample_count": 500001,
+        "vehicle_speed_final_kph": 8.6237769667372931E-6,
+        "vehicle_speed_max_kph": 28.624722776724013,
+        "vehicle_speed_range_kph": 28.626628857685894,
+        "measured_torque_min_Nm": -221.00801116302881,
+        "measured_torque_max_Nm": 224.63489456090662,
+        "measured_torque_positive_mean_Nm": 123.59267159876875,
+        "measured_torque_negative_mean_Nm": -138.26211135270628,
+        "torque_tracking_rmse_Nm": 5.1310982713156932,
+        "torque_estimation_rmse_Nm": 5.6182085482392941,
+        "phase_current_rms_A": 178.71063584185418,
+        "phase_current_abs_max_A": 392.61549182515483,
+        "motoring_present": true,
+        "generating_present": true,
+        "torque_sign_changes": 266,
+        "all_finite": true
+      },
+      "offline_metrics": {
+        "driver_sample_count": 7,
+        "torque_sample_count": 100001,
+        "phase_current_sample_count": 500001,
+        "vehicle_sample_count": 500001,
+        "vehicle_speed_final_kph": 8.6237769667372931E-6,
+        "vehicle_speed_max_kph": 28.624722776724013,
+        "vehicle_speed_range_kph": 28.626628857685894,
+        "measured_torque_min_Nm": -221.00801116302881,
+        "measured_torque_max_Nm": 224.63489456090662,
+        "measured_torque_positive_mean_Nm": 123.59267159876875,
+        "measured_torque_negative_mean_Nm": -138.26211135270628,
+        "torque_tracking_rmse_Nm": 5.1310982713156932,
+        "torque_estimation_rmse_Nm": 5.6182085482392941,
+        "phase_current_rms_A": 178.71063584185418,
+        "phase_current_abs_max_A": 392.61549182515483,
+        "motoring_present": true,
+        "generating_present": true,
+        "torque_sign_changes": 266,
+        "all_finite": true
+      },
+      "data_file": "scenario_data/nominal_start_stop.mat",
+      "data_file_file_presence": "present",
+      "canonical_data_file_presence": "present"
+    },
+    {
+      "id": "reduced_acceleration",
+      "inputs": {
+        "acceleration_scale": 0.55,
+        "brake_scale": 1
+      },
+      "requested_inputs": {
+        "acceleration_scale": 0.55,
+        "brake_scale": 1
+      },
+      "stop_time_s": 5,
+      "scenario_application_pass": true,
+      "simulation_pass": true,
+      "required_evidence_pass": true,
+      "valid": true,
+      "success": true,
+      "simulate_pass": true,
+      "simulate_s": 51.869784625,
+      "logs": {
+        "driver_input": {
+          "channels": 2,
+          "samples": 7,
+          "units": [
+            "1",
+            "1"
+          ]
+        },
+        "motor_torque": {
+          "channels": 4,
+          "samples": 100001,
+          "units": [
+            "N*m",
+            "N*m",
+            "N*m",
+            "N*m"
+          ]
+        },
+        "phase_currents": {
+          "channels": 3,
+          "samples": 500001,
+          "units": [
+            "A",
+            "A",
+            "A"
+          ]
+        },
+        "vehicle_speed": {
+          "channels": 1,
+          "samples": 500001,
+          "units": [
+            "km/h"
+          ]
+        }
+      },
+      "metrics": {
+        "driver_sample_count": 7,
+        "torque_sample_count": 100001,
+        "phase_current_sample_count": 500001,
+        "vehicle_sample_count": 500001,
+        "vehicle_speed_final_kph": 0.097000851639665986,
+        "vehicle_speed_max_kph": 7.3887743721972221,
+        "vehicle_speed_range_kph": 7.390220324623944,
+        "measured_torque_min_Nm": -215.45412017842636,
+        "measured_torque_max_Nm": 65.653400875490348,
+        "measured_torque_positive_mean_Nm": 35.598381397527021,
+        "measured_torque_negative_mean_Nm": -79.8613923720896,
+        "torque_tracking_rmse_Nm": 7.0271785626868777,
+        "torque_estimation_rmse_Nm": 5.3836493618694465,
+        "phase_current_rms_A": 66.614289485043315,
+        "phase_current_abs_max_A": 376.819225017748,
+        "motoring_present": true,
+        "generating_present": true,
+        "torque_sign_changes": 1606,
+        "all_finite": true
+      },
+      "offline_metrics": {
+        "driver_sample_count": 7,
+        "torque_sample_count": 100001,
+        "phase_current_sample_count": 500001,
+        "vehicle_sample_count": 500001,
+        "vehicle_speed_final_kph": 0.097000851639665986,
+        "vehicle_speed_max_kph": 7.3887743721972221,
+        "vehicle_speed_range_kph": 7.390220324623944,
+        "measured_torque_min_Nm": -215.45412017842636,
+        "measured_torque_max_Nm": 65.653400875490348,
+        "measured_torque_positive_mean_Nm": 35.598381397527021,
+        "measured_torque_negative_mean_Nm": -79.8613923720896,
+        "torque_tracking_rmse_Nm": 7.0271785626868777,
+        "torque_estimation_rmse_Nm": 5.3836493618694465,
+        "phase_current_rms_A": 66.614289485043315,
+        "phase_current_abs_max_A": 376.819225017748,
+        "motoring_present": true,
+        "generating_present": true,
+        "torque_sign_changes": 1606,
+        "all_finite": true
+      },
+      "data_file": "scenario_data/reduced_acceleration.mat",
+      "data_file_file_presence": "present",
+      "canonical_data_file_presence": "present"
+    },
+    {
+      "id": "reduced_braking",
+      "inputs": {
+        "acceleration_scale": 1,
+        "brake_scale": 0.5
+      },
+      "requested_inputs": {
+        "acceleration_scale": 1,
+        "brake_scale": 0.5
+      },
+      "stop_time_s": 5,
+      "scenario_application_pass": true,
+      "simulation_pass": true,
+      "required_evidence_pass": true,
+      "valid": true,
+      "success": true,
+      "simulate_pass": true,
+      "simulate_s": 52.173369958333332,
+      "logs": {
+        "driver_input": {
+          "channels": 2,
+          "samples": 7,
+          "units": [
+            "1",
+            "1"
+          ]
+        },
+        "motor_torque": {
+          "channels": 4,
+          "samples": 100001,
+          "units": [
+            "N*m",
+            "N*m",
+            "N*m",
+            "N*m"
+          ]
+        },
+        "phase_currents": {
+          "channels": 3,
+          "samples": 500001,
+          "units": [
+            "A",
+            "A",
+            "A"
+          ]
+        },
+        "vehicle_speed": {
+          "channels": 1,
+          "samples": 500001,
+          "units": [
+            "km/h"
+          ]
+        }
+      },
+      "metrics": {
+        "driver_sample_count": 7,
+        "torque_sample_count": 100001,
+        "phase_current_sample_count": 500001,
+        "vehicle_sample_count": 500001,
+        "vehicle_speed_final_kph": 13.021315021777125,
+        "vehicle_speed_max_kph": 28.624722776724013,
+        "vehicle_speed_range_kph": 28.624722776724013,
+        "measured_torque_min_Nm": -56.196205137070123,
+        "measured_torque_max_Nm": 224.63489456090662,
+        "measured_torque_positive_mean_Nm": 123.60033828295897,
+        "measured_torque_negative_mean_Nm": -32.333885067369032,
+        "torque_tracking_rmse_Nm": 4.4878315867542051,
+        "torque_estimation_rmse_Nm": 5.7027219598352028,
+        "phase_current_rms_A": 156.96618347086965,
+        "phase_current_abs_max_A": 392.61549182515483,
+        "motoring_present": true,
+        "generating_present": true,
+        "torque_sign_changes": 270,
+        "all_finite": true
+      },
+      "offline_metrics": {
+        "driver_sample_count": 7,
+        "torque_sample_count": 100001,
+        "phase_current_sample_count": 500001,
+        "vehicle_sample_count": 500001,
+        "vehicle_speed_final_kph": 13.021315021777125,
+        "vehicle_speed_max_kph": 28.624722776724013,
+        "vehicle_speed_range_kph": 28.624722776724013,
+        "measured_torque_min_Nm": -56.196205137070123,
+        "measured_torque_max_Nm": 224.63489456090662,
+        "measured_torque_positive_mean_Nm": 123.60033828295897,
+        "measured_torque_negative_mean_Nm": -32.333885067369032,
+        "torque_tracking_rmse_Nm": 4.4878315867542051,
+        "torque_estimation_rmse_Nm": 5.7027219598352028,
+        "phase_current_rms_A": 156.96618347086965,
+        "phase_current_abs_max_A": 392.61549182515483,
+        "motoring_present": true,
+        "generating_present": true,
+        "torque_sign_changes": 270,
+        "all_finite": true
+      },
+      "data_file": "scenario_data/reduced_braking.mat",
+      "data_file_file_presence": "present",
+      "canonical_data_file_presence": "present"
+    },
+    {
+      "id": "moderate_cycle",
+      "inputs": {
+        "acceleration_scale": 0.75,
+        "brake_scale": 0.75
+      },
+      "requested_inputs": {
+        "acceleration_scale": 0.75,
+        "brake_scale": 0.75
+      },
+      "stop_time_s": 5,
+      "scenario_application_pass": true,
+      "simulation_pass": true,
+      "required_evidence_pass": true,
+      "valid": true,
+      "success": true,
+      "simulate_pass": true,
+      "simulate_s": 52.779717708333337,
+      "logs": {
+        "driver_input": {
+          "channels": 2,
+          "samples": 7,
+          "units": [
+            "1",
+            "1"
+          ]
+        },
+        "motor_torque": {
+          "channels": 4,
+          "samples": 100001,
+          "units": [
+            "N*m",
+            "N*m",
+            "N*m",
+            "N*m"
+          ]
+        },
+        "phase_currents": {
+          "channels": 3,
+          "samples": 500001,
+          "units": [
+            "A",
+            "A",
+            "A"
+          ]
+        },
+        "vehicle_speed": {
+          "channels": 1,
+          "samples": 500001,
+          "units": [
+            "km/h"
+          ]
+        }
+      },
+      "metrics": {
+        "driver_sample_count": 7,
+        "torque_sample_count": 100001,
+        "phase_current_sample_count": 500001,
+        "vehicle_sample_count": 500001,
+        "vehicle_speed_final_kph": -0.00088687740000233117,
+        "vehicle_speed_max_kph": 14.607323653416033,
+        "vehicle_speed_range_kph": 14.608675591065316,
+        "measured_torque_min_Nm": -116.29149049852519,
+        "measured_torque_max_Nm": 118.42500177084428,
+        "measured_torque_positive_mean_Nm": 65.875201453461045,
+        "measured_torque_negative_mean_Nm": -68.499722993781262,
+        "torque_tracking_rmse_Nm": 4.5324610661714848,
+        "torque_estimation_rmse_Nm": 5.5372989423495342,
+        "phase_current_rms_A": 97.032667828701022,
+        "phase_current_abs_max_A": 219.75977819998451,
+        "motoring_present": true,
+        "generating_present": true,
+        "torque_sign_changes": 1475,
+        "all_finite": true
+      },
+      "offline_metrics": {
+        "driver_sample_count": 7,
+        "torque_sample_count": 100001,
+        "phase_current_sample_count": 500001,
+        "vehicle_sample_count": 500001,
+        "vehicle_speed_final_kph": -0.00088687740000233117,
+        "vehicle_speed_max_kph": 14.607323653416033,
+        "vehicle_speed_range_kph": 14.608675591065316,
+        "measured_torque_min_Nm": -116.29149049852519,
+        "measured_torque_max_Nm": 118.42500177084428,
+        "measured_torque_positive_mean_Nm": 65.875201453461045,
+        "measured_torque_negative_mean_Nm": -68.499722993781262,
+        "torque_tracking_rmse_Nm": 4.5324610661714848,
+        "torque_estimation_rmse_Nm": 5.5372989423495342,
+        "phase_current_rms_A": 97.032667828701022,
+        "phase_current_abs_max_A": 219.75977819998451,
+        "motoring_present": true,
+        "generating_present": true,
+        "torque_sign_changes": 1475,
+        "all_finite": true
+      },
+      "data_file": "scenario_data/moderate_cycle.mat",
+      "data_file_file_presence": "present",
+      "canonical_data_file_presence": "present"
+    },
+    {
+      "id": "strong_motoring_light_brake",
+      "inputs": {
+        "acceleration_scale": 0.9,
+        "brake_scale": 0.4
+      },
+      "requested_inputs": {
+        "acceleration_scale": 0.9,
+        "brake_scale": 0.4
+      },
+      "stop_time_s": 5,
+      "scenario_application_pass": true,
+      "simulation_pass": true,
+      "required_evidence_pass": true,
+      "valid": true,
+      "success": true,
+      "simulate_pass": true,
+      "simulate_s": 51.953897375,
+      "logs": {
+        "driver_input": {
+          "channels": 2,
+          "samples": 7,
+          "units": [
+            "1",
+            "1"
+          ]
+        },
+        "motor_torque": {
+          "channels": 4,
+          "samples": 100001,
+          "units": [
+            "N*m",
+            "N*m",
+            "N*m",
+            "N*m"
+          ]
+        },
+        "phase_currents": {
+          "channels": 3,
+          "samples": 500001,
+          "units": [
+            "A",
+            "A",
+            "A"
+          ]
+        },
+        "vehicle_speed": {
+          "channels": 1,
+          "samples": 500001,
+          "units": [
+            "km/h"
+          ]
+        }
+      },
+      "metrics": {
+        "driver_sample_count": 7,
+        "torque_sample_count": 100001,
+        "phase_current_sample_count": 500001,
+        "vehicle_sample_count": 500001,
+        "vehicle_speed_final_kph": 14.321810871276286,
+        "vehicle_speed_max_kph": 23.42990333553265,
+        "vehicle_speed_range_kph": 23.42990333553265,
+        "measured_torque_min_Nm": -26.627039217834046,
+        "measured_torque_max_Nm": 181.6360249417385,
+        "measured_torque_positive_mean_Nm": 101.73635513149975,
+        "measured_torque_negative_mean_Nm": -11.254397229177577,
+        "torque_tracking_rmse_Nm": 4.4497630115243219,
+        "torque_estimation_rmse_Nm": 5.7084149119709817,
+        "phase_current_rms_A": 130.01595111045702,
+        "phase_current_abs_max_A": 324.12584552046854,
+        "motoring_present": true,
+        "generating_present": true,
+        "torque_sign_changes": 766,
+        "all_finite": true
+      },
+      "offline_metrics": {
+        "driver_sample_count": 7,
+        "torque_sample_count": 100001,
+        "phase_current_sample_count": 500001,
+        "vehicle_sample_count": 500001,
+        "vehicle_speed_final_kph": 14.321810871276286,
+        "vehicle_speed_max_kph": 23.42990333553265,
+        "vehicle_speed_range_kph": 23.42990333553265,
+        "measured_torque_min_Nm": -26.627039217834046,
+        "measured_torque_max_Nm": 181.6360249417385,
+        "measured_torque_positive_mean_Nm": 101.73635513149975,
+        "measured_torque_negative_mean_Nm": -11.254397229177577,
+        "torque_tracking_rmse_Nm": 4.4497630115243219,
+        "torque_estimation_rmse_Nm": 5.7084149119709817,
+        "phase_current_rms_A": 130.01595111045702,
+        "phase_current_abs_max_A": 324.12584552046854,
+        "motoring_present": true,
+        "generating_present": true,
+        "torque_sign_changes": 766,
+        "all_finite": true
+      },
+      "data_file": "scenario_data/strong_motoring_light_brake.mat",
+      "data_file_file_presence": "present",
+      "canonical_data_file_presence": "present"
+    }
+  ],
+  "errors": {},
+  "reference_source_files_unchanged": true,
+  "platform_valid": true,
+  "total_wall_clock_s": 310.80394454166668,
+  "evaluation_subject": "reference",
+  "reference_identity_applicable": true,
+  "reference_subject": true,
+  "reference_source_identity": "MathWorks-R2025a-simscapeelectrical-IPMSMAxleDriveEVExample-ex00700113",
+  "reference_source_tree_file_presence": "present",
+  "reference_core_source_modifications": 0,
+  "static_audit": {
+    "schema": "simuverity.f90-xauto07-structure-audit.v1",
+    "policy_id": "f90_xauto07_structure_policy",
+    "producer": "f90_xauto07_reference_native_structure",
+    "reference_only": true,
+    "identity_specific_route_used": false,
+    "source_identity_exact": true,
+    "public_output_taps_connected": true,
+    "audit_complete": true,
+    "battery_and_dc_link": true,
+    "controlled_three_phase_converter": true,
+    "interior_permanent_magnet_motor": true,
+    "closed_loop_phase_current_control": true,
+    "torque_reference_and_estimation": true,
+    "fixed_ratio_gear_and_axle": true,
+    "finite_mass_vehicle_dynamics": true,
+    "closed_driver_drive_vehicle_feedback": true,
+    "connected_public_output_count": 4,
+    "qualification_basis": "exact R2025a source identity plus actual official physical and signal connections",
+    "identity_checks": {
+      "battery": true,
+      "dc_link": true,
+      "three_phase_converter": true,
+      "ipmsm": true,
+      "phase_current_sensor": true,
+      "current_controller": true,
+      "current_reference_generator": true,
+      "torque_estimator": true,
+      "gear": true,
+      "vehicle_mass": true,
+      "wheel_and_axle": true
+    },
+    "path_proofs": {
+      "battery_to_drive": true,
+      "dc_link_to_converter": true,
+      "converter_to_current_measurement": true,
+      "current_measurement_to_ipmsm": true,
+      "electric_drive_to_gear": true,
+      "gear_to_vehicle": true,
+      "inputs_to_vehicle_controller": true,
+      "vehicle_controller_to_drive_controller": true,
+      "drive_controller_to_converter_path": true,
+      "drive_measurements_to_controller": true,
+      "vehicle_speed_feedback": true
+    },
+    "source_model_file_presence": "present",
+    "source_tree_file_presence": "present",
+    "structure_audit_file_presence": "present"
+  },
+  "structure": {
+    "schema": "simuverity.f90-xauto07-structure-audit.v1",
+    "policy_id": "f90_xauto07_structure_policy",
+    "producer": "f90_xauto07_reference_native_structure",
+    "reference_only": true,
+    "identity_specific_route_used": false,
+    "source_identity_exact": true,
+    "public_output_taps_connected": true,
+    "audit_complete": true,
+    "battery_and_dc_link": true,
+    "controlled_three_phase_converter": true,
+    "interior_permanent_magnet_motor": true,
+    "closed_loop_phase_current_control": true,
+    "torque_reference_and_estimation": true,
+    "fixed_ratio_gear_and_axle": true,
+    "finite_mass_vehicle_dynamics": true,
+    "closed_driver_drive_vehicle_feedback": true,
+    "connected_public_output_count": 4,
+    "qualification_basis": "exact R2025a source identity plus actual official physical and signal connections",
+    "identity_checks": {
+      "battery": true,
+      "dc_link": true,
+      "three_phase_converter": true,
+      "ipmsm": true,
+      "phase_current_sensor": true,
+      "current_controller": true,
+      "current_reference_generator": true,
+      "torque_estimator": true,
+      "gear": true,
+      "vehicle_mass": true,
+      "wheel_and_axle": true
+    },
+    "path_proofs": {
+      "battery_to_drive": true,
+      "dc_link_to_converter": true,
+      "converter_to_current_measurement": true,
+      "current_measurement_to_ipmsm": true,
+      "electric_drive_to_gear": true,
+      "gear_to_vehicle": true,
+      "inputs_to_vehicle_controller": true,
+      "vehicle_controller_to_drive_controller": true,
+      "drive_controller_to_converter_path": true,
+      "drive_measurements_to_controller": true,
+      "vehicle_speed_feedback": true
+    },
+    "source_model_file_presence": "present",
+    "source_tree_file_presence": "present",
+    "structure_audit_file_presence": "present"
+  },
+  "structure_policy_id": "f90_xauto07_structure_policy",
+  "reference_structure_policy_id": "f90_xauto07_reference_native_structure",
+  "structure_evidence_complete": true
+}

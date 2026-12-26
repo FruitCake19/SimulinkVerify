@@ -14,6 +14,12 @@ if isReference
     sourceRoot=fullfile(evaluatorAssetRoot,"source","car_dynamics");
     assert(isfolder(sourceRoot),"SimuVerity:EXT:CBFSourceTree","Sealed source tree is missing.");
     oldDirectory=string(pwd);cd(sourceRoot);directoryCleanup=onCleanup(@()cd(oldDirectory)); %#ok<NASGU>
+    if ~ispc
+        winAlias=fullfile(sourceRoot,"setup_functions\actorInitialization.m");
+        if ~isfile(winAlias)
+            copyfile(fullfile(sourceRoot,"setup_functions","actorInitialization.m"),winAlias);
+        end
+    end
     addpath(sourceRoot,genpath(fullfile(sourceRoot,"setup_functions")),genpath(fullfile(sourceRoot,"generated_functions")), ...
         genpath(fullfile(sourceRoot,"scenarios")),genpath(fullfile(sourceRoot,"tools")));
     pathCleanup=onCleanup(@() rmpath(sourceRoot,genpath(fullfile(sourceRoot,"setup_functions")), ...
@@ -26,6 +32,7 @@ set_param(model,"SimulationMode","normal","ReturnWorkspaceOutputs","on");
 localApplyMission(spec.scenarios(1),isReference);
 set_param(model,"SimulationCommand","update");feval(model,[],[],[],"compile");feval(model,[],[],[],"term");
 items=cell(numel(spec.scenarios),1);
+wfRuns=repmat(struct("id","","t",[],"agent_state",[],"agent_control",[]),numel(spec.scenarios),1);
 for index=1:numel(spec.scenarios)
     scenario=spec.scenarios(index);
     try
@@ -33,6 +40,7 @@ for index=1:numel(spec.scenarios)
         simOut=sim(model,"StopTime",num2str(scenario.duration_s,17),"ReturnWorkspaceOutputs","on");
         if isReference
             logs=localReferenceLogs(simOut);items{index}=localMetrics(scenario,logs);items{index}.simulation_valid=true;items{index}.state_available=true;items{index}.control_available=true;
+            wfRuns(index)=struct("id",string(scenario.id),"t",logs.t,"agent_state",logs.state,"agent_control",logs.control);
         else
             logs=localCandidateLogsPartial(simOut);items{index}=localMetricsPartial(scenario,logs);
         end
@@ -40,6 +48,10 @@ for index=1:numel(spec.scenarios)
         if isReference,rethrow(exception);end
         items{index}=localInvalid(scenario,exception);
     end
+end
+if isReference
+    runs=wfRuns;
+    save(fullfile(outDir,"waveforms.mat"),"runs","-v7.3");
 end
 items=vertcat(items{:});
 evidence=struct("schema","simuverity.ext-xauto-multiagent-cbf-vo-evidence.v1","task_id",taskId, ...

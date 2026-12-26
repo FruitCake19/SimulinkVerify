@@ -4,8 +4,8 @@
   "collection": "XAUTO",
   "materialization": "bundled",
   "reference_model": "XAUTO02_reference.slx",
-  "exported_at": "2026-12-25T04:16:07.188400Z",
-  "elapsed_seconds": 123.73,
+  "exported_at": "2026-12-26T02:29:18.322513Z",
+  "elapsed_seconds": 125.72,
   "status": "SCORED",
   "reference_G": true,
   "reference_total": 92.40235400220922,
@@ -17,13 +17,414 @@
     "D": 0.905598177514885
   },
   "failure_reasons": [],
-  "waveform_csv_count": 0,
-  "waveforms": [],
+  "waveform_csv_count": 40,
+  "waveforms": [
+    {
+      "csv_file": "nominal__body.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "nominal",
+      "signal": "body",
+      "rows": 5001,
+      "channels": 10,
+      "t_start": 0,
+      "t_end": 10
+    },
+    {
+      "csv_file": "nominal__axle.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "nominal",
+      "signal": "axle",
+      "rows": 5001,
+      "channels": 8,
+      "t_start": 0,
+      "t_end": 10
+    },
+    {
+      "csv_file": "nominal__wheel.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "nominal",
+      "signal": "wheel",
+      "rows": 5001,
+      "channels": 24,
+      "t_start": 0,
+      "t_end": 10
+    },
+    {
+      "csv_file": "nominal__actuation.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "nominal",
+      "signal": "actuation",
+      "rows": 5001,
+      "channels": 10,
+      "t_start": 0,
+      "t_end": 10
+    },
+    {
+      "csv_file": "rough_fast_heavy__body.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "rough_fast_heavy",
+      "signal": "body",
+      "rows": 5001,
+      "channels": 10,
+      "t_start": 0,
+      "t_end": 10
+    },
+    {
+      "csv_file": "rough_fast_heavy__axle.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "rough_fast_heavy",
+      "signal": "axle",
+      "rows": 5001,
+      "channels": 8,
+      "t_start": 0,
+      "t_end": 10
+    },
+    {
+      "csv_file": "rough_fast_heavy__wheel.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "rough_fast_heavy",
+      "signal": "wheel",
+      "rows": 5001,
+      "channels": 24,
+      "t_start": 0,
+      "t_end": 10
+    },
+    {
+      "csv_file": "rough_fast_heavy__actuation.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "rough_fast_heavy",
+      "signal": "actuation",
+      "rows": 5001,
+      "channels": 10,
+      "t_start": 0,
+      "t_end": 10
+    },
+    {
+      "csv_file": "cross_phase_roll__body.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "cross_phase_roll",
+      "signal": "body",
+      "rows": 5001,
+      "channels": 10,
+      "t_start": 0,
+      "t_end": 10
+    },
+    {
+      "csv_file": "cross_phase_roll__axle.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "cross_phase_roll",
+      "signal": "axle",
+      "rows": 5001,
+      "channels": 8,
+      "t_start": 0,
+      "t_end": 10
+    },
+    {
+      "csv_file": "cross_phase_roll__wheel.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "cross_phase_roll",
+      "signal": "wheel",
+      "rows": 5001,
+      "channels": 24,
+      "t_start": 0,
+      "t_end": 10
+    },
+    {
+      "csv_file": "cross_phase_roll__actuation.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "cross_phase_roll",
+      "signal": "actuation",
+      "rows": 5001,
+      "channels": 10,
+      "t_start": 0,
+      "t_end": 10
+    },
+    {
+      "csv_file": "slow_long_wave__body.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "slow_long_wave",
+      "signal": "body",
+      "rows": 5001,
+      "channels": 10,
+      "t_start": 0,
+      "t_end": 10
+    },
+    {
+      "csv_file": "slow_long_wave__axle.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "slow_long_wave",
+      "signal": "axle",
+      "rows": 5001,
+      "channels": 8,
+      "t_start": 0,
+      "t_end": 10
+    },
+    {
+      "csv_file": "slow_long_wave__wheel.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "slow_long_wave",
+      "signal": "wheel",
+      "rows": 5001,
+      "channels": 24,
+      "t_start": 0,
+      "t_end": 10
+    },
+    {
+      "csv_file": "slow_long_wave__actuation.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "slow_long_wave",
+      "signal": "actuation",
+      "rows": 5001,
+      "channels": 10,
+      "t_start": 0,
+      "t_end": 10
+    },
+    {
+      "csv_file": "target_probe_low__body.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "target_probe_low",
+      "signal": "body",
+      "rows": 5001,
+      "channels": 10,
+      "t_start": 0,
+      "t_end": 10
+    },
+    {
+      "csv_file": "target_probe_low__axle.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "target_probe_low",
+      "signal": "axle",
+      "rows": 5001,
+      "channels": 8,
+      "t_start": 0,
+      "t_end": 10
+    },
+    {
+      "csv_file": "target_probe_low__wheel.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "target_probe_low",
+      "signal": "wheel",
+      "rows": 5001,
+      "channels": 24,
+      "t_start": 0,
+      "t_end": 10
+    },
+    {
+      "csv_file": "target_probe_low__actuation.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "target_probe_low",
+      "signal": "actuation",
+      "rows": 5001,
+      "channels": 10,
+      "t_start": 0,
+      "t_end": 10
+    },
+    {
+      "csv_file": "target_probe_high__body.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "target_probe_high",
+      "signal": "body",
+      "rows": 5001,
+      "channels": 10,
+      "t_start": 0,
+      "t_end": 10
+    },
+    {
+      "csv_file": "target_probe_high__axle.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "target_probe_high",
+      "signal": "axle",
+      "rows": 5001,
+      "channels": 8,
+      "t_start": 0,
+      "t_end": 10
+    },
+    {
+      "csv_file": "target_probe_high__wheel.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "target_probe_high",
+      "signal": "wheel",
+      "rows": 5001,
+      "channels": 24,
+      "t_start": 0,
+      "t_end": 10
+    },
+    {
+      "csv_file": "target_probe_high__actuation.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "target_probe_high",
+      "signal": "actuation",
+      "rows": 5001,
+      "channels": 10,
+      "t_start": 0,
+      "t_end": 10
+    },
+    {
+      "csv_file": "road_probe_low__body.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "road_probe_low",
+      "signal": "body",
+      "rows": 5001,
+      "channels": 10,
+      "t_start": 0,
+      "t_end": 10
+    },
+    {
+      "csv_file": "road_probe_low__axle.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "road_probe_low",
+      "signal": "axle",
+      "rows": 5001,
+      "channels": 8,
+      "t_start": 0,
+      "t_end": 10
+    },
+    {
+      "csv_file": "road_probe_low__wheel.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "road_probe_low",
+      "signal": "wheel",
+      "rows": 5001,
+      "channels": 24,
+      "t_start": 0,
+      "t_end": 10
+    },
+    {
+      "csv_file": "road_probe_low__actuation.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "road_probe_low",
+      "signal": "actuation",
+      "rows": 5001,
+      "channels": 10,
+      "t_start": 0,
+      "t_end": 10
+    },
+    {
+      "csv_file": "road_probe_high__body.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "road_probe_high",
+      "signal": "body",
+      "rows": 5001,
+      "channels": 10,
+      "t_start": 0,
+      "t_end": 10
+    },
+    {
+      "csv_file": "road_probe_high__axle.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "road_probe_high",
+      "signal": "axle",
+      "rows": 5001,
+      "channels": 8,
+      "t_start": 0,
+      "t_end": 10
+    },
+    {
+      "csv_file": "road_probe_high__wheel.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "road_probe_high",
+      "signal": "wheel",
+      "rows": 5001,
+      "channels": 24,
+      "t_start": 0,
+      "t_end": 10
+    },
+    {
+      "csv_file": "road_probe_high__actuation.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "road_probe_high",
+      "signal": "actuation",
+      "rows": 5001,
+      "channels": 10,
+      "t_start": 0,
+      "t_end": 10
+    },
+    {
+      "csv_file": "fault_pair_none__body.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "fault_pair_none",
+      "signal": "body",
+      "rows": 5001,
+      "channels": 10,
+      "t_start": 0,
+      "t_end": 10
+    },
+    {
+      "csv_file": "fault_pair_none__axle.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "fault_pair_none",
+      "signal": "axle",
+      "rows": 5001,
+      "channels": 8,
+      "t_start": 0,
+      "t_end": 10
+    },
+    {
+      "csv_file": "fault_pair_none__wheel.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "fault_pair_none",
+      "signal": "wheel",
+      "rows": 5001,
+      "channels": 24,
+      "t_start": 0,
+      "t_end": 10
+    },
+    {
+      "csv_file": "fault_pair_none__actuation.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "fault_pair_none",
+      "signal": "actuation",
+      "rows": 5001,
+      "channels": 10,
+      "t_start": 0,
+      "t_end": 10
+    },
+    {
+      "csv_file": "fault_pair_loss__body.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "fault_pair_loss",
+      "signal": "body",
+      "rows": 5001,
+      "channels": 10,
+      "t_start": 0,
+      "t_end": 10
+    },
+    {
+      "csv_file": "fault_pair_loss__axle.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "fault_pair_loss",
+      "signal": "axle",
+      "rows": 5001,
+      "channels": 8,
+      "t_start": 0,
+      "t_end": 10
+    },
+    {
+      "csv_file": "fault_pair_loss__wheel.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "fault_pair_loss",
+      "signal": "wheel",
+      "rows": 5001,
+      "channels": 24,
+      "t_start": 0,
+      "t_end": 10
+    },
+    {
+      "csv_file": "fault_pair_loss__actuation.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "fault_pair_loss",
+      "signal": "actuation",
+      "rows": 5001,
+      "channels": 10,
+      "t_start": 0,
+      "t_end": 10
+    }
+  ],
   "portable_files": {
     "evaluation_result": "evaluation_result.json",
     "evidence": "evidence.json",
     "official_scenarios": "official_scenarios.json",
     "public_spec": "public_spec.json",
-    "waveforms_dir": ""
+    "waveforms_dir": "waveforms"
   }
 }

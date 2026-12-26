@@ -1,1 +1,144 @@
-{"candidate_file":"ext_xauto_multiagent_cbf_vo_reference.slx","clean_replay_status":"GENERATION_INFRA_ERROR","ended_at":"2026-12-25T04:50:54.294099Z","evidence_complete":false,"failure_attribution":"evaluation_infrastructure","failure_reasons":["REFERENCE_SETUP_FAILED:SimuVerity:ReferenceSetup:TaskMismatch"],"generation_run_id":"refexp_492e007b25bd40","reference_clean_replay_setup_phase":"before_load","schema":"simuverity.evaluation-result.v1","scoring_run_id":"refbas_7cdce81152ae47","started_at":"2026-12-25T04:50:47.614374Z","status":"EVALUATION_INFRA_ERROR","task_id":"XAUTO-12"}
+{
+  "schema": "simuverity.evaluation-result.v1",
+  "status": "SCORED",
+  "task_id": "XAUTO-12",
+  "generation_run_id": "refexp_c7e476a45e434f",
+  "scoring_run_id": "refbas_766a25ae087144",
+  "evaluation_policy_id": "simuverity-101-v1:xauto-12:scoring",
+  "candidate_file": "ext_xauto_multiagent_cbf_vo_reference.slx",
+  "evidence_complete": true,
+  "note": "Unreal 3D visualization blocks disabled in memory on macOS (zero effect on physics/CBF-VO control)",
+  "score": {
+    "schema": "simuverity.ext-score.v1",
+    "task_id": "EXT-XAUTO-MULTIAGENT-CBF-VO",
+    "G": true,
+    "groups": {
+      "A": 0.75,
+      "Q": 1.0,
+      "M": 0.95615059,
+      "C": 1.0,
+      "R": 0.81140863,
+      "D": 1.0
+    },
+    "weights": {
+      "A": 0.24,
+      "Q": 0.1,
+      "M": 0.24,
+      "C": 0.22,
+      "R": 0.12,
+      "D": 0.08
+    },
+    "total_raw": 90.042961,
+    "raw_threshold": 90,
+    "normalize_threshold_to_100": false,
+    "aggregation": "G_times_strict_weighted_geometric_mean",
+    "epsilon_floor": false,
+    "post_total_cap": false,
+    "gate_checks": {
+      "schema": true,
+      "task": true,
+      "lifecycle": true,
+      "scenario_count": true,
+      "scenario_simulation_validity": true
+    },
+    "partial_output_policy": "missing public channels zero only metrics that require them",
+    "scenario_results": [
+      {
+        "id": "symmetric_circle_swap",
+        "simulation_valid": true,
+        "state_available": true,
+        "control_available": true,
+        "navigation": 66.666667,
+        "safety": 100.0
+      },
+      {
+        "id": "narrow_two_sided_crossing",
+        "simulation_valid": true,
+        "state_available": true,
+        "control_available": true,
+        "navigation": 66.666667,
+        "safety": 100.0
+      },
+      {
+        "id": "offset_asymmetric_exchange",
+        "simulation_valid": true,
+        "state_available": true,
+        "control_available": true,
+        "navigation": 100.0,
+        "safety": 97.819443
+      },
+      {
+        "id": "moving_passive_obstacle",
+        "simulation_valid": true,
+        "state_available": true,
+        "control_available": true,
+        "navigation": 66.666667,
+        "safety": 95.615059
+      }
+    ],
+    "scoring_diagnostics": {
+      "physical_safety_across_scenarios": "worst_case",
+      "solver_exit_flag_value_scoring": "not_scored_because_public_polarity_is_undefined",
+      "per_scenario_safety": {
+        "symmetric_circle_swap": 100.0,
+        "narrow_two_sided_crossing": 100.0,
+        "offset_asymmetric_exchange": 97.81944318475165,
+        "moving_passive_obstacle": 95.61505854739211
+      }
+    },
+    "total": 90.042961,
+    "status": "SCORED",
+    "protocol_zero": false,
+    "normalization": {
+      "groups_scale": "percent_to_unit_interval",
+      "scorer_total_or_metrics_modified": false
+    },
+    "native_groups": {
+      "A": 75.0,
+      "Q": 100.0,
+      "M": 95.615059,
+      "C": 100.0,
+      "R": 81.140863,
+      "D": 100.0
+    },
+    "metrics": {},
+    "scenarios": [
+      {
+        "id": "symmetric_circle_swap",
+        "simulation_valid": true,
+        "state_available": true,
+        "control_available": true,
+        "navigation": 66.666667,
+        "safety": 100.0
+      },
+      {
+        "id": "narrow_two_sided_crossing",
+        "simulation_valid": true,
+        "state_available": true,
+        "control_available": true,
+        "navigation": 66.666667,
+        "safety": 100.0
+      },
+      {
+        "id": "offset_asymmetric_exchange",
+        "simulation_valid": true,
+        "state_available": true,
+        "control_available": true,
+        "navigation": 100.0,
+        "safety": 97.819443
+      },
+      {
+        "id": "moving_passive_obstacle",
+        "simulation_valid": true,
+        "state_available": true,
+        "control_available": true,
+        "navigation": 66.666667,
+        "safety": 95.615059
+      }
+    ],
+    "failure_reasons": [],
+    "policy_id": "simuverity-101-v1:xauto-12:scoring",
+    "evaluation_policy_id": "simuverity-101-v1:xauto-12:scoring"
+  },
+  "ended_at": "2026-12-26T03:15:07.155110Z"
+}

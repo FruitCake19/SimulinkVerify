@@ -1,0 +1,82 @@
+[
+  {
+    "csv_file": "symmetric_circle_swap__agent_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "symmetric_circle_swap",
+    "signal": "agent_state",
+    "rows": 201,
+    "channels": 40,
+    "t_start": 0,
+    "t_end": 10
+  },
+  {
+    "csv_file": "symmetric_circle_swap__agent_control.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "symmetric_circle_swap",
+    "signal": "agent_control",
+    "rows": 201,
+    "channels": 32,
+    "t_start": 0,
+    "t_end": 10
+  },
+  {
+    "csv_file": "narrow_two_sided_crossing__agent_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "narrow_two_sided_crossing",
+    "signal": "agent_state",
+    "rows": 201,
+    "channels": 40,
+    "t_start": 0,
+    "t_end": 10
+  },
+  {
+    "csv_file": "narrow_two_sided_crossing__agent_control.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "narrow_two_sided_crossing",
+    "signal": "agent_control",
+    "rows": 201,
+    "channels": 32,
+    "t_start": 0,
+    "t_end": 10
+  },
+  {
+    "csv_file": "offset_asymmetric_exchange__agent_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "offset_asymmetric_exchange",
+    "signal": "agent_state",
+    "rows": 201,
+    "channels": 40,
+    "t_start": 0,
+    "t_end": 10
+  },
+  {
+    "csv_file": "offset_asymmetric_exchange__agent_control.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "offset_asymmetric_exchange",
+    "signal": "agent_control",
+    "rows": 201,
+    "channels": 32,
+    "t_start": 0,
+    "t_end": 10
+  },
+  {
+    "csv_file": "moving_passive_obstacle__agent_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "moving_passive_obstacle",
+    "signal": "agent_state",
+    "rows": 201,
+    "channels": 40,
+    "t_start": 0,
+    "t_end": 10
+  },
+  {
+    "csv_file": "moving_passive_obstacle__agent_control.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "moving_passive_obstacle",
+    "signal": "agent_control",
+    "rows": 201,
+    "channels": 32,
+    "t_start": 0,
+    "t_end": 10
+  }
+]

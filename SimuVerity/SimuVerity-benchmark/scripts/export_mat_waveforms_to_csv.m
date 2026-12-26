@@ -41,10 +41,15 @@ for fIdx = 1:numel(matFiles)
     scHint = '';
     if ~isempty(parentDir)
         parts = strsplit(parentDir, filesep);
-        scHint = regexprep(parts{end}, '^scenario_', '');
+        candHint = regexprep(parts{end}, '^scenario_', '');
+        if ~any(strcmp(candHint, {'data', 'scenarios', 'scenario_data', 'outputs', 'waveforms'}))
+            scHint = candHint;
+        end
     end
     if startsWith(baseName, 'signals_')
         scHint = erase(baseName, 'signals_');
+    elseif startsWith(baseName, 'scenario_')
+        scHint = erase(baseName, 'scenario_');
     elseif ~strcmp(baseName, 'waveforms') && ~strcmp(baseName, 'raw_evidence') && isempty(scHint)
         scHint = baseName;
     end
@@ -112,16 +117,71 @@ if isstruct(node) && isscalar(node)
     end
     fns = fieldnames(node);
     % Skip metadata-only fields
-    skipSet = {'spec','inputs','solver','output_adapters','output_contract','error','failure_attribution','metrics','offline_metrics','static_audit','scenario','id','stage'};
+    skipSet = {'spec','inputs','solver','output_adapters','output_contract','error','failure_attribution','metrics','offline_metrics','static_audit','scenario','id','stage','def','requested_inputs','valid'};
+    % Check if this scalar struct carries a shared time vector alongside multiple sibling numeric signal arrays
+    % (e.g., XAUTO-02 runs(k).{t,body,axle,wheel,actuation}, XAUTO-04 scenarioArtifacts(k).{time_s,VehicleState,...}, XAUTO-12 runs(k).{t,agent_state,agent_control})
+    tFields = {'time', 'Time', 't', 'time_s', 'time_ms', 'tout'};
+    sharedTimeField = '';
+    sharedTime = [];
+    for i = 1:numel(tFields)
+        if isfield(node, tFields{i}) && isnumeric(node.(tFields{i})) && numel(node.(tFields{i})) >= 2 && isvector(node.(tFields{i}))
+            sharedTimeField = tFields{i};
+            sharedTime = double(node.(tFields{i})(:));
+            break;
+        end
+    end
+    % Also handle structs with per-signal paired *_time_s / *_time vectors (e.g., XAUTO-07)
+    pairedUsed = {};
+    for i = 1:numel(fns)
+        tfn = fns{i};
+        if ~(endsWith(tfn, '_time_s') || endsWith(tfn, '_time')), continue; end
+        tval = node.(tfn);
+        if ~(isnumeric(tval) && numel(tval) >= 2 && isvector(tval)), continue; end
+        tvec = double(tval(:));
+        nT = numel(tvec);
+        prefix = regexprep(tfn, '_time(_s)?$', '');
+        if isempty(prefix), continue; end
+        for j = 1:numel(fns)
+            vfn = fns{j};
+            if strcmp(vfn, tfn) || any(strcmp(vfn, skipSet)) || endsWith(vfn, '_time_s') || endsWith(vfn, '_time'), continue; end
+            if ~startsWith(vfn, prefix), continue; end
+            vval = node.(vfn);
+            if ~(isnumeric(vval) || islogical(vval)) || isempty(vval), continue; end
+            sz = size(vval);
+            if (ismatrix(vval) && (sz(1) == nT || sz(2) == nT)) || (ndims(vval) == 3 && (sz(1) == nT || sz(3) == nT))
+                nextSig = vfn;
+                if ~isempty(sigHint) && ~strcmp(sigHint, 'runs')
+                    nextSig = [sigHint '_' vfn];
+                end
+                records = writeWaveformCsv(tvec, double(vval), scHint, nextSig, relMat, outCsvDir, records);
+                pairedUsed{end+1} = vfn; %#ok<AGROW>
+                pairedUsed{end+1} = tfn; %#ok<AGROW>
+            end
+        end
+    end
     for i = 1:numel(fns)
         fn = fns{i};
-        if any(strcmp(fn, skipSet)), continue; end
+        if any(strcmp(fn, skipSet)) || strcmp(fn, sharedTimeField) || any(strcmp(fn, pairedUsed)), continue; end
         val = node.(fn);
-        if isnumeric(val) || islogical(val) || ischar(val) || isstring(val)
+        if isnumeric(val) || islogical(val)
+            if ~isempty(sharedTime) && ~isempty(val)
+                sz = size(val);
+                nT = numel(sharedTime);
+                if (ismatrix(val) && (sz(1) == nT || sz(2) == nT)) || (ndims(val) == 3 && (sz(1) == nT || sz(3) == nT))
+                    nextSig = fn;
+                    if ~isempty(sigHint) && ~strcmp(sigHint, 'runs')
+                        nextSig = [sigHint '_' fn];
+                    end
+                    records = writeWaveformCsv(sharedTime, double(val), scHint, nextSig, relMat, outCsvDir, records);
+                end
+            end
+            continue;
+        end
+        if ischar(val) || isstring(val)
             continue;
         end
         nextSig = fn;
-        if any(strcmp(fn, {'outputs','signals','waveforms','logs','data','scenarios','runs'}))
+        if any(strcmp(fn, {'outputs','signals','waveforms','logs','data','scenarios','runs','scenarioArtifacts'}))
             nextSig = ternary(strcmp(fn,'runs'), 'runs', sigHint);
         elseif ~isempty(sigHint) && ~strcmp(sigHint, 'runs')
             nextSig = [sigHint '_' fn];

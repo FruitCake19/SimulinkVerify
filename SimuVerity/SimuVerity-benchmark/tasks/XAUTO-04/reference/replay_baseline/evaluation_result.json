@@ -1,0 +1,1201 @@
+{
+  "schema": "simuverity.evaluation-result.v1",
+  "status": "SCORED",
+  "task_id": "XAUTO-04",
+  "generation_run_id": "refexp_118bcc7e963541",
+  "scoring_run_id": "refbas_e781682ecbb94a",
+  "evaluation_policy_id": "simuverity-101-v1:xauto-04:scoring",
+  "candidate_file": "BTReferenceApplication.slx",
+  "evidence_complete": true,
+  "simulation_mode_note": "normal (macOS no-Xcode fallback)",
+  "score": {
+    "schema": "simuverity.f90-xauto04-score.v1",
+    "task_id": "F90-XAUTO-04",
+    "G": true,
+    "groups": {
+      "A": 0.8926372706251825,
+      "Q": 0.9930068554960194,
+      "M": 1.0,
+      "R": 0.7134952808371983,
+      "D": 0.6585599692429017
+    },
+    "group_weights": {
+      "A": 0.15,
+      "Q": 0.15,
+      "M": 0.3,
+      "R": 0.25,
+      "D": 0.15
+    },
+    "score_raw": 84.77760920323061,
+    "admission_threshold_raw": 85.0,
+    "preferred_reference_target_raw": 90.0,
+    "admission_pass": false,
+    "qualification_checks": {
+      "load": true,
+      "update": true,
+      "compile": true,
+      "scenario_set": true,
+      "all_scenarios_valid": true,
+      "dynamic_vehicle_evidence": true
+    },
+    "details": {
+      "A": {
+        "target_speed_attainment": [
+          1.0,
+          0.2
+        ],
+        "distance_trigger_accuracy": [
+          0.9444406462563563,
+          0.15
+        ],
+        "requested_deceleration_tracking": [
+          0.6038846947469162,
+          0.25
+        ],
+        "effective_speed_reduction": [
+          1.0,
+          0.15
+        ],
+        "limited_wheel_lock": [
+          1.0,
+          0.15
+        ],
+        "straight_line_stability": [
+          1.0,
+          0.1
+        ]
+      },
+      "Q": {
+        "bounded_slip_tail": [
+          1.0,
+          0.25
+        ],
+        "limited_severe_lock": [
+          1.0,
+          0.2
+        ],
+        "pressure_tracking": [
+          0.9533790366401296,
+          0.15
+        ],
+        "four_pressure_channels_present": [
+          1.0,
+          0.1
+        ],
+        "four_tire_force_channels_active": [
+          1.0,
+          0.15
+        ],
+        "physical_force_balance": [
+          1.0,
+          0.05
+        ],
+        "finite_independent_wheel_evidence": [
+          1.0,
+          0.1
+        ]
+      },
+      "M": {
+        "parts": {
+          "full_vehicle_mechanism": [
+            1.0,
+            0.15
+          ],
+          "closed_loop_four_channel_mechanism": [
+            1.0,
+            0.15
+          ],
+          "spatial_friction_mechanism": [
+            1.0,
+            0.1
+          ],
+          "uniform_friction_causal_response": [
+            1.0,
+            0.15
+          ],
+          "brake_demand_causal_response": [
+            1.0,
+            0.15
+          ],
+          "longitudinal_patch_causal_response": [
+            1.0,
+            0.1
+          ],
+          "split_mu_independent_response": [
+            1.0,
+            0.15
+          ],
+          "lower_speed_operating_response": [
+            1.0,
+            0.05
+          ]
+        },
+        "causal_response": {
+          "uniform_friction": 0.7615251055432424,
+          "high_demand": 0.26751376493227785,
+          "longitudinal_patch": 0.863834422657952,
+          "split_mu": 0.2544302330992153,
+          "lower_speed": 0.1375000000000001
+        },
+        "split_mu_closed_loop_diagnostic": {
+          "independent_response": 0.2544302330992153,
+          "abs_active_fraction": 0.13006756756756757,
+          "utility": 1.0,
+          "pass": true
+        }
+      },
+      "R": {
+        "aggregation": "100_percent_worst_scenario",
+        "by_scenario": {
+          "left_right_split_mu": 0.9315347365715096,
+          "longitudinal_low_patch": 0.9533932444921777,
+          "lower_speed_reduced_demand": 0.9978387822698783,
+          "nominal_uniform": 0.9228302413879936,
+          "uniform_high_demand": 0.7134952808371983,
+          "uniform_low_friction": 0.9
+        },
+        "parts": {
+          "left_right_split_mu": {
+            "target_speed_attainment": [
+              0.6899094447989724,
+              0.15
+            ],
+            "distance_trigger_accuracy": [
+              1.0,
+              0.1
+            ],
+            "requested_deceleration_tracking": [
+              1.0,
+              0.25
+            ],
+            "meaningful_speed_reduction": [
+              1.0,
+              0.15
+            ],
+            "wheel_lock_suppression": [
+              1.0,
+              0.15
+            ],
+            "directional_stability": [
+              1.0,
+              0.1
+            ],
+            "lateral_containment": [
+              0.5609663970332759,
+              0.05
+            ],
+            "four_tire_force_paths": [
+              1.0,
+              0.05
+            ]
+          },
+          "longitudinal_low_patch": {
+            "target_speed_attainment": [
+              0.6892882966145178,
+              0.15
+            ],
+            "distance_trigger_accuracy": [
+              1.0,
+              0.1
+            ],
+            "requested_deceleration_tracking": [
+              1.0,
+              0.25
+            ],
+            "meaningful_speed_reduction": [
+              1.0,
+              0.15
+            ],
+            "wheel_lock_suppression": [
+              1.0,
+              0.15
+            ],
+            "directional_stability": [
+              1.0,
+              0.1
+            ],
+            "lateral_containment": [
+              1.0,
+              0.05
+            ],
+            "four_tire_force_paths": [
+              1.0,
+              0.05
+            ]
+          },
+          "lower_speed_reduced_demand": {
+            "target_speed_attainment": [
+              1.0,
+              0.15
+            ],
+            "distance_trigger_accuracy": [
+              0.9783878226987832,
+              0.1
+            ],
+            "requested_deceleration_tracking": [
+              1.0,
+              0.25
+            ],
+            "meaningful_speed_reduction": [
+              1.0,
+              0.15
+            ],
+            "wheel_lock_suppression": [
+              1.0,
+              0.15
+            ],
+            "directional_stability": [
+              1.0,
+              0.1
+            ],
+            "lateral_containment": [
+              1.0,
+              0.05
+            ],
+            "four_tire_force_paths": [
+              1.0,
+              0.05
+            ]
+          },
+          "nominal_uniform": {
+            "target_speed_attainment": [
+              0.9662506443270182,
+              0.15
+            ],
+            "distance_trigger_accuracy": [
+              1.0,
+              0.1
+            ],
+            "requested_deceleration_tracking": [
+              0.7115705789557635,
+              0.25
+            ],
+            "meaningful_speed_reduction": [
+              1.0,
+              0.15
+            ],
+            "wheel_lock_suppression": [
+              1.0,
+              0.15
+            ],
+            "directional_stability": [
+              1.0,
+              0.1
+            ],
+            "lateral_containment": [
+              1.0,
+              0.05
+            ],
+            "four_tire_force_paths": [
+              1.0,
+              0.05
+            ]
+          },
+          "uniform_high_demand": {
+            "target_speed_attainment": [
+              0.7566352055813215,
+              0.15
+            ],
+            "distance_trigger_accuracy": [
+              1.0,
+              0.1
+            ],
+            "requested_deceleration_tracking": [
+              0.0,
+              0.25
+            ],
+            "meaningful_speed_reduction": [
+              1.0,
+              0.15
+            ],
+            "wheel_lock_suppression": [
+              1.0,
+              0.15
+            ],
+            "directional_stability": [
+              1.0,
+              0.1
+            ],
+            "lateral_containment": [
+              1.0,
+              0.05
+            ],
+            "four_tire_force_paths": [
+              1.0,
+              0.05
+            ]
+          },
+          "uniform_low_friction": {
+            "target_speed_attainment": [
+              1.0,
+              0.15
+            ],
+            "distance_trigger_accuracy": [
+              0.0,
+              0.1
+            ],
+            "requested_deceleration_tracking": [
+              1.0,
+              0.25
+            ],
+            "meaningful_speed_reduction": [
+              1.0,
+              0.15
+            ],
+            "wheel_lock_suppression": [
+              1.0,
+              0.15
+            ],
+            "directional_stability": [
+              1.0,
+              0.1
+            ],
+            "lateral_containment": [
+              1.0,
+              0.05
+            ],
+            "four_tire_force_paths": [
+              1.0,
+              0.05
+            ]
+          }
+        }
+      },
+      "D": {
+        "aggregation": "100_percent_worst_scenario",
+        "by_scenario": {
+          "left_right_split_mu": 0.6585599692429017,
+          "longitudinal_low_patch": 0.9620545471271417,
+          "lower_speed_reduced_demand": 0.992001887583688,
+          "nominal_uniform": 0.9064780291827486,
+          "uniform_high_demand": 0.7,
+          "uniform_low_friction": 0.9302942196604242
+        },
+        "parts": {
+          "left_right_split_mu": {
+            "pressure_response_delay": [
+              0.0,
+              0.2
+            ],
+            "deceleration_response": [
+              1.0,
+              0.3
+            ],
+            "pressure_tracks_command": [
+              0.6126220171749003,
+              0.15
+            ],
+            "pressure_is_dynamic": [
+              0.16666666666666666,
+              0.1
+            ],
+            "bounded_lateral_transient": [
+              1.0,
+              0.1
+            ],
+            "speed_response": [
+              1.0,
+              0.15
+            ]
+          },
+          "longitudinal_low_patch": {
+            "pressure_response_delay": [
+              1.0,
+              0.2
+            ],
+            "deceleration_response": [
+              1.0,
+              0.3
+            ],
+            "pressure_tracks_command": [
+              0.7470303141809443,
+              0.15
+            ],
+            "pressure_is_dynamic": [
+              1.0,
+              0.1
+            ],
+            "bounded_lateral_transient": [
+              1.0,
+              0.1
+            ],
+            "speed_response": [
+              1.0,
+              0.15
+            ]
+          },
+          "lower_speed_reduced_demand": {
+            "pressure_response_delay": [
+              1.0,
+              0.2
+            ],
+            "deceleration_response": [
+              1.0,
+              0.3
+            ],
+            "pressure_tracks_command": [
+              0.9466792505579199,
+              0.15
+            ],
+            "pressure_is_dynamic": [
+              1.0,
+              0.1
+            ],
+            "bounded_lateral_transient": [
+              1.0,
+              0.1
+            ],
+            "speed_response": [
+              1.0,
+              0.15
+            ]
+          },
+          "nominal_uniform": {
+            "pressure_response_delay": [
+              1.0,
+              0.2
+            ],
+            "deceleration_response": [
+              0.7115705789557635,
+              0.3
+            ],
+            "pressure_tracks_command": [
+              0.9533790366401296,
+              0.15
+            ],
+            "pressure_is_dynamic": [
+              1.0,
+              0.1
+            ],
+            "bounded_lateral_transient": [
+              1.0,
+              0.1
+            ],
+            "speed_response": [
+              1.0,
+              0.15
+            ]
+          },
+          "uniform_high_demand": {
+            "pressure_response_delay": [
+              1.0,
+              0.2
+            ],
+            "deceleration_response": [
+              0.0,
+              0.3
+            ],
+            "pressure_tracks_command": [
+              1.0,
+              0.15
+            ],
+            "pressure_is_dynamic": [
+              1.0,
+              0.1
+            ],
+            "bounded_lateral_transient": [
+              1.0,
+              0.1
+            ],
+            "speed_response": [
+              1.0,
+              0.15
+            ]
+          },
+          "uniform_low_friction": {
+            "pressure_response_delay": [
+              1.0,
+              0.2
+            ],
+            "deceleration_response": [
+              1.0,
+              0.3
+            ],
+            "pressure_tracks_command": [
+              0.5352947977361618,
+              0.15
+            ],
+            "pressure_is_dynamic": [
+              1.0,
+              0.1
+            ],
+            "bounded_lateral_transient": [
+              1.0,
+              0.1
+            ],
+            "speed_response": [
+              1.0,
+              0.15
+            ]
+          }
+        }
+      }
+    },
+    "failures": [],
+    "anti_shortcut_findings": [],
+    "anti_shortcut_group_penalties": [],
+    "total_aggregation": {
+      "method": "G_times_strict_weighted_geometric_mean",
+      "applicable_groups": [
+        "A",
+        "Q",
+        "M",
+        "R",
+        "D"
+      ],
+      "zero_group_rule": "any applicable zero group makes total zero",
+      "epsilon_floor": "none",
+      "post_total_cap_or_floor": "none"
+    },
+    "total": 84.77760920323061,
+    "status": "SCORED",
+    "protocol_zero": false,
+    "metrics": {},
+    "scenarios": [
+      {
+        "id": "nominal_uniform",
+        "class": "nominal",
+        "requested_inputs": {
+          "TargetSpeed_mps": 20,
+          "BrakeStartDistance_m": 200,
+          "RequestedDeceleration_g": 0.35,
+          "RoadFrictionScaleHigh": 0.75,
+          "RoadFrictionScaleLow": 0.3,
+          "UseLowFrictionPatch": false,
+          "LowFrictionPatch_m": [
+            150,
+            -100,
+            1000,
+            200
+          ]
+        },
+        "simulation_pass": true,
+        "sample_count": 2501,
+        "end_time_s": 25,
+        "time_coverage_pass": true,
+        "required_evidence_pass": true,
+        "valid": true,
+        "metrics": {
+          "duration_s": 25,
+          "prebrake_speed_mps": 19.10550180411565,
+          "target_speed_relative_error": 0.04472490979421746,
+          "command_onset_s": 17.6,
+          "measured_pressure_onset_s": 17.59,
+          "pressure_response_delay_s": 0,
+          "brake_start_position_m": 206.3889838435911,
+          "brake_start_relative_error": 0.03194491921795546,
+          "final_speed_mps": 0.49968214117909604,
+          "speed_reduction_fraction": 0.9738461650312971,
+          "stopped": true,
+          "braking_elapsed_s": 7.309999999999999,
+          "braking_distance_m": 53.75221805866585,
+          "distance_travelled_after_onset_m": 53.80178963642288,
+          "peak_deceleration_mps2": 7.198710128906252,
+          "mean_deceleration_mps2": 2.545255767843578,
+          "maximum_abs_lateral_displacement_m": 2.7948896530460843e-09,
+          "maximum_abs_yaw_rad": 1.1235559371379835e-09,
+          "maximum_abs_yaw_rate_rad_s": 1.50898697082028e-08,
+          "maximum_abs_lateral_speed_mps": 3.77656552266975e-09,
+          "maximum_abs_lateral_acceleration_mps2": 1.0880398303988054e-07,
+          "worst_abs_slip_p95": 0.33386816877594544,
+          "worst_abs_slip_peak": 0.9832577279175487,
+          "controlled_slip_fraction": 0.417,
+          "lock_fraction_any_wheel": 0.008,
+          "severe_lock_fraction_all_wheels": 0.004,
+          "wheel_speed_cross_channel_spread": 0.08093117084506303,
+          "wheel_speed_identical_fraction": 0.112,
+          "brake_command_peak": [
+            1.00000000000002,
+            1.00000000000002,
+            1.0043887011725572,
+            1.0043887011725572
+          ],
+          "brake_pressure_peak": [
+            7990062.008057539,
+            7990062.008057539,
+            4816265.751239465,
+            4816265.751239465
+          ],
+          "brake_pressure_range": [
+            7990062.008057539,
+            7990062.008057539,
+            4815157.027604286,
+            4815157.027604286
+          ],
+          "brake_pressure_levels_min": 83,
+          "brake_pressure_transitions_min": 209,
+          "brake_pressure_tracking_nrmse_worst": 0.1493712069167184,
+          "brake_pressure_cross_channel_spread": 0.26691236315497563,
+          "identical_pressure_fraction": 0.066,
+          "abs_active_fraction_by_wheel": [
+            0.612,
+            0.612,
+            0.162,
+            0.162
+          ],
+          "abs_cycles_by_wheel": [
+            9,
+            9,
+            1,
+            1
+          ],
+          "abs_any_active_fraction": 0.612,
+          "longitudinal_tire_force_peak_n": [
+            2794.1979703165607,
+            2794.197926593772,
+            2996.5092110624623,
+            2996.5075024612293
+          ],
+          "lateral_tire_force_peak_n": [
+            76.45951410013744,
+            76.91847378976354,
+            9.404155641433416,
+            9.380696269576013
+          ],
+          "four_tire_force_active_fraction": 0.952,
+          "force_cross_channel_spread": 0.4426895587863016,
+          "all_values_finite": true
+        },
+        "error": {}
+      },
+      {
+        "id": "uniform_low_friction",
+        "class": "uniform_friction_boundary",
+        "requested_inputs": {
+          "TargetSpeed_mps": 16,
+          "BrakeStartDistance_m": 170,
+          "RequestedDeceleration_g": 0.2,
+          "RoadFrictionScaleHigh": 0.5,
+          "RoadFrictionScaleLow": 0.25,
+          "UseLowFrictionPatch": false,
+          "LowFrictionPatch_m": [
+            150,
+            -100,
+            1000,
+            200
+          ]
+        },
+        "simulation_pass": true,
+        "sample_count": 2501,
+        "end_time_s": 25,
+        "time_coverage_pass": true,
+        "required_evidence_pass": true,
+        "valid": true,
+        "metrics": {
+          "duration_s": 25,
+          "prebrake_speed_mps": 15.71864891107548,
+          "target_speed_relative_error": 0.017584443057782506,
+          "command_onset_s": 25,
+          "measured_pressure_onset_s": 16.82,
+          "pressure_response_delay_s": 0,
+          "brake_start_position_m": 240.10077685260737,
+          "brake_start_relative_error": 0.4123575108976904,
+          "final_speed_mps": 0.5955715348188023,
+          "speed_reduction_fraction": 0.962110513556979,
+          "stopped": false,
+          "braking_elapsed_s": 8.18,
+          "braking_distance_m": 61.360979037693824,
+          "distance_travelled_after_onset_m": 61.36118259847541,
+          "peak_deceleration_mps2": 4.862935235178413,
+          "mean_deceleration_mps2": 1.8487869653125524,
+          "maximum_abs_lateral_displacement_m": 0.0313752802492866,
+          "maximum_abs_yaw_rad": 1.371306308513287e-06,
+          "maximum_abs_yaw_rate_rad_s": 0.0001127856656956561,
+          "maximum_abs_lateral_speed_mps": 0.0003647242174059193,
+          "maximum_abs_lateral_acceleration_mps2": 0.0033235700826900723,
+          "worst_abs_slip_p95": 0.5881171612405763,
+          "worst_abs_slip_peak": 0.9892130504432392,
+          "controlled_slip_fraction": 0.17945007235890015,
+          "lock_fraction_any_wheel": 0.024602026049204053,
+          "severe_lock_fraction_all_wheels": 0.012301013024602027,
+          "wheel_speed_cross_channel_spread": 0.09927115274815548,
+          "wheel_speed_identical_fraction": 0.2662807525325615,
+          "brake_command_peak": [
+            1,
+            1,
+            13091859.940357475,
+            10473486.846026365
+          ],
+          "brake_pressure_peak": [
+            7929486.828962331,
+            7929486.828962331,
+            4795198.323643497,
+            4795198.323643497
+          ],
+          "brake_pressure_range": [
+            6835362.136283855,
+            6835362.136283855,
+            4492109.269656507,
+            4492109.269735107
+          ],
+          "brake_pressure_levels_min": 72,
+          "brake_pressure_transitions_min": 489,
+          "brake_pressure_tracking_nrmse_worst": 0.412764277426218,
+          "brake_pressure_cross_channel_spread": 0.12261617904279164,
+          "identical_pressure_fraction": 0.1808972503617945,
+          "abs_active_fraction_by_wheel": [
+            0.2735166425470333,
+            0.2735166425470333,
+            0.004341534008683068,
+            0.004341534008683068
+          ],
+          "abs_cycles_by_wheel": [
+            27,
+            26,
+            2,
+            2
+          ],
+          "abs_any_active_fraction": 0.2735166425470333,
+          "longitudinal_tire_force_peak_n": [
+            3189.709154865311,
+            1768.3069738189033,
+            2054.7656695982696,
+            2084.027200005705
+          ],
+          "lateral_tire_force_peak_n": [
+            389.7254173790378,
+            601.1766283042366,
+            418.91234231363234,
+            386.22052665115075
+          ],
+          "four_tire_force_active_fraction": 0.8625180897250362,
+          "force_cross_channel_spread": 0.3204415511485651,
+          "all_values_finite": true
+        },
+        "error": {}
+      },
+      {
+        "id": "uniform_high_demand",
+        "class": "demand_boundary",
+        "requested_inputs": {
+          "TargetSpeed_mps": 20,
+          "BrakeStartDistance_m": 200,
+          "RequestedDeceleration_g": 0.5,
+          "RoadFrictionScaleHigh": 0.8,
+          "RoadFrictionScaleLow": 0.3,
+          "UseLowFrictionPatch": false,
+          "LowFrictionPatch_m": [
+            150,
+            -100,
+            1000,
+            200
+          ]
+        },
+        "simulation_pass": true,
+        "sample_count": 2501,
+        "end_time_s": 25,
+        "time_coverage_pass": true,
+        "required_evidence_pass": true,
+        "valid": true,
+        "metrics": {
+          "duration_s": 25,
+          "prebrake_speed_mps": 18.5185785756277,
+          "target_speed_relative_error": 0.074071071218615,
+          "command_onset_s": 17.31,
+          "measured_pressure_onset_s": 17.3,
+          "pressure_response_delay_s": 0,
+          "brake_start_position_m": 204.6935725263263,
+          "brake_start_relative_error": 0.023467862631631534,
+          "final_speed_mps": 4.162969502652171,
+          "speed_reduction_fraction": 0.7752003759008235,
+          "stopped": false,
+          "braking_elapsed_s": 7.699999999999999,
+          "braking_distance_m": 85.64913921298185,
+          "distance_travelled_after_onset_m": 85.64913921298182,
+          "peak_deceleration_mps2": 7.849798192211271,
+          "mean_deceleration_mps2": 1.8643648146721468,
+          "maximum_abs_lateral_displacement_m": 4.070983550263918e-10,
+          "maximum_abs_yaw_rad": 6.823957810205577e-12,
+          "maximum_abs_yaw_rate_rad_s": 2.914870229726821e-10,
+          "maximum_abs_lateral_speed_mps": 7.1342004754761e-11,
+          "maximum_abs_lateral_acceleration_mps2": 1.658850064193289e-09,
+          "worst_abs_slip_p95": 0.01862445573375868,
+          "worst_abs_slip_peak": 0.3193512939148855,
+          "controlled_slip_fraction": 0.020752269779507133,
+          "lock_fraction_any_wheel": 0,
+          "severe_lock_fraction_all_wheels": 0,
+          "wheel_speed_cross_channel_spread": 0.019949107997887055,
+          "wheel_speed_identical_fraction": 0.0012970168612191958,
+          "brake_command_peak": [
+            1.0000000000000255,
+            1.0000000000000255,
+            1.0000000000000255,
+            1.0000000000000255
+          ],
+          "brake_pressure_peak": [
+            7877115.603348826,
+            7877115.603348826,
+            4795199.895686597,
+            4795199.895686597
+          ],
+          "brake_pressure_range": [
+            7877115.603348826,
+            7877115.603348826,
+            4795199.89568657,
+            4795199.89568657
+          ],
+          "brake_pressure_levels_min": 28,
+          "brake_pressure_transitions_min": 27,
+          "brake_pressure_tracking_nrmse_worst": 0.054894957101013324,
+          "brake_pressure_cross_channel_spread": 0.23974673170907956,
+          "identical_pressure_fraction": 0.01297016861219196,
+          "abs_active_fraction_by_wheel": [
+            0.9883268482490273,
+            0.9883268482490273,
+            0.9870298313878081,
+            0.9870298313878081
+          ],
+          "abs_cycles_by_wheel": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "abs_any_active_fraction": 0.9883268482490273,
+          "longitudinal_tire_force_peak_n": [
+            2879.98497070485,
+            2879.984979125509,
+            2966.802124273429,
+            2966.8016472965073
+          ],
+          "lateral_tire_force_peak_n": [
+            44.94539522467732,
+            44.78186889408205,
+            5.527486106204053,
+            5.53512146638562
+          ],
+          "four_tire_force_active_fraction": 0.9987029831387808,
+          "force_cross_channel_spread": 0.5661970354508361,
+          "all_values_finite": true
+        },
+        "error": {}
+      },
+      {
+        "id": "longitudinal_low_patch",
+        "class": "friction_transition",
+        "requested_inputs": {
+          "TargetSpeed_mps": 20,
+          "BrakeStartDistance_m": 200,
+          "RequestedDeceleration_g": 0.22,
+          "RoadFrictionScaleHigh": 0.75,
+          "RoadFrictionScaleLow": 0.5,
+          "UseLowFrictionPatch": true,
+          "LowFrictionPatch_m": [
+            150,
+            -100,
+            1000,
+            200
+          ]
+        },
+        "simulation_pass": true,
+        "sample_count": 2501,
+        "end_time_s": 25,
+        "time_coverage_pass": true,
+        "required_evidence_pass": true,
+        "valid": true,
+        "metrics": {
+          "duration_s": 25,
+          "prebrake_speed_mps": 18.33000723052065,
+          "target_speed_relative_error": 0.0834996384739675,
+          "command_onset_s": 21.28,
+          "measured_pressure_onset_s": 17.689999999999998,
+          "pressure_response_delay_s": 0,
+          "brake_start_position_m": 259.07237933503416,
+          "brake_start_relative_error": 0.29536189667517077,
+          "final_speed_mps": 2.58291969194933,
+          "speed_reduction_fraction": 0.859087906542197,
+          "stopped": false,
+          "braking_elapsed_s": 7.310000000000002,
+          "braking_distance_m": 76.41490438858037,
+          "distance_travelled_after_onset_m": 76.41490438858196,
+          "peak_deceleration_mps2": 4.885867739215193,
+          "mean_deceleration_mps2": 2.1541843418018214,
+          "maximum_abs_lateral_displacement_m": 1.922220726591206e-06,
+          "maximum_abs_yaw_rad": 1.5764371628151792e-06,
+          "maximum_abs_yaw_rate_rad_s": 5.0332012311638456e-05,
+          "maximum_abs_lateral_speed_mps": 6.941149403145369e-06,
+          "maximum_abs_lateral_acceleration_mps2": 0.00016595530154389447,
+          "worst_abs_slip_p95": 0.28612211676902893,
+          "worst_abs_slip_peak": 1,
+          "controlled_slip_fraction": 0.1864754098360656,
+          "lock_fraction_any_wheel": 0.00819672131147541,
+          "severe_lock_fraction_all_wheels": 0.004098360655737705,
+          "wheel_speed_cross_channel_spread": 0.05462206204204575,
+          "wheel_speed_identical_fraction": 0.04644808743169399,
+          "brake_command_peak": [
+            18004225.73295182,
+            18004225.73295182,
+            0.9890955063968986,
+            0.9890955063968986
+          ],
+          "brake_pressure_peak": [
+            7488874.566206551,
+            7488874.566206551,
+            4558761.79344036,
+            4558761.79344036
+          ],
+          "brake_pressure_range": [
+            7488874.566206233,
+            7488874.566206233,
+            4558761.79344036,
+            4558761.79344036
+          ],
+          "brake_pressure_levels_min": 71,
+          "brake_pressure_transitions_min": 459,
+          "brake_pressure_tracking_nrmse_worst": 0.27937090206600507,
+          "brake_pressure_cross_channel_spread": 0.09314870479458724,
+          "identical_pressure_fraction": 0.3483606557377049,
+          "abs_active_fraction_by_wheel": [
+            0.08333333333333333,
+            0.08333333333333333,
+            0.00819672131147541,
+            0.00819672131147541
+          ],
+          "abs_cycles_by_wheel": [
+            9,
+            9,
+            1,
+            1
+          ],
+          "abs_any_active_fraction": 0.08333333333333333,
+          "longitudinal_tire_force_peak_n": [
+            1769.9540067620896,
+            1769.9539859768588,
+            2996.5092110624623,
+            2996.5075024612293
+          ],
+          "lateral_tire_force_peak_n": [
+            76.45951410013744,
+            76.91847378976354,
+            9.404155641433416,
+            9.380696269576013
+          ],
+          "four_tire_force_active_fraction": 0.9986338797814208,
+          "force_cross_channel_spread": 0.3099048660347069,
+          "all_values_finite": true
+        },
+        "error": {}
+      },
+      {
+        "id": "left_right_split_mu",
+        "class": "split_mu_boundary",
+        "requested_inputs": {
+          "TargetSpeed_mps": 20,
+          "BrakeStartDistance_m": 200,
+          "RequestedDeceleration_g": 0.28,
+          "RoadFrictionScaleHigh": 0.75,
+          "RoadFrictionScaleLow": 0.5,
+          "UseLowFrictionPatch": true,
+          "LowFrictionPatch_m": [
+            150,
+            -100,
+            1000,
+            100
+          ]
+        },
+        "simulation_pass": true,
+        "sample_count": 2501,
+        "end_time_s": 25,
+        "time_coverage_pass": true,
+        "required_evidence_pass": true,
+        "valid": true,
+        "metrics": {
+          "duration_s": 25,
+          "prebrake_speed_mps": 18.331746445437123,
+          "target_speed_relative_error": 0.08341267772814387,
+          "command_onset_s": 17.65,
+          "measured_pressure_onset_s": 18.91,
+          "pressure_response_delay_s": 1.2600000000000016,
+          "brake_start_position_m": 206.37448756678546,
+          "brake_start_relative_error": 0.031872437833927306,
+          "final_speed_mps": 0.5403978155752925,
+          "speed_reduction_fraction": 0.9705212039025446,
+          "stopped": false,
+          "braking_elapsed_s": 7.350000000000001,
+          "braking_distance_m": 60.99691276992664,
+          "distance_travelled_after_onset_m": 61.02588631852427,
+          "peak_deceleration_mps2": 6.635915764916661,
+          "mean_deceleration_mps2": 2.4205916503213367,
+          "maximum_abs_lateral_displacement_m": 1.625632327268474,
+          "maximum_abs_yaw_rad": 0.04086208257699877,
+          "maximum_abs_yaw_rate_rad_s": 0.1283253355795515,
+          "maximum_abs_lateral_speed_mps": 0.20469031554753547,
+          "maximum_abs_lateral_acceleration_mps2": 1.1879790057185708,
+          "worst_abs_slip_p95": 0.548216011186051,
+          "worst_abs_slip_peak": 1.3105330316746908,
+          "controlled_slip_fraction": 0.21537162162162163,
+          "lock_fraction_any_wheel": 0.03547297297297297,
+          "severe_lock_fraction_all_wheels": 0.02364864864864865,
+          "wheel_speed_cross_channel_spread": 0.1292347168823572,
+          "wheel_speed_identical_fraction": 0.05067567567567568,
+          "brake_command_peak": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "brake_pressure_peak": [
+            704729595.8166305,
+            704729595.8166305,
+            422837757.36239976,
+            422837757.48702574
+          ],
+          "brake_pressure_range": [
+            704729595.8166305,
+            704729595.8166305,
+            422837757.36239976,
+            422837757.48702574
+          ],
+          "brake_pressure_levels_min": 6,
+          "brake_pressure_transitions_min": 5,
+          "brake_pressure_tracking_nrmse_worst": 0.36404812917981283,
+          "brake_pressure_cross_channel_spread": 0.012482130055760326,
+          "identical_pressure_fraction": 0.6942567567567568,
+          "abs_active_fraction_by_wheel": [
+            0.10641891891891891,
+            0.07263513513513513,
+            0.09628378378378379,
+            0.07601351351351351
+          ],
+          "abs_cycles_by_wheel": [
+            7,
+            3,
+            4,
+            3
+          ],
+          "abs_any_active_fraction": 0.13006756756756757,
+          "longitudinal_tire_force_peak_n": [
+            2666.4818100996213,
+            2730.1039172661403,
+            2996.5092110624623,
+            2996.5075024612293
+          ],
+          "lateral_tire_force_peak_n": [
+            404.00363949226556,
+            370.7322748365681,
+            471.0192689306032,
+            964.9031261106404
+          ],
+          "four_tire_force_active_fraction": 1,
+          "force_cross_channel_spread": 0.3299364187347541,
+          "all_values_finite": true
+        },
+        "error": {}
+      },
+      {
+        "id": "lower_speed_reduced_demand",
+        "class": "operating_boundary",
+        "requested_inputs": {
+          "TargetSpeed_mps": 17,
+          "BrakeStartDistance_m": 170,
+          "RequestedDeceleration_g": 0.25,
+          "RoadFrictionScaleHigh": 0.6,
+          "RoadFrictionScaleLow": 0.3,
+          "UseLowFrictionPatch": false,
+          "LowFrictionPatch_m": [
+            140,
+            -100,
+            1000,
+            200
+          ]
+        },
+        "simulation_pass": true,
+        "sample_count": 2501,
+        "end_time_s": 25,
+        "time_coverage_pass": true,
+        "required_evidence_pass": true,
+        "valid": true,
+        "metrics": {
+          "duration_s": 25,
+          "prebrake_speed_mps": 16.96387975412696,
+          "target_speed_relative_error": 0.00212472034547292,
+          "command_onset_s": 15.18,
+          "measured_pressure_onset_s": 15.18,
+          "pressure_response_delay_s": 0,
+          "brake_start_position_m": 177.3878512225931,
+          "brake_start_relative_error": 0.0434579483681947,
+          "final_speed_mps": 0.45226873267096457,
+          "speed_reduction_fraction": 0.9733393103920736,
+          "stopped": true,
+          "braking_elapsed_s": 6.550000000000001,
+          "braking_distance_m": 57.19638699776817,
+          "distance_travelled_after_onset_m": 57.80593668419601,
+          "peak_deceleration_mps2": 5.76174678698321,
+          "mean_deceleration_mps2": 2.520856644497098,
+          "maximum_abs_lateral_displacement_m": 2.4494957173715193e-08,
+          "maximum_abs_yaw_rad": 7.66149905327221e-10,
+          "maximum_abs_yaw_rate_rad_s": 1.5983275389224335e-08,
+          "maximum_abs_lateral_speed_mps": 3.266533913850591e-09,
+          "maximum_abs_lateral_acceleration_mps2": 9.829929543921153e-08,
+          "worst_abs_slip_p95": 0.6013980487226481,
+          "worst_abs_slip_peak": 0.9886875088648354,
+          "controlled_slip_fraction": 0.2298187808896211,
+          "lock_fraction_any_wheel": 0.023064250411861616,
+          "severe_lock_fraction_all_wheels": 0.011532125205930808,
+          "wheel_speed_cross_channel_spread": 0.09169130137179675,
+          "wheel_speed_identical_fraction": 0.17957166392092258,
+          "brake_command_peak": [
+            1,
+            1,
+            1.0055389609542462,
+            1.0055389609542462
+          ],
+          "brake_pressure_peak": [
+            6803317.142132224,
+            6803317.142132224,
+            4795139.812341357,
+            4795139.812341357
+          ],
+          "brake_pressure_range": [
+            6483775.598716295,
+            6483775.598716295,
+            4794854.764905119,
+            4794854.764905119
+          ],
+          "brake_pressure_levels_min": 88,
+          "brake_pressure_transitions_min": 436,
+          "brake_pressure_tracking_nrmse_worst": 0.15359207214851045,
+          "brake_pressure_cross_channel_spread": 0.18757447400849978,
+          "identical_pressure_fraction": 0.09884678747940692,
+          "abs_active_fraction_by_wheel": [
+            0.33772652388797364,
+            0.33772652388797364,
+            0.04612850082372323,
+            0.04612850082372323
+          ],
+          "abs_cycles_by_wheel": [
+            21,
+            21,
+            3,
+            3
+          ],
+          "abs_any_active_fraction": 0.33772652388797364,
+          "longitudinal_tire_force_peak_n": [
+            2129.203618970568,
+            2129.2036244323026,
+            2533.485638654349,
+            2534.241322940218
+          ],
+          "lateral_tire_force_peak_n": [
+            111.21933775900662,
+            111.52637421160635,
+            205.05398594805212,
+            192.74244569236762
+          ],
+          "four_tire_force_active_fraction": 0.9324546952224053,
+          "force_cross_channel_spread": 0.36465841244679914,
+          "all_values_finite": true
+        },
+        "error": {}
+      }
+    ],
+    "normalization": {
+      "scenarios_source": "evidence",
+      "scorer_total_or_metrics_modified": false
+    },
+    "failure_reasons": [],
+    "policy_id": "simuverity-101-v1:xauto-04:scoring",
+    "evaluation_policy_id": "simuverity-101-v1:xauto-04:scoring"
+  },
+  "ended_at": "2026-12-26T03:19:44.099498Z"
+}

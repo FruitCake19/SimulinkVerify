@@ -79,6 +79,22 @@ try
         localDisableVisualization(model);
         localAttachReferenceTaps(model);
     end
+    simMode = string(official.simulation.simulation_mode);
+    hasCompiler = false;
+    try
+        hasCompiler = ~isempty(mex.getCompilerConfigurations("C", "Selected"));
+    catch
+        hasCompiler = false;
+    end
+    if isReference && ~hasCompiler
+        simMode = "normal";
+        set_param(model, "SimulationMode", "normal");
+        mrefs = find_system(model, "FollowLinks", "on", ...
+            "LookUnderMasks", "all", "BlockType", "ModelReference");
+        for mIdx = 1:numel(mrefs)
+            try, set_param(mrefs{mIdx}, "SimulationMode", "Normal"); catch, end
+        end
+    end
     localApplyScenario(model, official.scenarios(1), isReference);
     evidence.static_audit = localStaticAudit(model, isReference);
     set_param(model, "SimulationCommand", "update");
@@ -99,7 +115,7 @@ try
             simOut = sim(model, ...
                 "StartTime", string(official.simulation.start_s), ...
                 "StopTime", string(official.simulation.stop_s), ...
-                "SimulationMode", string(official.simulation.simulation_mode), ...
+                "SimulationMode", simMode, ...
                 "ReturnWorkspaceOutputs", "on", ...
                 "SignalLogging", "on", ...
                 "LimitDataPoints", "off");

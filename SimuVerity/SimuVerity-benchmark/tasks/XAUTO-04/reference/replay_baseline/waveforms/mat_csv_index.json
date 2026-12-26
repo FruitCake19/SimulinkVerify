@@ -1,0 +1,242 @@
+[
+  {
+    "csv_file": "nominal_uniform__VehicleState.csv",
+    "source_mat": "/privateraw_evidence.mat",
+    "scenario": "nominal_uniform",
+    "signal": "VehicleState",
+    "rows": 2501,
+    "channels": 8,
+    "t_start": 0,
+    "t_end": 25
+  },
+  {
+    "csv_file": "nominal_uniform__WheelState.csv",
+    "source_mat": "/privateraw_evidence.mat",
+    "scenario": "nominal_uniform",
+    "signal": "WheelState",
+    "rows": 2501,
+    "channels": 12,
+    "t_start": 0,
+    "t_end": 25
+  },
+  {
+    "csv_file": "nominal_uniform__BrakeState.csv",
+    "source_mat": "/privateraw_evidence.mat",
+    "scenario": "nominal_uniform",
+    "signal": "BrakeState",
+    "rows": 2501,
+    "channels": 12,
+    "t_start": 0,
+    "t_end": 25
+  },
+  {
+    "csv_file": "nominal_uniform__TireForceState.csv",
+    "source_mat": "/privateraw_evidence.mat",
+    "scenario": "nominal_uniform",
+    "signal": "TireForceState",
+    "rows": 2501,
+    "channels": 8,
+    "t_start": 0,
+    "t_end": 25
+  },
+  {
+    "csv_file": "uniform_low_friction__VehicleState.csv",
+    "source_mat": "/privateraw_evidence.mat",
+    "scenario": "uniform_low_friction",
+    "signal": "VehicleState",
+    "rows": 2501,
+    "channels": 8,
+    "t_start": 0,
+    "t_end": 25
+  },
+  {
+    "csv_file": "uniform_low_friction__WheelState.csv",
+    "source_mat": "/privateraw_evidence.mat",
+    "scenario": "uniform_low_friction",
+    "signal": "WheelState",
+    "rows": 2501,
+    "channels": 12,
+    "t_start": 0,
+    "t_end": 25
+  },
+  {
+    "csv_file": "uniform_low_friction__BrakeState.csv",
+    "source_mat": "/privateraw_evidence.mat",
+    "scenario": "uniform_low_friction",
+    "signal": "BrakeState",
+    "rows": 2501,
+    "channels": 12,
+    "t_start": 0,
+    "t_end": 25
+  },
+  {
+    "csv_file": "uniform_low_friction__TireForceState.csv",
+    "source_mat": "/privateraw_evidence.mat",
+    "scenario": "uniform_low_friction",
+    "signal": "TireForceState",
+    "rows": 2501,
+    "channels": 8,
+    "t_start": 0,
+    "t_end": 25
+  },
+  {
+    "csv_file": "uniform_high_demand__VehicleState.csv",
+    "source_mat": "/privateraw_evidence.mat",
+    "scenario": "uniform_high_demand",
+    "signal": "VehicleState",
+    "rows": 2501,
+    "channels": 8,
+    "t_start": 0,
+    "t_end": 25
+  },
+  {
+    "csv_file": "uniform_high_demand__WheelState.csv",
+    "source_mat": "/privateraw_evidence.mat",
+    "scenario": "uniform_high_demand",
+    "signal": "WheelState",
+    "rows": 2501,
+    "channels": 12,
+    "t_start": 0,
+    "t_end": 25
+  },
+  {
+    "csv_file": "uniform_high_demand__BrakeState.csv",
+    "source_mat": "/privateraw_evidence.mat",
+    "scenario": "uniform_high_demand",
+    "signal": "BrakeState",
+    "rows": 2501,
+    "channels": 12,
+    "t_start": 0,
+    "t_end": 25
+  },
+  {
+    "csv_file": "uniform_high_demand__TireForceState.csv",
+    "source_mat": "/privateraw_evidence.mat",
+    "scenario": "uniform_high_demand",
+    "signal": "TireForceState",
+    "rows": 2501,
+    "channels": 8,
+    "t_start": 0,
+    "t_end": 25
+  },
+  {
+    "csv_file": "longitudinal_low_patch__VehicleState.csv",
+    "source_mat": "/privateraw_evidence.mat",
+    "scenario": "longitudinal_low_patch",
+    "signal": "VehicleState",
+    "rows": 2501,
+    "channels": 8,
+    "t_start": 0,
+    "t_end": 25
+  },
+  {
+    "csv_file": "longitudinal_low_patch__WheelState.csv",
+    "source_mat": "/privateraw_evidence.mat",
+    "scenario": "longitudinal_low_patch",
+    "signal": "WheelState",
+    "rows": 2501,
+    "channels": 12,
+    "t_start": 0,
+    "t_end": 25
+  },
+  {
+    "csv_file": "longitudinal_low_patch__BrakeState.csv",
+    "source_mat": "/privateraw_evidence.mat",
+    "scenario": "longitudinal_low_patch",
+    "signal": "BrakeState",
+    "rows": 2501,
+    "channels": 12,
+    "t_start": 0,
+    "t_end": 25
+  },
+  {
+    "csv_file": "longitudinal_low_patch__TireForceState.csv",
+    "source_mat": "/privateraw_evidence.mat",
+    "scenario": "longitudinal_low_patch",
+    "signal": "TireForceState",
+    "rows": 2501,
+    "channels": 8,
+    "t_start": 0,
+    "t_end": 25
+  },
+  {
+    "csv_file": "left_right_split_mu__VehicleState.csv",
+    "source_mat": "/privateraw_evidence.mat",
+    "scenario": "left_right_split_mu",
+    "signal": "VehicleState",
+    "rows": 2501,
+    "channels": 8,
+    "t_start": 0,
+    "t_end": 25
+  },
+  {
+    "csv_file": "left_right_split_mu__WheelState.csv",
+    "source_mat": "/privateraw_evidence.mat",
+    "scenario": "left_right_split_mu",
+    "signal": "WheelState",
+    "rows": 2501,
+    "channels": 12,
+    "t_start": 0,
+    "t_end": 25
+  },
+  {
+    "csv_file": "left_right_split_mu__BrakeState.csv",
+    "source_mat": "/privateraw_evidence.mat",
+    "scenario": "left_right_split_mu",
+    "signal": "BrakeState",
+    "rows": 2501,
+    "channels": 12,
+    "t_start": 0,
+    "t_end": 25
+  },
+  {
+    "csv_file": "left_right_split_mu__TireForceState.csv",
+    "source_mat": "/privateraw_evidence.mat",
+    "scenario": "left_right_split_mu",
+    "signal": "TireForceState",
+    "rows": 2501,
+    "channels": 8,
+    "t_start": 0,
+    "t_end": 25
+  },
+  {
+    "csv_file": "lower_speed_reduced_demand__VehicleState.csv",
+    "source_mat": "/privateraw_evidence.mat",
+    "scenario": "lower_speed_reduced_demand",
+    "signal": "VehicleState",
+    "rows": 2501,
+    "channels": 8,
+    "t_start": 0,
+    "t_end": 25
+  },
+  {
+    "csv_file": "lower_speed_reduced_demand__WheelState.csv",
+    "source_mat": "/privateraw_evidence.mat",
+    "scenario": "lower_speed_reduced_demand",
+    "signal": "WheelState",
+    "rows": 2501,
+    "channels": 12,
+    "t_start": 0,
+    "t_end": 25
+  },
+  {
+    "csv_file": "lower_speed_reduced_demand__BrakeState.csv",
+    "source_mat": "/privateraw_evidence.mat",
+    "scenario": "lower_speed_reduced_demand",
+    "signal": "BrakeState",
+    "rows": 2501,
+    "channels": 12,
+    "t_start": 0,
+    "t_end": 25
+  },
+  {
+    "csv_file": "lower_speed_reduced_demand__TireForceState.csv",
+    "source_mat": "/privateraw_evidence.mat",
+    "scenario": "lower_speed_reduced_demand",
+    "signal": "TireForceState",
+    "rows": 2501,
+    "channels": 8,
+    "t_start": 0,
+    "t_end": 25
+  }
+]

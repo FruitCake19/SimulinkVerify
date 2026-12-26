@@ -10,22 +10,15 @@ XAERO-09,XAERO,local_importer,CANDIDATE_CLOSURE_FAILED,,,0,129.8,CANDIDATE_CLEAN
 XAERO-10,XAERO,bundled,SCORED,True,100.00,15,163.68,
 XAERO-11,XAERO,bundled,SCORED,True,97.96,0,1988.28,
 XAUTO-01,XAUTO,bundled,SCORED,True,98.38,28,111.85,
-XAUTO-02,XAUTO,bundled,SCORED,True,92.40,0,123.73,
+XAUTO-02,XAUTO,bundled,SCORED,True,92.40,40,125.72,
 XAUTO-03,XAUTO,bundled,SCORED,True,99.22,12,153.05,
-XAUTO-04,XAUTO,local_importer,EXPORT_FAILED,,,0,6.13,"RuntimeError: Importer failed (rc=1): {错误使用 assert
-Transformed asset omits required output path:
-resources/project/LUgSFhI3RPozNzNcutxrczVe6f0/9XFBHzMw8H_GnvXTm5x1F5v6qngd.xml
-
-出错 simuverity_prepare_importer (第 183 行)
-    assert(present, ""SimuVerity:Importer:OutputMissing"", ...
-    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-}"
-XAUTO-06,XAUTO,bundled,EXPORT_FAILED,,,0,1142.1,InfrastructureError: Offline scorer failed with exit code 1
-XAUTO-07,XAUTO,local_importer,EXPORT_FAILED,,,0,90.13,"TimeoutExpired: Command '['/Applications/MATLAB_R2025b.app/bin/matlab', '-batch', ""addpath('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/src/simuverity/runtime/matlab','-begin');simuverity_prepare_importer('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XAUTO-07/reference/importer_recipe.json','/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XAUTO-07/reference/transform.m','transform','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XAUTO-07-7807v1ik/materialized_files','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XAUTO-07-7807v1ik/import_receipt.json');""]' timed out after 90 seconds"
+XAUTO-04,XAUTO,local_importer,SCORED,True,84.78,24,482.44,
+XAUTO-06,XAUTO,bundled,SCORED,True,99.80,45,163.81,
+XAUTO-07,XAUTO,local_importer,SCORED,True,96.08,20,533.21,
 XAUTO-09,XAUTO,local_importer,SCORED,True,94.06,45,1463.22,
 XAUTO-10,XAUTO,bundled,SCORED,True,100.00,18,100.99,
 XAUTO-11,XAUTO,local_importer,SCORED,True,99.29,12,199.85,
-XAUTO-12,XAUTO,bundled,EVALUATION_INFRA_ERROR,,,0,6.71,REFERENCE_SETUP_FAILED:SimuVerity:ReferenceSetup:TaskMismatch
+XAUTO-12,XAUTO,bundled,SCORED,True,90.04,8,0.0,
 XAUTO-13,XAUTO,bundled,SCORED,True,100.00,16,1137.58,
 XBATT-01,XBATT,bundled,SCORED,True,96.62,36,136.24,
 XBATT-02,XBATT,bundled,SCORED,True,100.00,0,109.4,

@@ -62,6 +62,7 @@ def score(evidence: dict) -> dict:
     # BrakeCommand is not declared to be a total braking request, so no
     # BrakeCommand/RegenCommand overlap is assumed here.
     min_regen_activity = min(row["regen_active_fraction"] for row in metrics)
+    missing_regen_activity = min_regen_activity < 0.02
     # A positive task-level core connectivity check can substantiate the
     # planetary and feedback paths when every required component is present.
     core_semantic_support = bool(audit.get("core_powertrain_connected")) and all([

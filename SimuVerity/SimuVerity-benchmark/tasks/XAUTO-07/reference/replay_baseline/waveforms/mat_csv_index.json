@@ -1,0 +1,202 @@
+[
+  {
+    "csv_file": "moderate_cycle__driver_input.csv",
+    "source_mat": "scenario_data/moderate_cycle.mat",
+    "scenario": "moderate_cycle",
+    "signal": "driver_input",
+    "rows": 7,
+    "channels": 2,
+    "t_start": 0,
+    "t_end": 5
+  },
+  {
+    "csv_file": "moderate_cycle__torque_Nm.csv",
+    "source_mat": "scenario_data/moderate_cycle.mat",
+    "scenario": "moderate_cycle",
+    "signal": "torque_Nm",
+    "rows": 20000,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 5
+  },
+  {
+    "csv_file": "moderate_cycle__phase_currents_A.csv",
+    "source_mat": "scenario_data/moderate_cycle.mat",
+    "scenario": "moderate_cycle",
+    "signal": "phase_currents_A",
+    "rows": 20000,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 5
+  },
+  {
+    "csv_file": "moderate_cycle__vehicle_speed_kph.csv",
+    "source_mat": "scenario_data/moderate_cycle.mat",
+    "scenario": "moderate_cycle",
+    "signal": "vehicle_speed_kph",
+    "rows": 20000,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 5
+  },
+  {
+    "csv_file": "nominal_start_stop__driver_input.csv",
+    "source_mat": "scenario_data/nominal_start_stop.mat",
+    "scenario": "nominal_start_stop",
+    "signal": "driver_input",
+    "rows": 7,
+    "channels": 2,
+    "t_start": 0,
+    "t_end": 5
+  },
+  {
+    "csv_file": "nominal_start_stop__torque_Nm.csv",
+    "source_mat": "scenario_data/nominal_start_stop.mat",
+    "scenario": "nominal_start_stop",
+    "signal": "torque_Nm",
+    "rows": 20000,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 5
+  },
+  {
+    "csv_file": "nominal_start_stop__phase_currents_A.csv",
+    "source_mat": "scenario_data/nominal_start_stop.mat",
+    "scenario": "nominal_start_stop",
+    "signal": "phase_currents_A",
+    "rows": 20000,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 5
+  },
+  {
+    "csv_file": "nominal_start_stop__vehicle_speed_kph.csv",
+    "source_mat": "scenario_data/nominal_start_stop.mat",
+    "scenario": "nominal_start_stop",
+    "signal": "vehicle_speed_kph",
+    "rows": 20000,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 5
+  },
+  {
+    "csv_file": "reduced_acceleration__driver_input.csv",
+    "source_mat": "scenario_data/reduced_acceleration.mat",
+    "scenario": "reduced_acceleration",
+    "signal": "driver_input",
+    "rows": 7,
+    "channels": 2,
+    "t_start": 0,
+    "t_end": 5
+  },
+  {
+    "csv_file": "reduced_acceleration__torque_Nm.csv",
+    "source_mat": "scenario_data/reduced_acceleration.mat",
+    "scenario": "reduced_acceleration",
+    "signal": "torque_Nm",
+    "rows": 20000,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 5
+  },
+  {
+    "csv_file": "reduced_acceleration__phase_currents_A.csv",
+    "source_mat": "scenario_data/reduced_acceleration.mat",
+    "scenario": "reduced_acceleration",
+    "signal": "phase_currents_A",
+    "rows": 20000,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 5
+  },
+  {
+    "csv_file": "reduced_acceleration__vehicle_speed_kph.csv",
+    "source_mat": "scenario_data/reduced_acceleration.mat",
+    "scenario": "reduced_acceleration",
+    "signal": "vehicle_speed_kph",
+    "rows": 20000,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 5
+  },
+  {
+    "csv_file": "reduced_braking__driver_input.csv",
+    "source_mat": "scenario_data/reduced_braking.mat",
+    "scenario": "reduced_braking",
+    "signal": "driver_input",
+    "rows": 7,
+    "channels": 2,
+    "t_start": 0,
+    "t_end": 5
+  },
+  {
+    "csv_file": "reduced_braking__torque_Nm.csv",
+    "source_mat": "scenario_data/reduced_braking.mat",
+    "scenario": "reduced_braking",
+    "signal": "torque_Nm",
+    "rows": 20000,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 5
+  },
+  {
+    "csv_file": "reduced_braking__phase_currents_A.csv",
+    "source_mat": "scenario_data/reduced_braking.mat",
+    "scenario": "reduced_braking",
+    "signal": "phase_currents_A",
+    "rows": 20000,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 5
+  },
+  {
+    "csv_file": "reduced_braking__vehicle_speed_kph.csv",
+    "source_mat": "scenario_data/reduced_braking.mat",
+    "scenario": "reduced_braking",
+    "signal": "vehicle_speed_kph",
+    "rows": 20000,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 5
+  },
+  {
+    "csv_file": "strong_motoring_light_brake__driver_input.csv",
+    "source_mat": "scenario_data/strong_motoring_light_brake.mat",
+    "scenario": "strong_motoring_light_brake",
+    "signal": "driver_input",
+    "rows": 7,
+    "channels": 2,
+    "t_start": 0,
+    "t_end": 5
+  },
+  {
+    "csv_file": "strong_motoring_light_brake__torque_Nm.csv",
+    "source_mat": "scenario_data/strong_motoring_light_brake.mat",
+    "scenario": "strong_motoring_light_brake",
+    "signal": "torque_Nm",
+    "rows": 20000,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 5
+  },
+  {
+    "csv_file": "strong_motoring_light_brake__phase_currents_A.csv",
+    "source_mat": "scenario_data/strong_motoring_light_brake.mat",
+    "scenario": "strong_motoring_light_brake",
+    "signal": "phase_currents_A",
+    "rows": 20000,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 5
+  },
+  {
+    "csv_file": "strong_motoring_light_brake__vehicle_speed_kph.csv",
+    "source_mat": "scenario_data/strong_motoring_light_brake.mat",
+    "scenario": "strong_motoring_light_brake",
+    "signal": "vehicle_speed_kph",
+    "rows": 20000,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 5
+  }
+]

@@ -1,0 +1,445 @@
+{
+  "schema": "simuverity.f90-xauto06-evidence.v1",
+  "task_id": "F90-XAUTO-06",
+  "EVIDENCE_COMPLETE": true,
+  "extraction_only": true,
+  "contains_score_decisions": false,
+  "reference_substantive_modifications": 0,
+  "load_pass": true,
+  "update_pass": true,
+  "compile_pass": true,
+  "nominal_smoke_pass": true,
+  "preflight": {
+    "static": {
+      "schema": "simuverity.formal90.nonfailfast-preflight.v1",
+      "pass": true,
+      "issues": [],
+      "checks": [
+        {
+          "id": "golden_model",
+          "category": "path",
+          "passed": true,
+          "observed": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XAUTO-06-u3_hr8p7/eval_out/refbas_0dc7923d408947/s/source/HEV/PowerSplitHEV_system_model.mdl",
+          "detail": "required pinned file"
+        },
+        {
+          "id": "project",
+          "category": "dependency",
+          "passed": true,
+          "observed": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XAUTO-06-u3_hr8p7/eval_out/refbas_0dc7923d408947/s/source/HybridElectricVehicle.prj",
+          "detail": "required pinned file"
+        },
+        {
+          "id": "parameters",
+          "category": "dependency",
+          "passed": true,
+          "observed": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XAUTO-06-u3_hr8p7/eval_out/refbas_0dc7923d408947/s/source/HEV/PowerSplitHEV_params.m",
+          "detail": "required pinned file"
+        },
+        {
+          "id": "source_root",
+          "category": "path",
+          "passed": true,
+          "observed": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XAUTO-06-u3_hr8p7/eval_out/refbas_0dc7923d408947/s/source",
+          "detail": "required source folder"
+        },
+        {
+          "id": "task_output_path",
+          "category": "path",
+          "passed": true,
+          "observed": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/tp0ed8faa3_be9a_4e7d_a16d_934c40cbf018",
+          "detail": "Windows output path length must remain safe"
+        },
+        {
+          "id": "simulation_api",
+          "category": "api",
+          "passed": true,
+          "observed": "5G Toolbox;AUTOSAR Blockset;Aerospace Blockset;Aerospace Toolbox;Antenna Toolbox;Audio Toolbox;Automated Driving Toolbox;Bioinformatics Toolbox;Bluetooth Toolbox;Communications Toolbox;Computer Vision Toolbox;Control System Toolbox;Curve Fitting Toolbox;DDS Blockset;DSP HDL Toolbox;DSP System Toolbox;Database Toolbox;Datafeed Toolbox;Deep Learning Toolbox;Econometrics Toolbox;Embedded Coder;Financial Instruments Toolbox;Financial Toolbox;Fixed-Point Designer;Fuzzy Logic Toolbox;Global Optimization Toolbox;HDL Coder;Image Acquisition Toolbox;Image Processing Toolbox;Industrial Communication Toolbox;Instrument Control Toolbox;LTE Toolbox;Lidar Toolbox;MATLAB;MATLAB Coder;MATLAB Compiler;MATLAB Compiler SDK;MATLAB Report Generator;MATLAB Test;Mapping Toolbox;Medical Imaging Toolbox;Mixed-Signal Blockset;Model Predictive Control Toolbox;Motor Control Blockset;Navigation Toolbox;Optimization Toolbox;Parallel Computing Toolbox;Partial Differential Equation Toolbox;Phased Array System Toolbox;Powertrain Blockset;Predictive Maintenance Toolbox;RF Blockset;RF PCB Toolbox;RF Toolbox;ROS Toolbox;Radar Toolbox;Reinforcement Learning Toolbox;Requirements Toolbox;Risk Management Toolbox;Robotics System Toolbox;Robust Control Toolbox;Satellite Communications Toolbox;Sensor Fusion and Tracking Toolbox;SerDes Toolbox;Signal Processing Toolbox;SimBiology;SimEvents;Simscape;Simscape Battery;Simscape Driveline;Simscape Electrical;Simscape Fluids;Simscape Multibody;Simulink;Simulink Check;Simulink Coder;Simulink Compiler;Simulink Control Design;Simulink Coverage;Simulink Design Optimization;Simulink Design Verifier;Simulink Fault Analyzer;Simulink PLC Coder;Simulink Report Generator;Simulink Test;Stateflow;Statistics and Machine Learning Toolbox;Symbolic Math Toolbox;System Composer;System Identification Toolbox;Text Analytics Toolbox;UAV Toolbox;Vehicle Dynamics Blockset;WLAN Toolbox;Wavelet Toolbox;Wireless HDL Toolbox;Wireless Testbench",
+          "detail": "required Simulink/Simscape/Driveline products"
+        },
+        {
+          "id": "workspace_inputs",
+          "category": "workspace",
+          "passed": true,
+          "observed": "Bus_HighVoltage,Bus_Rotational,ambient,batteryHV,dcDcConverter,drivePatternFromWorkspace,drivePattern_Bus,drivePattern_Signals,engine,hevDirect_InputBus,hevDirect_InputSignals,hevcontrol,initial,initial_soc_pct,inputBus_RoadGrade,inputSignals_RoadGrade,motorGenerator1,motorGenerator2,powerSplit,road_grade_pct,simuverityExtractorHandle,smoothing,t_end,v_ref_kph,vehicle",
+          "detail": "public aliases and source-supported workspace inputs must be available"
+        },
+        {
+          "id": "controller_locator",
+          "category": "locator",
+          "passed": true,
+          "observed": "PowerSplitHEV_system_model/Controller & Environment",
+          "detail": "required real-source locator"
+        },
+        {
+          "id": "battery_locator",
+          "category": "locator",
+          "passed": true,
+          "observed": "PowerSplitHEV_system_model/High Voltage Battery",
+          "detail": "required real-source locator"
+        },
+        {
+          "id": "dcdc_locator",
+          "category": "locator",
+          "passed": true,
+          "observed": "PowerSplitHEV_system_model/DC-DC Converter",
+          "detail": "required real-source locator"
+        },
+        {
+          "id": "power_split_locator",
+          "category": "locator",
+          "passed": true,
+          "observed": "PowerSplitHEV_system_model/Power Split Drive Unit",
+          "detail": "required real-source locator"
+        },
+        {
+          "id": "vehicle_locator",
+          "category": "locator",
+          "passed": true,
+          "observed": "PowerSplitHEV_system_model/Longitudinal Vehicle",
+          "detail": "required real-source locator"
+        },
+        {
+          "id": "planetary_locator",
+          "category": "locator",
+          "passed": true,
+          "observed": "PowerSplitHEV_system_model/Power Split Drive Unit/Power Split Geartrain/Planetary Gear",
+          "detail": "required real-source locator"
+        },
+        {
+          "id": "engine_locator",
+          "category": "locator",
+          "passed": true,
+          "observed": "PowerSplitHEV_system_model/Controller & Environment/Power-Split HEV Controller/Engine and MG1 Controller",
+          "detail": "required real-source locator"
+        },
+        {
+          "id": "mg1_locator",
+          "category": "locator",
+          "passed": true,
+          "observed": "PowerSplitHEV_system_model/Controller & Environment/Power-Split HEV Controller/Engine and MG1 Controller",
+          "detail": "required real-source locator"
+        },
+        {
+          "id": "mg2_locator",
+          "category": "locator",
+          "passed": true,
+          "observed": "PowerSplitHEV_system_model/Controller & Environment/Power-Split HEV Controller/MG2 Controller",
+          "detail": "required real-source locator"
+        },
+        {
+          "id": "controller_ports",
+          "category": "port",
+          "passed": true,
+          "observed": "PowerSplitHEV_system_model/Controller & Environment",
+          "detail": "block must expose a real Simulink/physical connection port"
+        },
+        {
+          "id": "vehicle_ports",
+          "category": "port",
+          "passed": true,
+          "observed": "PowerSplitHEV_system_model/Longitudinal Vehicle",
+          "detail": "block must expose a real Simulink/physical connection port"
+        },
+        {
+          "id": "logging_object",
+          "category": "logging",
+          "passed": true,
+          "observed": "logsout",
+          "detail": "source logsout object must be configured for complete output extraction"
+        }
+      ],
+      "checked_at": "2026-12-26T10:29:02+08:00"
+    },
+    "compiled": {
+      "schema": "simuverity.formal90.nonfailfast-preflight.v1",
+      "pass": true,
+      "issues": [],
+      "checks": [
+        {
+          "id": "controller_compiled_dimensions_types",
+          "category": "compiled",
+          "passed": true,
+          "observed": "types=      Inport: {'double'}\n     Outport: {'auto'  'double'  'double'  'double'  'double'}\n      Enable: []\n     Trigger: []\n       State: []\n       LConn: []\n       RConn: []\n    Ifaction: []\n       Reset: []\n       Event: []\n\n; dims=      Inport: [-2 46 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 … ] (1×94 double)\n     Outport: [-2 15 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 … ] (1×50 double)\n      Enable: []\n     Trigger: []\n       State: []\n       LConn: []\n       RConn: []\n    Ifaction: []\n       Reset: []\n       Event: []\n\n",
+          "detail": "compiled dimensions and data types must resolve"
+        },
+        {
+          "id": "battery_compiled_dimensions_types",
+          "category": "compiled",
+          "passed": true,
+          "observed": "types=      Inport: {'double'}\n     Outport: {'double'}\n      Enable: []\n     Trigger: []\n       State: []\n       LConn: 2.6130e+03\n       RConn: 2.6140e+03\n    Ifaction: []\n       Reset: []\n       Event: []\n\n; dims=      Inport: [1 1]\n     Outport: [-2 8 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1]\n      Enable: []\n     Trigger: []\n       State: []\n       LConn: 2.6130e+03\n       RConn: 2.6140e+03\n    Ifaction: []\n       Reset: []\n       Event: []\n\n",
+          "detail": "compiled dimensions and data types must resolve"
+        },
+        {
+          "id": "dcdc_compiled_dimensions_types",
+          "category": "compiled",
+          "passed": true,
+          "observed": "types=      Inport: {'double'}\n     Outport: {'double'}\n      Enable: []\n     Trigger: []\n       State: []\n       LConn: 2.0050e+03\n       RConn: 2.0060e+03\n    Ifaction: []\n       Reset: []\n       Event: []\n\n; dims=      Inport: [1 1]\n     Outport: [-2 7 1 1 1 1 1 1 1 1 1 1 1 1 1 1]\n      Enable: []\n     Trigger: []\n       State: []\n       LConn: 2.0050e+03\n       RConn: 2.0060e+03\n    Ifaction: []\n       Reset: []\n       Event: []\n\n",
+          "detail": "compiled dimensions and data types must resolve"
+        },
+        {
+          "id": "power_split_compiled_dimensions_types",
+          "category": "compiled",
+          "passed": true,
+          "observed": "types=      Inport: {'double'}\n     Outport: {'double'}\n      Enable: []\n     Trigger: []\n       State: []\n       LConn: 3.6590e+03\n       RConn: 3.6600e+03\n    Ifaction: []\n       Reset: []\n       Event: []\n\n; dims=      Inport: [-2 3 1 1 1 1 1 1]\n     Outport: [-2 24 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 … ] (1×50 double)\n      Enable: []\n     Trigger: []\n       State: []\n       LConn: 3.6590e+03\n       RConn: 3.6600e+03\n    Ifaction: []\n       Reset: []\n       Event: []\n\n",
+          "detail": "compiled dimensions and data types must resolve"
+        },
+        {
+          "id": "vehicle_compiled_dimensions_types",
+          "category": "compiled",
+          "passed": true,
+          "observed": "types=      Inport: {'double'}\n     Outport: {'double'}\n      Enable: []\n     Trigger: []\n       State: []\n       LConn: 3.0550e+03\n       RConn: []\n    Ifaction: []\n       Reset: []\n       Event: []\n\n; dims=      Inport: [-2 2 1 1 1 1]\n     Outport: [-2 7 1 1 1 1 1 1 1 1 1 1 1 1 1 1]\n      Enable: []\n     Trigger: []\n       State: []\n       LConn: 3.0550e+03\n       RConn: []\n    Ifaction: []\n       Reset: []\n       Event: []\n\n",
+          "detail": "compiled dimensions and data types must resolve"
+        },
+        {
+          "id": "controller_bus_contract",
+          "category": "bus",
+          "passed": true,
+          "observed": "      Inport: {'double'}\n     Outport: {'auto'  'double'  'double'  'double'  'double'}\n      Enable: []\n     Trigger: []\n       State: []\n       LConn: []\n       RConn: []\n    Ifaction: []\n       Reset: []\n       Event: []\n\n",
+          "detail": "compiled bus/type metadata must resolve without unknown ports"
+        }
+      ],
+      "checked_at": "2026-12-26T10:29:20+08:00"
+    }
+  },
+  "static_audit": {
+    "engine_present": true,
+    "mg1_present": true,
+    "mg2_present": true,
+    "battery_present": true,
+    "dcdc_present": true,
+    "planetary_power_split_present": true,
+    "vehicle_present": true,
+    "feedback_path_connected": true,
+    "core_powertrain_connected": true,
+    "source_model": "PowerSplitHEV_system_model"
+  },
+  "scenarios": [
+    {
+      "id": "nominal",
+      "requested_inputs": {
+        "id": "nominal",
+        "class": "nominal",
+        "drive_profile": "SimpleDrivePattern",
+        "peak_speed_kph": 95,
+        "road_grade_pattern": "flat",
+        "road_grade_pct": 0,
+        "initial_soc_pct": 70,
+        "stop_time_s": 200
+      },
+      "simulation_pass": true,
+      "required_evidence_pass": true,
+      "valid": true,
+      "simulation_wall_clock_s": 4.7579237083333332,
+      "sample_count": 3302,
+      "start_time_s": 0,
+      "end_time_s": 200,
+      "metrics": {
+        "speed_rmse_kph": 0.12067610826222212,
+        "speed_peak_abs_error_kph": 0.43218582417969742,
+        "tracking_fraction_within_5kph": 1,
+        "speed_reference_excursion_kph": 95.000000000000014,
+        "speed_actual_excursion_kph": 95.293087925799938,
+        "final_window_abs_error_kph": 0.066611245662082333,
+        "speed_reference_correlation": 0.99999248493573634,
+        "battery_soc_initial_pct": 70,
+        "battery_soc_final_pct": 70.003005723494653,
+        "battery_soc_min_pct": 69.9961674289001,
+        "battery_soc_max_pct": 70.003005723494653,
+        "engine_power_range_kW": 28.213245819477216,
+        "mg1_power_range_kW": 9.9074647411813661,
+        "mg2_power_range_kW": 55.533527568889184,
+        "battery_power_range_kW": 57.784661788840296,
+        "power_split_activity_fraction": 0.80284675953967288,
+        "brake_active_fraction": 0.089036947304663841,
+        "regen_active_fraction": 0.99939430648092065,
+        "regen_brake_overlap": 0.99319727891156462,
+        "engine_mg2_power_correlation": -0.14844395738695226
+      },
+      "error": {}
+    },
+    {
+      "id": "uphill",
+      "requested_inputs": {
+        "id": "uphill",
+        "class": "boundary",
+        "drive_profile": "SimpleDrivePattern",
+        "peak_speed_kph": 95,
+        "road_grade_pattern": "uphill_3_percent",
+        "road_grade_pct": 3,
+        "initial_soc_pct": 70,
+        "stop_time_s": 200
+      },
+      "simulation_pass": true,
+      "required_evidence_pass": true,
+      "valid": true,
+      "simulation_wall_clock_s": 2.62236675,
+      "sample_count": 3453,
+      "start_time_s": 0,
+      "end_time_s": 200,
+      "metrics": {
+        "speed_rmse_kph": 0.11647008537261995,
+        "speed_peak_abs_error_kph": 0.43225153085662882,
+        "tracking_fraction_within_5kph": 1,
+        "speed_reference_excursion_kph": 95,
+        "speed_actual_excursion_kph": 95.439897999376257,
+        "final_window_abs_error_kph": 0.016739673438012841,
+        "speed_reference_correlation": 0.99999331343308739,
+        "battery_soc_initial_pct": 70,
+        "battery_soc_final_pct": 69.997718562927616,
+        "battery_soc_min_pct": 69.993723300954542,
+        "battery_soc_max_pct": 70,
+        "engine_power_range_kW": 28.211695507074261,
+        "mg1_power_range_kW": 9.8830526526719851,
+        "mg2_power_range_kW": 61.89100619209492,
+        "battery_power_range_kW": 57.496170039364763,
+        "power_split_activity_fraction": 0.80770344627859836,
+        "brake_active_fraction": 0.10918042282073559,
+        "regen_active_fraction": 0.9863886475528526,
+        "regen_brake_overlap": 0.87533156498673736,
+        "engine_mg2_power_correlation": 0.05966637943816111
+      },
+      "error": {}
+    },
+    {
+      "id": "downhill",
+      "requested_inputs": {
+        "id": "downhill",
+        "class": "boundary",
+        "drive_profile": "SimpleDrivePattern",
+        "peak_speed_kph": 95,
+        "road_grade_pattern": "downhill_5_percent",
+        "road_grade_pct": -5,
+        "initial_soc_pct": 70,
+        "stop_time_s": 200
+      },
+      "simulation_pass": true,
+      "required_evidence_pass": true,
+      "valid": true,
+      "simulation_wall_clock_s": 3.402024375,
+      "sample_count": 6313,
+      "start_time_s": 0,
+      "end_time_s": 200,
+      "metrics": {
+        "speed_rmse_kph": 0.19512491914533966,
+        "speed_peak_abs_error_kph": 1.6478426195076987,
+        "tracking_fraction_within_5kph": 1,
+        "speed_reference_excursion_kph": 95.000000000000014,
+        "speed_actual_excursion_kph": 95.557826095148329,
+        "final_window_abs_error_kph": 0.29164021757859288,
+        "speed_reference_correlation": 0.99997392413519781,
+        "battery_soc_initial_pct": 70,
+        "battery_soc_final_pct": 70.011549801507115,
+        "battery_soc_min_pct": 69.999341117711751,
+        "battery_soc_max_pct": 70.011549801507115,
+        "engine_power_range_kW": 28.215369872568417,
+        "mg1_power_range_kW": 9.972774415613225,
+        "mg2_power_range_kW": 59.124138443883041,
+        "battery_power_range_kW": 66.765789650822441,
+        "power_split_activity_fraction": 0.4444796451766197,
+        "brake_active_fraction": 0.49405987644543009,
+        "regen_active_fraction": 0.99540630445113254,
+        "regen_brake_overlap": 0.99070214812439883,
+        "engine_mg2_power_correlation": -0.490089410119757
+      },
+      "error": {}
+    },
+    {
+      "id": "accelerate_90",
+      "requested_inputs": {
+        "id": "accelerate_90",
+        "class": "dynamic",
+        "drive_profile": "Accelerate_Decelerate",
+        "peak_speed_kph": 90,
+        "road_grade_pattern": "flat",
+        "road_grade_pct": 0,
+        "initial_soc_pct": 70,
+        "stop_time_s": 200
+      },
+      "simulation_pass": true,
+      "required_evidence_pass": true,
+      "valid": true,
+      "simulation_wall_clock_s": 2.0099064583333335,
+      "sample_count": 1452,
+      "start_time_s": 0,
+      "end_time_s": 200,
+      "metrics": {
+        "speed_rmse_kph": 0.078430324277848157,
+        "speed_peak_abs_error_kph": 0.32990001276470515,
+        "tracking_fraction_within_5kph": 1,
+        "speed_reference_excursion_kph": 90.000000000000014,
+        "speed_actual_excursion_kph": 90.050689870974082,
+        "final_window_abs_error_kph": 0.069837161890241042,
+        "speed_reference_correlation": 0.99999822705790575,
+        "battery_soc_initial_pct": 70,
+        "battery_soc_final_pct": 70.000333782865255,
+        "battery_soc_min_pct": 69.996082404903035,
+        "battery_soc_max_pct": 70.000333782865255,
+        "engine_power_range_kW": 28.111929096576258,
+        "mg1_power_range_kW": 9.8061676714511012,
+        "mg2_power_range_kW": 53.204130901984087,
+        "battery_power_range_kW": 59.70860897247897,
+        "power_split_activity_fraction": 0.80234159779614322,
+        "brake_active_fraction": 0.12465564738292011,
+        "regen_active_fraction": 0.99862258953168048,
+        "regen_brake_overlap": 0.988950276243094,
+        "engine_mg2_power_correlation": 0.058007368158248841
+      },
+      "error": {}
+    },
+    {
+      "id": "accelerate_110_uphill",
+      "requested_inputs": {
+        "id": "accelerate_110_uphill",
+        "class": "dynamic_boundary",
+        "drive_profile": "Accelerate_Decelerate",
+        "peak_speed_kph": 110,
+        "road_grade_pattern": "uphill_3_percent",
+        "road_grade_pct": 3,
+        "initial_soc_pct": 50,
+        "stop_time_s": 200
+      },
+      "simulation_pass": true,
+      "required_evidence_pass": true,
+      "valid": true,
+      "simulation_wall_clock_s": 2.00526575,
+      "sample_count": 1583,
+      "start_time_s": 0,
+      "end_time_s": 200,
+      "metrics": {
+        "speed_rmse_kph": 0.5670610791039481,
+        "speed_peak_abs_error_kph": 5.8712602136778713,
+        "tracking_fraction_within_5kph": 0.99431459254579913,
+        "speed_reference_excursion_kph": 110.00000000000003,
+        "speed_actual_excursion_kph": 110.91341194262468,
+        "final_window_abs_error_kph": 0.017361017786886587,
+        "speed_reference_correlation": 0.9999238992609889,
+        "battery_soc_initial_pct": 70,
+        "battery_soc_final_pct": 69.984570363699689,
+        "battery_soc_min_pct": 69.981348663807637,
+        "battery_soc_max_pct": 70,
+        "engine_power_range_kW": 28.412708343029855,
+        "mg1_power_range_kW": 9.934682977723778,
+        "mg2_power_range_kW": 65.806757969258342,
+        "battery_power_range_kW": 72.606927899517359,
+        "power_split_activity_fraction": 0.77511054958938719,
+        "brake_active_fraction": 0.1231838281743525,
+        "regen_active_fraction": 0.97030953885028426,
+        "regen_brake_overlap": 0.75897435897435894,
+        "engine_mg2_power_correlation": 0.41427670822273177
+      },
+      "error": {}
+    }
+  ],
+  "errors": {},
+  "runtime": {
+    "generation_run_id": "refexp_cdf3105032ee44",
+    "matlab_release": "2025b",
+    "mcp_port": "",
+    "started_at": "2026-12-26T10:28:31+08:00",
+    "finished_at": "2026-12-26T10:29:43+08:00"
+  },
+  "model_closed_without_save": true,
+  "reference_model_binding_after": "present",
+  "reference_model_unchanged": true
+}

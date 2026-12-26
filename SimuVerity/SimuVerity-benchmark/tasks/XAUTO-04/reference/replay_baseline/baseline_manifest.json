@@ -3,16 +3,268 @@
   "task_id": "XAUTO-04",
   "collection": "XAUTO",
   "materialization": "local_importer",
-  "exported_at": "2026-12-25T06:47:26.249770Z",
-  "elapsed_seconds": 6.13,
-  "status": "EXPORT_FAILED",
-  "reference_G": null,
-  "reference_total": null,
-  "reference_groups": {},
-  "failure_reasons": [
-    "RuntimeError: Importer failed (rc=1): {\b错误使用 assert\nTransformed asset omits required output path:\nresources/project/LUgSFhI3RPozNzNcutxrczVe6f0/9XFBHzMw8H_GnvXTm5x1F5v6qngd.xml\n\n出错 simuverity_prepare_importer (第 183 行)\n    assert(present, \"SimuVerity:Importer:OutputMissing\", ...\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n}\b"
+  "reference_model": "BrakingTest/System/BTReferenceApplication.slx",
+  "exported_at": "2026-12-26T03:19:44.108024Z",
+  "elapsed_seconds": 482.44,
+  "status": "SCORED",
+  "reference_G": true,
+  "reference_total": 84.77760920323061,
+  "reference_groups": {
+    "A": 0.8926372706251825,
+    "Q": 0.9930068554960194,
+    "M": 1.0,
+    "R": 0.7134952808371983,
+    "D": 0.6585599692429017
+  },
+  "failure_reasons": [],
+  "waveform_csv_count": 24,
+  "waveforms": [
+    {
+      "csv_file": "nominal_uniform__VehicleState.csv",
+      "source_mat": "/privateraw_evidence.mat",
+      "scenario": "nominal_uniform",
+      "signal": "VehicleState",
+      "rows": 2501,
+      "channels": 8,
+      "t_start": 0,
+      "t_end": 25
+    },
+    {
+      "csv_file": "nominal_uniform__WheelState.csv",
+      "source_mat": "/privateraw_evidence.mat",
+      "scenario": "nominal_uniform",
+      "signal": "WheelState",
+      "rows": 2501,
+      "channels": 12,
+      "t_start": 0,
+      "t_end": 25
+    },
+    {
+      "csv_file": "nominal_uniform__BrakeState.csv",
+      "source_mat": "/privateraw_evidence.mat",
+      "scenario": "nominal_uniform",
+      "signal": "BrakeState",
+      "rows": 2501,
+      "channels": 12,
+      "t_start": 0,
+      "t_end": 25
+    },
+    {
+      "csv_file": "nominal_uniform__TireForceState.csv",
+      "source_mat": "/privateraw_evidence.mat",
+      "scenario": "nominal_uniform",
+      "signal": "TireForceState",
+      "rows": 2501,
+      "channels": 8,
+      "t_start": 0,
+      "t_end": 25
+    },
+    {
+      "csv_file": "uniform_low_friction__VehicleState.csv",
+      "source_mat": "/privateraw_evidence.mat",
+      "scenario": "uniform_low_friction",
+      "signal": "VehicleState",
+      "rows": 2501,
+      "channels": 8,
+      "t_start": 0,
+      "t_end": 25
+    },
+    {
+      "csv_file": "uniform_low_friction__WheelState.csv",
+      "source_mat": "/privateraw_evidence.mat",
+      "scenario": "uniform_low_friction",
+      "signal": "WheelState",
+      "rows": 2501,
+      "channels": 12,
+      "t_start": 0,
+      "t_end": 25
+    },
+    {
+      "csv_file": "uniform_low_friction__BrakeState.csv",
+      "source_mat": "/privateraw_evidence.mat",
+      "scenario": "uniform_low_friction",
+      "signal": "BrakeState",
+      "rows": 2501,
+      "channels": 12,
+      "t_start": 0,
+      "t_end": 25
+    },
+    {
+      "csv_file": "uniform_low_friction__TireForceState.csv",
+      "source_mat": "/privateraw_evidence.mat",
+      "scenario": "uniform_low_friction",
+      "signal": "TireForceState",
+      "rows": 2501,
+      "channels": 8,
+      "t_start": 0,
+      "t_end": 25
+    },
+    {
+      "csv_file": "uniform_high_demand__VehicleState.csv",
+      "source_mat": "/privateraw_evidence.mat",
+      "scenario": "uniform_high_demand",
+      "signal": "VehicleState",
+      "rows": 2501,
+      "channels": 8,
+      "t_start": 0,
+      "t_end": 25
+    },
+    {
+      "csv_file": "uniform_high_demand__WheelState.csv",
+      "source_mat": "/privateraw_evidence.mat",
+      "scenario": "uniform_high_demand",
+      "signal": "WheelState",
+      "rows": 2501,
+      "channels": 12,
+      "t_start": 0,
+      "t_end": 25
+    },
+    {
+      "csv_file": "uniform_high_demand__BrakeState.csv",
+      "source_mat": "/privateraw_evidence.mat",
+      "scenario": "uniform_high_demand",
+      "signal": "BrakeState",
+      "rows": 2501,
+      "channels": 12,
+      "t_start": 0,
+      "t_end": 25
+    },
+    {
+      "csv_file": "uniform_high_demand__TireForceState.csv",
+      "source_mat": "/privateraw_evidence.mat",
+      "scenario": "uniform_high_demand",
+      "signal": "TireForceState",
+      "rows": 2501,
+      "channels": 8,
+      "t_start": 0,
+      "t_end": 25
+    },
+    {
+      "csv_file": "longitudinal_low_patch__VehicleState.csv",
+      "source_mat": "/privateraw_evidence.mat",
+      "scenario": "longitudinal_low_patch",
+      "signal": "VehicleState",
+      "rows": 2501,
+      "channels": 8,
+      "t_start": 0,
+      "t_end": 25
+    },
+    {
+      "csv_file": "longitudinal_low_patch__WheelState.csv",
+      "source_mat": "/privateraw_evidence.mat",
+      "scenario": "longitudinal_low_patch",
+      "signal": "WheelState",
+      "rows": 2501,
+      "channels": 12,
+      "t_start": 0,
+      "t_end": 25
+    },
+    {
+      "csv_file": "longitudinal_low_patch__BrakeState.csv",
+      "source_mat": "/privateraw_evidence.mat",
+      "scenario": "longitudinal_low_patch",
+      "signal": "BrakeState",
+      "rows": 2501,
+      "channels": 12,
+      "t_start": 0,
+      "t_end": 25
+    },
+    {
+      "csv_file": "longitudinal_low_patch__TireForceState.csv",
+      "source_mat": "/privateraw_evidence.mat",
+      "scenario": "longitudinal_low_patch",
+      "signal": "TireForceState",
+      "rows": 2501,
+      "channels": 8,
+      "t_start": 0,
+      "t_end": 25
+    },
+    {
+      "csv_file": "left_right_split_mu__VehicleState.csv",
+      "source_mat": "/privateraw_evidence.mat",
+      "scenario": "left_right_split_mu",
+      "signal": "VehicleState",
+      "rows": 2501,
+      "channels": 8,
+      "t_start": 0,
+      "t_end": 25
+    },
+    {
+      "csv_file": "left_right_split_mu__WheelState.csv",
+      "source_mat": "/privateraw_evidence.mat",
+      "scenario": "left_right_split_mu",
+      "signal": "WheelState",
+      "rows": 2501,
+      "channels": 12,
+      "t_start": 0,
+      "t_end": 25
+    },
+    {
+      "csv_file": "left_right_split_mu__BrakeState.csv",
+      "source_mat": "/privateraw_evidence.mat",
+      "scenario": "left_right_split_mu",
+      "signal": "BrakeState",
+      "rows": 2501,
+      "channels": 12,
+      "t_start": 0,
+      "t_end": 25
+    },
+    {
+      "csv_file": "left_right_split_mu__TireForceState.csv",
+      "source_mat": "/privateraw_evidence.mat",
+      "scenario": "left_right_split_mu",
+      "signal": "TireForceState",
+      "rows": 2501,
+      "channels": 8,
+      "t_start": 0,
+      "t_end": 25
+    },
+    {
+      "csv_file": "lower_speed_reduced_demand__VehicleState.csv",
+      "source_mat": "/privateraw_evidence.mat",
+      "scenario": "lower_speed_reduced_demand",
+      "signal": "VehicleState",
+      "rows": 2501,
+      "channels": 8,
+      "t_start": 0,
+      "t_end": 25
+    },
+    {
+      "csv_file": "lower_speed_reduced_demand__WheelState.csv",
+      "source_mat": "/privateraw_evidence.mat",
+      "scenario": "lower_speed_reduced_demand",
+      "signal": "WheelState",
+      "rows": 2501,
+      "channels": 12,
+      "t_start": 0,
+      "t_end": 25
+    },
+    {
+      "csv_file": "lower_speed_reduced_demand__BrakeState.csv",
+      "source_mat": "/privateraw_evidence.mat",
+      "scenario": "lower_speed_reduced_demand",
+      "signal": "BrakeState",
+      "rows": 2501,
+      "channels": 12,
+      "t_start": 0,
+      "t_end": 25
+    },
+    {
+      "csv_file": "lower_speed_reduced_demand__TireForceState.csv",
+      "source_mat": "/privateraw_evidence.mat",
+      "scenario": "lower_speed_reduced_demand",
+      "signal": "TireForceState",
+      "rows": 2501,
+      "channels": 8,
+      "t_start": 0,
+      "t_end": 25
+    }
   ],
-  "traceback": "Traceback (most recent call last):\n  File \"/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/scripts/export_reference_baselines.py\", line 190, in run_one_task\n    source_root = resolve_reference_asset_root(task)\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/src/simuverity/assets/importer.py\", line 415, in resolve_reference_asset_root\n    raise ContractError(\nsimuverity.errors.ContractError: XAUTO-04: reference assets are not READY; run 'simuverity assets prepare XAUTO-04' first\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/scripts/export_reference_baselines.py\", line 212, in run_one_task\n    raise RuntimeError(f\"Importer failed (rc={imp.returncode}): {err_msg}\")\nRuntimeError: Importer failed (rc=1): {\b错误使用 assert\nTransformed asset omits required output path:\nresources/project/LUgSFhI3RPozNzNcutxrczVe6f0/9XFBHzMw8H_GnvXTm5x1F5v6qngd.xml\n\n出错 simuverity_prepare_importer (第 183 行)\n    assert(present, \"SimuVerity:Importer:OutputMissing\", ...\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n}\b\n",
-  "waveform_csv_count": 0,
-  "waveforms": []
+  "portable_files": {
+    "evaluation_result": "evaluation_result.json",
+    "evidence": "evidence.json",
+    "official_scenarios": "official_scenarios.json",
+    "public_spec": "public_spec.json",
+    "waveforms_dir": "waveforms"
+  }
 }
