@@ -1,0 +1,24 @@
+[警告: 执行 'onCleanup' 类析构函数时，捕获到以下错误:
+未定义与 'string' 类型的输入参数相对应的函数 'localCloseReferenceProject'。
+
+出错
+f90_xmech08_extract_evidence>@()localCloseReferenceProject(modelPath,isReference)
+(第 38 行)
+    localCloseReferenceProject(modelPath, isReference)); %#ok<NASGU>
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+出错 onCleanup/delete (第 29 行)
+            obj.task();
+            ^^^^^^^^^^
+出错 f90_xmech08_extract_evidence (第 87 行)
+end
+   ^
+出错 f90_xmech08_extract_candidate_evidence (第 16 行)
+evidence = f90_xmech08_extract_evidence(modelPath, outDir);
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+出错 run (第 43 行)
+evidence = feval('f90_xmech08_extract_candidate_evidence', candidatePath,
+temporaryOutput);
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^] 
+[> 位置：f90_xmech08_extract_evidence (第 87 行)
+位置: f90_xmech08_extract_candidate_evidence (第 16 行)
+位置: run (第 43 行)] 

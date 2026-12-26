@@ -1,0 +1,31 @@
+{
+  "schema": "simuverity.evidence-closure-manifest.v1",
+  "task_id": "XMED-09",
+  "evidence_file": "evidence.json",
+  "files": [
+    {
+      "path": "scenario_baroreflex_disabled/waveforms.mat",
+      "size_bytes": 2785581
+    },
+    {
+      "path": "scenario_fixed_resistance_elastance/waveforms.mat",
+      "size_bytes": 2785581
+    },
+    {
+      "path": "scenario_healthy_assisted/waveforms.mat",
+      "size_bytes": 2863861
+    },
+    {
+      "path": "scenario_impaired_unassisted/waveforms.mat",
+      "size_bytes": 2355922
+    },
+    {
+      "path": "scenario_nominal_impaired_sliding/waveforms.mat",
+      "size_bytes": 2788230
+    },
+    {
+      "path": "scenario_pid_assist/waveforms.mat",
+      "size_bytes": 2709873
+    }
+  ]
+}

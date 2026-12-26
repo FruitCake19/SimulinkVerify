@@ -1,0 +1,30 @@
+# macOS & OS artifacts
+.DS_Store
+._*
+
+# MATLAB / Simulink build caches
+slprj/
+*.slxc
+*.autosave
+
+# Large archives / installers / >100MB simulation dumps (exceed GitHub 100MB file limit)
+SimuVerity/SimuVerity-benchmark.zip
+simulinkAI.zip
+mcp/agentic-toolkit-installer-macos-arm64
+runs/**/raw_evidence.mat
+
+# Python caches & virtualenvs
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Empty local placeholder directory
+MathWorks/
+
+# Local secrets (never commit)
+.env
+auth.json
+.credentials.json
+*.secrets.*

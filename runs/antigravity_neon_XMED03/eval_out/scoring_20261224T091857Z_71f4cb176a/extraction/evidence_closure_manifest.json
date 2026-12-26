@@ -1,0 +1,15 @@
+{
+  "schema": "simuverity.evidence-closure-manifest.v1",
+  "task_id": "XMED-03",
+  "evidence_file": "evidence.json",
+  "files": [
+    {
+      "path": "scenario_metrics.json",
+      "size_bytes": 25474
+    },
+    {
+      "path": "static_audit.json",
+      "size_bytes": 1082
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "schema": "simuverity.formal90-xmed03-static-audit.v1",
+  "model_path": "/Users/ljh/Desktop/SimulinkVerify/runs/antigravity_neon_XMED03/eval_out/scoring_20261224T091857Z_71f4cb176a/s/cand_XMED03.slx",
+  "block_count": 220,
+  "resistive_element_count": 7,
+  "compliance_element_count": 2,
+  "physical_source_count": 1,
+  "physical_sensor_count": 4,
+  "ps_to_sim_count": 20,
+  "sim_to_ps_count": 45,
+  "controlled_branch_element_count": 0,
+  "measured_feedback_command_count": 5,
+  "required_output_blocks": [
+    "cand_XMED03/Log_P",
+    "cand_XMED03/Log_Q",
+    "cand_XMED03/Log_V"
+  ],
+  "required_output_physical_provenance": [
+    true,
+    true,
+    true
+  ],
+  "checks": {
+    "shared_physical_source": true,
+    "two_patient_resistive_mechanics": true,
+    "two_patient_compliance_mechanics": true,
+    "two_commanded_physical_branch_elements": false,
+    "two_measured_feedback_paths": true,
+    "physical_pressure_flow_volume_provenance": true,
+    "branch_command_output_present": true
+  },
+  "failed_checks": "two_commanded_physical_branch_elements",
+  "pass": false
+}

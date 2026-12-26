@@ -1,0 +1,17 @@
+{
+  "schema": "simuverity.evaluation-result.v1",
+  "status": "EVALUATION_INFRA_ERROR",
+  "failure_attribution": "evaluation_infrastructure",
+  "failure_reasons": [
+    "EXTRACTOR_EXIT_NONZERO:1"
+  ],
+  "task_id": "XMED-08",
+  "generation_run_id": "external_20261224T085537Z_2dccf77ea2",
+  "scoring_run_id": "scoring_20261224T085537Z_ec38401f74",
+  "candidate_file": "cand_XMED08.slx",
+  "evidence_complete": false,
+  "diagnostic_evidence_path": "",
+  "started_at": "2026-12-24T08:55:37.732768Z",
+  "ended_at": "2026-12-24T08:57:04.609729Z",
+  "receipt_path": "/Users/ljh/Desktop/SimulinkVerify/runs/antigravity_neon_XMED08/eval_out/scoring_20261224T085537Z_ec38401f74/evaluation_result.json"
+}

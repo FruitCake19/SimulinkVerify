@@ -1,0 +1,31 @@
+{
+  "schema": "simuverity.evidence-closure-manifest.v1",
+  "task_id": "XMECH-08",
+  "evidence_file": "evidence.json",
+  "files": [
+    {
+      "path": "long_coupler/signals.mat",
+      "size_bytes": 21724
+    },
+    {
+      "path": "long_crank/signals.mat",
+      "size_bytes": 21852
+    },
+    {
+      "path": "near_grashof_boundary/signals.mat",
+      "size_bytes": 21879
+    },
+    {
+      "path": "nominal/signals.mat",
+      "size_bytes": 21696
+    },
+    {
+      "path": "short_coupler/signals.mat",
+      "size_bytes": 21748
+    },
+    {
+      "path": "short_crank/signals.mat",
+      "size_bytes": 21473
+    }
+  ]
+}

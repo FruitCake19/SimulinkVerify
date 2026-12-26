@@ -1,0 +1,50 @@
+Traceback (most recent call last):
+  File "/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/src/simuverity/evaluation/offline_worker.py", line 304, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/src/simuverity/evaluation/offline_worker.py", line 297, in main
+    score = _load_entrypoint(args.scorer, args.entrypoint)(evidence, context)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XMECH-04/scorer.py", line 111, in score
+    module = _module()
+             ^^^^^^^^^
+  File "/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XMECH-04/scorer.py", line 25, in _module
+    spec.loader.exec_module(module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XMECH-04/vendor/scripts/formal90/tasks/f90_xmech04/f90_xmech04_scoring.py", line 39, in <module>
+    SCORING_CORE = _load_module(
+                   ^^^^^^^^^^^^^
+  File "/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XMECH-04/vendor/scripts/formal90/tasks/f90_xmech04/f90_xmech04_scoring.py", line 34, in _load_module
+    spec.loader.exec_module(module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XMECH-04/vendor/scripts/formal90/tasks/f90_xmech04/f90_xmech04_scoring_core.py", line 20, in <module>
+    import h5py
+  File "/opt/anaconda3/envs/simuverity/lib/python3.12/site-packages/h5py/__init__.py", line 45, in <module>
+    from ._conv import register_converters as _register_converters, \
+  File "h5py/_conv.pyx", line 1, in init h5py._conv
+  File "h5py/h5r.pyx", line 1, in init h5py.h5r
+  File "h5py/h5p.pyx", line 1, in init h5py.h5p
+  File "h5py/h5t.pyx", line 41, in init h5py.h5t
+  File "/opt/anaconda3/envs/simuverity/lib/python3.12/platform.py", line 884, in __getitem__
+    return tuple(self)[key]
+           ^^^^^^^^^^^
+  File "/opt/anaconda3/envs/simuverity/lib/python3.12/platform.py", line 870, in __iter__
+    (self.processor,)
+     ^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/simuverity/lib/python3.12/functools.py", line 998, in __get__
+    val = self.func(instance)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/simuverity/lib/python3.12/platform.py", line 865, in processor
+    return _unknown_as_blank(_Processor.get())
+                             ^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/simuverity/lib/python3.12/platform.py", line 805, in get
+    return func() or ''
+           ^^^^^^
+  File "/opt/anaconda3/envs/simuverity/lib/python3.12/platform.py", line 833, in from_subprocess
+    return subprocess.check_output(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/src/simuverity/evaluation/offline_worker.py", line 17, in _blocked
+    raise RuntimeError("Offline scorers may not start child processes, MATLAB, MCP, simulations, or network I/O")
+RuntimeError: Offline scorers may not start child processes, MATLAB, MCP, simulations, or network I/O

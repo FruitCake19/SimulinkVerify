@@ -1,0 +1,95 @@
+\section{Additional Visual Layout Interventions}
+\label{app:visual-layout}
+
+This appendix provides the seven layout-only comparisons not shown in Figure~\ref{fig:visual-layout}. Within each pair, the block set, parameters, ports, connection topology, hierarchy, simulation configuration, and solver are held fixed; only top-level block and subsystem positions and the routing of existing lines are changed.
+
+\subsection{Supplementary Metric Conventions}
+\label{app:layout-metrics}
+
+\begin{itemize}
+  \item \textbf{Block overlap:} We count positive-area overlaps among top-level blocks, count each block once, and exclude boundary contact alone.
+  \item \textbf{Routing detour:} We count only traceable directed signal paths, excluding paths with zero endpoint distance and undirected physical connections.
+  \item \textbf{Line crossings:} We count only internal crossings between different line networks outside blocks, excluding shared endpoints, branches within the same network, and collinear overlap.
+\end{itemize}
+
+\subsection{Layout-Only Intervention Results}
+
+For each severely disordered model, experts produced a reorganized version by modifying only top-level block positions, subsystem positions, and existing line routes. Blocks, parameters, ports, connectivity, hierarchy, simulation settings, and solver configuration were kept unchanged.
+
+\begin{table}[H]
+  \caption{\textbf{Layout-only optimization of eight high-performing but severely disordered \simulink{} models. Lower values are better for all three layout indicators.}}
+  \label{tab:visual-layout}
+  \centering
+  \footnotesize
+  \setlength{\tabcolsep}{2.2pt}
+  \svtablestyle
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}>{\raggedright\arraybackslash}p{0.27\linewidth}>{\raggedright\arraybackslash}p{0.15\linewidth}rccc@{}}
+    \toprule
+    \svtablehead{Candidate model} & \svtablehead{Domain} & \svtablehead{Score} & \svtablehead{Overlap} & \svtablehead{Detour} & \svtablehead{\shortstack{Crossings /\\100 segments}} \\
+    \midrule
+    QPSK Communication Link & Communication & 83.33 & 0.950$\rightarrow$0.000 & 1.283$\rightarrow$1.009 & 71.0$\rightarrow$19.6 \\
+    Two-Body Point-Absorber Wave-Energy Converter & Fluid & 84.22 & 0.966$\rightarrow$0.000 & 5.998$\rightarrow$1.060 & 295.6$\rightarrow$70.8 \\
+    Closed-Loop CPU Cooling System & Thermal & 81.02 & 0.907$\rightarrow$0.000 & 1.493$\rightarrow$1.078 & 204.8$\rightarrow$30.6 \\
+    Grid-Connected Two-Level Inverter & Power electronics \& control & 74.81 & 0.240$\rightarrow$0.000 & 1.085$\rightarrow$1.080 & 55.9$\rightarrow$43.2 \\
+    Dual-Patient Ventilation System & Biomedical & 73.46 & 0.952$\rightarrow$0.000 & 1.388$\rightarrow$1.013 & 120.1$\rightarrow$36.7 \\
+    Power-Split Hybrid-Electric Vehicle & Automotive & 72.48 & 0.918$\rightarrow$0.000 & 1.040$\rightarrow$1.011 & 309.9$\rightarrow$70.1 \\
+    Robotic Ball-Balancing System & Robotics & 70.89 & 0.324$\rightarrow$0.000 & 1.000$\rightarrow$1.035 & 82.4$\rightarrow$23.2 \\
+    Three-Level NPC Inverter & Power electronics \& control & 70.40 & 0.971$\rightarrow$0.000 & 4.226$\rightarrow$1.100 & 142.3$\rightarrow$41.9 \\
+    \bottomrule
+  \end{tabular*}
+\end{table}
+\Needspace{20\baselineskip}
+\subsection{Seven Supplementary Figures}
+
+\begingroup
+\setlength{\intextsep}{6pt}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{appendix/fig_visual_layout_appendix_f90_xcomm_06.pdf}
+  \caption{QPSK Communication Link}
+  \label{fig:visual-layout-qpsk}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{appendix/fig_visual_layout_appendix_ext_xfluid_wecsim_rm3.pdf}
+  \caption{Two-Body Point-Absorber Wave-Energy Converter}
+  \label{fig:visual-layout-wec}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{appendix/fig_visual_layout_appendix_f90_xtherm_07.pdf}
+  \caption{Closed-Loop CPU Cooling System}
+  \label{fig:visual-layout-cpu-cooling}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{appendix/fig_visual_layout_appendix_f90_xmed_03.pdf}
+  \caption{Dual-Patient Ventilation System}
+  \label{fig:visual-layout-ventilation}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{appendix/fig_visual_layout_appendix_d007.pdf}
+  \caption{Grid-Connected Two-Level Inverter}
+  \label{fig:visual-layout-two-level-inverter}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{appendix/fig_visual_layout_appendix_f90_xauto_06.pdf}
+  \caption{Power-Split Hybrid-Electric Vehicle}
+  \label{fig:visual-layout-hybrid-vehicle}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{appendix/fig_visual_layout_appendix_xelec27.pdf}
+  \caption{Three-Level NPC Inverter}
+  \label{fig:visual-layout-npc-inverter}
+\end{figure}
+\endgroup

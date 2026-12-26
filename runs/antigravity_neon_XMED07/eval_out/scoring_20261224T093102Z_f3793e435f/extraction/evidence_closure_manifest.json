@@ -1,0 +1,35 @@
+{
+  "schema": "simuverity.evidence-closure-manifest.v1",
+  "task_id": "XMED-07",
+  "evidence_file": "evidence.json",
+  "files": [
+    {
+      "path": "scenario_basal_delivery/waveforms.mat",
+      "size_bytes": 180576
+    },
+    {
+      "path": "scenario_high_backpressure_basal/waveforms.mat",
+      "size_bytes": 163785
+    },
+    {
+      "path": "scenario_moderate_restriction_no_alarm/waveforms.mat",
+      "size_bytes": 267003
+    },
+    {
+      "path": "scenario_nominal_normal_bolus/waveforms.mat",
+      "size_bytes": 209433
+    },
+    {
+      "path": "scenario_quick_bolus_profile/waveforms.mat",
+      "size_bytes": 209433
+    },
+    {
+      "path": "scenario_severe_occlusion/waveforms.mat",
+      "size_bytes": 267000
+    },
+    {
+      "path": "scenario_slow_large_normal_bolus/waveforms.mat",
+      "size_bytes": 35964820
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+[警告: 无法关闭模型 'cand_XMED09'，因为它已更改。要保存更改，请使用
+close_system('cand_XMED09',1)。要放弃更改，请使用 close_system('cand_XMED09',0)。] 

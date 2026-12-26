@@ -1,0 +1,63 @@
+[警告: First solve for initial conditions failed to converge. Trying again with
+all high priorities relaxed to low.] 
+[> 位置：simuverity_clean_replay (第 105 行)] 
+[警告: 无法满足所有初始条件。下面列出了所涉及的变量。
+
+与目标冲突的约束涉及以下变量:
+
+<a href="matlab:simscape.internal.highlightSLStudio({'cand_XMED02/Pul_Conv'},
+{''})">'Pul_Conv.p_I'</a> (液体体积的压力)
+
+以下是所涉及的方程:
+
+<a
+href="matlab:simscape.internal.highlightSLStudio({'cand_XMED02/Pul_Conv','cand_XMED02/Pul_Flow_Sens','cand_XMED02/RV_Source','cand_XMED02/RefRes','cand_XMED02/BloodProps','cand_XMED02/P_PAP_Sens','cand_XMED02/Pul_Conv','cand_XMED02/Pul_Flow_Sens','cand_XMED02/Pul_Flow_Sens','cand_XMED02/RV_Source','cand_XMED02/RV_Source','cand_XMED02/RefRes'},
+{'','','','','A','A','A','A','B','A','B','A'}, true)">涉及的所有组件</a>
+<a href="matlab:simscape.internal.highlightSLStudio({'cand_XMED02/Pul_Conv'},
+{''})">'cand_XMED02/Pul_Conv'</a>
+方程位置为:
+<a
+href="matlab:opentoline('/Applications/MATLAB_R2025b.app/toolbox/physmod/simscape/library/m/+foundation/+isothermal_liquid/+elements/translational_mechanical_converter.ssc',
+251)">
+'/Applications/MATLAB_R2025b.app/toolbox/physmod/simscape/library/m/+foundation/+isothermal_liquid/+elements/translational_mechanical_converter.ssc'</a>
+(行 251)
+
+<a
+href="matlab:simscape.internal.highlightSLStudio({'cand_XMED02/Pul_Flow_Sens'},
+{''})">'cand_XMED02/Pul_Flow_Sens'</a>
+方程位置为:
+<a
+href="matlab:opentoline('/Applications/MATLAB_R2025b.app/toolbox/physmod/simscape/library/m/+foundation/+isothermal_liquid/+sensors/flow_rate_sensor.ssc',
+80)">
+'/Applications/MATLAB_R2025b.app/toolbox/physmod/simscape/library/m/+foundation/+isothermal_liquid/+sensors/flow_rate_sensor.ssc'</a>
+(行 80)
+
+<a href="matlab:simscape.internal.highlightSLStudio({'cand_XMED02/RV_Source'},
+{''})">'cand_XMED02/RV_Source'</a>
+方程位置为:
+<a
+href="matlab:opentoline('/Applications/MATLAB_R2025b.app/toolbox/physmod/simscape/library/m/+foundation/+isothermal_liquid/+sources/pressure_source.ssc',
+54)">
+'/Applications/MATLAB_R2025b.app/toolbox/physmod/simscape/library/m/+foundation/+isothermal_liquid/+sources/pressure_source.ssc'</a>
+(行 54)
+
+<a href="matlab:simscape.internal.highlightSLStudio({'cand_XMED02/RefRes'},
+{''})">'cand_XMED02/RefRes'</a>
+方程位置为:
+<a
+href="matlab:opentoline('/Applications/MATLAB_R2025b.app/toolbox/physmod/simscape/library/m/+foundation/+isothermal_liquid/+elements/reservoir.ssc',
+86)">
+'/Applications/MATLAB_R2025b.app/toolbox/physmod/simscape/library/m/+foundation/+isothermal_liquid/+elements/reservoir.ssc'</a>
+(行 86)
+<a
+href="matlab:opentoline('/Applications/MATLAB_R2025b.app/toolbox/physmod/simscape/library/m/+foundation/+isothermal_liquid/+elements/reservoir.ssc',
+89)">
+'/Applications/MATLAB_R2025b.app/toolbox/physmod/simscape/library/m/+foundation/+isothermal_liquid/+elements/reservoir.ssc'</a>
+(行 89)
+
+无法满足以下变量的目标:
+
+<a href="matlab:simscape.internal.highlightSLStudio({'cand_XMED02/Pul_Spring'},
+{''})">'Pul_Spring.x'</a> (形变)
+] 
+[> 位置：simuverity_clean_replay (第 105 行)] 

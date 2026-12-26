@@ -1,0 +1,16 @@
+{错误使用 assert
+Required file is missing: ex_ecgdata360Hz.mat
+
+出错 f90_xmed08_extract_reference_evidence>localFilePresence (第 1284 行)
+assert(isfile(path), "SimuVerity:FileMissing", "Required file is missing: %s", path);
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+出错 f90_xmed08_extract_reference_evidence (第 32 行)
+    "data", localFilePresence(dataPath));
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+出错 f90_xmed08_extract_candidate_evidence (第 15 行)
+evidence = f90_xmed08_extract_reference_evidence( ...
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+出错 run (第 43 行)
+evidence = feval('f90_xmed08_extract_candidate_evidence', candidatePath, temporaryOutput);
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+} 

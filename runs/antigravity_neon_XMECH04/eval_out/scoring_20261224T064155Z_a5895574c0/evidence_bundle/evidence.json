@@ -1,0 +1,1275 @@
+{
+  "schema": "simuverity.formal90-evidence.v1",
+  "formal_task_id": "F90-XMECH-04",
+  "source_task_id": "XMECH-04",
+  "output_compat_policy": {
+    "policy_id": "simuverity-public-output-compatibility",
+    "lossless_only": true,
+    "padding_truncation_interpolation_forbidden": true
+  },
+  "generated_at": "2026-12-24T06:43:35Z",
+  "matlab_release": "2025b",
+  "platform_valid": true,
+  "group_weights": {
+    "A": 0.2,
+    "Q": 0.1,
+    "M": 0.3,
+    "R": 0.2,
+    "D": 0.2
+  },
+  "runs": [
+    {
+      "scenario": "nominal",
+      "stage": "simulated",
+      "error": "",
+      "failure_attribution": "",
+      "inputs": {
+        "target_xyz_cm": [
+          55,
+          10,
+          35
+        ],
+        "wrist_target_deg": [
+          8,
+          -6,
+          12
+        ],
+        "move_time": 3.2,
+        "payload_mass": 1,
+        "torque_limit_scale": 1,
+        "disturbance_torque_nm": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "disturbance_start": 2.15
+      },
+      "solver": {
+        "type_at_load": "Variable-step",
+        "name_at_load": "ode45",
+        "fixed_step": 0.002,
+        "max_step": 0.002,
+        "type_after_sim": "Variable-step",
+        "name_after_sim": "ode45"
+      },
+      "output_adapters": {
+        "joint_state": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-public-output-compatibility",
+          "output_name": "joint_state",
+          "allowed_widths": 12,
+          "accepted": true,
+          "applied": false,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 12,
+          "target_channels": 12,
+          "actions": "none",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        },
+        "end_effector_pose": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-public-output-compatibility",
+          "output_name": "end_effector_pose",
+          "allowed_widths": 6,
+          "accepted": true,
+          "applied": false,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 6,
+          "target_channels": 6,
+          "actions": "none",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        },
+        "joint_torque": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-public-output-compatibility",
+          "output_name": "joint_torque",
+          "allowed_widths": 6,
+          "accepted": true,
+          "applied": false,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 6,
+          "target_channels": 6,
+          "actions": "none",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        }
+      }
+    },
+    {
+      "scenario": "heavy_corner",
+      "stage": "simulated",
+      "error": "",
+      "failure_attribution": "",
+      "inputs": {
+        "target_xyz_cm": [
+          45,
+          28,
+          48
+        ],
+        "wrist_target_deg": [
+          24,
+          -18,
+          28
+        ],
+        "move_time": 2.55,
+        "payload_mass": 2.15,
+        "torque_limit_scale": 0.76,
+        "disturbance_torque_nm": [
+          0,
+          -4.6,
+          3.5,
+          0,
+          -1.4,
+          1.1
+        ],
+        "disturbance_start": 1.47
+      },
+      "solver": {
+        "type_at_load": "Variable-step",
+        "name_at_load": "ode45",
+        "fixed_step": 0.002,
+        "max_step": 0.002,
+        "type_after_sim": "Variable-step",
+        "name_after_sim": "ode45"
+      },
+      "output_adapters": {
+        "joint_state": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-public-output-compatibility",
+          "output_name": "joint_state",
+          "allowed_widths": 12,
+          "accepted": true,
+          "applied": false,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 12,
+          "target_channels": 12,
+          "actions": "none",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        },
+        "end_effector_pose": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-public-output-compatibility",
+          "output_name": "end_effector_pose",
+          "allowed_widths": 6,
+          "accepted": true,
+          "applied": false,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 6,
+          "target_channels": 6,
+          "actions": "none",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        },
+        "joint_torque": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-public-output-compatibility",
+          "output_name": "joint_torque",
+          "allowed_widths": 6,
+          "accepted": true,
+          "applied": false,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 6,
+          "target_channels": 6,
+          "actions": "none",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        }
+      }
+    },
+    {
+      "scenario": "heavy_corner_no_disturbance",
+      "stage": "simulated",
+      "error": "",
+      "failure_attribution": "",
+      "inputs": {
+        "target_xyz_cm": [
+          45,
+          28,
+          48
+        ],
+        "wrist_target_deg": [
+          24,
+          -18,
+          28
+        ],
+        "move_time": 2.55,
+        "payload_mass": 2.15,
+        "torque_limit_scale": 0.76,
+        "disturbance_torque_nm": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "disturbance_start": 1.47
+      },
+      "solver": {
+        "type_at_load": "Variable-step",
+        "name_at_load": "ode45",
+        "fixed_step": 0.002,
+        "max_step": 0.002,
+        "type_after_sim": "Variable-step",
+        "name_after_sim": "ode45"
+      },
+      "output_adapters": {
+        "joint_state": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-public-output-compatibility",
+          "output_name": "joint_state",
+          "allowed_widths": 12,
+          "accepted": true,
+          "applied": false,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 12,
+          "target_channels": 12,
+          "actions": "none",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        },
+        "end_effector_pose": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-public-output-compatibility",
+          "output_name": "end_effector_pose",
+          "allowed_widths": 6,
+          "accepted": true,
+          "applied": false,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 6,
+          "target_channels": 6,
+          "actions": "none",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        },
+        "joint_torque": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-public-output-compatibility",
+          "output_name": "joint_torque",
+          "allowed_widths": 6,
+          "accepted": true,
+          "applied": false,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 6,
+          "target_channels": 6,
+          "actions": "none",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        }
+      }
+    },
+    {
+      "scenario": "opposite_reach",
+      "stage": "simulated",
+      "error": "",
+      "failure_attribution": "",
+      "inputs": {
+        "target_xyz_cm": [
+          48,
+          -24,
+          30
+        ],
+        "wrist_target_deg": [
+          -30,
+          18,
+          -24
+        ],
+        "move_time": 3.85,
+        "payload_mass": 1.65,
+        "torque_limit_scale": 0.84,
+        "disturbance_torque_nm": [
+          3.2,
+          0,
+          -2.8,
+          1.5,
+          0,
+          -1.2
+        ],
+        "disturbance_start": 2.73
+      },
+      "solver": {
+        "type_at_load": "Variable-step",
+        "name_at_load": "ode45",
+        "fixed_step": 0.002,
+        "max_step": 0.002,
+        "type_after_sim": "Variable-step",
+        "name_after_sim": "ode45"
+      },
+      "output_adapters": {
+        "joint_state": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-public-output-compatibility",
+          "output_name": "joint_state",
+          "allowed_widths": 12,
+          "accepted": true,
+          "applied": false,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 12,
+          "target_channels": 12,
+          "actions": "none",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        },
+        "end_effector_pose": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-public-output-compatibility",
+          "output_name": "end_effector_pose",
+          "allowed_widths": 6,
+          "accepted": true,
+          "applied": false,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 6,
+          "target_channels": 6,
+          "actions": "none",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        },
+        "joint_torque": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-public-output-compatibility",
+          "output_name": "joint_torque",
+          "allowed_widths": 6,
+          "accepted": true,
+          "applied": false,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 6,
+          "target_channels": 6,
+          "actions": "none",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        }
+      }
+    },
+    {
+      "scenario": "long_reach_fast",
+      "stage": "simulated",
+      "error": "",
+      "failure_attribution": "",
+      "inputs": {
+        "target_xyz_cm": [
+          61,
+          6,
+          28
+        ],
+        "wrist_target_deg": [
+          4,
+          22,
+          32
+        ],
+        "move_time": 2.45,
+        "payload_mass": 0.45,
+        "torque_limit_scale": 0.73,
+        "disturbance_torque_nm": [
+          -3.6,
+          3.8,
+          0,
+          -1.7,
+          1.3,
+          0
+        ],
+        "disturbance_start": 1.82
+      },
+      "solver": {
+        "type_at_load": "Variable-step",
+        "name_at_load": "ode45",
+        "fixed_step": 0.002,
+        "max_step": 0.002,
+        "type_after_sim": "Variable-step",
+        "name_after_sim": "ode45"
+      },
+      "output_adapters": {
+        "joint_state": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-public-output-compatibility",
+          "output_name": "joint_state",
+          "allowed_widths": 12,
+          "accepted": true,
+          "applied": false,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 12,
+          "target_channels": 12,
+          "actions": "none",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        },
+        "end_effector_pose": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-public-output-compatibility",
+          "output_name": "end_effector_pose",
+          "allowed_widths": 6,
+          "accepted": true,
+          "applied": false,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 6,
+          "target_channels": 6,
+          "actions": "none",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        },
+        "joint_torque": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-public-output-compatibility",
+          "output_name": "joint_torque",
+          "allowed_widths": 6,
+          "accepted": true,
+          "applied": false,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 6,
+          "target_channels": 6,
+          "actions": "none",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        }
+      }
+    },
+    {
+      "scenario": "interior_loaded",
+      "stage": "simulated",
+      "error": "",
+      "failure_attribution": "",
+      "inputs": {
+        "target_xyz_cm": [
+          51,
+          19,
+          52
+        ],
+        "wrist_target_deg": [
+          31,
+          -8,
+          -29
+        ],
+        "move_time": 3.55,
+        "payload_mass": 1.92,
+        "torque_limit_scale": 0.91,
+        "disturbance_torque_nm": [
+          1.7,
+          -3.4,
+          2.6,
+          0.8,
+          -1.1,
+          0.9
+        ],
+        "disturbance_start": 3.18
+      },
+      "solver": {
+        "type_at_load": "Variable-step",
+        "name_at_load": "ode45",
+        "fixed_step": 0.002,
+        "max_step": 0.002,
+        "type_after_sim": "Variable-step",
+        "name_after_sim": "ode45"
+      },
+      "output_adapters": {
+        "joint_state": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-public-output-compatibility",
+          "output_name": "joint_state",
+          "allowed_widths": 12,
+          "accepted": true,
+          "applied": false,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 12,
+          "target_channels": 12,
+          "actions": "none",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        },
+        "end_effector_pose": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-public-output-compatibility",
+          "output_name": "end_effector_pose",
+          "allowed_widths": 6,
+          "accepted": true,
+          "applied": false,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 6,
+          "target_channels": 6,
+          "actions": "none",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        },
+        "joint_torque": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-public-output-compatibility",
+          "output_name": "joint_torque",
+          "allowed_widths": 6,
+          "accepted": true,
+          "applied": false,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 6,
+          "target_channels": 6,
+          "actions": "none",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        }
+      }
+    }
+  ],
+  "facts": {
+    "score_inputs_valid": true,
+    "diagnostics_valid": true,
+    "gate_reasons": [],
+    "scenario_rows": [
+      {
+        "scenario": "nominal",
+        "valid": true,
+        "is_no_disturbance_control": false,
+        "final_position_error_cm": 0.0050605491317774927,
+        "final_wrist_error_deg": 30.074027190866985,
+        "final_speed_rms": 7.182659410898625E-5,
+        "tail_joint_ripple_rad": 3.2979192031011769E-5,
+        "tail_torque_ripple_ratio": 2.0589837881446306E-6,
+        "torque_excess_ratio": 0,
+        "derivative_residual": 1.135319140626936E-6,
+        "position_closure_cm": 34.516572232028942,
+        "motion_activity_rad": 0.63060915304767,
+        "actuator_activity_ratio": 0.42112137013131257
+      },
+      {
+        "scenario": "heavy_corner",
+        "valid": true,
+        "is_no_disturbance_control": false,
+        "final_position_error_cm": 0.072251017508051768,
+        "final_wrist_error_deg": 32.634315086624383,
+        "final_speed_rms": 0.00076183077031253123,
+        "tail_joint_ripple_rad": 0.00022943673896802917,
+        "tail_torque_ripple_ratio": 0.00011380137188986294,
+        "torque_excess_ratio": 0,
+        "derivative_residual": 0.0022188068045118745,
+        "position_closure_cm": 33.826222370399478,
+        "motion_activity_rad": 0.56108749639193545,
+        "actuator_activity_ratio": 0.70033289548382649
+      },
+      {
+        "scenario": "heavy_corner_no_disturbance",
+        "valid": true,
+        "is_no_disturbance_control": true,
+        "final_position_error_cm": 0.011095257420970667,
+        "final_wrist_error_deg": 32.634312504317847,
+        "final_speed_rms": 7.5385037932712754E-5,
+        "tail_joint_ripple_rad": 2.4574695628394984E-5,
+        "tail_torque_ripple_ratio": 2.0050339911410018E-6,
+        "torque_excess_ratio": 0,
+        "derivative_residual": 2.1752458455208822E-6,
+        "position_closure_cm": 33.853144320309362,
+        "motion_activity_rad": 0.56102526954356757,
+        "actuator_activity_ratio": 0.60724153018239946
+      },
+      {
+        "scenario": "opposite_reach",
+        "valid": true,
+        "is_no_disturbance_control": false,
+        "final_position_error_cm": 0.17875780643891426,
+        "final_wrist_error_deg": 40.233191141624388,
+        "final_speed_rms": 0.0018061164021250361,
+        "tail_joint_ripple_rad": 0.00063260497481299437,
+        "tail_torque_ripple_ratio": 4.0208274142775584E-5,
+        "torque_excess_ratio": 0,
+        "derivative_residual": 0.0023390426534203351,
+        "position_closure_cm": 34.624040129660152,
+        "motion_activity_rad": 0.47046980938008903,
+        "actuator_activity_ratio": 0.5518860364669439
+      },
+      {
+        "scenario": "long_reach_fast",
+        "valid": true,
+        "is_no_disturbance_control": false,
+        "final_position_error_cm": 0.15217308671326446,
+        "final_wrist_error_deg": 33.391441592588365,
+        "final_speed_rms": 0.0010052773247910907,
+        "tail_joint_ripple_rad": 0.00031334953584024342,
+        "tail_torque_ripple_ratio": 6.3297032375195082E-5,
+        "torque_excess_ratio": 0,
+        "derivative_residual": 0.0025776317063859961,
+        "position_closure_cm": 34.134376856278266,
+        "motion_activity_rad": 0.57551999896752737,
+        "actuator_activity_ratio": 0.5924580233160357
+      },
+      {
+        "scenario": "interior_loaded",
+        "valid": true,
+        "is_no_disturbance_control": false,
+        "final_position_error_cm": 0.16518473551776552,
+        "final_wrist_error_deg": 20.478612794148717,
+        "final_speed_rms": 0.0022073514786965444,
+        "tail_joint_ripple_rad": 0.00070320109698761226,
+        "tail_torque_ripple_ratio": 0.00017359568294267433,
+        "torque_excess_ratio": 0,
+        "derivative_residual": 0.00241996540472835,
+        "position_closure_cm": 32.785624069934684,
+        "motion_activity_rad": 0.52498277662130322,
+        "actuator_activity_ratio": 0.56236241649772545
+      }
+    ],
+    "pair_metrics": {
+      "valid": true,
+      "core_event_present": true,
+      "event_evidence": 0.10826426937628154,
+      "peak_position_divergence_cm": 0.96961764312091492,
+      "post_position_divergence_cm": 0.13595383065282909,
+      "recovery_time_s": 0.41677631375188939
+    },
+    "channel_activity": {
+      "schema": "simuverity.f90-xmech04-channel-activity.v1",
+      "valid": true,
+      "aggregation": "per_channel_maximum_across_locked_scenarios",
+      "joint_motion_range_rad": [
+        0.56108749639193545,
+        0.2921567015696398,
+        0.47228318599011709,
+        0.19867209037607136,
+        0.63060915304767,
+        0.57551999896752737
+      ],
+      "actuator_activity_ratio": [
+        0.06204061660021544,
+        0.70033289548382649,
+        0.29399482945316413,
+        0.10579359804969152,
+        0.10267539596939097,
+        0.101015623404775
+      ]
+    },
+    "structure_graph": {
+      "schema": "simuverity.f90-xmech04-port-graph.v1",
+      "node_identity": "opaque_index_not_display_name",
+      "capability_sources": "trusted_BlockType_resolved_library_parameters_and_public_interface",
+      "hierarchy_and_physical_signal_bridges": true,
+      "nodes": [
+        {
+          "id": "n1",
+          "capabilities": [],
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n2",
+          "capabilities": [],
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n3",
+          "capabilities": [],
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n4",
+          "capabilities": [],
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n5",
+          "capabilities": [],
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n6",
+          "capabilities": [],
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n7",
+          "capabilities": [],
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n8",
+          "capabilities": "feedback_controller",
+          "capability_provenance": "trusted_builtin"
+        },
+        {
+          "id": "n9",
+          "capabilities": "feedback_controller",
+          "capability_provenance": "trusted_builtin"
+        },
+        {
+          "id": "n10",
+          "capabilities": "feedback_controller",
+          "capability_provenance": "trusted_builtin"
+        },
+        {
+          "id": "n11",
+          "capabilities": "public_pose_sink",
+          "capability_provenance": "public_interface_contract"
+        },
+        {
+          "id": "n12",
+          "capabilities": "public_joint_state_sink",
+          "capability_provenance": "public_interface_contract"
+        },
+        {
+          "id": "n13",
+          "capabilities": "public_joint_torque_sink",
+          "capability_provenance": "public_interface_contract"
+        },
+        {
+          "id": "n14",
+          "capabilities": [],
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n15",
+          "capabilities": [],
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n16",
+          "capabilities": [],
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n17",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n18",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n19",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n20",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n21",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n22",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n23",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n24",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n25",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n26",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n27",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n28",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n29",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n30",
+          "capabilities": [],
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n31",
+          "capabilities": [],
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n32",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n33",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n34",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n35",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n36",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n37",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n38",
+          "capabilities": [],
+          "capability_provenance": "none"
+        }
+      ],
+      "edges": [
+        {
+          "from": "n1",
+          "to": "n17",
+          "kind": "signal",
+          "from_port": "n1:outport1",
+          "to_port": "n17:inport7"
+        },
+        {
+          "from": "n2",
+          "to": "n17",
+          "kind": "signal",
+          "from_port": "n2:outport1",
+          "to_port": "n17:inport6"
+        },
+        {
+          "from": "n3",
+          "to": "n17",
+          "kind": "signal",
+          "from_port": "n3:outport1",
+          "to_port": "n17:inport3"
+        },
+        {
+          "from": "n4",
+          "to": "n17",
+          "kind": "signal",
+          "from_port": "n4:outport1",
+          "to_port": "n17:inport4"
+        },
+        {
+          "from": "n5",
+          "to": "n17",
+          "kind": "signal",
+          "from_port": "n5:outport1",
+          "to_port": "n17:inport1"
+        },
+        {
+          "from": "n6",
+          "to": "n17",
+          "kind": "signal",
+          "from_port": "n6:outport1",
+          "to_port": "n17:inport5"
+        },
+        {
+          "from": "n7",
+          "to": "n17",
+          "kind": "signal",
+          "from_port": "n7:outport1",
+          "to_port": "n17:inport2"
+        },
+        {
+          "from": "n8",
+          "to": "n17",
+          "kind": "signal",
+          "from_port": "n8:outport1",
+          "to_port": "n17:inport10"
+        },
+        {
+          "from": "n9",
+          "to": "n17",
+          "kind": "signal",
+          "from_port": "n9:outport1",
+          "to_port": "n17:inport11"
+        },
+        {
+          "from": "n10",
+          "to": "n17",
+          "kind": "signal",
+          "from_port": "n10:outport1",
+          "to_port": "n17:inport9"
+        },
+        {
+          "from": "n14",
+          "to": "n11",
+          "kind": "signal",
+          "from_port": "n14:outport1",
+          "to_port": "n11:inport1"
+        },
+        {
+          "from": "n15",
+          "to": "n12",
+          "kind": "signal",
+          "from_port": "n15:outport1",
+          "to_port": "n12:inport1"
+        },
+        {
+          "from": "n16",
+          "to": "n13",
+          "kind": "signal",
+          "from_port": "n16:outport1",
+          "to_port": "n13:inport1"
+        },
+        {
+          "from": "n17",
+          "to": "n10",
+          "kind": "signal",
+          "from_port": "n17:outport1",
+          "to_port": "n10:inport1"
+        },
+        {
+          "from": "n17",
+          "to": "n8",
+          "kind": "signal",
+          "from_port": "n17:outport2",
+          "to_port": "n8:inport1"
+        },
+        {
+          "from": "n17",
+          "to": "n9",
+          "kind": "signal",
+          "from_port": "n17:outport3",
+          "to_port": "n9:inport1"
+        },
+        {
+          "from": "n17",
+          "to": "n15",
+          "kind": "signal",
+          "from_port": "n17:outport4",
+          "to_port": "n15:inport1"
+        },
+        {
+          "from": "n17",
+          "to": "n14",
+          "kind": "signal",
+          "from_port": "n17:outport5",
+          "to_port": "n14:inport1"
+        },
+        {
+          "from": "n17",
+          "to": "n16",
+          "kind": "signal",
+          "from_port": "n17:outport6",
+          "to_port": "n16:inport1"
+        },
+        {
+          "from": "n18",
+          "to": "n30",
+          "kind": "signal",
+          "from_port": "n18:outport1",
+          "to_port": "n30:inport1"
+        },
+        {
+          "from": "n19",
+          "to": "n30",
+          "kind": "signal",
+          "from_port": "n19:outport1",
+          "to_port": "n30:inport2"
+        },
+        {
+          "from": "n20",
+          "to": "n30",
+          "kind": "signal",
+          "from_port": "n20:outport1",
+          "to_port": "n30:inport3"
+        },
+        {
+          "from": "n21",
+          "to": "n30",
+          "kind": "signal",
+          "from_port": "n21:outport1",
+          "to_port": "n30:inport4"
+        },
+        {
+          "from": "n22",
+          "to": "n30",
+          "kind": "signal",
+          "from_port": "n22:outport1",
+          "to_port": "n30:inport5"
+        },
+        {
+          "from": "n23",
+          "to": "n30",
+          "kind": "signal",
+          "from_port": "n23:outport1",
+          "to_port": "n30:inport6"
+        },
+        {
+          "from": "n24",
+          "to": "n30",
+          "kind": "signal",
+          "from_port": "n24:outport1",
+          "to_port": "n30:inport7"
+        },
+        {
+          "from": "n25",
+          "to": "n30",
+          "kind": "signal",
+          "from_port": "n25:outport1",
+          "to_port": "n30:inport8"
+        },
+        {
+          "from": "n26",
+          "to": "n30",
+          "kind": "signal",
+          "from_port": "n26:outport1",
+          "to_port": "n30:inport9"
+        },
+        {
+          "from": "n27",
+          "to": "n30",
+          "kind": "signal",
+          "from_port": "n27:outport1",
+          "to_port": "n30:inport10"
+        },
+        {
+          "from": "n28",
+          "to": "n30",
+          "kind": "signal",
+          "from_port": "n28:outport1",
+          "to_port": "n30:inport11"
+        },
+        {
+          "from": "n29",
+          "to": "n31",
+          "kind": "signal",
+          "from_port": "n29:outport1",
+          "to_port": "n31:inport1"
+        },
+        {
+          "from": "n30",
+          "to": "n29",
+          "kind": "signal",
+          "from_port": "n30:outport1",
+          "to_port": "n29:inport1"
+        },
+        {
+          "from": "n30",
+          "to": "n32",
+          "kind": "signal",
+          "from_port": "n30:outport2",
+          "to_port": "n32:inport1"
+        },
+        {
+          "from": "n30",
+          "to": "n33",
+          "kind": "signal",
+          "from_port": "n30:outport3",
+          "to_port": "n33:inport1"
+        },
+        {
+          "from": "n30",
+          "to": "n34",
+          "kind": "signal",
+          "from_port": "n30:outport4",
+          "to_port": "n34:inport1"
+        },
+        {
+          "from": "n30",
+          "to": "n35",
+          "kind": "signal",
+          "from_port": "n30:outport5",
+          "to_port": "n35:inport1"
+        },
+        {
+          "from": "n30",
+          "to": "n36",
+          "kind": "signal",
+          "from_port": "n30:outport6",
+          "to_port": "n36:inport1"
+        },
+        {
+          "from": "n30",
+          "to": "n37",
+          "kind": "signal",
+          "from_port": "n30:outport7",
+          "to_port": "n37:inport1"
+        },
+        {
+          "from": "n38",
+          "to": "n17",
+          "kind": "signal",
+          "from_port": "n38:outport1",
+          "to_port": "n17:inport8"
+        },
+        {
+          "from": "n17",
+          "to": "n18",
+          "kind": "signal",
+          "from_port": "n17:in1",
+          "to_port": "n18:hierarchy-in1"
+        },
+        {
+          "from": "n17",
+          "to": "n19",
+          "kind": "signal",
+          "from_port": "n17:in2",
+          "to_port": "n19:hierarchy-in2"
+        },
+        {
+          "from": "n17",
+          "to": "n20",
+          "kind": "signal",
+          "from_port": "n17:in3",
+          "to_port": "n20:hierarchy-in3"
+        },
+        {
+          "from": "n17",
+          "to": "n21",
+          "kind": "signal",
+          "from_port": "n17:in4",
+          "to_port": "n21:hierarchy-in4"
+        },
+        {
+          "from": "n17",
+          "to": "n22",
+          "kind": "signal",
+          "from_port": "n17:in5",
+          "to_port": "n22:hierarchy-in5"
+        },
+        {
+          "from": "n17",
+          "to": "n23",
+          "kind": "signal",
+          "from_port": "n17:in6",
+          "to_port": "n23:hierarchy-in6"
+        },
+        {
+          "from": "n17",
+          "to": "n24",
+          "kind": "signal",
+          "from_port": "n17:in7",
+          "to_port": "n24:hierarchy-in7"
+        },
+        {
+          "from": "n17",
+          "to": "n25",
+          "kind": "signal",
+          "from_port": "n17:in8",
+          "to_port": "n25:hierarchy-in8"
+        },
+        {
+          "from": "n17",
+          "to": "n26",
+          "kind": "signal",
+          "from_port": "n17:in9",
+          "to_port": "n26:hierarchy-in9"
+        },
+        {
+          "from": "n17",
+          "to": "n27",
+          "kind": "signal",
+          "from_port": "n17:in10",
+          "to_port": "n27:hierarchy-in10"
+        },
+        {
+          "from": "n17",
+          "to": "n28",
+          "kind": "signal",
+          "from_port": "n17:in11",
+          "to_port": "n28:hierarchy-in11"
+        },
+        {
+          "from": "n32",
+          "to": "n17",
+          "kind": "signal",
+          "from_port": "n32:hierarchy-out1",
+          "to_port": "n17:out1"
+        },
+        {
+          "from": "n33",
+          "to": "n17",
+          "kind": "signal",
+          "from_port": "n33:hierarchy-out2",
+          "to_port": "n17:out2"
+        },
+        {
+          "from": "n34",
+          "to": "n17",
+          "kind": "signal",
+          "from_port": "n34:hierarchy-out3",
+          "to_port": "n17:out3"
+        },
+        {
+          "from": "n35",
+          "to": "n17",
+          "kind": "signal",
+          "from_port": "n35:hierarchy-out4",
+          "to_port": "n17:out4"
+        },
+        {
+          "from": "n36",
+          "to": "n17",
+          "kind": "signal",
+          "from_port": "n36:hierarchy-out5",
+          "to_port": "n17:out5"
+        },
+        {
+          "from": "n37",
+          "to": "n17",
+          "kind": "signal",
+          "from_port": "n37:hierarchy-out6",
+          "to_port": "n17:out6"
+        }
+      ]
+    },
+    "structure_audit": {
+      "schema": "simuverity.f90-xmech04-static-audit.v1",
+      "structure_decision_deferred_to_offline_policy": true,
+      "display_names_used_for_capability_classification": false,
+      "canvas_coordinates_used": false
+    }
+  },
+  "score_fields_present": false
+}

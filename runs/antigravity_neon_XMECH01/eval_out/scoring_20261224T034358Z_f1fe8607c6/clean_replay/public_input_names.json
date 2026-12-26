@@ -1,0 +1,1 @@
+{"public_input_names":["left_track_command","right_track_command","payload_mass","terrain_friction","grade_angle","left_traction_loss","traction_event_time"],"schema":"simuverity.clean-replay-public-inputs.v1","task_id":"XMECH-01"}

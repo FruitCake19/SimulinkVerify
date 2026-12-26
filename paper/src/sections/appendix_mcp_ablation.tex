@@ -1,0 +1,53 @@
+\section{Tool-Ablation Details}
+\label{app:mcp-ablation-dimensions}
+
+\subsection{Fixed Tasks and Tool Conditions}
+
+\textbf{Full MCP:} Reuses the three-run mean results of these ten tasks for Opus~4.8 from the main experiment.
+
+\textbf{No-Simulation MCP:} Retains MATLAB MCP capabilities for model creation, reading, editing, querying, structural checks, updating, and compilation, but disables agent-side simulation self-checks during generation: the MCP server rejects simulation calls, including \texttt{sim} invocations issued through the code-execution tool.
+
+\textbf{Batch-only:} Removes access to all MATLAB MCP tools, retains standard file and shell tools, and permits stateless MATLAB batch scripts through shell calls.
+
+\begin{table}[H]
+  \centering
+  \small
+  \caption{\textbf{Task-level engineering scores under three tool conditions across ten cross-domain tasks. Each entry is the arithmetic mean over three runs.}}
+  \label{tab:mcp-ablation-task-results}
+  \svtablestyle
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrr@{}}
+    \toprule
+    \svtablehead{Task} & \svtablehead{Domain} & \svtablehead{Full MCP} & \svtablehead{No-Simulation MCP} & \svtablehead{Batch-only} \\
+    \midrule
+    XELEC-07 & Power electronics \& control & 74.55 & 0.00 & 0.00 \\
+    XAERO-07 & Aerospace systems & 75.35 & 0.00 & 0.00 \\
+    XAUTO-07 & Automotive systems & 85.13 & 0.00 & 21.49 \\
+    XBATT-05 & Battery systems & 73.33 & 0.00 & 75.01 \\
+    XCOMM-06 & Communication systems & 79.91 & 60.87 & 0.00 \\
+    XFLUID-08 & Fluid systems & 79.78 & 0.00 & 85.81 \\
+    XMECH-06 & Mechanical systems & 79.75 & 0.00 & 0.00 \\
+    XMED-10 & Biomedical systems & 78.97 & 0.00 & 0.00 \\
+    XROBO-02 & Robotics & 83.70 & 17.97 & 0.00 \\
+    XTHERM-06 & Thermal systems & 74.14 & 0.00 & 0.00 \\
+    \bottomrule
+  \end{tabular*}
+\end{table}
+
+\subsection{Supplementary Six-Dimension Performance}
+
+\begin{table}[H]
+  \centering
+  \small
+  \caption{\textbf{End-to-end six-dimensional tool-ablation results for Claude Opus~4.8 with Claude Code on ten cross-domain tasks.}}
+  \label{tab:mcp-ablation-dimensions}
+  \svtablestyle
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+    \toprule
+    \svtablehead{Tool condition} & \svtablehead{A} & \svtablehead{Q} & \svtablehead{M} & \svtablehead{C} & \svtablehead{R} & \svtablehead{D} \\
+    \midrule
+    Full MCP & 78.09 & 86.82 & 81.35 & 97.08 & 84.50 & 75.58 \\
+    No-Simulation MCP & 6.56 & 9.71 & 14.07 & 0.00 & 8.38 & 5.86 \\
+    Batch-only & 21.70 & 32.89 & 38.53 & 18.76 & 26.08 & 21.12 \\
+    \bottomrule
+  \end{tabular*}
+\end{table}

@@ -1,0 +1,319 @@
+{
+  "task_id": "F90-XMECH-03",
+  "G": true,
+  "valid": true,
+  "total": 60.038115852797205,
+  "groups": {
+    "A": 0.8479691394939467,
+    "Q": 0.7,
+    "M": 0.9180453355777514,
+    "R": 1.0,
+    "D": 0.25
+  },
+  "weights": {
+    "A": 0.2,
+    "Q": 0.1,
+    "M": 0.3,
+    "R": 0.1,
+    "D": 0.3
+  },
+  "scenario_scores": {
+    "urban_short_nominal": {
+      "A": 100.0,
+      "Q": 70.0,
+      "M": 100.0,
+      "D": 41.08457403214951
+    },
+    "eudc_nominal": {
+      "A": 100.0,
+      "Q": 70.0,
+      "M": 97.81757880017213,
+      "D": 50.0
+    },
+    "ftp_transient_nominal": {
+      "A": 84.79691394939466,
+      "Q": 70.0,
+      "M": 77.37352537987044,
+      "D": 25.0
+    },
+    "urban_short_heavy": {
+      "A": 100.0,
+      "Q": 70.0,
+      "M": 100.0,
+      "D": 39.939577183309595
+    },
+    "urban_short_clutch_derated": {
+      "A": 100.0,
+      "Q": 70.0,
+      "M": 100.0,
+      "D": 41.14073129684853
+    }
+  },
+  "metrics": {
+    "urban_short_nominal": {
+      "speed_rmse_kph": 1.2002182711734997,
+      "speed_p95_abs_error_kph": 2.769395684347972,
+      "speed_max_abs_error_kph": 5.308915634928962,
+      "speed_abs_correlation": 0.9987366831895926,
+      "speed_command_to_response_lag_s": 0.19999999999998863,
+      "gear_valid_fraction": 1.0,
+      "gear_transition_count": 10,
+      "active_clutch_count": 2,
+      "shift_pressure_transfer_fraction": 1.0,
+      "engine_safe_fraction": 1.0,
+      "engine_speed_max_rpm": 2617.865420050433,
+      "clutch_pressure_p99_pa": 1099999.9999999993,
+      "complete_clutch_slip_p95_rpm": null,
+      "longitudinal_jerk_p95_mps3": 0.8892321295478689,
+      "shift_local_jerk_p95_mps3": 49.284042143483305,
+      "torque_to_acceleration_abs_correlation": 0.734678137455704,
+      "shift_error_fraction_p90": 0.1762866004527853,
+      "median_fractional_shift_duration_s": 8.0,
+      "gear_hunting_event_count": 0,
+      "measured_speed_range_kph": 91.71857069917174,
+      "torque_demand_range_nm": 297.5,
+      "clutch_slip_rms_rpm": 381.0937948784529
+    },
+    "eudc_nominal": {
+      "speed_rmse_kph": 0.5879208976089453,
+      "speed_p95_abs_error_kph": 1.1884005570470264,
+      "speed_max_abs_error_kph": 3.541931491649791,
+      "speed_abs_correlation": 0.9994000925677498,
+      "speed_command_to_response_lag_s": 0.2499999999999858,
+      "gear_valid_fraction": 1.0,
+      "gear_transition_count": 4,
+      "active_clutch_count": 2,
+      "shift_pressure_transfer_fraction": 1.0,
+      "engine_safe_fraction": 1.0,
+      "engine_speed_max_rpm": 2548.2190220170655,
+      "clutch_pressure_p99_pa": 1099999.9999999993,
+      "complete_clutch_slip_p95_rpm": null,
+      "longitudinal_jerk_p95_mps3": 0.321962512972932,
+      "shift_local_jerk_p95_mps3": 53.96909935547623,
+      "torque_to_acceleration_abs_correlation": 0.6099889446698223,
+      "shift_error_fraction_p90": 0.06926563610063317,
+      "median_fractional_shift_duration_s": 8.0,
+      "gear_hunting_event_count": 0,
+      "measured_speed_range_kph": 71.03301824621047,
+      "torque_demand_range_nm": 297.5,
+      "clutch_slip_rms_rpm": 460.39132298966007
+    },
+    "ftp_transient_nominal": {
+      "speed_rmse_kph": 3.7293371071489476,
+      "speed_p95_abs_error_kph": 10.93670465817668,
+      "speed_max_abs_error_kph": 13.495454251722876,
+      "speed_abs_correlation": 0.9599948546171446,
+      "speed_command_to_response_lag_s": 0.2499999999999858,
+      "gear_valid_fraction": 1.0,
+      "gear_transition_count": 12,
+      "active_clutch_count": 2,
+      "shift_pressure_transfer_fraction": 1.0,
+      "engine_safe_fraction": 1.0,
+      "engine_speed_max_rpm": 2331.0072332390178,
+      "clutch_pressure_p99_pa": 1099999.9999999993,
+      "complete_clutch_slip_p95_rpm": null,
+      "longitudinal_jerk_p95_mps3": 1.0051316102438517,
+      "shift_local_jerk_p95_mps3": 54.30489367087565,
+      "torque_to_acceleration_abs_correlation": 0.23518129863095819,
+      "shift_error_fraction_p90": 0.40511704170662116,
+      "median_fractional_shift_duration_s": 8.0,
+      "gear_hunting_event_count": 0,
+      "measured_speed_range_kph": 43.81676966007309,
+      "torque_demand_range_nm": 297.5,
+      "clutch_slip_rms_rpm": 338.9591552355174
+    },
+    "urban_short_heavy": {
+      "speed_rmse_kph": 1.3416104414939267,
+      "speed_p95_abs_error_kph": 3.2179258725191886,
+      "speed_max_abs_error_kph": 5.6797851717015,
+      "speed_abs_correlation": 0.9984223314989773,
+      "speed_command_to_response_lag_s": 0.19999999999998863,
+      "gear_valid_fraction": 1.0,
+      "gear_transition_count": 10,
+      "active_clutch_count": 2,
+      "shift_pressure_transfer_fraction": 1.0,
+      "engine_safe_fraction": 1.0,
+      "engine_speed_max_rpm": 2617.942333233141,
+      "clutch_pressure_p99_pa": 1099999.9999999993,
+      "complete_clutch_slip_p95_rpm": null,
+      "longitudinal_jerk_p95_mps3": 0.8608444723148352,
+      "shift_local_jerk_p95_mps3": 46.65410270207536,
+      "torque_to_acceleration_abs_correlation": 0.758008255557347,
+      "shift_error_fraction_p90": 0.18865256642025635,
+      "median_fractional_shift_duration_s": 8.0,
+      "gear_hunting_event_count": 0,
+      "measured_speed_range_kph": 91.74581997062415,
+      "torque_demand_range_nm": 297.5,
+      "clutch_slip_rms_rpm": 381.2413647882954
+    },
+    "urban_short_clutch_derated": {
+      "speed_rmse_kph": 1.194437233800681,
+      "speed_p95_abs_error_kph": 2.751026538170578,
+      "speed_max_abs_error_kph": 5.290597807471318,
+      "speed_abs_correlation": 0.9987466764842501,
+      "speed_command_to_response_lag_s": 0.19999999999998863,
+      "gear_valid_fraction": 1.0,
+      "gear_transition_count": 10,
+      "active_clutch_count": 2,
+      "shift_pressure_transfer_fraction": 1.0,
+      "engine_safe_fraction": 1.0,
+      "engine_speed_max_rpm": 2617.708098529931,
+      "clutch_pressure_p99_pa": 1099999.9999999993,
+      "complete_clutch_slip_p95_rpm": null,
+      "longitudinal_jerk_p95_mps3": 0.8900276936363428,
+      "shift_local_jerk_p95_mps3": 47.97630486120411,
+      "torque_to_acceleration_abs_correlation": 0.7448766081039387,
+      "shift_error_fraction_p90": 0.17568010199403586,
+      "median_fractional_shift_duration_s": 8.0,
+      "gear_hunting_event_count": 0,
+      "measured_speed_range_kph": 91.71836658100852,
+      "torque_demand_range_nm": 297.5,
+      "clutch_slip_rms_rpm": 381.3360701639504
+    }
+  },
+  "cross_scenario_metrics": {
+    "vehicle_mass_behavior_distance": 0.04973819176794645,
+    "clutch_capacity_behavior_distance": 0.01831155301414793,
+    "direct_speed_replay_detected": false,
+    "parameter_binding_score": 1.0,
+    "vehicle_mass_binding_score": 1.0,
+    "clutch_capacity_binding_score": 1.0,
+    "static_mechanism_score": 1.0,
+    "operational_mechanism_score": 0.7737352537987044,
+    "worst_shift_local_jerk_p95_mps3": 54.30489367087565,
+    "behavior_gate": true
+  },
+  "failures": [],
+  "schema": "simuverity.f90-xmech03-score.v1",
+  "score": 60.038115852797205,
+  "total_aggregation": {
+    "method": "G_times_strict_weighted_geometric_mean",
+    "formula": "G*100*product(group_score^weight)",
+    "epsilon_floor": "none",
+    "strict_zero_rule": "any_applicable_group_le_zero_means_total_zero",
+    "post_group_score_cap": "none"
+  },
+  "connectivity_compatibility": {
+    "applied": true,
+    "reason": "root_level_generic_connectivity_recovered",
+    "root_level_topology": {
+      "physical_block_count": 29,
+      "largest_connected_physical_component_blocks": 29,
+      "parallel_or_branching_physical_nodes": 10,
+      "physical_terminal_nodes": 17,
+      "measurement_bridge_nodes": 4,
+      "controlled_physical_bridge_nodes": 6,
+      "measurement_to_control_signal_paths": 12,
+      "connected_dual_path_gate": true,
+      "feedback_connectivity_gate": true,
+      "basis": "root-system SLX conserving-connection and directed-signal graph"
+    }
+  },
+  "post_total_cap_or_floor": false,
+  "status": "SCORED",
+  "protocol_zero": false,
+  "scenarios": [
+    {
+      "id": "urban_short_nominal",
+      "class": "nominal_mixed_cycle",
+      "requested_inputs": {
+        "duration_s": 174,
+        "vehicle_mass_kg": 1600,
+        "clutch_capacity_scale": 1
+      },
+      "success": true,
+      "output_file": "scenario_urban_short_nominal.json",
+      "output_file_presence": "present",
+      "samples": 3481,
+      "time_start_s": 0,
+      "time_end_s": 174,
+      "wall_clock_seconds": 2.657812416666667,
+      "started_at": "2026-12-24T14:48:15+08:00",
+      "finished_at": "2026-12-24T14:48:17+08:00",
+      "error": {}
+    },
+    {
+      "id": "eudc_nominal",
+      "class": "high_speed_and_shift_coverage",
+      "requested_inputs": {
+        "duration_s": 180,
+        "vehicle_mass_kg": 1600,
+        "clutch_capacity_scale": 1
+      },
+      "success": true,
+      "output_file": "scenario_eudc_nominal.json",
+      "output_file_presence": "present",
+      "samples": 3601,
+      "time_start_s": 0,
+      "time_end_s": 180,
+      "wall_clock_seconds": 0.9952584583333334,
+      "started_at": "2026-12-24T14:48:17+08:00",
+      "finished_at": "2026-12-24T14:48:18+08:00",
+      "error": {}
+    },
+    {
+      "id": "ftp_transient_nominal",
+      "class": "acceleration_deceleration_and_downshift",
+      "requested_inputs": {
+        "duration_s": 180,
+        "vehicle_mass_kg": 1600,
+        "clutch_capacity_scale": 1
+      },
+      "success": true,
+      "output_file": "scenario_ftp_transient_nominal.json",
+      "output_file_presence": "present",
+      "samples": 3601,
+      "time_start_s": 0,
+      "time_end_s": 180,
+      "wall_clock_seconds": 1.00921525,
+      "started_at": "2026-12-24T14:48:18+08:00",
+      "finished_at": "2026-12-24T14:48:19+08:00",
+      "error": {}
+    },
+    {
+      "id": "urban_short_heavy",
+      "class": "vehicle_mass_upper_boundary",
+      "requested_inputs": {
+        "duration_s": 174,
+        "vehicle_mass_kg": 1840,
+        "clutch_capacity_scale": 1
+      },
+      "success": true,
+      "output_file": "scenario_urban_short_heavy.json",
+      "output_file_presence": "present",
+      "samples": 3481,
+      "time_start_s": 0,
+      "time_end_s": 174,
+      "wall_clock_seconds": 1.3725255,
+      "started_at": "2026-12-24T14:48:19+08:00",
+      "finished_at": "2026-12-24T14:48:21+08:00",
+      "error": {}
+    },
+    {
+      "id": "urban_short_clutch_derated",
+      "class": "clutch_capacity_lower_boundary",
+      "requested_inputs": {
+        "duration_s": 174,
+        "vehicle_mass_kg": 1600,
+        "clutch_capacity_scale": 0.85
+      },
+      "success": true,
+      "output_file": "scenario_urban_short_clutch_derated.json",
+      "output_file_presence": "present",
+      "samples": 3481,
+      "time_start_s": 0,
+      "time_end_s": 174,
+      "wall_clock_seconds": 1.2977279166666666,
+      "started_at": "2026-12-24T14:48:21+08:00",
+      "finished_at": "2026-12-24T14:48:22+08:00",
+      "error": {}
+    }
+  ],
+  "normalization": {
+    "scenarios_source": "evidence",
+    "scorer_total_or_metrics_modified": false
+  },
+  "failure_reasons": [],
+  "policy_id": "simuverity-101-v1:xmech-03:scoring",
+  "evaluation_policy_id": "simuverity-101-v1:xmech-03:scoring"
+}

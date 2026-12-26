@@ -1,0 +1,32 @@
+{
+  "schema": "simuverity.f90-xmech09-evidence.v1",
+  "task_id": "F90-XMECH-09",
+  "EVIDENCE_COMPLETE": false,
+  "extraction_only": true,
+  "contains_score_decisions": false,
+  "reference_substantive_modifications": 0,
+  "reference_binding_before": "present",
+  "load_pass": false,
+  "update_pass": false,
+  "compile_pass": false,
+  "nominal_smoke_pass": false,
+  "preflight": {},
+  "static_audit": {},
+  "scenarios": [],
+  "errors": {
+    "session": {
+      "identifier": "SimuVerity:F90:XMECH09:Dependency",
+      "message": "Backhoe support library or input data is missing."
+    }
+  },
+  "runtime": {
+    "generation_run_id": "external_20261224T064842Z_7e1c2ae80d",
+    "matlab_release": "2025b",
+    "matlab_pid": 47918,
+    "started_at": "2026-12-24T14:49:46+08:00",
+    "finished_at": "2026-12-24T14:49:46+08:00"
+  },
+  "reference_model_binding_after": "present",
+  "reference_model_unchanged": true,
+  "evidence_complete": false
+}

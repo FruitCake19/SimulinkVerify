@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "matlab": {
+      "command": "/Users/ljh/Library/Application Support/MathWorks/Agentic Toolkits/v1/bin/matlab-mcp-server",
+      "args": [
+        "--extension-file=/Users/ljh/Library/Application Support/MathWorks/Agentic Toolkits/v1/toolkits/simulink-agentic-toolkit/tools/tools.json",
+        "--matlab-root=/Applications/MATLAB_R2025b.app",
+        "--matlab-display-mode=nodesktop",
+        "--disable-telemetry=true"
+      ]
+    }
+  }
+}

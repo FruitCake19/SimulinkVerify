@@ -1,0 +1,27 @@
+{
+  "schema": "simuverity.evidence-closure-manifest.v1",
+  "task_id": "XMECH-03",
+  "evidence_file": "evidence.json",
+  "files": [
+    {
+      "path": "scenario_eudc_nominal.json",
+      "size_bytes": 833395
+    },
+    {
+      "path": "scenario_ftp_transient_nominal.json",
+      "size_bytes": 883667
+    },
+    {
+      "path": "scenario_urban_short_clutch_derated.json",
+      "size_bytes": 869235
+    },
+    {
+      "path": "scenario_urban_short_heavy.json",
+      "size_bytes": 867831
+    },
+    {
+      "path": "scenario_urban_short_nominal.json",
+      "size_bytes": 835243
+    }
+  ]
+}

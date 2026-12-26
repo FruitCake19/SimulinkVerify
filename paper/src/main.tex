@@ -1,0 +1,98 @@
+\pdfminorversion=7
+\documentclass{article}
+\usepackage{iclr2027_conference,times}
+\iclrfinalcopy
+
+\input{math_commands.tex}
+\input{paper_macros.tex}
+
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage{needspace}
+\usepackage{etoolbox}
+\newlength{\svtablecaptionskip}
+\setlength{\svtablecaptionskip}{6pt}
+\AddToHook{env/table/begin}{\setlength{\belowcaptionskip}{\svtablecaptionskip}}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{B}[1]{>{\bfseries\raggedright\arraybackslash}p{#1}}
+\newcommand{\svtablehead}[1]{\textbf{\boldmath #1}}
+\newcommand{\svtablestyle}{\renewcommand{\arraystretch}{1.08}}
+\setlength{\LTcapwidth}{\textwidth}
+\makeatletter
+\let\sv@LT@makecaption\LT@makecaption
+\patchcmd{\sv@LT@makecaption}{\vskip\baselineskip}{\vskip\svtablecaptionskip}{}%
+  {\PackageError{simuverity}{Longtable caption spacing patch failed}{Check the longtable caption definition.}}
+\long\def\LT@makecaption#1#2#3{%
+  \sv@LT@makecaption{#1}{\normalsize #2}{\normalsize #3}}
+\makeatother
+\usepackage{float}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{url}
+
+\graphicspath{{figures/}}
+
+\title{SimuVerity: Benchmarking Agents for\\Engineering-Grade Simulink\\Model Generation}
+
+\author{%
+Ruiqi Zhang$^{*}$ \quad Jiahao Wang$^{*}$ \quad Mingxuan Li \quad Haichen Luo \\
+\bfseries Chaoting Wang \quad Guoyu Mou \quad Keyu Lai \quad Hanchao Lv \\
+\bfseries Jiaxu Wang \quad Yibo Zheng \quad Aijun Yang$^{\dagger}$ \quad Xiaohua Wang$^{\dagger}$ \\
+\normalfont Xi'an Jiaotong University \\
+\normalfont Code and data: \url{https://github.com/SimuVerity/SimuVerity}%
+}
+\makeatletter
+\def\@maketitle{\vbox{\hsize\textwidth\centering
+{\LARGE\sc \@title\par}
+\begin{tabular}[t]{c}\bf\rule{\z@}{24pt}\@author\end{tabular}\par
+\vskip 0.3in minus 0.1in}}
+\newcommand{\svauthornotes}{\g@addto@macro\@thanks{\begin{NoHyper}\footnotetext[0]{$^{*}$Equal contribution. \quad $^{\dagger}$Corresponding authors.}\end{NoHyper}}}
+\makeatother
+
+
+\begin{document}
+
+\svauthornotes
+\maketitle
+\lhead{Preprint}
+
+\begin{abstract}
+\input{sections/abstract}
+\end{abstract}
+
+\input{sections/introduction}
+\input{sections/related_work}
+\raggedbottom
+\input{sections/benchmark}
+\input{sections/experiments}
+\input{sections/conclusion}
+
+\subsection*{AI Use Statement}
+\input{sections/ai_use}
+
+\subsection*{Reproducibility Statement}
+\input{sections/reproducibility}
+
+\begingroup
+\raggedright
+\bibliography{references}
+\bibliographystyle{iclr2027_conference}
+\endgroup
+
+\clearpage
+\appendix
+\section*{\centering Appendix}
+\begingroup
+\renewcommand{\svtablestyle}{\renewcommand{\arraystretch}{1.00}}
+\setlength{\intextsep}{8pt}
+\setlength{\LTpre}{8pt}
+\setlength{\LTpost}{8pt}
+\input{sections/appendix}
+\input{sections/appendix_visual_layout}
+\input{sections/appendix_mcp_ablation}
+\endgroup
+
+\end{document}

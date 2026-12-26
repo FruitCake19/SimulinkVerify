@@ -1,0 +1,1 @@
+{"public_input_names":["patient_age_years","patient_height_cm","patient_weight_kg","patient_sex_binary","bis_target","simulation_time_s"],"schema":"simuverity.clean-replay-public-inputs.v1","task_id":"XMED-10"}

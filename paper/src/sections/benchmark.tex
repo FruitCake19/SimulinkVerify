@@ -1,0 +1,173 @@
+
+\begin{figure}[!t]
+  \centering
+  \includegraphics[width=\linewidth]{fig_benchmark_pipeline.pdf}
+  \caption{\textbf{The \benchmark{} pipeline.} Benchmark construction, native simulation testing, and six-dimensional performance evaluation.}
+  \label{fig:pipeline}
+\end{figure}
+
+\section{\benchmark{}}
+\label{sec:benchmark}
+
+\subsection{Task Definition and Cross-Domain Coverage}
+\label{sec:scope-taxonomy}
+
+\paragraph{Task Definition.}
+
+We formulate text-to-executable \simulink{} model generation as a build-to-specification task. Given a natural-language engineering specification defining the system, interfaces, operating conditions, functional objectives, mechanisms, and dynamics, a system must deliver a complete native \slx{} model. Block choices, diagram layout, and subsystem hierarchy remain unrestricted, allowing diverse valid implementations.
+
+\paragraph{Cross-Domain Coverage.}
+\benchmark{} comprises 101 tasks spanning ten engineering domains: power electronics and control, mechanical systems, robotics, thermal systems, fluid systems, automotive systems, battery systems, aerospace systems, communication systems, and biomedical systems. Each domain contributes 9--11 tasks, yielding a near-balanced cross-domain composition (Table~\ref{tab:domain-composition}).
+
+
+
+\begin{table}[!t]
+  \caption{\textbf{Task distribution across the ten engineering domains of \benchmark{}.}}
+  \label{tab:domain-composition}
+  \centering
+  \small
+  \begingroup
+  \setlength{\tabcolsep}{6pt}
+  \svtablestyle
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lr@{\hspace{2.5em}}lr@{}}
+    \toprule
+    \multicolumn{4}{c}{\svtablehead{Engineering domains} (101 tasks)} \\
+    \midrule
+    Power electronics \& control & 9 & Automotive systems & 11 \\
+    Mechanical systems & 11 & Battery systems & 10 \\
+    Robotics & 10 & Aerospace systems & 10 \\
+    Thermal systems & 11 & Communication systems & 9 \\
+    Fluid systems & 11 & Biomedical systems & 9 \\
+    \bottomrule
+  \end{tabular*}
+  \endgroup
+\end{table}
+
+
+
+
+
+\subsection{Data Curation}
+\label{sec:curation}
+
+
+\paragraph{Reference-System Curation and Reconstruction.}
+We collect candidate reference systems from public examples and engineering projects, research artifacts accompanying papers, and expert-built models. We retain systems that can be executed in \simulink{}, represent meaningful engineering behavior, and broaden the benchmark's coverage. Each selected system is then reconstructed into a reproducible evaluation target by resolving dependencies and compatibility issues, exposing the signals needed for control and observation, and connecting it to repeatable operating conditions and a task-specific evaluator.
+
+\paragraph{Executable-System Profiling and Prompt Design.}
+Domain experts inspect and execute each reference system under a unified protocol to construct an executable-system profile grounded in observable model facts and reproducible simulation evidence. The profile captures the system boundary, interfaces, mechanisms, control relationships, operating conditions, and dynamic behavior. Based on these profiles, human experts design a unified prompt framework covering the modeled system, deliverable, input--output interfaces, operating range, functional objectives, required mechanisms, control relationships, and dynamic behavior. They use this framework to write a prompt for each task. Each prompt is then checked against its executable-system profile for engineering consistency and native \simulink{} realizability.
+
+\paragraph{Quality Control.}
+We track source lineage and apply same-source deduplication and near-duplicate screening. Task-specific test conditions, scenario combinations, thresholds, and scoring logic are withheld from the evaluated agents during model generation to reduce retrieval- and memorization-based shortcuts. A task enters the formal benchmark only after its reference system completes native loading, diagram updating, compilation, and simulation under a unified toolchain. We then verify that the observed system behavior supports the executable-system profile, the public specification accurately reflects that profile, and the independent evaluator tests the specified requirements through the correct input--output interfaces. The final benchmark contains 101 tasks.
+
+
+
+
+\subsection{Task-Specific Simulation Test Design}
+
+
+\label{sec:native-tests}
+
+This section translates each task's engineering requirements into executable simulation tests that produce the evidence needed for evaluation.
+
+For each task, domain experts translate the requirements in the public engineering specification and executable-system profile into an executable test suite. Each scenario defines the conditions to control, the external and internal signals to observe, the engineering quantities to compute, and the criteria used to interpret them.
+
+\benchmark{} organizes these tests into four complementary families:
+\begin{enumerate}
+    \item[(i)] \textbf{Operating-envelope scenarios} test nominal operation, boundary conditions, parameter and load variations, and external disturbances.
+    \item[(ii)] \textbf{Interaction and fault scenarios} test joint inputs, compound operating conditions, fault injection, and transitions between normal and faulty states.
+    \item[(iii)] \textbf{Temporal-process scenarios} test startup, transients, settling, event order, fault onset and clearance, and recovery.
+    \item[(iv)] \textbf{Mechanism and causal-check scenarios} test whether required physical paths, functional mechanisms, feedback loops, control relations, and signal provenance are active and correct.
+\end{enumerate}
+
+For each applicable scenario, the candidate model is loaded, updated, compiled, and simulated in the native MATLAB/\simulink{} runtime. The resulting execution status, trajectories, engineering quantities, and mechanism checks constitute the evidence used by the evaluation framework in Section~\ref{sec:evaluator}.
+
+\begin{figure}[!t]
+  \centering
+  \includegraphics[width=\linewidth]{fig_task_xaero04.pdf}
+  \caption{\textbf{Evaluation of the closed-loop tiltrotor VTOL model.} Native simulation evidence, six-dimensional scores, and failure diagnosis for the candidate model. Four of six scenarios are shown.}
+  \label{fig:task-walkthrough}
+\end{figure}
+
+\subsection{Hierarchical Multidimensional Performance Evaluation Framework}
+\label{sec:evaluator}
+
+\benchmark{} first applies three prerequisite gates and then scores qualified candidates across six engineering dimensions. For candidate model $x$ on task $t$, the complete evaluation is
+\[
+\mathcal{V}_t(x)
+=
+\left(r_t^{\mathrm{del}},r_t^{\mathrm{exe}},r_t^G,\mathbf{v}_t\right).
+\]
+
+\paragraph{Prerequisite Gates.}
+$r_t^{\mathrm{del}}$ checks whether the required \texttt{.slx} artifact is delivered, and $r_t^{\mathrm{exe}}$ checks whether it completes native loading, diagram updating, compilation, and simulation. The engineering-qualification gate $r_t^G$ evaluates only candidates that have been delivered and can execute natively, and returns pass or fail. Its checks are specified separately for each task by human experts based on the task specification and executable-system profile: the required functional roles must be present, the required signal paths must be connected, and the candidate must produce valid evaluation evidence in the formal scenarios according to the prescribed output conventions. Candidates that pass the G gate proceed to the subsequent six-dimensional performance scoring.
+
+\paragraph{Multidimensional Performance.}
+Candidates passing all three gates receive the performance vector
+\[
+\mathbf{v}_t
+=
+\left(v_t^A,v_t^Q,v_t^M,v_t^C,v_t^R,v_t^D\right),
+\qquad \mathcal{P}=\{A,Q,M,C,R,D\}.
+\]
+The six dimensions measure \textbf{A}, objective accuracy; \textbf{Q}, output quality; \textbf{M}, mechanistic fidelity; \textbf{C}, control and causal integrity; \textbf{R}, operating-domain robustness; and \textbf{D}, dynamic response and recovery.
+
+\paragraph{Evidence Mapping and Scoring.}
+Let $\mathcal{S}_t$ be the scenario set and $\mathcal{K}_t$ the observed engineering quantities for task $t$. The task-specific relation
+\[
+\mathcal{R}_t\subseteq\mathcal{S}_t\times\mathcal{K}_t\times\mathcal{P}
+\]
+maps each quantity $k$ observed under scenario $s$ to a performance dimension $d$. This mapping is many-to-many: one scenario may support several dimensions, and one dimension may combine evidence from several scenarios.
+
+\begin{table}[!t]
+  \caption{\textbf{Overall scores and prerequisite pass rates.} Agent results are three-run means; Reference reports the mean score of 101 task-specific reference systems.}
+  \label{tab:overall-results}
+  \centering
+  \small
+  \setlength{\tabcolsep}{5pt}
+  \svtablestyle
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+    \toprule
+    \svtablehead{Agent system} & \svtablehead{Overall} & \svtablehead{Delivered} & \svtablehead{Executable} & \svtablehead{G pass} \\
+    \midrule
+    Opus 4.8 + Claude Code        & 42.86 & 94.72\% & 86.47\% & 76.90\% \\
+    GPT-5.5 + Codex               & 41.72 & 98.68\% & 94.72\% & 75.58\% \\
+    DeepSeek-V4-Pro + Claude Code & 28.40 & 97.03\% & 88.12\% & 61.39\% \\
+    Qwen3.8-Max + Claude Code     & 25.01 & 89.77\% & 80.86\% & 53.80\% \\
+    GLM-5.3-Flash + Claude Code   & 4.98  & 96.04\% & 48.18\% & 13.20\% \\
+    Qwen3.8-27B-FP8 + Claude Code & 1.60  & 30.36\% & 13.53\% & 6.27\% \\
+    \midrule
+    \svtablehead{Reference}                     & 96.01 & 100.00\% & 100.00\% & 100.00\% \\
+    \bottomrule
+  \end{tabular*}
+\end{table}
+
+Each observed quantity $z_{t,s,k}$ is converted to a normalized utility by a task-specific function,
+\[
+u_{t,s,k}=\phi_{t,s,k}\!\left(z_{t,s,k}\right),
+\qquad u_{t,s,k}\in[0,1].
+\]
+The relevant utilities are then aggregated into each dimension:
+\[
+v_t^d
+=
+\operatorname{Agg}_{t,d}
+\!\left(\left\{u_{t,s,k}\mid(s,k,d)\in\mathcal{R}_t\right\}\right).
+\]
+The resulting dimension scores are reported on a 0--100 scale. The final task score is
+\[
+S_t(x)
+=
+\Gamma_t\!\left(r_t^{\mathrm{del}},r_t^{\mathrm{exe}},r_t^G\right)
+H_t\!\left(\mathbf{v}_t\right),
+\qquad
+H_t(\mathbf{v}_t)
+=
+\prod_{d\in\mathcal{P}_t}
+\left(v_t^d\right)^{w_{t,d}},
+\]
+where $\mathcal{P}_t\subseteq\mathcal{P}$ is the applicable dimension set for task $t$, $\sum_{d\in\mathcal{P}_t}w_{t,d}=1$, and $\Gamma_t$ applies the prerequisite gates and $H_t$ aggregates the six-dimensional performance. When required by the task, worst-condition or bottleneck-sensitive aggregation prevents critical failures from being hidden by strong results on easier conditions. The evaluator returns the prerequisite outcomes, six-dimensional performance, overall score, and the scenarios and quantities responsible for each failure.
+Figure~\ref{fig:task-walkthrough} illustrates this evaluation chain for the closed-loop tiltrotor VTOL task.
+
+\paragraph{Expert Validation of Evaluator Validity.}
+To test whether evaluator scores reflect engineering judgment~\citep{zhu2025agenticbenchbestpractices}, two domain experts independently rated 30 candidate models generated by Opus 4.8 Run~1. The candidates span all ten engineering domains and were rated on a five-point scale without access to evaluator scores. Inter-rater agreement was high, with weighted Cohen's $\kappa=0.90$. The Spearman correlation between evaluator scores and mean expert ratings was $\rho=0.94$, comparable to the inter-expert rank agreement ($\rho=0.87$). Even when restricted to the 18 candidates with nonzero evaluator total scores, the correlation remained $\rho=0.88$. These results indicate close agreement between evaluator rankings and domain-expert judgments. Detailed sampling and rank-correlation results appear in Appendix~\ref{subsec:expert-validation}.

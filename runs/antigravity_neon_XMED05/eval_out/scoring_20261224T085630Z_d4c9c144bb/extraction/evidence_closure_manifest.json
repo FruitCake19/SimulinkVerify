@@ -1,0 +1,11 @@
+{
+  "schema": "simuverity.evidence-closure-manifest.v1",
+  "task_id": "XMED-05",
+  "evidence_file": "evidence.json",
+  "files": [
+    {
+      "path": "raw_evidence.mat",
+      "size_bytes": 261728764
+    }
+  ]
+}

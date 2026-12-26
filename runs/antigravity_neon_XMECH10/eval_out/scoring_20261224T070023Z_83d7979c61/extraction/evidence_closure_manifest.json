@@ -1,0 +1,27 @@
+{
+  "schema": "simuverity.evidence-closure-manifest.v1",
+  "task_id": "XMECH-10",
+  "evidence_file": "evidence.json",
+  "files": [
+    {
+      "path": "scenario_heavy_payload_boundary/waveforms.mat",
+      "size_bytes": 481800
+    },
+    {
+      "path": "scenario_high_friction_boundary/waveforms.mat",
+      "size_bytes": 484917
+    },
+    {
+      "path": "scenario_low_supply_boundary/waveforms.mat",
+      "size_bytes": 484031
+    },
+    {
+      "path": "scenario_nominal_transfer/waveforms.mat",
+      "size_bytes": 482870
+    },
+    {
+      "path": "scenario_slow_sequence_boundary/waveforms.mat",
+      "size_bytes": 477105
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "schema": "simuverity.evidence-closure-manifest.v1",
+  "task_id": "XMED-04",
+  "evidence_file": "evidence.json",
+  "files": [
+    {
+      "path": "current_extraction_dependency/native_current_evidence.json",
+      "size_bytes": 194612
+    }
+  ]
+}

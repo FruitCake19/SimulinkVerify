@@ -1,0 +1,11 @@
+{
+  "schema": "simuverity.evidence-closure-manifest.v1",
+  "task_id": "XMED-01",
+  "evidence_file": "evidence.json",
+  "files": [
+    {
+      "path": "waveforms.mat",
+      "size_bytes": 4249786
+    }
+  ]
+}

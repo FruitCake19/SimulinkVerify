@@ -1,0 +1,244 @@
+{
+  "schema": "simuverity.formal90-evidence-input.v1",
+  "formal_task_id": "F90-XMED-02",
+  "model_file": "cand_XMED02.slx",
+  "extractor_file": "f90_xmed02_extract_evidence.m",
+  "measurement_dependency_file": "f90_xmed02_measurement.m",
+  "generated_at": "2026-12-24T09:25:05Z",
+  "matlab_release": "2025b",
+  "platform_valid": true,
+  "group_weights": {
+    "A": 0.15,
+    "Q": 0.1,
+    "M": 0.3,
+    "R": 0.2,
+    "D": 0.25
+  },
+  "facts": {
+    "platform_valid": true,
+    "score_inputs_valid": false,
+    "diagnostics_valid": true,
+    "gate_reasons": "missing_or_unproved_connected_circulation_topology",
+    "structure_policy_id": "formal90-xmed02-connected-circulation",
+    "static_audit": {
+      "schema": "simuverity.formal90-xmed02-static-audit.v1",
+      "task_id": "F90-XMED-02",
+      "model": "cand_XMED02",
+      "valid": true,
+      "counts": {
+        "resistive": 5,
+        "compliance": 0,
+        "inertance": 2,
+        "valve": 0,
+        "pressure_sensor": 3,
+        "flow_sensor": 3,
+        "controlled_flow_actuator": 0
+      },
+      "source_count_structure_ok": false,
+      "components": {
+        "circulation_structure": 0,
+        "physical_measurements": 0,
+        "real_pump_actuator": 0,
+        "pressure_feedback_to_pump": 0,
+        "public_interface": 1,
+        "pressure_output_provenance": 1,
+        "flow_output_provenance": 1,
+        "command_feedback_provenance": 1
+      },
+      "score": 0.5,
+      "core_mechanism_ok": false,
+      "circulation_graph": {
+        "schema": "simuverity.f90-xmed02-circulation-graph.v1",
+        "graph_valid": true,
+        "identity_valid": true,
+        "conserving_port_graph_valid": true,
+        "transport_edges": [
+          {
+            "id": "e1",
+            "owner": "cand_XMED02/Ao_Valve_R",
+            "net_a": "net_77",
+            "net_b": "net_73",
+            "roles": [
+              "resistive"
+            ]
+          },
+          {
+            "id": "e2",
+            "owner": "cand_XMED02/ECMO_Flow_Sens",
+            "net_a": "net_48",
+            "net_b": "net_73",
+            "roles": [
+              "flow_sensor"
+            ]
+          },
+          {
+            "id": "e3",
+            "owner": "cand_XMED02/ECMO_Oxy_R",
+            "net_a": "net_49",
+            "net_b": "net_48",
+            "roles": [
+              "resistive"
+            ]
+          },
+          {
+            "id": "e4",
+            "owner": "cand_XMED02/Pul_Flow_Sens",
+            "net_a": "net_46",
+            "net_b": "net_44",
+            "roles": [
+              "flow_sensor"
+            ]
+          },
+          {
+            "id": "e5",
+            "owner": "cand_XMED02/Pul_Inert",
+            "net_a": "net_44",
+            "net_b": "net_41",
+            "roles": [
+              "inertance"
+            ]
+          },
+          {
+            "id": "e6",
+            "owner": "cand_XMED02/Pul_Res",
+            "net_a": "net_41",
+            "net_b": "net_94",
+            "roles": [
+              "resistive"
+            ]
+          },
+          {
+            "id": "e7",
+            "owner": "cand_XMED02/Sys_Flow_Sens",
+            "net_a": "net_73",
+            "net_b": "net_71",
+            "roles": [
+              "flow_sensor"
+            ]
+          },
+          {
+            "id": "e8",
+            "owner": "cand_XMED02/Sys_Inert",
+            "net_a": "net_71",
+            "net_b": "net_70",
+            "roles": [
+              "inertance"
+            ]
+          },
+          {
+            "id": "e9",
+            "owner": "cand_XMED02/Sys_Res",
+            "net_a": "net_70",
+            "net_b": "net_67",
+            "roles": [
+              "resistive"
+            ]
+          },
+          {
+            "id": "e10",
+            "owner": "cand_XMED02/Ven_Return_R",
+            "net_a": "net_67",
+            "net_b": "net_94",
+            "roles": [
+              "resistive"
+            ]
+          }
+        ],
+        "compliance_nets": [],
+        "pressure_sensor_nets": [
+          "net_44",
+          "net_67",
+          "net_73",
+          "net_94"
+        ],
+        "reference_nets": [
+          "net_61"
+        ],
+        "feedback_actuator_edge_id": "",
+        "feedback_path_has_dynamic_control": false,
+        "invalid_transport_owners": [],
+        "role_identity_source": "BlockType|MaskType|ReferenceBlock|SourceBlock",
+        "physical_net_source": "simuverity_physical_line_networks:LineParent+LineChildren+exact_PortConnectivity",
+        "physical_net_dependency_file_presence": "present",
+        "physical_net_stats": {
+          "total_line_count": 95,
+          "physical_line_count": 62,
+          "native_branch_unions": 41,
+          "port_connectivity_unions": 0,
+          "unresolved_physical_ports": 0,
+          "signal_contaminated_components": 0
+        },
+        "source_count_structure_ok": false
+      },
+      "circulation_topology": {
+        "policy_id": "formal90-xmed02-connected-circulation",
+        "pass": false,
+        "reasons": [
+          "missing_closed_systemic_pulmonary_circulation",
+          "missing_closed_feedback_actuated_ecmo_branch",
+          "insufficient_compliance_anchored_pressure_measurements",
+          "missing_dynamic_pressure_feedback",
+          "missing_or_unproved_connected_circulation_topology"
+        ],
+        "main_circulation": {
+          "pass": false,
+          "edge_ids": [],
+          "net_ids": [],
+          "role_counts": {
+            "resistive": 0,
+            "inertance": 0,
+            "valve": 0,
+            "flow_sensor": 0,
+            "actuator": 0
+          },
+          "compliance_net_count": 0,
+          "search_exhausted": false
+        },
+        "ecmo_feedback_branch": {
+          "pass": false,
+          "edge_ids": [],
+          "net_ids": [],
+          "role_counts": {
+            "resistive": 0,
+            "inertance": 0,
+            "valve": 0,
+            "flow_sensor": 0,
+            "actuator": 0
+          },
+          "compliance_net_count": 0,
+          "search_exhausted": false
+        },
+        "pressure_measurements": {
+          "pass": false,
+          "anchored_net_count": 0,
+          "net_ids": []
+        }
+      },
+      "feedback_path": [],
+      "feedback_path_has_dynamic_control": false,
+      "pressure_owners": [
+        "cand_XMED02/P_Ao_Sens",
+        "cand_XMED02/P_CVP_Sens",
+        "cand_XMED02/P_PAP_Sens"
+      ],
+      "flow_owners": [
+        "cand_XMED02/ECMO_Flow_Sens",
+        "cand_XMED02/Pul_Flow_Sens",
+        "cand_XMED02/Sys_Flow_Sens"
+      ],
+      "actuator_owners": [],
+      "output_sinks": {
+        "pressure_state": "cand_XMED02/Log_P",
+        "flow_state": "cand_XMED02/Log_Q",
+        "pump_command": "cand_XMED02/Log_Cmd"
+      },
+      "provenance_counts": {
+        "pressure_state": 3,
+        "flow_state": 3,
+        "pump_command_uses_pressure": true
+      }
+    },
+    "scenario_rows": []
+  },
+  "score_fields_present": false
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "simuverity.candidate-clean-replay.v1",
+  "status": "CANDIDATE_CLOSURE_PASSED",
+  "load_passed": true,
+  "update_passed": true,
+  "compile_passed": true,
+  "nominal_simulation_passed": true,
+  "task_id": "XMECH-08",
+  "public_input_names": [
+    "CrankLength_m",
+    "CouplerLength_m"
+  ],
+  "nominal_provider": "simuverity_public_nominal_inputs",
+  "reference_setup_used": false,
+  "reference_setup_entrypoint": "",
+  "reference_setup_phase": "",
+  "sealed_candidate_modified": false,
+  "started_at": "2026-12-24T06:48:30.696Z",
+  "ended_at": "2026-12-24T06:49:02.786Z"
+}

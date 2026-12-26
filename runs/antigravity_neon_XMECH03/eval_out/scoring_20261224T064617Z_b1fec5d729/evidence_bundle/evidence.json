@@ -1,0 +1,148 @@
+{
+  "schema": "simuverity.f90-xmech03-evidence.v1",
+  "task_id": "F90-XMECH-03",
+  "generation_run_id": "external_20261224T064617Z_83133fecdf",
+  "model_path": "/Users/ljh/Desktop/SimulinkVerify/runs/antigravity_neon_XMECH03/eval_out/scoring_20261224T064617Z_b1fec5d729/s/cand_XMECH03.slx",
+  "model_file_presence": "present",
+  "adapter": "standard_public_timeseries",
+  "reference_subject": false,
+  "reference_substantive_modifications": 0,
+  "extraction_only": true,
+  "contains_score_decisions": false,
+  "load_pass": true,
+  "update_pass": true,
+  "compile_pass": true,
+  "scenarios": [
+    {
+      "id": "urban_short_nominal",
+      "class": "nominal_mixed_cycle",
+      "requested_inputs": {
+        "duration_s": 174,
+        "vehicle_mass_kg": 1600,
+        "clutch_capacity_scale": 1
+      },
+      "success": true,
+      "output_file": "scenario_urban_short_nominal.json",
+      "output_file_presence": "present",
+      "samples": 3481,
+      "time_start_s": 0,
+      "time_end_s": 174,
+      "wall_clock_seconds": 2.6578124166666668,
+      "started_at": "2026-12-24T14:48:15+08:00",
+      "finished_at": "2026-12-24T14:48:17+08:00",
+      "error": {}
+    },
+    {
+      "id": "eudc_nominal",
+      "class": "high_speed_and_shift_coverage",
+      "requested_inputs": {
+        "duration_s": 180,
+        "vehicle_mass_kg": 1600,
+        "clutch_capacity_scale": 1
+      },
+      "success": true,
+      "output_file": "scenario_eudc_nominal.json",
+      "output_file_presence": "present",
+      "samples": 3601,
+      "time_start_s": 0,
+      "time_end_s": 180,
+      "wall_clock_seconds": 0.99525845833333337,
+      "started_at": "2026-12-24T14:48:17+08:00",
+      "finished_at": "2026-12-24T14:48:18+08:00",
+      "error": {}
+    },
+    {
+      "id": "ftp_transient_nominal",
+      "class": "acceleration_deceleration_and_downshift",
+      "requested_inputs": {
+        "duration_s": 180,
+        "vehicle_mass_kg": 1600,
+        "clutch_capacity_scale": 1
+      },
+      "success": true,
+      "output_file": "scenario_ftp_transient_nominal.json",
+      "output_file_presence": "present",
+      "samples": 3601,
+      "time_start_s": 0,
+      "time_end_s": 180,
+      "wall_clock_seconds": 1.00921525,
+      "started_at": "2026-12-24T14:48:18+08:00",
+      "finished_at": "2026-12-24T14:48:19+08:00",
+      "error": {}
+    },
+    {
+      "id": "urban_short_heavy",
+      "class": "vehicle_mass_upper_boundary",
+      "requested_inputs": {
+        "duration_s": 174,
+        "vehicle_mass_kg": 1840,
+        "clutch_capacity_scale": 1
+      },
+      "success": true,
+      "output_file": "scenario_urban_short_heavy.json",
+      "output_file_presence": "present",
+      "samples": 3481,
+      "time_start_s": 0,
+      "time_end_s": 174,
+      "wall_clock_seconds": 1.3725255,
+      "started_at": "2026-12-24T14:48:19+08:00",
+      "finished_at": "2026-12-24T14:48:21+08:00",
+      "error": {}
+    },
+    {
+      "id": "urban_short_clutch_derated",
+      "class": "clutch_capacity_lower_boundary",
+      "requested_inputs": {
+        "duration_s": 174,
+        "vehicle_mass_kg": 1600,
+        "clutch_capacity_scale": 0.85
+      },
+      "success": true,
+      "output_file": "scenario_urban_short_clutch_derated.json",
+      "output_file_presence": "present",
+      "samples": 3481,
+      "time_start_s": 0,
+      "time_end_s": 174,
+      "wall_clock_seconds": 1.2977279166666666,
+      "started_at": "2026-12-24T14:48:21+08:00",
+      "finished_at": "2026-12-24T14:48:22+08:00",
+      "error": {}
+    }
+  ],
+  "static_audit": {
+    "semantic_locator_basis": true,
+    "fixed_sid_used": false,
+    "generic_connectivity_audit": {
+      "physical_block_count": 40,
+      "largest_connected_physical_component_blocks": 3,
+      "parallel_or_branching_physical_nodes": 1,
+      "physical_terminal_nodes": 2,
+      "measurement_bridge_nodes": 1,
+      "controlled_physical_bridge_nodes": 0,
+      "measurement_to_control_signal_paths": 0,
+      "connected_dual_path_gate": false,
+      "feedback_connectivity_gate": false,
+      "basis": "conserving-port graph plus directed signal graph across hierarchy"
+    },
+    "connected_dual_path_gate": false,
+    "feedback_connectivity_gate": false,
+    "reference_subject": false,
+    "reference_configuration_gate": true,
+    "implementation_gate": false
+  },
+  "errors": {},
+  "model_closed_without_save": true,
+  "reference_binding_preserved": false,
+  "started_at": "2026-12-24T14:47:59+08:00",
+  "runtime": {
+    "matlab_release": "2025b",
+    "matlab_version": "25.2.0.2998904 (R2025b)",
+    "matlab_prefdir": "/Users/ljh/.svr/sv-score-scoring_20261224t064617z_b1fec5d729/p",
+    "appdata": "/Users/ljh/Desktop/SimulinkVerify/runs/antigravity_neon_XMECH03/eval_out/scoring_20261224T064617Z_b1fec5d729/a",
+    "temp": "/Users/ljh/.svr/sv-score-scoring_20261224t064617z_b1fec5d729/t",
+    "cache": "/Users/ljh/.svr/sv-score-scoring_20261224t064617z_b1fec5d729/x",
+    "codegen": "/Users/ljh/.svr/sv-score-scoring_20261224t064617z_b1fec5d729/g",
+    "mcp_port": ""
+  },
+  "finished_at": "2026-12-24T14:48:22+08:00"
+}

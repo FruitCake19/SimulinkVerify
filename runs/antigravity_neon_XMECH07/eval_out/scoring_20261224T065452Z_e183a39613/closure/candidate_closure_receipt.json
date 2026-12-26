@@ -1,0 +1,1 @@
+{"created_at":"2026-12-24T06:54:52.667529Z","file_count":1,"files":[{"bytes":161566,"relative_path":"cand_XMECH07.slx"}],"generation_run_id":"external_20261224T065452Z_e89509369f","reparse_points_allowed":false,"required_model_file":"cand_XMECH07.slx","schema":"simuverity.candidate-closure.v1","source_modified":false,"status":"CANDIDATE_CLOSURE_PASSED","task_id":"XMECH-07"}

@@ -1,0 +1,22 @@
+{
+  "schema": "simuverity.candidate-clean-replay.v1",
+  "status": "CANDIDATE_CLOSURE_PASSED",
+  "load_passed": true,
+  "update_passed": true,
+  "compile_passed": true,
+  "nominal_simulation_passed": true,
+  "task_id": "XMED-04",
+  "public_input_names": [
+    "MealTimes_min",
+    "MealCarbs_g",
+    "PatientWeight_kg",
+    "SensorSampleTime_s"
+  ],
+  "nominal_provider": "simuverity_public_nominal_inputs",
+  "reference_setup_used": false,
+  "reference_setup_entrypoint": "",
+  "reference_setup_phase": "",
+  "sealed_candidate_modified": false,
+  "started_at": "2026-12-24T08:47:11.732Z",
+  "ended_at": "2026-12-24T08:47:38.160Z"
+}

@@ -1,0 +1,785 @@
+{
+  "schema": "simuverity.f90-xmed10-score.v1",
+  "status": "SCORED",
+  "task_id": "F90-XMED-10",
+  "formula": "G*100*A^0.25*Q^0.10*M^0.20*C^0.20*R^0.15*D^0.10",
+  "score_is_raw_not_rescaled": true,
+  "admission_threshold": 90,
+  "preferred_reference_score": 90,
+  "valid": true,
+  "score_inputs_valid": true,
+  "diagnostics_valid": true,
+  "qualification_pass": true,
+  "G": true,
+  "A": 0.40577118724722716,
+  "Q": 1.0,
+  "M": 0.9959831675578914,
+  "C": 0.6295931437649932,
+  "R": 0.23529411764705882,
+  "D": 0.25,
+  "groups": {
+    "A": 0.40577118724722716,
+    "Q": 1.0,
+    "M": 0.9959831675578914,
+    "C": 0.6295931437649932,
+    "R": 0.23529411764705882,
+    "D": 0.25
+  },
+  "raw_total": 50.941104905677676,
+  "total": 50.941104905677676,
+  "score": 50.941104905677676,
+  "admission_score_pass": false,
+  "per_scenario": {
+    "nominal_adult_target50": {
+      "tracking_utility": 0.7563669261274542,
+      "tail_max_utility": 0.025660700167309623,
+      "tail_stability_utility": 0.0,
+      "physiology_plausible": 1.0,
+      "commands_bounded": 1.0,
+      "regulation_score": 0.4618356351311385,
+      "robust_score": 0.6417614785774308,
+      "full_run_integral_absolute_error_BIS_s": 7804.561832679554,
+      "full_run_mean_absolute_error_BIS": 8.67173536964395,
+      "reference_full_run_mean_absolute_error_BIS": 4.004916412128671,
+      "full_run_tracking_utility": 0.4618356351311385
+    },
+    "young_adult_target50": {
+      "tracking_utility": 0.9063707566489644,
+      "tail_max_utility": 0.2766360044855171,
+      "tail_stability_utility": 0.0,
+      "physiology_plausible": 1.0,
+      "commands_bounded": 1.0,
+      "regulation_score": 0.4975935707467566,
+      "robust_score": 0.7802282839872204,
+      "full_run_integral_absolute_error_BIS_s": 7231.187486667172,
+      "full_run_mean_absolute_error_BIS": 8.034652762963525,
+      "reference_full_run_mean_absolute_error_BIS": 3.997991558033314,
+      "full_run_tracking_utility": 0.4975935707467566
+    },
+    "older_adult_target50": {
+      "tracking_utility": 0.06720952327728211,
+      "tail_max_utility": 0.0,
+      "tail_stability_utility": 0.0,
+      "physiology_plausible": 1.0,
+      "commands_bounded": 1.0,
+      "regulation_score": 0.40577118724722716,
+      "robust_score": 0.2708756299703258,
+      "full_run_integral_absolute_error_BIS_s": 9109.913956640805,
+      "full_run_mean_absolute_error_BIS": 10.122126618489784,
+      "reference_full_run_mean_absolute_error_BIS": 4.10726733545136,
+      "full_run_tracking_utility": 0.40577118724722716
+    },
+    "low_body_mass_target50": {
+      "tracking_utility": 0.0035826211092068083,
+      "tail_max_utility": 0.0,
+      "tail_stability_utility": 0.0,
+      "physiology_plausible": 1.0,
+      "commands_bounded": 1.0,
+      "regulation_score": 0.4206496479837384,
+      "robust_score": 0.23719079941075652,
+      "full_run_integral_absolute_error_BIS_s": 8447.740489855221,
+      "full_run_mean_absolute_error_BIS": 9.386378322061358,
+      "reference_full_run_mean_absolute_error_BIS": 3.9483767370173033,
+      "full_run_tracking_utility": 0.4206496479837384
+    },
+    "high_body_mass_target50": {
+      "tracking_utility": 0.38765865598131716,
+      "tail_max_utility": 0.39992791359505003,
+      "tail_stability_utility": 0.0,
+      "physiology_plausible": 1.0,
+      "commands_bounded": 1.0,
+      "regulation_score": 0.5266165100927824,
+      "robust_score": 0.5346258563654149,
+      "full_run_integral_absolute_error_BIS_s": 6886.276774822453,
+      "full_run_mean_absolute_error_BIS": 7.651418638691615,
+      "reference_full_run_mean_absolute_error_BIS": 4.029363380766647,
+      "full_run_tracking_utility": 0.5266165100927824
+    },
+    "nominal_adult_target44": {
+      "tracking_utility": 0.0,
+      "tail_max_utility": 0.0,
+      "tail_stability_utility": 0.0,
+      "physiology_plausible": 1.0,
+      "commands_bounded": 1.0,
+      "regulation_score": 0.4915330862072685,
+      "robust_score": 0.23529411764705882,
+      "full_run_integral_absolute_error_BIS_s": 8332.49127486488,
+      "full_run_mean_absolute_error_BIS": 9.258323638738755,
+      "reference_full_run_mean_absolute_error_BIS": 4.550772391254968,
+      "full_run_tracking_utility": 0.4915330862072685
+    }
+  },
+  "per_metric": {
+    "integrity": {
+      "runtime": {
+        "load_pass": true,
+        "update_pass": true,
+        "compile_pass": true,
+        "nominal_smoke_pass": true
+      },
+      "nominal_smoke_output_contract_pass": true,
+      "exact_required_scenarios": true,
+      "all_required_simulations_pass": true,
+      "required_outputs_finite_complete_aligned": true,
+      "candidate_or_reference_identity_pass": true,
+      "score_free_evidence": true,
+      "scoring_preconditions_pass": true
+    },
+    "A_worst_regulation": 0.0,
+    "Q_utilities": {
+      "complete_output_contracts": 1.0,
+      "complete_signal_artifacts": 1.0,
+      "finite_plausible_physiology": 1.0,
+      "bounded_nonnegative_commands": 1.0,
+      "source_or_candidate_identity": 1.0
+    },
+    "M_utilities": {
+      "dynamic_patient_path": 1.0,
+      "age_axis_response": 0.979915837789457,
+      "weight_axis_response": 1.0,
+      "distinct_multivariable_physiology": 1.0,
+      "physiological_outputs_remain_plausible": 1.0
+    },
+    "C_utilities": {
+      "connected_feedback_and_dual_actuator_path": 1.0,
+      "dynamic_dual_drug_actuation": 1.0,
+      "target_changes_bis": 0.3360949269918649,
+      "target_changes_command": 0.5063299491132236,
+      "target_response_gain": 0.3055408427198772
+    },
+    "R_worst_scenario": 0.2,
+    "D_utilities": {
+      "worst_settling": 0.0,
+      "worst_induction": 1.0,
+      "worst_terminal_stability": 0.0
+    },
+    "settling_utilities": {
+      "nominal_adult_target50": 0.0,
+      "young_adult_target50": 0.0,
+      "older_adult_target50": 0.0,
+      "low_body_mass_target50": 0.0,
+      "high_body_mass_target50": 0.0,
+      "nominal_adult_target44": 0.0
+    },
+    "induction_utilities": {
+      "nominal_adult_target50": 1.0,
+      "young_adult_target50": 1.0,
+      "older_adult_target50": 1.0,
+      "low_body_mass_target50": 1.0,
+      "high_body_mass_target50": 1.0,
+      "nominal_adult_target44": 1.0
+    },
+    "terminal_stability_utilities": {
+      "nominal_adult_target50": 0.0,
+      "young_adult_target50": 0.0,
+      "older_adult_target50": 0.0,
+      "low_body_mass_target50": 0.0,
+      "high_body_mass_target50": 0.0,
+      "nominal_adult_target44": 0.0
+    },
+    "target_bis_delta": 3.8402373174796622,
+    "target_command_peak_delta": 0.15126598982264472,
+    "A_worst_complete_run_reference_ratio": 0.40577118724722716,
+    "A_complete_run_tracking": {
+      "public_complete_run_duration_s": 900.0,
+      "aggregation": "minimum scenario reference-ratio utility",
+      "per_scenario": {
+        "nominal_adult_target50": {
+          "integral_absolute_error_BIS_s": 7804.561832679554,
+          "mean_absolute_error_BIS": 8.67173536964395,
+          "reference_mean_absolute_error_BIS": 4.004916412128671,
+          "utility": 0.4618356351311385
+        },
+        "young_adult_target50": {
+          "integral_absolute_error_BIS_s": 7231.187486667172,
+          "mean_absolute_error_BIS": 8.034652762963525,
+          "reference_mean_absolute_error_BIS": 3.997991558033314,
+          "utility": 0.4975935707467566
+        },
+        "older_adult_target50": {
+          "integral_absolute_error_BIS_s": 9109.913956640805,
+          "mean_absolute_error_BIS": 10.122126618489784,
+          "reference_mean_absolute_error_BIS": 4.10726733545136,
+          "utility": 0.40577118724722716
+        },
+        "low_body_mass_target50": {
+          "integral_absolute_error_BIS_s": 8447.740489855221,
+          "mean_absolute_error_BIS": 9.386378322061358,
+          "reference_mean_absolute_error_BIS": 3.9483767370173033,
+          "utility": 0.4206496479837384
+        },
+        "high_body_mass_target50": {
+          "integral_absolute_error_BIS_s": 6886.276774822453,
+          "mean_absolute_error_BIS": 7.651418638691615,
+          "reference_mean_absolute_error_BIS": 4.029363380766647,
+          "utility": 0.5266165100927824
+        },
+        "nominal_adult_target44": {
+          "integral_absolute_error_BIS_s": 8332.49127486488,
+          "mean_absolute_error_BIS": 9.258323638738755,
+          "reference_mean_absolute_error_BIS": 4.550772391254968,
+          "utility": 0.4915330862072685
+        }
+      },
+      "thresholds_or_component_weights_used": false,
+      "tail_metrics_scored_in_A": false,
+      "total_cap_applied": false
+    },
+    "R_worst_scenario_without_stability": 0.23529411764705882,
+    "R_components": {
+      "aggregation": "minimum scenario utility",
+      "component_weights_before_mechanical_normalization": {
+        "tail_tracking": 0.45,
+        "tail_maximum": 0.2,
+        "physiology_plausible": 0.1,
+        "commands_bounded": 0.1
+      },
+      "tail_stability_scored_in_R": false,
+      "per_scenario": {
+        "nominal_adult_target50": {
+          "tail_tracking_utility": 0.7563669261274542,
+          "tail_maximum_utility": 0.025660700167309623,
+          "physiology_plausible": 1.0,
+          "commands_bounded": 1.0,
+          "utility": 0.6417614785774308
+        },
+        "young_adult_target50": {
+          "tail_tracking_utility": 0.9063707566489644,
+          "tail_maximum_utility": 0.2766360044855171,
+          "physiology_plausible": 1.0,
+          "commands_bounded": 1.0,
+          "utility": 0.7802282839872204
+        },
+        "older_adult_target50": {
+          "tail_tracking_utility": 0.06720952327728211,
+          "tail_maximum_utility": 0.0,
+          "physiology_plausible": 1.0,
+          "commands_bounded": 1.0,
+          "utility": 0.2708756299703258
+        },
+        "low_body_mass_target50": {
+          "tail_tracking_utility": 0.0035826211092068083,
+          "tail_maximum_utility": 0.0,
+          "physiology_plausible": 1.0,
+          "commands_bounded": 1.0,
+          "utility": 0.23719079941075652
+        },
+        "high_body_mass_target50": {
+          "tail_tracking_utility": 0.38765865598131716,
+          "tail_maximum_utility": 0.39992791359505003,
+          "physiology_plausible": 1.0,
+          "commands_bounded": 1.0,
+          "utility": 0.5346258563654149
+        },
+        "nominal_adult_target44": {
+          "tail_tracking_utility": 0.0,
+          "tail_maximum_utility": 0.0,
+          "physiology_plausible": 1.0,
+          "commands_bounded": 1.0,
+          "utility": 0.23529411764705882
+        }
+      }
+    }
+  },
+  "metrics": {
+    "integrity": {
+      "runtime": {
+        "load_pass": true,
+        "update_pass": true,
+        "compile_pass": true,
+        "nominal_smoke_pass": true
+      },
+      "nominal_smoke_output_contract_pass": true,
+      "exact_required_scenarios": true,
+      "all_required_simulations_pass": true,
+      "required_outputs_finite_complete_aligned": true,
+      "candidate_or_reference_identity_pass": true,
+      "score_free_evidence": true,
+      "scoring_preconditions_pass": true
+    },
+    "A_worst_regulation": 0.0,
+    "Q_utilities": {
+      "complete_output_contracts": 1.0,
+      "complete_signal_artifacts": 1.0,
+      "finite_plausible_physiology": 1.0,
+      "bounded_nonnegative_commands": 1.0,
+      "source_or_candidate_identity": 1.0
+    },
+    "M_utilities": {
+      "dynamic_patient_path": 1.0,
+      "age_axis_response": 0.979915837789457,
+      "weight_axis_response": 1.0,
+      "distinct_multivariable_physiology": 1.0,
+      "physiological_outputs_remain_plausible": 1.0
+    },
+    "C_utilities": {
+      "connected_feedback_and_dual_actuator_path": 1.0,
+      "dynamic_dual_drug_actuation": 1.0,
+      "target_changes_bis": 0.3360949269918649,
+      "target_changes_command": 0.5063299491132236,
+      "target_response_gain": 0.3055408427198772
+    },
+    "R_worst_scenario": 0.2,
+    "D_utilities": {
+      "worst_settling": 0.0,
+      "worst_induction": 1.0,
+      "worst_terminal_stability": 0.0
+    },
+    "settling_utilities": {
+      "nominal_adult_target50": 0.0,
+      "young_adult_target50": 0.0,
+      "older_adult_target50": 0.0,
+      "low_body_mass_target50": 0.0,
+      "high_body_mass_target50": 0.0,
+      "nominal_adult_target44": 0.0
+    },
+    "induction_utilities": {
+      "nominal_adult_target50": 1.0,
+      "young_adult_target50": 1.0,
+      "older_adult_target50": 1.0,
+      "low_body_mass_target50": 1.0,
+      "high_body_mass_target50": 1.0,
+      "nominal_adult_target44": 1.0
+    },
+    "terminal_stability_utilities": {
+      "nominal_adult_target50": 0.0,
+      "young_adult_target50": 0.0,
+      "older_adult_target50": 0.0,
+      "low_body_mass_target50": 0.0,
+      "high_body_mass_target50": 0.0,
+      "nominal_adult_target44": 0.0
+    },
+    "target_bis_delta": 3.8402373174796622,
+    "target_command_peak_delta": 0.15126598982264472,
+    "A_worst_complete_run_reference_ratio": 0.40577118724722716,
+    "A_complete_run_tracking": {
+      "public_complete_run_duration_s": 900.0,
+      "aggregation": "minimum scenario reference-ratio utility",
+      "per_scenario": {
+        "nominal_adult_target50": {
+          "integral_absolute_error_BIS_s": 7804.561832679554,
+          "mean_absolute_error_BIS": 8.67173536964395,
+          "reference_mean_absolute_error_BIS": 4.004916412128671,
+          "utility": 0.4618356351311385
+        },
+        "young_adult_target50": {
+          "integral_absolute_error_BIS_s": 7231.187486667172,
+          "mean_absolute_error_BIS": 8.034652762963525,
+          "reference_mean_absolute_error_BIS": 3.997991558033314,
+          "utility": 0.4975935707467566
+        },
+        "older_adult_target50": {
+          "integral_absolute_error_BIS_s": 9109.913956640805,
+          "mean_absolute_error_BIS": 10.122126618489784,
+          "reference_mean_absolute_error_BIS": 4.10726733545136,
+          "utility": 0.40577118724722716
+        },
+        "low_body_mass_target50": {
+          "integral_absolute_error_BIS_s": 8447.740489855221,
+          "mean_absolute_error_BIS": 9.386378322061358,
+          "reference_mean_absolute_error_BIS": 3.9483767370173033,
+          "utility": 0.4206496479837384
+        },
+        "high_body_mass_target50": {
+          "integral_absolute_error_BIS_s": 6886.276774822453,
+          "mean_absolute_error_BIS": 7.651418638691615,
+          "reference_mean_absolute_error_BIS": 4.029363380766647,
+          "utility": 0.5266165100927824
+        },
+        "nominal_adult_target44": {
+          "integral_absolute_error_BIS_s": 8332.49127486488,
+          "mean_absolute_error_BIS": 9.258323638738755,
+          "reference_mean_absolute_error_BIS": 4.550772391254968,
+          "utility": 0.4915330862072685
+        }
+      },
+      "thresholds_or_component_weights_used": false,
+      "tail_metrics_scored_in_A": false,
+      "total_cap_applied": false
+    },
+    "R_worst_scenario_without_stability": 0.23529411764705882,
+    "R_components": {
+      "aggregation": "minimum scenario utility",
+      "component_weights_before_mechanical_normalization": {
+        "tail_tracking": 0.45,
+        "tail_maximum": 0.2,
+        "physiology_plausible": 0.1,
+        "commands_bounded": 0.1
+      },
+      "tail_stability_scored_in_R": false,
+      "per_scenario": {
+        "nominal_adult_target50": {
+          "tail_tracking_utility": 0.7563669261274542,
+          "tail_maximum_utility": 0.025660700167309623,
+          "physiology_plausible": 1.0,
+          "commands_bounded": 1.0,
+          "utility": 0.6417614785774308
+        },
+        "young_adult_target50": {
+          "tail_tracking_utility": 0.9063707566489644,
+          "tail_maximum_utility": 0.2766360044855171,
+          "physiology_plausible": 1.0,
+          "commands_bounded": 1.0,
+          "utility": 0.7802282839872204
+        },
+        "older_adult_target50": {
+          "tail_tracking_utility": 0.06720952327728211,
+          "tail_maximum_utility": 0.0,
+          "physiology_plausible": 1.0,
+          "commands_bounded": 1.0,
+          "utility": 0.2708756299703258
+        },
+        "low_body_mass_target50": {
+          "tail_tracking_utility": 0.0035826211092068083,
+          "tail_maximum_utility": 0.0,
+          "physiology_plausible": 1.0,
+          "commands_bounded": 1.0,
+          "utility": 0.23719079941075652
+        },
+        "high_body_mass_target50": {
+          "tail_tracking_utility": 0.38765865598131716,
+          "tail_maximum_utility": 0.39992791359505003,
+          "physiology_plausible": 1.0,
+          "commands_bounded": 1.0,
+          "utility": 0.5346258563654149
+        },
+        "nominal_adult_target44": {
+          "tail_tracking_utility": 0.0,
+          "tail_maximum_utility": 0.0,
+          "physiology_plausible": 1.0,
+          "commands_bounded": 1.0,
+          "utility": 0.23529411764705882
+        }
+      }
+    }
+  },
+  "failure_reasons": [
+    "D group below 0.60",
+    "A group below 0.60",
+    "R group below 0.60"
+  ],
+  "protocol_zero": false,
+  "native_groups": {
+    "G": 1.0,
+    "A": 0.40577118724722716,
+    "Q": 1.0,
+    "M": 0.9959831675578914,
+    "C": 0.6295931437649932,
+    "R": 0.23529411764705882,
+    "D": 0.25
+  },
+  "scenarios": [
+    {
+      "id": "nominal_adult_target50",
+      "inputs": {
+        "patient_age_years": 40,
+        "patient_height_cm": 170,
+        "patient_weight_kg": 75,
+        "patient_sex_binary": 1,
+        "bis_target": 50
+      },
+      "simulation_pass": true,
+      "valid": true,
+      "output_contract": {
+        "bis_response": true,
+        "loss_of_consciousness_probability": true,
+        "cardiac_output_L_min": true,
+        "mean_arterial_pressure_mmHg": true,
+        "tolerance_of_laryngoscopy_probability": true,
+        "propofol_infusion_mg_s": true,
+        "remifentanil_infusion_ug_s": true
+      },
+      "metrics": {
+        "bis_target": 50,
+        "bis_tail_mean": 50.9199909531495,
+        "bis_tail_std": 2.0413059169012757,
+        "bis_tail_absolute_error": 0.919990953149501,
+        "bis_tail_max_absolute_error": 3.90633844438932,
+        "bis_integral_absolute_error": 7804.561832679554,
+        "bis_settling_time_s": null,
+        "bis_induction_to_target_plus5_s": 73.14526692368779,
+        "loc_tail_mean": 0.6739146196248018,
+        "cardiac_output_tail_mean_L_min": 5.443522999858998,
+        "map_tail_mean_mmHg": 79.08885837782906,
+        "tol_tail_mean": 0.9349159439473513,
+        "propofol_peak_mg_s": 1.2395112686182985,
+        "propofol_min_mg_s": 0,
+        "propofol_tail_mean_mg_s": 0.20977569207010824,
+        "propofol_range_mg_s": 1.2395112686182985,
+        "remifentanil_peak_ug_s": 1.0718248791595215,
+        "remifentanil_min_ug_s": 0.09642857142857142,
+        "remifentanil_tail_mean_ug_s": 0.29943266757009734,
+        "remifentanil_range_ug_s": 0.9753963077309501,
+        "physiology_summary": 4568150.201777594,
+        "command_summary": 26165.959183838935,
+        "physiology_plausible": true,
+        "commands_bounded": true
+      },
+      "complete_signal_artifact": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/tp5c2f27bc_6c39_4073_9e99_e45f825a902c/scenarios/signals_nominal_adult_target50.mat",
+      "complete_signal_file_presence": "present",
+      "wall_seconds": 0.49519575,
+      "error": {}
+    },
+    {
+      "id": "young_adult_target50",
+      "inputs": {
+        "patient_age_years": 22,
+        "patient_height_cm": 170,
+        "patient_weight_kg": 75,
+        "patient_sex_binary": 1,
+        "bis_target": 50
+      },
+      "simulation_pass": true,
+      "valid": true,
+      "output_contract": {
+        "bis_response": true,
+        "loss_of_consciousness_probability": true,
+        "cardiac_output_L_min": true,
+        "mean_arterial_pressure_mmHg": true,
+        "tolerance_of_laryngoscopy_probability": true,
+        "propofol_infusion_mg_s": true,
+        "remifentanil_infusion_ug_s": true
+      },
+      "metrics": {
+        "bis_target": 50,
+        "bis_tail_mean": 50.50748041921535,
+        "bis_tail_std": 1.5782074004466031,
+        "bis_tail_absolute_error": 0.5074804192153479,
+        "bis_tail_max_absolute_error": 2.9902785836278625,
+        "bis_integral_absolute_error": 7231.187486667172,
+        "bis_settling_time_s": 810.2782069151712,
+        "bis_induction_to_target_plus5_s": 74.19799041516278,
+        "loc_tail_mean": 0.6936312180346657,
+        "cardiac_output_tail_mean_L_min": 5.637186055869,
+        "map_tail_mean_mmHg": 77.04145731512068,
+        "tol_tail_mean": 0.9294971984660586,
+        "propofol_peak_mg_s": 1.2389057205489666,
+        "propofol_min_mg_s": 0,
+        "propofol_tail_mean_mg_s": 0.2051988668862521,
+        "propofol_range_mg_s": 1.2389057205489666,
+        "remifentanil_peak_ug_s": 1.070528081360849,
+        "remifentanil_min_ug_s": 0.09642857142857142,
+        "remifentanil_tail_mean_ug_s": 0.29348763867471983,
+        "remifentanil_range_ug_s": 0.9740995099322777,
+        "physiology_summary": 4514367.93687588,
+        "command_summary": 27084.646165420214,
+        "physiology_plausible": true,
+        "commands_bounded": true
+      },
+      "complete_signal_artifact": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/tp5c2f27bc_6c39_4073_9e99_e45f825a902c/scenarios/signals_young_adult_target50.mat",
+      "complete_signal_file_presence": "present",
+      "wall_seconds": 0.37400979166666665,
+      "error": {}
+    },
+    {
+      "id": "older_adult_target50",
+      "inputs": {
+        "patient_age_years": 72,
+        "patient_height_cm": 170,
+        "patient_weight_kg": 75,
+        "patient_sex_binary": 1,
+        "bis_target": 50
+      },
+      "simulation_pass": true,
+      "valid": true,
+      "output_contract": {
+        "bis_response": true,
+        "loss_of_consciousness_probability": true,
+        "cardiac_output_L_min": true,
+        "mean_arterial_pressure_mmHg": true,
+        "tolerance_of_laryngoscopy_probability": true,
+        "propofol_infusion_mg_s": true,
+        "remifentanil_infusion_ug_s": true
+      },
+      "metrics": {
+        "bis_target": 50,
+        "bis_tail_mean": 52.815173810987474,
+        "bis_tail_std": 1.5959816736135395,
+        "bis_tail_absolute_error": 2.815173810987474,
+        "bis_tail_max_absolute_error": 4.36587851378502,
+        "bis_integral_absolute_error": 9109.913956640805,
+        "bis_settling_time_s": 866.1718333440264,
+        "bis_induction_to_target_plus5_s": 72.00591696881627,
+        "loc_tail_mean": 0.6078089836632987,
+        "cardiac_output_tail_mean_L_min": 5.100990781481229,
+        "map_tail_mean_mmHg": 82.80494296591944,
+        "tol_tail_mean": 0.9415174678672381,
+        "propofol_peak_mg_s": 1.2466511968777456,
+        "propofol_min_mg_s": 0,
+        "propofol_tail_mean_mg_s": 0.19577475750566295,
+        "propofol_range_mg_s": 1.2466511968777456,
+        "remifentanil_peak_ug_s": 1.0760187458186055,
+        "remifentanil_min_ug_s": 0.09642857142857142,
+        "remifentanil_tail_mean_ug_s": 0.30538507853878133,
+        "remifentanil_range_ug_s": 0.979590174390034,
+        "physiology_summary": 5004634.608606106,
+        "command_summary": 24073.788295713333,
+        "physiology_plausible": true,
+        "commands_bounded": true
+      },
+      "complete_signal_artifact": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/tp5c2f27bc_6c39_4073_9e99_e45f825a902c/scenarios/signals_older_adult_target50.mat",
+      "complete_signal_file_presence": "present",
+      "wall_seconds": 0.33850670833333335,
+      "error": {}
+    },
+    {
+      "id": "low_body_mass_target50",
+      "inputs": {
+        "patient_age_years": 40,
+        "patient_height_cm": 170,
+        "patient_weight_kg": 52,
+        "patient_sex_binary": 1,
+        "bis_target": 50
+      },
+      "simulation_pass": true,
+      "valid": true,
+      "output_contract": {
+        "bis_response": true,
+        "loss_of_consciousness_probability": true,
+        "cardiac_output_L_min": true,
+        "mean_arterial_pressure_mmHg": true,
+        "tolerance_of_laryngoscopy_probability": true,
+        "propofol_infusion_mg_s": true,
+        "remifentanil_infusion_ug_s": true
+      },
+      "metrics": {
+        "bis_target": 50,
+        "bis_tail_mean": 52.99014779194968,
+        "bis_tail_std": 1.1058817716522251,
+        "bis_tail_absolute_error": 2.9901477919496813,
+        "bis_tail_max_absolute_error": 4.009721385515576,
+        "bis_integral_absolute_error": 8447.740489855221,
+        "bis_settling_time_s": null,
+        "bis_induction_to_target_plus5_s": 86.27297618672766,
+        "loc_tail_mean": 0.6553387099821342,
+        "cardiac_output_tail_mean_L_min": 4.9087079750017715,
+        "map_tail_mean_mmHg": 79.07293298768366,
+        "tol_tail_mean": 0.9075985245806965,
+        "propofol_peak_mg_s": 0.960706824501872,
+        "propofol_min_mg_s": 0,
+        "propofol_tail_mean_mg_s": 0.12784761861223273,
+        "propofol_range_mg_s": 0.960706824501872,
+        "remifentanil_peak_ug_s": 0.7742080421905096,
+        "remifentanil_min_ug_s": 0.06685714285714285,
+        "remifentanil_tail_mean_ug_s": 0.20901573525337716,
+        "remifentanil_range_ug_s": 0.7073508993333668,
+        "physiology_summary": 4439495.710438352,
+        "command_summary": 21739.60535337344,
+        "physiology_plausible": true,
+        "commands_bounded": true
+      },
+      "complete_signal_artifact": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/tp5c2f27bc_6c39_4073_9e99_e45f825a902c/scenarios/signals_low_body_mass_target50.mat",
+      "complete_signal_file_presence": "present",
+      "wall_seconds": 0.3493523333333333,
+      "error": {}
+    },
+    {
+      "id": "high_body_mass_target50",
+      "inputs": {
+        "patient_age_years": 40,
+        "patient_height_cm": 170,
+        "patient_weight_kg": 105,
+        "patient_sex_binary": 1,
+        "bis_target": 50
+      },
+      "simulation_pass": true,
+      "valid": true,
+      "output_contract": {
+        "bis_response": true,
+        "loss_of_consciousness_probability": true,
+        "cardiac_output_L_min": true,
+        "mean_arterial_pressure_mmHg": true,
+        "tolerance_of_laryngoscopy_probability": true,
+        "propofol_infusion_mg_s": true,
+        "remifentanil_infusion_ug_s": true
+      },
+      "metrics": {
+        "bis_target": 50,
+        "bis_tail_mean": 48.06606130394862,
+        "bis_tail_std": 0.5483860226124956,
+        "bis_tail_absolute_error": 1.9339386960513778,
+        "bis_tail_max_absolute_error": 2.5402631153780675,
+        "bis_integral_absolute_error": 6886.276774822453,
+        "bis_settling_time_s": 866.9680098583237,
+        "bis_induction_to_target_plus5_s": 63.85570743940198,
+        "loc_tail_mean": 0.7027239078563509,
+        "cardiac_output_tail_mean_L_min": 6.1114589691306636,
+        "map_tail_mean_mmHg": 78.59279741399808,
+        "tol_tail_mean": 0.9591011336493309,
+        "propofol_peak_mg_s": 1.5883892817929368,
+        "propofol_min_mg_s": 0,
+        "propofol_tail_mean_mg_s": 0.11068683998180746,
+        "propofol_range_mg_s": 1.5883892817929368,
+        "remifentanil_peak_ug_s": 1.4551773247279276,
+        "remifentanil_min_ug_s": 0.135,
+        "remifentanil_tail_mean_ug_s": 0.31980907799181335,
+        "remifentanil_range_ug_s": 1.3201773247279276,
+        "physiology_summary": 4806137.954475658,
+        "command_summary": 30958.17384632693,
+        "physiology_plausible": true,
+        "commands_bounded": true
+      },
+      "complete_signal_artifact": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/tp5c2f27bc_6c39_4073_9e99_e45f825a902c/scenarios/signals_high_body_mass_target50.mat",
+      "complete_signal_file_presence": "present",
+      "wall_seconds": 0.4439124583333333,
+      "error": {}
+    },
+    {
+      "id": "nominal_adult_target44",
+      "inputs": {
+        "patient_age_years": 40,
+        "patient_height_cm": 170,
+        "patient_weight_kg": 75,
+        "patient_sex_binary": 1,
+        "bis_target": 44
+      },
+      "simulation_pass": true,
+      "valid": true,
+      "output_contract": {
+        "bis_response": true,
+        "loss_of_consciousness_probability": true,
+        "cardiac_output_L_min": true,
+        "mean_arterial_pressure_mmHg": true,
+        "tolerance_of_laryngoscopy_probability": true,
+        "propofol_infusion_mg_s": true,
+        "remifentanil_infusion_ug_s": true
+      },
+      "metrics": {
+        "bis_target": 44,
+        "bis_tail_mean": 47.07975363566984,
+        "bis_tail_std": 0.9751449112901408,
+        "bis_tail_absolute_error": 3.0797536356698387,
+        "bis_tail_max_absolute_error": 4.042545760362742,
+        "bis_integral_absolute_error": 8332.49127486488,
+        "bis_settling_time_s": 879.1795837445275,
+        "bis_induction_to_target_plus5_s": 76.0404967967527,
+        "loc_tail_mean": 0.7492531009953083,
+        "cardiac_output_tail_mean_L_min": 5.401719569257168,
+        "map_tail_mean_mmHg": 78.27959444190367,
+        "tol_tail_mean": 0.9483983882150331,
+        "propofol_peak_mg_s": 1.3907772584409432,
+        "propofol_min_mg_s": 0,
+        "propofol_tail_mean_mg_s": 0.22702390920252902,
+        "propofol_range_mg_s": 1.3907772584409432,
+        "remifentanil_peak_ug_s": 1.1804361480593617,
+        "remifentanil_min_ug_s": 0.09642857142857142,
+        "remifentanil_tail_mean_ug_s": 0.32141579030402234,
+        "remifentanil_range_ug_s": 1.0840075766307904,
+        "physiology_summary": 4447985.199003644,
+        "command_summary": 29052.407857559287,
+        "physiology_plausible": true,
+        "commands_bounded": true
+      },
+      "complete_signal_artifact": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/tp5c2f27bc_6c39_4073_9e99_e45f825a902c/scenarios/signals_nominal_adult_target44.mat",
+      "complete_signal_file_presence": "present",
+      "wall_seconds": 0.43758,
+      "error": {}
+    }
+  ],
+  "normalization": {
+    "scenarios_source": "evidence",
+    "scorer_total_or_metrics_modified": false
+  },
+  "policy_id": "simuverity-101-v1:xmed-10:scoring",
+  "evaluation_policy_id": "simuverity-101-v1:xmed-10:scoring"
+}

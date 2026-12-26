@@ -1,0 +1,145 @@
+\section{Experiments and Results}
+\label{sec:experiments}
+
+\subsection{Experimental Setup}
+\label{sec:experimental-setup}
+
+\paragraph{Agent Systems.}
+We evaluate six agent systems: Claude Opus 4.8~\citep{anthropic2026opus48} with Claude Code~\citep{anthropic2026claudecode}, GPT-5.5~\citep{openai2026gpt55} with Codex~\citep{openai2026codexcli}, DeepSeek-V4-Pro~\citep{deepseek2026v4pro} with Claude Code, Qwen3.8-Max~\citep{qwen2026qwen38max} with Claude Code, GLM-5.3-Flash~\citep{zai2026glm53flash} with Claude Code, and Qwen3.8-27B-FP8~\citep{qwen2026qwen3827bfp8} with Claude Code. Harness versions, reasoning settings, and context configurations are reported in Appendix~\ref{subsec:implementation-settings}.
+
+\paragraph{Common Task and Execution Conditions.}
+All six systems are evaluated on the same 101 tasks across ten engineering domains, using identical public specifications, delivery requirements, task workspaces, and MATLAB/\simulink{} environments. Each run begins in a clean session with an independent working directory and access to the same core MATLAB MCP tools. These tools connect the agent to the native MATLAB/\simulink{} runtime for model construction, inspection, and testing~\citep{mathworks2026matlabmcpserver,mathworks2026simulinkagentictoolkit,yang2024sweagent}.
+
+\paragraph{Execution Environment and External-Resource Isolation.}
+The execution environment is isolated from the outside: the example-model directories of the MATLAB installation, the local reference-model directories, and the scenario and scoring-script directories are invisible to the agent.
+
+
+\paragraph{Evaluation Protocol.}
+We impose common stopping conditions and delivery rules on all systems~\citep{kapoor2024aiagentsmatter}. Each task--system pair is run three times from a fresh session and directory, with a separate run identifier. The final \texttt{.slx} artifact from each run is evaluated using the same frozen task-specific scorer. We average the three runs to obtain the task--system score, then average across tasks for system-level and domain-level results; each A/Q/M/C/R/D dimension is averaged over its registered applicable tasks. Non-delivery, technical non-execution, and candidate-caused runtime failures count as failures. Errors attributable to the API, evaluator, or execution environment are classified as infrastructure failures and rerun under a new identifier.
+
+\subsection{Overall Performance}
+\label{sec:main-results}
+
+\paragraph{Overall System Performance.}
+Table~\ref{tab:overall-results} summarizes the overall score and three prerequisite outcomes for all six agent systems. Claude Opus 4.8, GPT-5.5, DeepSeek-V4-Pro, Qwen3.8-Max, GLM-5.3-Flash, and Qwen3.8-27B-FP8 obtain overall scores of 42.86, 41.72, 28.40, 25.01, 4.98, and 1.60, respectively. Even the highest-scoring agent system remains far from fully satisfying the engineering requirements across the benchmark. Task-level 95\% CIs are given in Table~\ref{tab:appendix-main-reliability}.
+
+
+\paragraph{Prerequisite Gate Outcomes.}
+Across all task--system runs, artifact delivery, native executability, and G-pass rates are 84.43\%, 68.65\%, and 47.85\%, respectively. Thus, delivery and executability alone do not guarantee a qualified engineering implementation.
+
+\paragraph{Multidimensional Performance Profiles.}
+Table~\ref{tab:dimension-profiles} reports end-to-end and post-G performance across A/Q/M/C/R/D. End-to-end results capture the full generation pipeline: a run that fails the G gate contributes zero to every applicable dimension. Post-G results isolate the performance of qualified engineering implementations by averaging the G-passing candidates within each run. Averaged equally across the six systems, end-to-end A/Q/M/C/R/D scores are 29.03, 38.46, 31.99, 29.21, 27.69, and 27.82, respectively. Output quality is the highest, and the other five dimensions are lower, with operating-domain robustness (R) and dynamic response and recovery (D) the lowest.
+
+
+\begin{table}[!t]
+  \caption{\textbf{End-to-end and post-G performance on the six engineering dimensions.} Each dimension is averaged over its registered applicable-task set.}
+  \label{tab:dimension-profiles}
+  \centering
+  \small
+  \setlength{\tabcolsep}{4.5pt}
+  \svtablestyle
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrr@{}}
+    \toprule
+    \svtablehead{Agent system} & \svtablehead{Scope} & \svtablehead{A} & \svtablehead{Q} & \svtablehead{M} & \svtablehead{C} & \svtablehead{R} & \svtablehead{D} \\
+    \midrule
+    Opus 4.8 + Claude Code
+      & End-to-end & 47.95 & 63.24 & 52.34 & 48.82 & 46.72 & 45.90 \\
+      & Post-G     & 62.28 & 82.21 & 65.25 & 58.92 & 60.73 & 58.65 \\
+    \addlinespace
+    GPT-5.5 + Codex
+      & End-to-end & 48.80 & 61.94 & 56.34 & 44.87 & 46.05 & 44.81 \\
+      & Post-G     & 64.57 & 81.96 & 72.43 & 53.62 & 60.92 & 59.07 \\
+    \addlinespace
+    DeepSeek-V4-Pro + Claude Code
+      & End-to-end & 36.08 & 49.31 & 38.05 & 38.57 & 33.75 & 33.93 \\
+      & Post-G     & 58.78 & 80.32 & 59.32 & 57.59 & 55.07 & 54.50 \\
+    \addlinespace
+    Qwen3.8-Max + Claude Code
+      & End-to-end & 31.24 & 42.20 & 34.62 & 29.15 & 29.77 & 32.41 \\
+      & Post-G     & 58.03 & 78.46 & 60.57 & 48.47 & 55.40 & 59.14 \\
+    \addlinespace
+    GLM-5.3-Flash + Claude Code
+      & End-to-end & 7.03 & 9.72 & 7.25 & 8.92 & 7.02 & 6.60 \\
+      & Post-G     & 54.23 & 75.01 & 50.62 & 55.33 & 53.45 & 52.14 \\
+    \addlinespace
+    Qwen3.8-27B-FP8 + Claude Code
+      & End-to-end & 3.09 & 4.38 & 3.34 & 4.91 & 2.81 & 3.28 \\
+      & Post-G     & 49.51 & 68.50 & 51.81 & 57.25 & 45.14 & 51.00 \\
+    \bottomrule
+  \end{tabular*}
+\end{table}
+
+\begin{table}[!t]
+  \caption{\textbf{Structural relation and engineering performance.} Results cover 95 delivered Opus Run~1 candidates; post-G means include only candidates that pass engineering qualification.}
+  \label{tab:similarity-performance}
+  \centering
+  \small
+  \setlength{\tabcolsep}{4.5pt}
+  \svtablestyle
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+    \toprule
+    \svtablehead{Structural relation} & \svtablehead{$n$} & \svtablehead{G pass} & \svtablehead{End-to-end} & \svtablehead{Post-G} & \svtablehead{Top quartile} & \svtablehead{Zero} \\
+    \midrule
+    Reference-Aligned     & 39 & 87.18\% & 52.13 & 59.80 & 12 & 7 \\
+    Partially Similar     & 43 & 83.72\% & 44.05 & 52.61 & 9  & 10 \\
+    Structurally Distinct & 13 & 69.23\% & 42.37 & 61.20 & 3  & 4 \\
+    \bottomrule
+  \end{tabular*}
+\end{table}
+
+\subsection{Structural Similarity and Engineering Performance}
+\label{sec:evaluator-results}
+
+Section~\ref{sec:evaluator} specifies that candidate performance is adjudicated by the hierarchical multidimensional performance framework rather than scored by similarity to a reference system. We test whether candidate--reference structural similarity can serve as a reliable criterion for engineering performance. Domain experts classify the 95 formally delivered Opus candidates from Run~1 into three mutually exclusive structural relations---\textbf{Reference-Aligned}, \textbf{Partially Similar}, and \textbf{Structurally Distinct}---using block choices and abstraction level, system topology, subsystem decomposition, and signal and feedback routing. The groups contain 39, 43, and 13 candidates, respectively; 56/95 (58.95\%) are Partially Similar or Structurally Distinct.
+
+Table~\ref{tab:similarity-performance} compares the groups. Their end-to-end means are 52.13, 44.05, and 42.37, while their post-G means are 59.80, 52.61, and 61.20 for Reference-Aligned, Partially Similar, and Structurally Distinct models, respectively. Of the 24 top-quartile candidates, 12 are Partially Similar or Structurally Distinct, whereas seven Reference-Aligned candidates receive zero, including two that pass G. Thus, the results show both valid structural diversity and deceptive structural similarity: reference proximity does not reliably order engineering performance.
+
+The representative valid-diversity and deceptive-similarity cases are reported in Appendix~\ref{app:evaluator-controls}. They present two Structurally Distinct candidates that pass G and score 85.10 and 80.07, and two Reference-Aligned candidates that pass G but score zero.
+
+\subsection{Cross-Domain Capability Gaps}
+\label{sec:cross-domain}
+
+We analyze Claude Opus~4.8 with Claude Code across ten engineering domains by jointly considering engineering-qualification pass rates and post-G performance. The full domain profiles are reported in Appendix~\ref{app:full-results} (Table~\ref{tab:domain-regimes}). The results reveal three capability-gap patterns: qualification-dominated domains such as power electronics and fluid systems; post-qualification bottlenecks in battery and aerospace systems; and mixed bottlenecks in mechanical and communication systems. These patterns show that progress is needed both to form genuine engineering implementations and to satisfy multidimensional requirements after qualification.
+
+\subsection{Visual Layout Quality of High-Performing \simulink{} Models}
+\label{sec:diagram-maintainability}
+
+To examine whether high engineering performance is accompanied by readable diagrams, domain experts inspected high-scoring Run~1 candidates from Claude Opus~4.8 with Claude Code. Among the 31 candidates with engineering scores of at least 70, the experts identified several cases with substantial block overlap, difficult-to-trace signal routes, or poorly organized functional regions; eight were judged severely disordered. We then quantified these cases using block overlap, routing detours, and line-crossing density (defined in Appendix~\ref{app:layout-metrics}), and produced layout-only reorganizations for direct before-and-after comparison, adjusting only block positions and existing line routes while keeping each model's implementation unchanged.
+
+Across the eight cases, reorganization reduced block overlap to zero in every model, reduced line-crossing density by 22.7--85.1\%, and reduced routing-detour ratio in seven cases. Figure~\ref{fig:visual-layout} shows one representative before-and-after example, the robotic ball-balancing system; the complete measurements, intervention protocol, and remaining cases are provided in Appendix~\ref{app:visual-layout}. These results show that high engineering scores do not imply clear diagram organization.
+\begin{figure}[!t]
+  \centering
+  \includegraphics[width=\linewidth]{fig_visual_layout_main.pdf}
+  \caption{\textbf{Robotic ball-balancing system before and after layout optimization.} Only block positions and existing line routes are adjusted; the model implementation remains unchanged.}
+  \label{fig:visual-layout}
+\end{figure}
+
+\subsection{Ablations of Native Simulation Feedback and Tool Access}
+\label{sec:tool-ablation}
+
+\paragraph{Ablation Setup.}
+
+To test whether an agent can still complete tasks it already solves once a tool capability is removed, we use Claude Opus~4.8 with Claude Code and select one strong-performing task under Full MCP from each of the ten engineering domains, forming a cross-domain subset. The three tool conditions form two single-factor contrasts: No-Simulation MCP retains MCP model construction, querying, and compilation but disables simulation execution, differing from Full MCP only in simulation feedback; Batch-only removes the MCP interface, differing from Full MCP in the entire MCP toolset.
+
+\paragraph{Results.}
+
+Table~\ref{tab:mcp-ablation} summarizes the three-run mean prerequisite pass rates and overall engineering scores under the three tool conditions. Full MCP versus No-Simulation MCP: artifact delivery, native executability, and engineering qualification fall from 100.00\% to 53.33\%, 33.33\%, and 13.33\%, respectively, and the overall score falls from 78.46 to 7.88; unable to verify its outputs through simulation feedback, the agent scores lower on all ten tasks. Full MCP versus Batch-only: removing MCP lowers the overall score to 18.23, with prerequisite pass rates of 60.00\%, 50.00\%, and 40.00\%, and 8 of 10 tasks score lower.
+
+On these ten tasks that the agent can otherwise complete, both restricted conditions degrade sharply, indicating that simulation feedback and MCP tools are critical for reliably generating executable \simulink{} models. The dimension-level ablation results are reported in Appendix~\ref{app:mcp-ablation-dimensions}.
+
+\begin{table}[!t]
+  \centering
+  \small
+  \caption{\textbf{Ablations of native simulation feedback and tool access.} Results report three-run mean prerequisite pass rates and overall scores for Claude Opus~4.8 with Claude Code on ten cross-domain, high-performing tasks.}
+  \label{tab:mcp-ablation}
+  \svtablestyle
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lcccc@{}}
+    \toprule
+    \svtablehead{Tool condition} & \svtablehead{Artifact delivery} & \svtablehead{Native executability} & \svtablehead{G pass} & \svtablehead{Overall score} \\
+    \midrule
+    Full MCP & 100.00\% & 100.00\% & 100.00\% & 78.46 \\
+    No-Simulation MCP & 53.33\% & 33.33\% & 13.33\% & 7.88 \\
+    Batch-only & 60.00\% & 50.00\% & 40.00\% & 18.23 \\
+    \bottomrule
+  \end{tabular*}
+\end{table}

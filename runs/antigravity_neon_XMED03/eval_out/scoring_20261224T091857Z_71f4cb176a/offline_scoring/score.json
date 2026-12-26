@@ -1,0 +1,1219 @@
+{
+  "schema": "simuverity.f90-xmed03-score.v1",
+  "task_id": "F90-XMED-03",
+  "score_inputs_valid": false,
+  "G": false,
+  "score": 0.0,
+  "groups": {
+    "A": 0.0,
+    "Q": 0.0,
+    "M": 0.0,
+    "R": 0.0,
+    "D": 0.0
+  },
+  "weights": {
+    "A": 0.2,
+    "Q": 0.1,
+    "M": 0.4,
+    "R": 0.15,
+    "D": 0.15
+  },
+  "aggregation": {
+    "method": "G_times_strict_weighted_geometric_mean",
+    "weights": {
+      "A": 0.2,
+      "Q": 0.1,
+      "M": 0.4,
+      "R": 0.15,
+      "D": 0.15
+    },
+    "strict_zero_rule": "any_applicable_group_zero_means_total_zero",
+    "post_total_adjustment": "none"
+  },
+  "group_metrics": {
+    "A": {},
+    "Q": {},
+    "M": {},
+    "R": {},
+    "D": {}
+  },
+  "evidence_sufficiency": {
+    "D": "COMPLETE",
+    "gaps": [
+      "saved evidence has no breath-level pressure/flow series, so D makes no transient pressure-overshoot claim",
+      "saved evidence has breath aggregates rather than raw within-breath traces, so sub-breath response latency is not scored"
+    ]
+  },
+  "duplicate_penalty_audit": {
+    "R_uses_final_relative_error": true,
+    "D_uses_final_relative_error": false,
+    "D_inputs": [
+      "breath_tidal_volume_mL",
+      "breath_command_mean",
+      "respiratory_rate_bpm",
+      "target_step_time_s",
+      "initial and final target values"
+    ]
+  },
+  "failure_reasons": [
+    "static audit failed: two_commanded_physical_branch_elements",
+    "static_audit.pass must be literal true"
+  ],
+  "raw_total": 0.0,
+  "total": 0.0,
+  "status": "SCORED",
+  "protocol_zero": false,
+  "native_groups": {
+    "G": 0.0,
+    "A": 0.0,
+    "Q": 0.0,
+    "M": 0.0,
+    "R": 0.0,
+    "D": 0.0
+  },
+  "metrics": {},
+  "scenarios": [
+    {
+      "id": "nominal_targets",
+      "target_tv1_initial_mL": 450,
+      "target_tv1_final_mL": 450,
+      "target_tv2_initial_mL": 400,
+      "target_tv2_final_mL": 400,
+      "target_step_time_s": 10,
+      "patient1_resistance_cmH2O_per_Lps": 10,
+      "patient2_resistance_cmH2O_per_Lps": 12,
+      "patient1_compliance_L_per_cmH2O": 0.045,
+      "patient2_compliance_L_per_cmH2O": 0.04,
+      "respiratory_rate_bpm": 15,
+      "peep_cmH2O": 5,
+      "max_inspiratory_pressure_cmH2O": 30,
+      "valid": true,
+      "error": "",
+      "initial_window_s": [
+        2,
+        9.95
+      ],
+      "final_window_s": [
+        16,
+        24
+      ],
+      "initial_tidal_volume_mL": [
+        692.2707737073488,
+        651.9606267278834
+      ],
+      "final_tidal_volume_mL": [
+        747.9429602241717,
+        684.4239858960473
+      ],
+      "initial_target_mL": [
+        450,
+        400
+      ],
+      "final_target_mL": [
+        450,
+        400
+      ],
+      "initial_relative_error": [
+        0.5383794971274417,
+        0.6299015668197085
+      ],
+      "final_relative_error": [
+        0.6620954671648259,
+        0.7110599647401181
+      ],
+      "pressure_peep_cmH2O": [
+        4.9999999999999,
+        4.9999999999999
+      ],
+      "pressure_pip_cmH2O": [
+        21.973140762774936,
+        22.129435904886137
+      ],
+      "pressure_max_cmH2O": [
+        24.367772930127234,
+        24.823751385661716
+      ],
+      "flow_min_Lps": [
+        -4.574351183550066,
+        -4.3019023521067705
+      ],
+      "flow_max_Lps": [
+        5.321490074164591,
+        5.024492480871945
+      ],
+      "command_initial_mean": [
+        0.45178038797086245,
+        0.4090437454511007
+      ],
+      "command_final_mean": [
+        0.44457468106247555,
+        0.39966456777276654
+      ],
+      "command_min": [
+        0.20836191952687272,
+        0.1780833191022516
+      ],
+      "command_max": [
+        0.7055045205820616,
+        0.6310344160223085
+      ],
+      "breath_tidal_volume_mL": [
+        [
+          681.0001352557169,
+          640.7905774732504
+        ],
+        [
+          508.1505426429301,
+          423.92476016133776
+        ],
+        [
+          694.9393383205675,
+          654.6269278162707
+        ],
+        [
+          465.24114598830806,
+          396.1810672340173
+        ],
+        [
+          749.0264579231077,
+          685.3798398712545
+        ],
+        [
+          410.97335042687814,
+          369.09159407452734
+        ]
+      ],
+      "breath_command_mean": [
+        [
+          0.3813995456271999,
+          0.3251092942691034
+        ],
+        [
+          0.4905816097902624,
+          0.45956763652623756
+        ],
+        [
+          0.3827209769090362,
+          0.3361455817838962
+        ],
+        [
+          0.5133132680190557,
+          0.46997032943423617
+        ],
+        [
+          0.3513686767040566,
+          0.32114124323479515
+        ],
+        [
+          0.5364760362232972,
+          0.4770310430694893
+        ]
+      ],
+      "input_file_presence": "present"
+    },
+    {
+      "id": "compliance_mismatch",
+      "target_tv1_initial_mL": 420,
+      "target_tv1_final_mL": 420,
+      "target_tv2_initial_mL": 420,
+      "target_tv2_final_mL": 420,
+      "target_step_time_s": 9,
+      "patient1_resistance_cmH2O_per_Lps": 10,
+      "patient2_resistance_cmH2O_per_Lps": 10,
+      "patient1_compliance_L_per_cmH2O": 0.027,
+      "patient2_compliance_L_per_cmH2O": 0.068,
+      "respiratory_rate_bpm": 15,
+      "peep_cmH2O": 5,
+      "max_inspiratory_pressure_cmH2O": 30,
+      "valid": true,
+      "error": "",
+      "initial_window_s": [
+        1,
+        8.95
+      ],
+      "final_window_s": [
+        16,
+        24
+      ],
+      "initial_tidal_volume_mL": [
+        415.4245700734253,
+        481.1366723903824
+      ],
+      "final_tidal_volume_mL": [
+        496.6567083311726,
+        941.4075642689202
+      ],
+      "initial_target_mL": [
+        420,
+        420
+      ],
+      "final_target_mL": [
+        420,
+        420
+      ],
+      "initial_relative_error": [
+        0.010893880777558842,
+        0.14556350569138662
+      ],
+      "final_relative_error": [
+        0.18251597221707758,
+        1.241446581592667
+      ],
+      "pressure_peep_cmH2O": [
+        4.9999999999999,
+        4.9999999999999
+      ],
+      "pressure_pip_cmH2O": [
+        23.533003648136255,
+        21.628004839180182
+      ],
+      "pressure_max_cmH2O": [
+        25.306085392664773,
+        23.330701183382057
+      ],
+      "flow_min_Lps": [
+        -4.297005545617717,
+        -4.435392040597569
+      ],
+      "flow_max_Lps": [
+        3.24770534070174,
+        6.165007711140422
+      ],
+      "command_initial_mean": [
+        0.4430676774785816,
+        0.41641716952186064
+      ],
+      "command_final_mean": [
+        0.45327276004987926,
+        0.3661517149019997
+      ],
+      "command_min": [
+        0.36362113709807126,
+        0.02
+      ],
+      "command_max": [
+        0.5306483789825623,
+        0.7109385293319422
+      ],
+      "breath_tidal_volume_mL": [
+        [
+          535.6121200752273,
+          785.4224157482367
+        ],
+        [
+          420.15423053841744,
+          502.8947071871361
+        ],
+        [
+          525.8198849993148,
+          840.8080470010659
+        ],
+        [
+          436.6193637620029,
+          406.7747208482812
+        ],
+        [
+          511.3762133053454,
+          953.5276496008479
+        ],
+        [
+          448.2051835240683,
+          379.0095015784195
+        ]
+      ],
+      "breath_command_mean": [
+        [
+          0.3929899504847274,
+          0.31581059918470566
+        ],
+        [
+          0.4738591167418351,
+          0.4809629171475116
+        ],
+        [
+          0.44103136056377357,
+          0.2676978774561423
+        ],
+        [
+          0.4662760452009057,
+          0.5010470647555317
+        ],
+        [
+          0.44478172810169886,
+          0.25456006637276885
+        ],
+        [
+          0.46160149025967656,
+          0.47601942935908154
+        ]
+      ],
+      "input_file_presence": "present"
+    },
+    {
+      "id": "resistance_mismatch",
+      "target_tv1_initial_mL": 430,
+      "target_tv1_final_mL": 430,
+      "target_tv2_initial_mL": 430,
+      "target_tv2_final_mL": 430,
+      "target_step_time_s": 11,
+      "patient1_resistance_cmH2O_per_Lps": 24,
+      "patient2_resistance_cmH2O_per_Lps": 6,
+      "patient1_compliance_L_per_cmH2O": 0.045,
+      "patient2_compliance_L_per_cmH2O": 0.045,
+      "respiratory_rate_bpm": 15,
+      "peep_cmH2O": 5,
+      "max_inspiratory_pressure_cmH2O": 32,
+      "valid": true,
+      "error": "",
+      "initial_window_s": [
+        3,
+        10.95
+      ],
+      "final_window_s": [
+        16,
+        24
+      ],
+      "initial_tidal_volume_mL": [
+        724.8888587165557,
+        760.582572887751
+      ],
+      "final_tidal_volume_mL": [
+        818.8220201166431,
+        848.3545801719888
+      ],
+      "initial_target_mL": [
+        430,
+        430
+      ],
+      "final_target_mL": [
+        430,
+        430
+      ],
+      "initial_relative_error": [
+        0.6857880435268736,
+        0.7687966811343047
+      ],
+      "final_relative_error": [
+        0.9042372560852165,
+        0.9729176283069507
+      ],
+      "pressure_peep_cmH2O": [
+        4.9999999999999,
+        4.9999999999999
+      ],
+      "pressure_pip_cmH2O": [
+        23.799394918533572,
+        23.87455271213444
+      ],
+      "pressure_max_cmH2O": [
+        27.551141597017605,
+        25.732318873014588
+      ],
+      "flow_min_Lps": [
+        -3.5970080400967115,
+        -5.633889920885835
+      ],
+      "flow_max_Lps": [
+        4.384321362742984,
+        6.946696125226444
+      ],
+      "command_initial_mean": [
+        0.4088857205750502,
+        0.4073757088829447
+      ],
+      "command_final_mean": [
+        0.3772298275178273,
+        0.37137436117561246
+      ],
+      "command_min": [
+        0.03730080666190183,
+        0.02736737105379561
+      ],
+      "command_max": [
+        0.731511235106949,
+        0.727824539951581
+      ],
+      "breath_tidal_volume_mL": [
+        [
+          663.8380021400623,
+          729.1102692192301
+        ],
+        [
+          433.141302782127,
+          499.6880340001073
+        ],
+        [
+          726.4206014432632,
+          763.4687129938126
+        ],
+        [
+          354.7733611258026,
+          429.31723158494634
+        ],
+        [
+          819.8347804652087,
+          850.4108158169643
+        ],
+        [
+          287.0610479240704,
+          369.7708944969467
+        ]
+      ],
+      "breath_command_mean": [
+        [
+          0.33176406230775335,
+          0.3307107567181912
+        ],
+        [
+          0.47949794003013013,
+          0.47889455866764996
+        ],
+        [
+          0.3099543551713277,
+          0.30667047556073834
+        ],
+        [
+          0.5083611561451832,
+          0.5079374093835376
+        ],
+        [
+          0.2572085585620755,
+          0.251297368931011
+        ],
+        [
+          0.49547968943563314,
+          0.4896691025263338
+        ]
+      ],
+      "input_file_presence": "present"
+    },
+    {
+      "id": "divergent_target_step",
+      "target_tv1_initial_mL": 450,
+      "target_tv1_final_mL": 340,
+      "target_tv2_initial_mL": 350,
+      "target_tv2_final_mL": 520,
+      "target_step_time_s": 10,
+      "patient1_resistance_cmH2O_per_Lps": 12,
+      "patient2_resistance_cmH2O_per_Lps": 12,
+      "patient1_compliance_L_per_cmH2O": 0.045,
+      "patient2_compliance_L_per_cmH2O": 0.045,
+      "respiratory_rate_bpm": 15,
+      "peep_cmH2O": 5,
+      "max_inspiratory_pressure_cmH2O": 32,
+      "valid": true,
+      "error": "",
+      "initial_window_s": [
+        2,
+        9.95
+      ],
+      "final_window_s": [
+        16,
+        24
+      ],
+      "initial_tidal_volume_mL": [
+        738.6089926001381,
+        718.5898892732388
+      ],
+      "final_tidal_volume_mL": [
+        623.4397047629894,
+        1003.5590651650441
+      ],
+      "initial_target_mL": [
+        450,
+        350
+      ],
+      "final_target_mL": [
+        340,
+        520
+      ],
+      "initial_relative_error": [
+        0.6413533168891957,
+        1.0531139693521108
+      ],
+      "final_relative_error": [
+        0.8336461904793807,
+        0.9299212791635464
+      ],
+      "pressure_peep_cmH2O": [
+        4.9999999999999,
+        4.9999999999999
+      ],
+      "pressure_pip_cmH2O": [
+        22.777536301736177,
+        27.372473510504005
+      ],
+      "pressure_max_cmH2O": [
+        25.062813480506865,
+        28.715271517616593
+      ],
+      "flow_min_Lps": [
+        -3.9906916577346996,
+        -5.128702241993426
+      ],
+      "flow_max_Lps": [
+        5.378779409856975,
+        5.688787395072449
+      ],
+      "command_initial_mean": [
+        0.4387067796392093,
+        0.32994827064391724
+      ],
+      "command_final_mean": [
+        0.3262550571585121,
+        0.4650857832092665
+      ],
+      "command_min": [
+        0.15595016709523557,
+        0.02
+      ],
+      "command_max": [
+        0.5809420828819265,
+        0.911362171630267
+      ],
+      "breath_tidal_volume_mL": [
+        [
+          703.0209905745321,
+          703.0209905745324
+        ],
+        [
+          492.63529563803644,
+          368.25624094827253
+        ],
+        [
+          739.4571082104941,
+          719.2985038092953
+        ],
+        [
+          420.78287244561886,
+          338.16369448349906
+        ],
+        [
+          646.3562830976903,
+          1019.6217636404277
+        ],
+        [
+          384.9320153628421,
+          329.45558086818295
+        ]
+      ],
+      "breath_command_mean": [
+        [
+          0.3574625741121667,
+          0.2254625741121663
+        ],
+        [
+          0.4887509795477327,
+          0.40533179476424663
+        ],
+        [
+          0.3377012909921649,
+          0.21946313504901482
+        ],
+        [
+          0.37938734723388057,
+          0.616894873749829
+        ],
+        [
+          0.2611676959260601,
+          0.3230631383542907
+        ],
+        [
+          0.39041767385070847,
+          0.6049027753488577
+        ]
+      ],
+      "input_file_presence": "present"
+    },
+    {
+      "id": "rapid_low_compliance",
+      "target_tv1_initial_mL": 360,
+      "target_tv1_final_mL": 410,
+      "target_tv2_initial_mL": 360,
+      "target_tv2_final_mL": 390,
+      "target_step_time_s": 8,
+      "patient1_resistance_cmH2O_per_Lps": 18,
+      "patient2_resistance_cmH2O_per_Lps": 20,
+      "patient1_compliance_L_per_cmH2O": 0.027,
+      "patient2_compliance_L_per_cmH2O": 0.03,
+      "respiratory_rate_bpm": 24,
+      "peep_cmH2O": 6,
+      "max_inspiratory_pressure_cmH2O": 35,
+      "valid": true,
+      "error": "",
+      "initial_window_s": [
+        3,
+        7.95
+      ],
+      "final_window_s": [
+        19,
+        24
+      ],
+      "initial_tidal_volume_mL": [
+        470.1382935696877,
+        484.92846025323706
+      ],
+      "final_tidal_volume_mL": [
+        499.24124236876185,
+        500.7794875768045
+      ],
+      "initial_target_mL": [
+        360,
+        360
+      ],
+      "final_target_mL": [
+        410,
+        390
+      ],
+      "initial_relative_error": [
+        0.30593970436024354,
+        0.3470235007034363
+      ],
+      "final_relative_error": [
+        0.21766156675307768,
+        0.2840499681456526
+      ],
+      "pressure_peep_cmH2O": [
+        6.000000000000061,
+        6.000000000000061
+      ],
+      "pressure_pip_cmH2O": [
+        26.556770112497365,
+        25.941119546913445
+      ],
+      "pressure_max_cmH2O": [
+        29.10635114689071,
+        28.762710148348223
+      ],
+      "flow_min_Lps": [
+        -3.886383824429073,
+        -3.643064674157349
+      ],
+      "flow_max_Lps": [
+        3.5296416780632134,
+        3.7709883599652168
+      ],
+      "command_initial_mean": [
+        0.5240796648461844,
+        0.5173235137868858
+      ],
+      "command_final_mean": [
+        0.5882329893170178,
+        0.5538036785484386
+      ],
+      "command_min": [
+        0.45,
+        0.45
+      ],
+      "command_max": [
+        0.6257382325738797,
+        0.5801072654474466
+      ],
+      "breath_tidal_volume_mL": [
+        [
+          496.5814179858565,
+          513.8511707254876
+        ],
+        [
+          453.24225214766136,
+          465.93068189526036
+        ],
+        [
+          471.3689040181729,
+          486.2609274881836
+        ],
+        [
+          461.6805920748053,
+          474.36679202004257
+        ],
+        [
+          519.8648885508331,
+          516.5035559284031
+        ],
+        [
+          489.27185759658846,
+          491.86763379538786
+        ],
+        [
+          505.0850370271402,
+          506.2891175709137
+        ],
+        [
+          496.8169059125096,
+          497.8233018573258
+        ],
+        [
+          501.1335855238344,
+          502.79302121916936
+        ]
+      ],
+      "breath_command_mean": [
+        [
+          0.48290069486671117,
+          0.4781738794326476
+        ],
+        [
+          0.5224965924974824,
+          0.5164462353178778
+        ],
+        [
+          0.5223425075637772,
+          0.5150638073708358
+        ],
+        [
+          0.5880287653452647,
+          0.5552601252750967
+        ],
+        [
+          0.5881220014670605,
+          0.5522920628746473
+        ],
+        [
+          0.5878136829848019,
+          0.554067512814961
+        ],
+        [
+          0.5878729623350308,
+          0.5530233472354339
+        ],
+        [
+          0.5878194737211225,
+          0.5536435679691356
+        ],
+        [
+          0.5878361839505254,
+          0.5532730192857793
+        ]
+      ],
+      "input_file_presence": "present"
+    },
+    {
+      "id": "slow_high_peep",
+      "target_tv1_initial_mL": 500,
+      "target_tv1_final_mL": 430,
+      "target_tv2_initial_mL": 420,
+      "target_tv2_final_mL": 480,
+      "target_step_time_s": 12,
+      "patient1_resistance_cmH2O_per_Lps": 8,
+      "patient2_resistance_cmH2O_per_Lps": 16,
+      "patient1_compliance_L_per_cmH2O": 0.06,
+      "patient2_compliance_L_per_cmH2O": 0.035,
+      "respiratory_rate_bpm": 12,
+      "peep_cmH2O": 10,
+      "max_inspiratory_pressure_cmH2O": 30,
+      "valid": true,
+      "error": "",
+      "initial_window_s": [
+        2,
+        11.95
+      ],
+      "final_window_s": [
+        14,
+        24
+      ],
+      "initial_tidal_volume_mL": [
+        954.5559460470079,
+        647.1494928697266
+      ],
+      "final_tidal_volume_mL": [
+        879.3191261123437,
+        654.6005828270833
+      ],
+      "initial_target_mL": [
+        500,
+        420
+      ],
+      "final_target_mL": [
+        430,
+        480
+      ],
+      "initial_relative_error": [
+        0.9091118920940158,
+        0.5408321258803014
+      ],
+      "final_relative_error": [
+        1.0449282002612645,
+        0.36375121422309015
+      ],
+      "pressure_peep_cmH2O": [
+        10.000000000000027,
+        10.000000000000027
+      ],
+      "pressure_pip_cmH2O": [
+        25.140983713433734,
+        28.37765340834409
+      ],
+      "pressure_max_cmH2O": [
+        26.865254561302834,
+        29.201228003538418
+      ],
+      "flow_min_Lps": [
+        -4.731230055062874,
+        -3.8771989154724626
+      ],
+      "flow_max_Lps": [
+        5.64930671087969,
+        3.461340900651786
+      ],
+      "command_initial_mean": [
+        0.4797582625435125,
+        0.40250385620052725
+      ],
+      "command_final_mean": [
+        0.367357239132476,
+        0.4995592069613202
+      ],
+      "command_min": [
+        0.02,
+        0.1114467541632016
+      ],
+      "command_max": [
+        0.7941809603557444,
+        0.7146495683363491
+      ],
+      "breath_tidal_volume_mL": [
+        [
+          877.0640466182517,
+          661.3392019701316
+        ],
+        [
+          403.5843559111388,
+          276.8813609500311
+        ],
+        [
+          967.0220498041418,
+          652.3592102512127
+        ],
+        [
+          334.48794220801244,
+          340.80226562294445
+        ]
+      ],
+      "breath_command_mean": [
+        [
+          0.2656616479749087,
+          0.22655485774771333
+        ],
+        [
+          0.5821972524885329,
+          0.49002386180894697
+        ],
+        [
+          0.2832215265209528,
+          0.3849614313987165
+        ],
+        [
+          0.479428578766177,
+          0.549994908872394
+        ]
+      ],
+      "input_file_presence": "present"
+    },
+    {
+      "id": "crossed_mechanics",
+      "target_tv1_initial_mL": 380,
+      "target_tv1_final_mL": 500,
+      "target_tv2_initial_mL": 500,
+      "target_tv2_final_mL": 330,
+      "target_step_time_s": 9,
+      "patient1_resistance_cmH2O_per_Lps": 22,
+      "patient2_resistance_cmH2O_per_Lps": 7,
+      "patient1_compliance_L_per_cmH2O": 0.03,
+      "patient2_compliance_L_per_cmH2O": 0.065,
+      "respiratory_rate_bpm": 18,
+      "peep_cmH2O": 7,
+      "max_inspiratory_pressure_cmH2O": 34,
+      "valid": true,
+      "error": "",
+      "initial_window_s": [
+        2.333333333333333,
+        8.95
+      ],
+      "final_window_s": [
+        17.333333333333332,
+        24
+      ],
+      "initial_tidal_volume_mL": [
+        511.5743193529904,
+        730.3938914907451
+      ],
+      "final_tidal_volume_mL": [
+        600.628914803125,
+        732.6647361334535
+      ],
+      "initial_target_mL": [
+        380,
+        500
+      ],
+      "final_target_mL": [
+        500,
+        330
+      ],
+      "initial_relative_error": [
+        0.346248208823659,
+        0.4607877829814902
+      ],
+      "final_relative_error": [
+        0.20125782960624997,
+        1.2201961701013744
+      ],
+      "pressure_peep_cmH2O": [
+        6.9999999999999964,
+        6.9999999999999964
+      ],
+      "pressure_pip_cmH2O": [
+        27.442507799039728,
+        21.40956071384657
+      ],
+      "pressure_max_cmH2O": [
+        29.522169692304406,
+        23.325140092599415
+      ],
+      "flow_min_Lps": [
+        -3.813426687265754,
+        -4.465074014395072
+      ],
+      "flow_max_Lps": [
+        3.081392301602586,
+        7.047367935592977
+      ],
+      "command_initial_mean": [
+        0.44679775035409924,
+        0.5263487057685713
+      ],
+      "command_final_mean": [
+        0.5908259033699758,
+        0.3559801485253418
+      ],
+      "command_min": [
+        0.3399401077971854,
+        0.17603725335891524
+      ],
+      "command_max": [
+        0.7338800351560414,
+        0.5342410896701425
+      ],
+      "breath_tidal_volume_mL": [
+        [
+          549.5394466835606,
+          809.5327628185099
+        ],
+        [
+          398.8734075659047,
+          716.0124814218634
+        ],
+        [
+          524.6173109416773,
+          741.3410877036113
+        ],
+        [
+          429.55172558893594,
+          729.2017345868265
+        ],
+        [
+          648.7689207464605,
+          481.1971988242159
+        ],
+        [
+          486.2246944742014,
+          739.3851604671295
+        ],
+        [
+          612.8760657902151,
+          485.86666104165465
+        ]
+      ],
+      "breath_command_mean": [
+        [
+          0.37750546022569076,
+          0.4920335588372174
+        ],
+        [
+          0.46890895750175776,
+          0.5272691688394234
+        ],
+        [
+          0.43875239971085955,
+          0.5293655459122625
+        ],
+        [
+          0.6162954312421842,
+          0.2957871531212634
+        ],
+        [
+          0.5648122583962956,
+          0.41183263315309837
+        ],
+        [
+          0.609620146937078,
+          0.30413301915270124
+        ],
+        [
+          0.566351440227346,
+          0.4086130599555612
+        ]
+      ],
+      "input_file_presence": "present"
+    },
+    {
+      "id": "joint_boundary",
+      "target_tv1_initial_mL": 320,
+      "target_tv1_final_mL": 520,
+      "target_tv2_initial_mL": 520,
+      "target_tv2_final_mL": 320,
+      "target_step_time_s": 11,
+      "patient1_resistance_cmH2O_per_Lps": 25,
+      "patient2_resistance_cmH2O_per_Lps": 23,
+      "patient1_compliance_L_per_cmH2O": 0.026,
+      "patient2_compliance_L_per_cmH2O": 0.069,
+      "respiratory_rate_bpm": 21,
+      "peep_cmH2O": 8,
+      "max_inspiratory_pressure_cmH2O": 35,
+      "valid": true,
+      "error": "",
+      "initial_window_s": [
+        5.285714285714286,
+        10.95
+      ],
+      "final_window_s": [
+        18.285714285714285,
+        24
+      ],
+      "initial_tidal_volume_mL": [
+        429.280789566452,
+        756.8468035902285
+      ],
+      "final_tidal_volume_mL": [
+        554.7626433019199,
+        551.3545890343029
+      ],
+      "initial_target_mL": [
+        320,
+        520
+      ],
+      "final_target_mL": [
+        520,
+        320
+      ],
+      "initial_relative_error": [
+        0.34150246739516243,
+        0.45547462228890107
+      ],
+      "final_relative_error": [
+        0.06685123711907666,
+        0.7229830907321965
+      ],
+      "pressure_peep_cmH2O": [
+        7.999999999999931,
+        7.999999999999931
+      ],
+      "pressure_pip_cmH2O": [
+        30.177041728258594,
+        27.11306876953948
+      ],
+      "pressure_max_cmH2O": [
+        31.708539228995065,
+        28.26024613264176
+      ],
+      "flow_min_Lps": [
+        -3.7558720506065484,
+        -2.6201303038669974
+      ],
+      "flow_max_Lps": [
+        2.038350231364015,
+        4.691992378815648
+      ],
+      "command_initial_mean": [
+        0.4434558656886304,
+        0.6063674482577679
+      ],
+      "command_final_mean": [
+        0.7138310638196121,
+        0.4020633727700765
+      ],
+      "command_min": [
+        0.3346118574354282,
+        0.30752561757063557
+      ],
+      "command_max": [
+        0.8314533689211097,
+        0.6870716082760597
+      ],
+      "breath_tidal_volume_mL": [
+        [
+          501.77044449888416,
+          692.0449138180597
+        ],
+        [
+          354.0127676521406,
+          746.6728516958676
+        ],
+        [
+          440.3601944650898,
+          628.1586897499556
+        ],
+        [
+          391.92992427179973,
+          762.1188503189641
+        ],
+        [
+          420.11768794124487,
+          612.6586309953595
+        ],
+        [
+          612.2430830618836,
+          457.6916619391707
+        ],
+        [
+          547.8953322299178,
+          605.8191961297637
+        ],
+        [
+          563.8052546314074,
+          477.73014623044446
+        ]
+      ],
+      "breath_command_mean": [
+        [
+          0.374150451740771,
+          0.59563295678854
+        ],
+        [
+          0.442425065436234,
+          0.5803349816633712
+        ],
+        [
+          0.4386259989597409,
+          0.6342051166700026
+        ],
+        [
+          0.44330391889515514,
+          0.5740142277714243
+        ],
+        [
+          0.7048732383820353,
+          0.37864567172873764
+        ],
+        [
+          0.7421973338485305,
+          0.43702900905077957
+        ],
+        [
+          0.7185745328667399,
+          0.3934050828287255
+        ],
+        [
+          0.7097509662654956,
+          0.42160783089003256
+        ]
+      ],
+      "input_file_presence": "present"
+    }
+  ],
+  "normalization": {
+    "scenarios_source": "evidence",
+    "scorer_total_or_metrics_modified": false
+  },
+  "policy_id": "simuverity-101-v1:xmed-03:scoring",
+  "evaluation_policy_id": "simuverity-101-v1:xmed-03:scoring"
+}

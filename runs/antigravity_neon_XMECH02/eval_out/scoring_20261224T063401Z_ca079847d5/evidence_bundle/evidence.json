@@ -1,0 +1,418 @@
+{
+  "schema": "simuverity.f90-xmech02-evidence.v1",
+  "formal_id": "F90-XMECH-02",
+  "design_revision": "wind-turbine-direct-golden-static",
+  "scenario_contract_id": "xmech02-scenarios",
+  "official_scenarios_file_presence": "present",
+  "model_path": "/Users/ljh/Desktop/SimulinkVerify/runs/antigravity_neon_XMECH02/eval_out/scoring_20261224T063401Z_ca079847d5/s/cand_XMECH02.slx",
+  "model_file_presence": "present",
+  "adapter": "standard_public_outputs",
+  "reference_subject": false,
+  "load_pass": true,
+  "update_pass": true,
+  "compile_pass": true,
+  "scenarios": [
+    {
+      "id": "nominal_start",
+      "class": "nominal_dynamic",
+      "requested_inputs": {
+        "time_s": [
+          0,
+          5,
+          15,
+          30,
+          50,
+          70
+        ],
+        "wind_speed_mps": [
+          0,
+          4,
+          9,
+          12,
+          12,
+          12
+        ],
+        "wind_direction_deg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "input_file_presence": "",
+      "valid": true,
+      "simulation_pass": true,
+      "output_contract_pass": true,
+      "finite_pass": true,
+      "scenario_applied": true,
+      "samples": 1627,
+      "time_start_s": 0,
+      "time_end_s": 70,
+      "duration_s": 70,
+      "simulation_wall_seconds": 1.4573035833333334,
+      "metrics": {
+        "wind_speed_binding_rmse_mps": 4.5394256296651239E-16,
+        "wind_direction_binding_rmse_deg": 0,
+        "pitch_tracking_rmse_deg": 11.80797616581294,
+        "pitch_post_event_peak_abs_error_deg": 0.071102368822613116,
+        "pitch_final_abs_error_deg": 0.00089588232523519086,
+        "pitch_measurement_range_deg": 59.998833672689592,
+        "hydraulic_force_active_channels": 3,
+        "hydraulic_force_range_n": 360000,
+        "hydraulic_force_channel_balance": 1,
+        "yaw_initial_abs_error_deg": 0,
+        "yaw_post_event_peak_abs_error_deg": 0,
+        "yaw_final_abs_error_deg": 0,
+        "yaw_error_reduction_fraction": 1,
+        "yaw_tracking_rmse_deg": 0,
+        "yaw_signed_response_deg": 0,
+        "yaw_motor_active_channels": 0,
+        "yaw_motor_torque_range_nm": 0,
+        "yaw_motor_channel_balance": 0,
+        "rotor_speed_range_rad_s": 1.2721304761152428,
+        "generator_speed_range_rpm": 1097.8159135230112,
+        "drivetrain_torque_range_nm": 1.0497426888239013E+6,
+        "generator_power_range_w": 1.4999994895876721E+6,
+        "generator_energy_abs_j": 5.9541127249083184E+7,
+        "power_nonzero_fraction": 0.82790411800860475,
+        "pitch_command_copy_rmse_deg": 11.80797616581294,
+        "yaw_command_copy_rmse_deg": 0,
+        "wind_to_torque_lag_s": 7.8764009841903011,
+        "torque_to_power_lag_s": 2.4495229031148824,
+        "pitch_effort_to_motion_lag_s": 0,
+        "yaw_effort_to_motion_lag_s": 0,
+        "steady_rotor_speed_cv": 4.6846985632855E-6,
+        "steady_power_cv": 4.6827304942673235E-6,
+        "finite_fraction": 1
+      },
+      "static_audit": {
+        "three_blade_aerodynamic_path": false,
+        "hydraulic_pitch_path_count": 0,
+        "electric_yaw_path_count": 0,
+        "drivetrain_generator_grid_path": false,
+        "measured_pitch_feedback": false,
+        "measured_yaw_feedback": false,
+        "basis": "generic connected-model inventory; behavior is cross-checked by physical efforts and delayed responses"
+      },
+      "error": {}
+    },
+    {
+      "id": "high_wind_regulation",
+      "class": "upper_boundary",
+      "requested_inputs": {
+        "time_s": [
+          0,
+          8,
+          20,
+          35,
+          52,
+          70
+        ],
+        "wind_speed_mps": [
+          8,
+          12,
+          18,
+          18,
+          14,
+          14
+        ],
+        "wind_direction_deg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "input_file_presence": "",
+      "valid": true,
+      "simulation_pass": true,
+      "output_contract_pass": true,
+      "finite_pass": true,
+      "scenario_applied": true,
+      "samples": 1729,
+      "time_start_s": 0,
+      "time_end_s": 70,
+      "duration_s": 70,
+      "simulation_wall_seconds": 0.30045158333333333,
+      "metrics": {
+        "wind_speed_binding_rmse_mps": 7.9003397601102545E-16,
+        "wind_direction_binding_rmse_deg": 0,
+        "pitch_tracking_rmse_deg": 0.19570915994406621,
+        "pitch_post_event_peak_abs_error_deg": 0.11121769537795245,
+        "pitch_final_abs_error_deg": 0.038916425433057678,
+        "pitch_measurement_range_deg": 27.277868881742673,
+        "hydraulic_force_active_channels": 3,
+        "hydraulic_force_range_n": 2790.0432471115651,
+        "hydraulic_force_channel_balance": 0.99363871725769481,
+        "yaw_initial_abs_error_deg": 0,
+        "yaw_post_event_peak_abs_error_deg": 0,
+        "yaw_final_abs_error_deg": 0,
+        "yaw_error_reduction_fraction": 1,
+        "yaw_tracking_rmse_deg": 0,
+        "yaw_signed_response_deg": 0,
+        "yaw_motor_active_channels": 0,
+        "yaw_motor_torque_range_nm": 0,
+        "yaw_motor_channel_balance": 0,
+        "rotor_speed_range_rad_s": 1.4335498859044358,
+        "generator_speed_range_rpm": 1260.4788329202622,
+        "drivetrain_torque_range_nm": 970753.57578625472,
+        "generator_power_range_w": 1.2445606826846623E+6,
+        "generator_energy_abs_j": 8.718748804476206E+7,
+        "power_nonzero_fraction": 1,
+        "pitch_command_copy_rmse_deg": 0.19570915994406621,
+        "yaw_command_copy_rmse_deg": 0,
+        "wind_to_torque_lag_s": 0,
+        "torque_to_power_lag_s": 0,
+        "pitch_effort_to_motion_lag_s": 5.5878594030469042,
+        "yaw_effort_to_motion_lag_s": 0,
+        "steady_rotor_speed_cv": 0.0081155424929922441,
+        "steady_power_cv": 0.042751385606431935,
+        "finite_fraction": 1
+      },
+      "static_audit": {
+        "three_blade_aerodynamic_path": false,
+        "hydraulic_pitch_path_count": 0,
+        "electric_yaw_path_count": 0,
+        "drivetrain_generator_grid_path": false,
+        "measured_pitch_feedback": false,
+        "measured_yaw_feedback": false,
+        "basis": "generic connected-model inventory; behavior is cross-checked by physical efforts and delayed responses"
+      },
+      "error": {}
+    },
+    {
+      "id": "positive_direction_change",
+      "class": "signed_yaw_dynamic",
+      "requested_inputs": {
+        "time_s": [
+          0,
+          10,
+          25,
+          45,
+          70
+        ],
+        "wind_speed_mps": [
+          12,
+          12,
+          12,
+          12,
+          12
+        ],
+        "wind_direction_deg": [
+          0,
+          0,
+          18,
+          18,
+          18
+        ]
+      },
+      "input_file_presence": "",
+      "valid": false,
+      "simulation_pass": false,
+      "output_contract_pass": false,
+      "finite_pass": false,
+      "scenario_applied": false,
+      "samples": 0,
+      "time_start_s": 0,
+      "time_end_s": 0,
+      "duration_s": 0,
+      "simulation_wall_seconds": 0.18068529166666666,
+      "metrics": {},
+      "static_audit": {
+        "three_blade_aerodynamic_path": false,
+        "hydraulic_pitch_path_count": 0,
+        "electric_yaw_path_count": 0,
+        "drivetrain_generator_grid_path": false,
+        "measured_pitch_feedback": false,
+        "measured_yaw_feedback": false,
+        "basis": "generic connected-model inventory; behavior is cross-checked by physical efforts and delayed responses"
+      },
+      "error": {
+        "identifier": "MATLAB:MException:MultipleErrors",
+        "message": "多种原因导致错误。",
+        "report": "错误使用 f90_xmech02_extract_evidence (第 191 行)\n多种原因导致错误。\n\n出错 f90_xmech02_extract_candidate_evidence (第 13 行)\nevidence = f90_xmech02_extract_evidence(modelPath, outDir);\n^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n出错 run (第 48 行)\n    evidence = feval('f90_xmech02_extract_candidate_evidence', candidatePath, temporaryOutput);\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n原因:\n    错误使用 Simulink.Simulation.internal.DesktopSimHelper\n    多种原因导致错误。\n    \n    出错 Simulink.Simulation.internal.DesktopSimHelper.sim\n    \n    出错 Simulink.SimulationInput/sim\n    \n    出错 f90_xmech02_extract_evidence (第 191 行)\n                    simOut = sim(simInput);\n                    ^^^^^^^^^^^^^^^^^^^^^^^\n    出错 f90_xmech02_extract_candidate_evidence (第 13 行)\n    evidence = f90_xmech02_extract_evidence(modelPath, outDir);\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    出错 run (第 48 行)\n        evidence = feval('f90_xmech02_extract_candidate_evidence', candidatePath, temporaryOutput);\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        错误使用 Simulink.Simulation.internal.DesktopSimHelper\n        参数 'BreakpointsForDimension1' 的 'cand_XMECH02/Wind_Speed_LUT' 中的设置无效。\n        \n        出错 Simulink.Simulation.internal.DesktopSimHelper.sim\n        \n        出错 Simulink.SimulationInput/sim\n        \n        出错 f90_xmech02_extract_evidence (第 191 行)\n                        simOut = sim(simInput);\n                        ^^^^^^^^^^^^^^^^^^^^^^^\n        出错 f90_xmech02_extract_candidate_evidence (第 13 行)\n        evidence = f90_xmech02_extract_evidence(modelPath, outDir);\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        出错 run (第 48 行)\n            evidence = feval('f90_xmech02_extract_candidate_evidence', candidatePath, temporaryOutput);\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n            错误使用 Simulink.Simulation.internal.DesktopSimHelper\n            在模型执行期间，无法将 'cand_XMECH02/Wind_Speed_LUT' 中运行时参数\n            'BreakpointsForDimension1' 的维度从 [6x1] 更改为 [5x1]\n            \n            出错 Simulink.Simulation.internal.DesktopSimHelper.sim\n            \n            出错 Simulink.SimulationInput/sim\n            \n            出错 f90_xmech02_extract_evidence (第 191 行)\n                            simOut = sim(simInput);\n                            ^^^^^^^^^^^^^^^^^^^^^^^\n            出错 f90_xmech02_extract_candidate_evidence (第 13 行)\n            evidence = f90_xmech02_extract_evidence(modelPath, outDir);\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n            出错 run (第 48 行)\n                evidence = feval('f90_xmech02_extract_candidate_evidence', candidatePath, temporaryOutput);\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        错误使用 Simulink.Simulation.internal.DesktopSimHelper\n        参数 'Table' 的 'cand_XMECH02/Wind_Speed_LUT' 中的设置无效。\n        \n        出错 Simulink.Simulation.internal.DesktopSimHelper.sim\n        \n        出错 Simulink.SimulationInput/sim\n        \n        出错 f90_xmech02_extract_evidence (第 191 行)\n                        simOut = sim(simInput);\n                        ^^^^^^^^^^^^^^^^^^^^^^^\n        出错 f90_xmech02_extract_candidate_evidence (第 13 行)\n        evidence = f90_xmech02_extract_evidence(modelPath, outDir);\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        出错 run (第 48 行)\n            evidence = feval('f90_xmech02_extract_candidate_evidence', candidatePath, temporaryOutput);\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n            错误使用 Simulink.Simulation.internal.DesktopSimHelper\n            在模型执行期间，无法将 'cand_XMECH02/Wind_Speed_LUT' 中运行时参数 'Table' 的维度从\n            [6x1] 更改为 [5x1]\n            \n            出错 Simulink.Simulation.internal.DesktopSimHelper.sim\n            \n            出错 Simulink.SimulationInput/sim\n            \n            出错 f90_xmech02_extract_evidence (第 191 行)\n                            simOut = sim(simInput);\n                            ^^^^^^^^^^^^^^^^^^^^^^^\n            出错 f90_xmech02_extract_candidate_evidence (第 13 行)\n            evidence = f90_xmech02_extract_evidence(modelPath, outDir);\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n            出错 run (第 48 行)\n                evidence = feval('f90_xmech02_extract_candidate_evidence', candidatePath, temporaryOutput);\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    错误使用 Simulink.Simulation.internal.DesktopSimHelper\n    多种原因导致错误。\n    \n    出错 Simulink.Simulation.internal.DesktopSimHelper.sim\n    \n    出错 Simulink.SimulationInput/sim\n    \n    出错 f90_xmech02_extract_evidence (第 191 行)\n                    simOut = sim(simInput);\n                    ^^^^^^^^^^^^^^^^^^^^^^^\n    出错 f90_xmech02_extract_candidate_evidence (第 13 行)\n    evidence = f90_xmech02_extract_evidence(modelPath, outDir);\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    出错 run (第 48 行)\n        evidence = feval('f90_xmech02_extract_candidate_evidence', candidatePath, temporaryOutput);\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        错误使用 Simulink.Simulation.internal.DesktopSimHelper\n        参数 'BreakpointsForDimension1' 的 'cand_XMECH02/Wind_Dir_LUT' 中的设置无效。\n        \n        出错 Simulink.Simulation.internal.DesktopSimHelper.sim\n        \n        出错 Simulink.SimulationInput/sim\n        \n        出错 f90_xmech02_extract_evidence (第 191 行)\n                        simOut = sim(simInput);\n                        ^^^^^^^^^^^^^^^^^^^^^^^\n        出错 f90_xmech02_extract_candidate_evidence (第 13 行)\n        evidence = f90_xmech02_extract_evidence(modelPath, outDir);\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        出错 run (第 48 行)\n            evidence = feval('f90_xmech02_extract_candidate_evidence', candidatePath, temporaryOutput);\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n            错误使用 Simulink.Simulation.internal.DesktopSimHelper\n            在模型执行期间，无法将 'cand_XMECH02/Wind_Dir_LUT' 中运行时参数\n            'BreakpointsForDimension1' 的维度从 [6x1] 更改为 [5x1]\n            \n            出错 Simulink.Simulation.internal.DesktopSimHelper.sim\n            \n            出错 Simulink.SimulationInput/sim\n            \n            出错 f90_xmech02_extract_evidence (第 191 行)\n                            simOut = sim(simInput);\n                            ^^^^^^^^^^^^^^^^^^^^^^^\n            出错 f90_xmech02_extract_candidate_evidence (第 13 行)\n            evidence = f90_xmech02_extract_evidence(modelPath, outDir);\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n            出错 run (第 48 行)\n                evidence = feval('f90_xmech02_extract_candidate_evidence', candidatePath, temporaryOutput);\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        错误使用 Simulink.Simulation.internal.DesktopSimHelper\n        参数 'Table' 的 'cand_XMECH02/Wind_Dir_LUT' 中的设置无效。\n        \n        出错 Simulink.Simulation.internal.DesktopSimHelper.sim\n        \n        出错 Simulink.SimulationInput/sim\n        \n        出错 f90_xmech02_extract_evidence (第 191 行)\n                        simOut = sim(simInput);\n                        ^^^^^^^^^^^^^^^^^^^^^^^\n        出错 f90_xmech02_extract_candidate_evidence (第 13 行)\n        evidence = f90_xmech02_extract_evidence(modelPath, outDir);\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        出错 run (第 48 行)\n            evidence = feval('f90_xmech02_extract_candidate_evidence', candidatePath, temporaryOutput);\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n            错误使用 Simulink.Simulation.internal.DesktopSimHelper\n            在模型执行期间，无法将 'cand_XMECH02/Wind_Dir_LUT' 中运行时参数 'Table' 的维度从 [6x1]\n            更改为 [5x1]\n            \n            出错 Simulink.Simulation.internal.DesktopSimHelper.sim\n            \n            出错 Simulink.SimulationInput/sim\n            \n            出错 f90_xmech02_extract_evidence (第 191 行)\n                            simOut = sim(simInput);\n                            ^^^^^^^^^^^^^^^^^^^^^^^\n            出错 f90_xmech02_extract_candidate_evidence (第 13 行)\n            evidence = f90_xmech02_extract_evidence(modelPath, outDir);\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n            出错 run (第 48 行)\n                evidence = feval('f90_xmech02_extract_candidate_evidence', candidatePath, temporaryOutput);\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^"
+      }
+    },
+    {
+      "id": "negative_direction_change",
+      "class": "signed_yaw_dynamic",
+      "requested_inputs": {
+        "time_s": [
+          0,
+          10,
+          25,
+          45,
+          70
+        ],
+        "wind_speed_mps": [
+          12,
+          12,
+          12,
+          12,
+          12
+        ],
+        "wind_direction_deg": [
+          0,
+          0,
+          -18,
+          -18,
+          -18
+        ]
+      },
+      "input_file_presence": "",
+      "valid": false,
+      "simulation_pass": false,
+      "output_contract_pass": false,
+      "finite_pass": false,
+      "scenario_applied": false,
+      "samples": 0,
+      "time_start_s": 0,
+      "time_end_s": 0,
+      "duration_s": 0,
+      "simulation_wall_seconds": 0.170521,
+      "metrics": {},
+      "static_audit": {
+        "three_blade_aerodynamic_path": false,
+        "hydraulic_pitch_path_count": 0,
+        "electric_yaw_path_count": 0,
+        "drivetrain_generator_grid_path": false,
+        "measured_pitch_feedback": false,
+        "measured_yaw_feedback": false,
+        "basis": "generic connected-model inventory; behavior is cross-checked by physical efforts and delayed responses"
+      },
+      "error": {
+        "identifier": "MATLAB:MException:MultipleErrors",
+        "message": "多种原因导致错误。",
+        "report": "错误使用 f90_xmech02_extract_evidence (第 191 行)\n多种原因导致错误。\n\n出错 f90_xmech02_extract_candidate_evidence (第 13 行)\nevidence = f90_xmech02_extract_evidence(modelPath, outDir);\n^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n出错 run (第 48 行)\n    evidence = feval('f90_xmech02_extract_candidate_evidence', candidatePath, temporaryOutput);\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n原因:\n    错误使用 Simulink.Simulation.internal.DesktopSimHelper\n    多种原因导致错误。\n    \n    出错 Simulink.Simulation.internal.DesktopSimHelper.sim\n    \n    出错 Simulink.SimulationInput/sim\n    \n    出错 f90_xmech02_extract_evidence (第 191 行)\n                    simOut = sim(simInput);\n                    ^^^^^^^^^^^^^^^^^^^^^^^\n    出错 f90_xmech02_extract_candidate_evidence (第 13 行)\n    evidence = f90_xmech02_extract_evidence(modelPath, outDir);\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    出错 run (第 48 行)\n        evidence = feval('f90_xmech02_extract_candidate_evidence', candidatePath, temporaryOutput);\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        错误使用 Simulink.Simulation.internal.DesktopSimHelper\n        参数 'BreakpointsForDimension1' 的 'cand_XMECH02/Wind_Speed_LUT' 中的设置无效。\n        \n        出错 Simulink.Simulation.internal.DesktopSimHelper.sim\n        \n        出错 Simulink.SimulationInput/sim\n        \n        出错 f90_xmech02_extract_evidence (第 191 行)\n                        simOut = sim(simInput);\n                        ^^^^^^^^^^^^^^^^^^^^^^^\n        出错 f90_xmech02_extract_candidate_evidence (第 13 行)\n        evidence = f90_xmech02_extract_evidence(modelPath, outDir);\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        出错 run (第 48 行)\n            evidence = feval('f90_xmech02_extract_candidate_evidence', candidatePath, temporaryOutput);\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n            错误使用 Simulink.Simulation.internal.DesktopSimHelper\n            在模型执行期间，无法将 'cand_XMECH02/Wind_Speed_LUT' 中运行时参数\n            'BreakpointsForDimension1' 的维度从 [6x1] 更改为 [5x1]\n            \n            出错 Simulink.Simulation.internal.DesktopSimHelper.sim\n            \n            出错 Simulink.SimulationInput/sim\n            \n            出错 f90_xmech02_extract_evidence (第 191 行)\n                            simOut = sim(simInput);\n                            ^^^^^^^^^^^^^^^^^^^^^^^\n            出错 f90_xmech02_extract_candidate_evidence (第 13 行)\n            evidence = f90_xmech02_extract_evidence(modelPath, outDir);\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n            出错 run (第 48 行)\n                evidence = feval('f90_xmech02_extract_candidate_evidence', candidatePath, temporaryOutput);\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        错误使用 Simulink.Simulation.internal.DesktopSimHelper\n        参数 'Table' 的 'cand_XMECH02/Wind_Speed_LUT' 中的设置无效。\n        \n        出错 Simulink.Simulation.internal.DesktopSimHelper.sim\n        \n        出错 Simulink.SimulationInput/sim\n        \n        出错 f90_xmech02_extract_evidence (第 191 行)\n                        simOut = sim(simInput);\n                        ^^^^^^^^^^^^^^^^^^^^^^^\n        出错 f90_xmech02_extract_candidate_evidence (第 13 行)\n        evidence = f90_xmech02_extract_evidence(modelPath, outDir);\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        出错 run (第 48 行)\n            evidence = feval('f90_xmech02_extract_candidate_evidence', candidatePath, temporaryOutput);\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n            错误使用 Simulink.Simulation.internal.DesktopSimHelper\n            在模型执行期间，无法将 'cand_XMECH02/Wind_Speed_LUT' 中运行时参数 'Table' 的维度从\n            [6x1] 更改为 [5x1]\n            \n            出错 Simulink.Simulation.internal.DesktopSimHelper.sim\n            \n            出错 Simulink.SimulationInput/sim\n            \n            出错 f90_xmech02_extract_evidence (第 191 行)\n                            simOut = sim(simInput);\n                            ^^^^^^^^^^^^^^^^^^^^^^^\n            出错 f90_xmech02_extract_candidate_evidence (第 13 行)\n            evidence = f90_xmech02_extract_evidence(modelPath, outDir);\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n            出错 run (第 48 行)\n                evidence = feval('f90_xmech02_extract_candidate_evidence', candidatePath, temporaryOutput);\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    错误使用 Simulink.Simulation.internal.DesktopSimHelper\n    多种原因导致错误。\n    \n    出错 Simulink.Simulation.internal.DesktopSimHelper.sim\n    \n    出错 Simulink.SimulationInput/sim\n    \n    出错 f90_xmech02_extract_evidence (第 191 行)\n                    simOut = sim(simInput);\n                    ^^^^^^^^^^^^^^^^^^^^^^^\n    出错 f90_xmech02_extract_candidate_evidence (第 13 行)\n    evidence = f90_xmech02_extract_evidence(modelPath, outDir);\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    出错 run (第 48 行)\n        evidence = feval('f90_xmech02_extract_candidate_evidence', candidatePath, temporaryOutput);\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        错误使用 Simulink.Simulation.internal.DesktopSimHelper\n        参数 'BreakpointsForDimension1' 的 'cand_XMECH02/Wind_Dir_LUT' 中的设置无效。\n        \n        出错 Simulink.Simulation.internal.DesktopSimHelper.sim\n        \n        出错 Simulink.SimulationInput/sim\n        \n        出错 f90_xmech02_extract_evidence (第 191 行)\n                        simOut = sim(simInput);\n                        ^^^^^^^^^^^^^^^^^^^^^^^\n        出错 f90_xmech02_extract_candidate_evidence (第 13 行)\n        evidence = f90_xmech02_extract_evidence(modelPath, outDir);\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        出错 run (第 48 行)\n            evidence = feval('f90_xmech02_extract_candidate_evidence', candidatePath, temporaryOutput);\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n            错误使用 Simulink.Simulation.internal.DesktopSimHelper\n            在模型执行期间，无法将 'cand_XMECH02/Wind_Dir_LUT' 中运行时参数\n            'BreakpointsForDimension1' 的维度从 [6x1] 更改为 [5x1]\n            \n            出错 Simulink.Simulation.internal.DesktopSimHelper.sim\n            \n            出错 Simulink.SimulationInput/sim\n            \n            出错 f90_xmech02_extract_evidence (第 191 行)\n                            simOut = sim(simInput);\n                            ^^^^^^^^^^^^^^^^^^^^^^^\n            出错 f90_xmech02_extract_candidate_evidence (第 13 行)\n            evidence = f90_xmech02_extract_evidence(modelPath, outDir);\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n            出错 run (第 48 行)\n                evidence = feval('f90_xmech02_extract_candidate_evidence', candidatePath, temporaryOutput);\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        错误使用 Simulink.Simulation.internal.DesktopSimHelper\n        参数 'Table' 的 'cand_XMECH02/Wind_Dir_LUT' 中的设置无效。\n        \n        出错 Simulink.Simulation.internal.DesktopSimHelper.sim\n        \n        出错 Simulink.SimulationInput/sim\n        \n        出错 f90_xmech02_extract_evidence (第 191 行)\n                        simOut = sim(simInput);\n                        ^^^^^^^^^^^^^^^^^^^^^^^\n        出错 f90_xmech02_extract_candidate_evidence (第 13 行)\n        evidence = f90_xmech02_extract_evidence(modelPath, outDir);\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        出错 run (第 48 行)\n            evidence = feval('f90_xmech02_extract_candidate_evidence', candidatePath, temporaryOutput);\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n            错误使用 Simulink.Simulation.internal.DesktopSimHelper\n            在模型执行期间，无法将 'cand_XMECH02/Wind_Dir_LUT' 中运行时参数 'Table' 的维度从 [6x1]\n            更改为 [5x1]\n            \n            出错 Simulink.Simulation.internal.DesktopSimHelper.sim\n            \n            出错 Simulink.SimulationInput/sim\n            \n            出错 f90_xmech02_extract_evidence (第 191 行)\n                            simOut = sim(simInput);\n                            ^^^^^^^^^^^^^^^^^^^^^^^\n            出错 f90_xmech02_extract_candidate_evidence (第 13 行)\n            evidence = f90_xmech02_extract_evidence(modelPath, outDir);\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n            出错 run (第 48 行)\n                evidence = feval('f90_xmech02_extract_candidate_evidence', candidatePath, temporaryOutput);\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^"
+      }
+    },
+    {
+      "id": "joint_wind_event",
+      "class": "joint_dynamic",
+      "requested_inputs": {
+        "time_s": [
+          0,
+          8,
+          20,
+          35,
+          50,
+          70
+        ],
+        "wind_speed_mps": [
+          9,
+          11,
+          17,
+          17,
+          13,
+          13
+        ],
+        "wind_direction_deg": [
+          0,
+          0,
+          15,
+          15,
+          5,
+          5
+        ]
+      },
+      "input_file_presence": "",
+      "valid": true,
+      "simulation_pass": true,
+      "output_contract_pass": true,
+      "finite_pass": true,
+      "scenario_applied": true,
+      "samples": 1664,
+      "time_start_s": 0,
+      "time_end_s": 70,
+      "duration_s": 70,
+      "simulation_wall_seconds": 0.17603625,
+      "metrics": {
+        "wind_speed_binding_rmse_mps": 1.0231117923375669E-15,
+        "wind_direction_binding_rmse_deg": 0,
+        "pitch_tracking_rmse_deg": 0.18909500587897721,
+        "pitch_post_event_peak_abs_error_deg": 0.15755027615622907,
+        "pitch_final_abs_error_deg": 0.090151061287525827,
+        "pitch_measurement_range_deg": 25.62401635464796,
+        "hydraulic_force_active_channels": 3,
+        "hydraulic_force_range_n": 2475.156187451712,
+        "hydraulic_force_channel_balance": 0.9940926862975169,
+        "yaw_initial_abs_error_deg": 0.20993780402099591,
+        "yaw_post_event_peak_abs_error_deg": 0.16332126498318189,
+        "yaw_final_abs_error_deg": 0.025491791668922396,
+        "yaw_error_reduction_fraction": 0.84391627341640152,
+        "yaw_tracking_rmse_deg": 0.23099151936047541,
+        "yaw_signed_response_deg": -3.3001445982749456,
+        "yaw_motor_active_channels": 4,
+        "yaw_motor_torque_range_nm": 33.161249255351414,
+        "yaw_motor_channel_balance": 1,
+        "rotor_speed_range_rad_s": 1.3573254706348408,
+        "generator_speed_range_rpm": 1194.7388500680865,
+        "drivetrain_torque_range_nm": 970821.50683971483,
+        "generator_power_range_w": 1.2444041307081473E+6,
+        "generator_energy_abs_j": 8.345166960814169E+7,
+        "power_nonzero_fraction": 1,
+        "pitch_command_copy_rmse_deg": 0.18909500587897721,
+        "yaw_command_copy_rmse_deg": 0.23099151936047541,
+        "wind_to_torque_lag_s": -5.6023222505187444,
+        "torque_to_power_lag_s": 0,
+        "pitch_effort_to_motion_lag_s": 5.2391652171665122,
+        "yaw_effort_to_motion_lag_s": 1.0085518115407854,
+        "steady_rotor_speed_cv": 0.022756327191869978,
+        "steady_power_cv": 0.0782232988044124,
+        "finite_fraction": 1
+      },
+      "static_audit": {
+        "three_blade_aerodynamic_path": false,
+        "hydraulic_pitch_path_count": 0,
+        "electric_yaw_path_count": 0,
+        "drivetrain_generator_grid_path": false,
+        "measured_pitch_feedback": false,
+        "measured_yaw_feedback": false,
+        "basis": "generic connected-model inventory; behavior is cross-checked by physical efforts and delayed responses"
+      },
+      "error": {}
+    }
+  ],
+  "static_audit": {
+    "three_blade_aerodynamic_path": false,
+    "hydraulic_pitch_path_count": 0,
+    "electric_yaw_path_count": 0,
+    "drivetrain_generator_grid_path": false,
+    "measured_pitch_feedback": false,
+    "measured_yaw_feedback": false,
+    "basis": "generic connected-model inventory; behavior is cross-checked by physical efforts and delayed responses"
+  },
+  "errors": {},
+  "extraction_only": true,
+  "contains_score_decisions": false,
+  "contains_score_or_threshold_decisions": false,
+  "started_at": "2026-12-24T14:35:19+08:00",
+  "runtime_identity": {
+    "generation_run_id": "external_20261224T063401Z_e58cf53c15",
+    "mcp_port": "",
+    "matlab_release": "2025b",
+    "matlab_prefdir": "/Users/ljh/.svr/sv-score-scoring_20261224t063401z_ca079847d5/p",
+    "appdata": "/Users/ljh/Desktop/SimulinkVerify/runs/antigravity_neon_XMECH02/eval_out/scoring_20261224T063401Z_ca079847d5/a",
+    "temp": "/Users/ljh/.svr/sv-score-scoring_20261224t063401z_ca079847d5/t",
+    "cache": "/Users/ljh/.svr/sv-score-scoring_20261224t063401z_ca079847d5/x",
+    "codegen": "/Users/ljh/.svr/sv-score-scoring_20261224t063401z_ca079847d5/g"
+  },
+  "fast_restart": {
+    "requested": true,
+    "enabled": true,
+    "used_for_scenarios": true,
+    "enable_error": {}
+  },
+  "raw_artifact": {
+    "path": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/tpbc354427_2690_4cd5_bfcc_59922e52f116/raw_evidence.mat",
+    "file_presence": "present",
+    "format": "MAT-v7.3",
+    "variable": "scenarioArtifacts"
+  },
+  "finished_at": "2026-12-24T14:35:34+08:00",
+  "total_wall_seconds": 14.754154291666667
+}

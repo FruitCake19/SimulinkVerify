@@ -1,0 +1,1 @@
+{"public_input_names":["wind_time_s","wind_speed_mps","wind_direction_deg"],"schema":"simuverity.clean-replay-public-inputs.v1","task_id":"XMECH-02"}

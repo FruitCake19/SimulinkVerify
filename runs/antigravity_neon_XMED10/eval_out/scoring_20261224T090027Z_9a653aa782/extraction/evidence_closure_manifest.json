@@ -1,0 +1,55 @@
+{
+  "schema": "simuverity.evidence-closure-manifest.v1",
+  "task_id": "XMED-10",
+  "evidence_file": "evidence.json",
+  "files": [
+    {
+      "path": "scenarios/scenario_high_body_mass_target50.json",
+      "size_bytes": 1916
+    },
+    {
+      "path": "scenarios/scenario_low_body_mass_target50.json",
+      "size_bytes": 1914
+    },
+    {
+      "path": "scenarios/scenario_nominal_adult_target44.json",
+      "size_bytes": 1912
+    },
+    {
+      "path": "scenarios/scenario_nominal_adult_target50.json",
+      "size_bytes": 1899
+    },
+    {
+      "path": "scenarios/scenario_older_adult_target50.json",
+      "size_bytes": 1921
+    },
+    {
+      "path": "scenarios/scenario_young_adult_target50.json",
+      "size_bytes": 1920
+    },
+    {
+      "path": "scenarios/signals_high_body_mass_target50.mat",
+      "size_bytes": 78431
+    },
+    {
+      "path": "scenarios/signals_low_body_mass_target50.mat",
+      "size_bytes": 73049
+    },
+    {
+      "path": "scenarios/signals_nominal_adult_target44.mat",
+      "size_bytes": 73950
+    },
+    {
+      "path": "scenarios/signals_nominal_adult_target50.mat",
+      "size_bytes": 77488
+    },
+    {
+      "path": "scenarios/signals_older_adult_target50.mat",
+      "size_bytes": 83545
+    },
+    {
+      "path": "scenarios/signals_young_adult_target50.mat",
+      "size_bytes": 75790
+    }
+  ]
+}

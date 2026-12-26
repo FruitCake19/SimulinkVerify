@@ -1,0 +1,30 @@
+\section{Introduction}
+\label{sec:introduction}
+
+\begingroup
+\setlength{\intextsep}{4pt}
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\linewidth]{fig_overview.pdf}
+  \caption{\textbf{Task composition and agent performance in \benchmark{}.} (a) Task distribution across ten engineering domains; outer-ring line lengths indicate mean domain scores. (b) Six-dimensional performance and overall scores of six agents.}
+  \label{fig:overview}
+\end{figure}
+\endgroup
+
+\simulink{} is a powerful simulation and Model-Based Design environment for system modeling, dynamic analysis, control design, and verification, with broad use across industrial engineering domains \citep{shrestha2022slnet,mathworks2026simulink}. Recent LLM-based agents can translate natural-language requirements into executable \slx{} models, run simulations, analyze results, and iteratively refine their implementations \citep{abdalla2026aswe,liang2026simuagent}. Therefore, as engineering practice demands high system accuracy, performance, and robustness, an important question is how to benchmark whether these agents produce models that truly satisfy engineering requirements rather than merely execute.
+
+However, existing benchmarks have not centered the core engineering question of whether a generated model satisfies its requirements across prescribed operating conditions. They primarily rely on two types of criteria: (i) artifact delivery and technical execution, and (ii) structural and functional similarity to a reference system \citep{shrestha2021slgpt,ren2025simugen,liang2026simuagent}. But the former only verifies that a model exists and runs, while the latter treats one reference implementation as the standard despite valid structural alternatives and possible errors in reference-aligned models. Some automotive studies improve on these criteria with requirement-level tests, but remain limited to software logic and control functions \citep{abdalla2026aswe}. A cross-domain benchmark must therefore evaluate candidates against their engineering requirements through task-specific native simulation scenarios and multidimensional performance criteria over the prescribed operating domain.
+
+To address this gap, we introduce \benchmark{}, an engineering-grade native-simulation benchmark with 101 tasks across ten engineering domains. For each task, domain experts build an executable-system profile from native runs of a selected, reconstructed, or independently implemented reference system. The profile captures system boundaries, interfaces, engineering relations, operating ranges, and dynamics, grounding both the natural-language specification and four families of task-specific simulation scenarios. Evaluation first checks artifact delivery, technical executability, and engineering qualification, then scores qualified candidates across A/Q/M/C/R/D. This design supports multidimensional diagnosis, valid structural diversity, and detection of reference-aligned models with poor engineering performance.
+
+
+
+We evaluate six agent systems with \benchmark{}. The highest-scoring system reaches only 42.86 overall, indicating limited capability on multi-domain \simulink{} engineering tasks. Its artifact-delivery, executability, and engineering-qualification rates are 94.72\%, 86.47\%, and 76.90\%, respectively. Thus, some delivered and executable candidates do not form qualified engineering implementations, and shallow success cannot replace multidimensional evaluation. We further analyze potential deficiencies in the generated models. Experts classify eight of the 31 candidates from the highest-scoring agent system with engineering scores of at least 70 as severely disordered, showing that agents often overlook readability despite strong engineering performance. Current agents therefore lack effective cross-domain \simulink{} generation capability and require a closed loop of specification-driven modeling, native simulation validation, and multi-condition feedback correction.
+
+In conclusion, our main contributions are:
+\begin{enumerate}
+  \renewcommand{\labelenumi}{(\Roman{enumi})}
+  \item \textbf{Benchmark curation.} We introduce \benchmark{}, a benchmark of 101 text-to-executable \simulink{} model-generation tasks across ten engineering domains. Each task includes a reconstructed or independently built reference system, an executable-system profile, and a profile-grounded engineering prompt.
+  \item \textbf{Evaluation framework.} We design a hierarchical multidimensional performance evaluation framework comprising four families of task-specific native simulation scenarios and six performance dimensions. It enables hierarchical assessment and multidimensional diagnosis of candidate engineering performance.
+  \item \textbf{Empirical findings.} We evaluate six agent systems and analyze the performance and limitations of their generated models from multiple engineering perspectives, laying an empirical foundation for future improvements in \simulink{} model-generation performance.
+\end{enumerate}

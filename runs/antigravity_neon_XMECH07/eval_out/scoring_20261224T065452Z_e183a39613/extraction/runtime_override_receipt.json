@@ -1,0 +1,9 @@
+{
+  "schema": "simuverity.runtime-output-override.v1",
+  "runtime_copy_only": true,
+  "sealed_original_modified": false,
+  "sealed_candidate_unchanged": true,
+  "runtime_copy_prepared": true,
+  "parameter_allowlist_only": true,
+  "parameter_overrides": []
+}

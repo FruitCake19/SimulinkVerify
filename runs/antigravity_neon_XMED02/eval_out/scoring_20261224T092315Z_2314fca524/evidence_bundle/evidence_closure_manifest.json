@@ -1,0 +1,6 @@
+{
+  "schema": "simuverity.evidence-closure-manifest.v1",
+  "task_id": "XMED-02",
+  "evidence_file": "evidence.json",
+  "files": []
+}

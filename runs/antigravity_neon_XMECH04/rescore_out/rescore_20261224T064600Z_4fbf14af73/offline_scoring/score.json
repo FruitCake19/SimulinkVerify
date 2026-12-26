@@ -1,0 +1,676 @@
+{
+  "schema": "simuverity.formal90-offline-score.v1",
+  "formal_task_id": "F90-XMECH-04",
+  "offline_only": true,
+  "score_inputs_valid": true,
+  "diagnostics_valid": true,
+  "G": true,
+  "groups": {
+    "A": 1.0,
+    "Q": 1.0,
+    "M": 0.0,
+    "R": 1.0,
+    "D": 0.961667258680437
+  },
+  "A": 1.0,
+  "Q": 1.0,
+  "M": 0.0,
+  "R": 1.0,
+  "D": 0.961667258680437,
+  "score": 0.0,
+  "failure_reasons": [
+    "mechanism:structure:six_revolute_joints",
+    "mechanism:structure:serial_physical_chain",
+    "mechanism:structure:six_closed_loop_joint_paths",
+    "mechanism:structure:six_independent_measurement_channels",
+    "mechanism:structure:six_independent_actuator_channels",
+    "mechanism:structure:six_joint_state_log_lineages",
+    "mechanism:structure:six_joint_torque_log_lineages",
+    "mechanism:structure:physical_pose_log_lineage"
+  ],
+  "gate_reasons": [],
+  "scenario_rows": [
+    {
+      "scenario": "nominal",
+      "valid": true,
+      "is_no_disturbance_control": false,
+      "final_position_error_cm": 0.005060549131777493,
+      "final_wrist_error_deg": null,
+      "final_speed_rms": 7.182659410898625e-05,
+      "tail_joint_ripple_rad": 3.297919203101177e-05,
+      "tail_torque_ripple_ratio": 2.0589837881446306e-06,
+      "torque_excess_ratio": 0,
+      "derivative_residual": 1.135319140626936e-06,
+      "position_closure_cm": null,
+      "motion_activity_rad": 0.63060915304767,
+      "actuator_activity_ratio": 0.42112137013131257,
+      "source_final_wrist_error_deg": 30.074027190866985,
+      "wrist_scored": false,
+      "wrist_metric_basis": "not_applicable_ambiguous_agent_prompt_mapping",
+      "wrist_policy": "agent-facing prompt does not map wrist_target_deg to joint q4-q6 or end-effector yaw-pitch-roll",
+      "source_position_closure_cm": 34.51657223202894,
+      "position_closure_scored": false,
+      "position_closure_policy": "neutralized_unpublished_joint_coordinate_convention",
+      "measurement_source": "adjacent_waveforms.mat"
+    },
+    {
+      "scenario": "heavy_corner",
+      "valid": true,
+      "is_no_disturbance_control": false,
+      "final_position_error_cm": 0.07225101750805177,
+      "final_wrist_error_deg": null,
+      "final_speed_rms": 0.0007618307703125312,
+      "tail_joint_ripple_rad": 0.00022943673896802917,
+      "tail_torque_ripple_ratio": 0.00011380137188986294,
+      "torque_excess_ratio": 0,
+      "derivative_residual": 0.0022188068045118745,
+      "position_closure_cm": null,
+      "motion_activity_rad": 0.5610874963919354,
+      "actuator_activity_ratio": 0.7003328954838265,
+      "source_final_wrist_error_deg": 32.63431508662438,
+      "wrist_scored": false,
+      "wrist_metric_basis": "not_applicable_ambiguous_agent_prompt_mapping",
+      "wrist_policy": "agent-facing prompt does not map wrist_target_deg to joint q4-q6 or end-effector yaw-pitch-roll",
+      "source_position_closure_cm": 33.82622237039948,
+      "position_closure_scored": false,
+      "position_closure_policy": "neutralized_unpublished_joint_coordinate_convention",
+      "measurement_source": "adjacent_waveforms.mat"
+    },
+    {
+      "scenario": "heavy_corner_no_disturbance",
+      "valid": true,
+      "is_no_disturbance_control": true,
+      "final_position_error_cm": 0.011095257420970667,
+      "final_wrist_error_deg": null,
+      "final_speed_rms": 7.538503793271275e-05,
+      "tail_joint_ripple_rad": 2.4574695628394984e-05,
+      "tail_torque_ripple_ratio": 2.005033991141002e-06,
+      "torque_excess_ratio": 0,
+      "derivative_residual": 2.175245845520882e-06,
+      "position_closure_cm": null,
+      "motion_activity_rad": 0.5610252695435676,
+      "actuator_activity_ratio": 0.6072415301823995,
+      "source_final_wrist_error_deg": 32.63431250431785,
+      "wrist_scored": false,
+      "wrist_metric_basis": "not_applicable_ambiguous_agent_prompt_mapping",
+      "wrist_policy": "agent-facing prompt does not map wrist_target_deg to joint q4-q6 or end-effector yaw-pitch-roll",
+      "source_position_closure_cm": 33.85314432030936,
+      "position_closure_scored": false,
+      "position_closure_policy": "neutralized_unpublished_joint_coordinate_convention",
+      "measurement_source": "adjacent_waveforms.mat"
+    },
+    {
+      "scenario": "opposite_reach",
+      "valid": true,
+      "is_no_disturbance_control": false,
+      "final_position_error_cm": 0.17875780643891426,
+      "final_wrist_error_deg": null,
+      "final_speed_rms": 0.0018061164021250361,
+      "tail_joint_ripple_rad": 0.0006326049748129944,
+      "tail_torque_ripple_ratio": 4.0208274142775584e-05,
+      "torque_excess_ratio": 0,
+      "derivative_residual": 0.002339042653420335,
+      "position_closure_cm": null,
+      "motion_activity_rad": 0.47046980938008903,
+      "actuator_activity_ratio": 0.5518860364669439,
+      "source_final_wrist_error_deg": 40.23319114162439,
+      "wrist_scored": false,
+      "wrist_metric_basis": "not_applicable_ambiguous_agent_prompt_mapping",
+      "wrist_policy": "agent-facing prompt does not map wrist_target_deg to joint q4-q6 or end-effector yaw-pitch-roll",
+      "source_position_closure_cm": 34.62404012966015,
+      "position_closure_scored": false,
+      "position_closure_policy": "neutralized_unpublished_joint_coordinate_convention",
+      "measurement_source": "adjacent_waveforms.mat"
+    },
+    {
+      "scenario": "long_reach_fast",
+      "valid": true,
+      "is_no_disturbance_control": false,
+      "final_position_error_cm": 0.15217308671326446,
+      "final_wrist_error_deg": null,
+      "final_speed_rms": 0.0010052773247910907,
+      "tail_joint_ripple_rad": 0.0003133495358402434,
+      "tail_torque_ripple_ratio": 6.329703237519508e-05,
+      "torque_excess_ratio": 0,
+      "derivative_residual": 0.002577631706385996,
+      "position_closure_cm": null,
+      "motion_activity_rad": 0.5755199989675274,
+      "actuator_activity_ratio": 0.5924580233160357,
+      "source_final_wrist_error_deg": 33.391441592588365,
+      "wrist_scored": false,
+      "wrist_metric_basis": "not_applicable_ambiguous_agent_prompt_mapping",
+      "wrist_policy": "agent-facing prompt does not map wrist_target_deg to joint q4-q6 or end-effector yaw-pitch-roll",
+      "source_position_closure_cm": 34.134376856278266,
+      "position_closure_scored": false,
+      "position_closure_policy": "neutralized_unpublished_joint_coordinate_convention",
+      "measurement_source": "adjacent_waveforms.mat"
+    },
+    {
+      "scenario": "interior_loaded",
+      "valid": true,
+      "is_no_disturbance_control": false,
+      "final_position_error_cm": 0.16518473551776552,
+      "final_wrist_error_deg": null,
+      "final_speed_rms": 0.0022073514786965444,
+      "tail_joint_ripple_rad": 0.0007032010969876123,
+      "tail_torque_ripple_ratio": 0.00017359568294267433,
+      "torque_excess_ratio": 0,
+      "derivative_residual": 0.00241996540472835,
+      "position_closure_cm": null,
+      "motion_activity_rad": 0.5249827766213032,
+      "actuator_activity_ratio": 0.5623624164977254,
+      "source_final_wrist_error_deg": 20.478612794148717,
+      "wrist_scored": false,
+      "wrist_metric_basis": "not_applicable_ambiguous_agent_prompt_mapping",
+      "wrist_policy": "agent-facing prompt does not map wrist_target_deg to joint q4-q6 or end-effector yaw-pitch-roll",
+      "source_position_closure_cm": 32.785624069934684,
+      "position_closure_scored": false,
+      "position_closure_policy": "neutralized_unpublished_joint_coordinate_convention",
+      "measurement_source": "adjacent_waveforms.mat"
+    }
+  ],
+  "pair_metrics": {
+    "valid": true,
+    "core_event_present": true,
+    "event_evidence": 0.10826426937628142,
+    "peak_position_divergence_cm": 0.9696176431209135,
+    "post_position_divergence_cm": 0.14645456279052682,
+    "recovery_time_s": 0.31399999999997386,
+    "source_recovery_time_s": 0.4167763137518894,
+    "recovery_anchor_policy": "latest_observed_state_or_position_response_peak",
+    "response_peak_time_s": 1.9227763137519154,
+    "joint_response_peak_time_s": 1.8927763137519154,
+    "position_response_peak_time_s": 1.9227763137519154,
+    "disturbance_start_s": 1.47,
+    "recovery_hold_s": 0.2,
+    "state_recovery_threshold_rad": 0.04,
+    "position_recovery_threshold_cm": 1.0,
+    "post_window_start_s": 2.4367763137518894,
+    "post_window_policy": "after_first_continuous_recovery_hold",
+    "measurement_source": "adjacent_waveforms.mat",
+    "torque_event_evidence": 0.10826426937628142,
+    "state_event_evidence": 0.018679957331249122,
+    "pose_event_evidence_cm": 0.9696176431209135,
+    "state_event_present": true,
+    "pose_event_present": true
+  },
+  "structure_decision": {
+    "qualified": false,
+    "checks": {
+      "six_revolute_joints": false,
+      "serial_physical_chain": false,
+      "six_closed_loop_joint_paths": false,
+      "six_independent_measurement_channels": false,
+      "six_independent_actuator_channels": false,
+      "six_joint_state_log_lineages": false,
+      "six_joint_torque_log_lineages": false,
+      "physical_pose_log_lineage": false
+    },
+    "failure_reasons": [
+      "six_revolute_joints",
+      "serial_physical_chain",
+      "six_closed_loop_joint_paths",
+      "six_independent_measurement_channels",
+      "six_independent_actuator_channels",
+      "six_joint_state_log_lineages",
+      "six_joint_torque_log_lineages",
+      "physical_pose_log_lineage"
+    ],
+    "revolute_joint_count": 0,
+    "closed_loop_joint_path_count": 0,
+    "independent_sensor_count": 0,
+    "independent_actuator_count": 0,
+    "joint_state_lineage_count": 0,
+    "joint_torque_lineage_count": 0,
+    "pose_lineage_present": false,
+    "serial_physical_chain_present": false,
+    "joint_paths": [],
+    "display_names_used": false,
+    "canvas_coordinates_used": false
+  },
+  "channel_activity_decision": {
+    "qualified": true,
+    "checks": {
+      "six_joint_motion_channels": true,
+      "six_actuator_activity_channels": true
+    },
+    "joint_motion_range_rad": [
+      0.5610874963919354,
+      0.2921567015696398,
+      0.4722831859901171,
+      0.19867209037607136,
+      0.63060915304767,
+      0.5755199989675274
+    ],
+    "actuator_activity_ratio": [
+      0.06204061660021544,
+      0.7003328954838265,
+      0.29399482945316413,
+      0.10579359804969152,
+      0.10267539596939097,
+      0.101015623404775
+    ],
+    "motion_threshold_rad": 1e-05,
+    "actuation_threshold_ratio": 1e-07
+  },
+  "utility_metrics": {
+    "range": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "pair": {
+      "valid": true,
+      "core_event_present": true,
+      "event_evidence": 0.10826426937628142,
+      "peak_position_divergence_cm": 0.9696176431209135,
+      "post_position_divergence_cm": 0.14645456279052682,
+      "recovery_time_s": 0.31399999999997386,
+      "source_recovery_time_s": 0.4167763137518894,
+      "recovery_anchor_policy": "latest_observed_state_or_position_response_peak",
+      "response_peak_time_s": 1.9227763137519154,
+      "joint_response_peak_time_s": 1.8927763137519154,
+      "position_response_peak_time_s": 1.9227763137519154,
+      "disturbance_start_s": 1.47,
+      "recovery_hold_s": 0.2,
+      "state_recovery_threshold_rad": 0.04,
+      "position_recovery_threshold_cm": 1.0,
+      "post_window_start_s": 2.4367763137518894,
+      "post_window_policy": "after_first_continuous_recovery_hold",
+      "measurement_source": "adjacent_waveforms.mat",
+      "torque_event_evidence": 0.10826426937628142,
+      "state_event_evidence": 0.018679957331249122,
+      "pose_event_evidence_cm": 0.9696176431209135,
+      "state_event_present": true,
+      "pose_event_present": true
+    }
+  },
+  "metrics": [
+    {
+      "metric_id": "group.A",
+      "value": 1.0
+    },
+    {
+      "metric_id": "group.Q",
+      "value": 1.0
+    },
+    {
+      "metric_id": "group.M",
+      "value": 0.0
+    },
+    {
+      "metric_id": "group.R",
+      "value": 1.0
+    },
+    {
+      "metric_id": "group.D",
+      "value": 0.961667258680437
+    },
+    {
+      "metric_id": "structure.revolute_joint_count",
+      "value": 0.0
+    },
+    {
+      "metric_id": "structure.closed_loop_joint_path_count",
+      "value": 0.0
+    },
+    {
+      "metric_id": "structure.independent_sensor_count",
+      "value": 0.0
+    },
+    {
+      "metric_id": "structure.independent_actuator_count",
+      "value": 0.0
+    },
+    {
+      "metric_id": "structure.joint_state_lineage_count",
+      "value": 0.0
+    },
+    {
+      "metric_id": "structure.joint_torque_lineage_count",
+      "value": 0.0
+    },
+    {
+      "metric_id": "structure.check.six_revolute_joints",
+      "value": 0.0
+    },
+    {
+      "metric_id": "structure.check.serial_physical_chain",
+      "value": 0.0
+    },
+    {
+      "metric_id": "structure.check.six_closed_loop_joint_paths",
+      "value": 0.0
+    },
+    {
+      "metric_id": "structure.check.six_independent_measurement_channels",
+      "value": 0.0
+    },
+    {
+      "metric_id": "structure.check.six_independent_actuator_channels",
+      "value": 0.0
+    },
+    {
+      "metric_id": "structure.check.six_joint_state_log_lineages",
+      "value": 0.0
+    },
+    {
+      "metric_id": "structure.check.six_joint_torque_log_lineages",
+      "value": 0.0
+    },
+    {
+      "metric_id": "structure.check.physical_pose_log_lineage",
+      "value": 0.0
+    },
+    {
+      "metric_id": "activity.joint_1.motion_range_rad",
+      "value": 0.5610874963919354
+    },
+    {
+      "metric_id": "activity.joint_2.motion_range_rad",
+      "value": 0.2921567015696398
+    },
+    {
+      "metric_id": "activity.joint_3.motion_range_rad",
+      "value": 0.4722831859901171
+    },
+    {
+      "metric_id": "activity.joint_4.motion_range_rad",
+      "value": 0.19867209037607136
+    },
+    {
+      "metric_id": "activity.joint_5.motion_range_rad",
+      "value": 0.63060915304767
+    },
+    {
+      "metric_id": "activity.joint_6.motion_range_rad",
+      "value": 0.5755199989675274
+    },
+    {
+      "metric_id": "activity.joint_1.actuator_activity_ratio",
+      "value": 0.06204061660021544
+    },
+    {
+      "metric_id": "activity.joint_2.actuator_activity_ratio",
+      "value": 0.7003328954838265
+    },
+    {
+      "metric_id": "activity.joint_3.actuator_activity_ratio",
+      "value": 0.29399482945316413
+    },
+    {
+      "metric_id": "activity.joint_4.actuator_activity_ratio",
+      "value": 0.10579359804969152
+    },
+    {
+      "metric_id": "activity.joint_5.actuator_activity_ratio",
+      "value": 0.10267539596939097
+    },
+    {
+      "metric_id": "activity.joint_6.actuator_activity_ratio",
+      "value": 0.101015623404775
+    },
+    {
+      "metric_id": "dynamics.torque_event_evidence",
+      "value": 0.10826426937628142
+    },
+    {
+      "metric_id": "dynamics.state_event_evidence",
+      "value": 0.018679957331249122
+    },
+    {
+      "metric_id": "dynamics.pose_event_evidence_cm",
+      "value": 0.9696176431209135
+    },
+    {
+      "metric_id": "dynamics.peak_position_divergence_cm",
+      "value": 0.9696176431209135
+    },
+    {
+      "metric_id": "dynamics.post_position_divergence_cm",
+      "value": 0.14645456279052682
+    },
+    {
+      "metric_id": "dynamics.recovery_time_s",
+      "value": 0.31399999999997386
+    },
+    {
+      "metric_id": "scenario.nominal.final_position_error_cm",
+      "value": 0.005060549131777493
+    },
+    {
+      "metric_id": "scenario.nominal.final_speed_rms",
+      "value": 7.182659410898625e-05
+    },
+    {
+      "metric_id": "scenario.nominal.torque_excess_ratio",
+      "value": 0.0
+    },
+    {
+      "metric_id": "scenario.nominal.tail_joint_ripple_rad",
+      "value": 3.297919203101177e-05
+    },
+    {
+      "metric_id": "scenario.nominal.tail_torque_ripple_ratio",
+      "value": 2.0589837881446306e-06
+    },
+    {
+      "metric_id": "scenario.heavy_corner.final_position_error_cm",
+      "value": 0.07225101750805177
+    },
+    {
+      "metric_id": "scenario.heavy_corner.final_speed_rms",
+      "value": 0.0007618307703125312
+    },
+    {
+      "metric_id": "scenario.heavy_corner.torque_excess_ratio",
+      "value": 0.0
+    },
+    {
+      "metric_id": "scenario.heavy_corner.tail_joint_ripple_rad",
+      "value": 0.00022943673896802917
+    },
+    {
+      "metric_id": "scenario.heavy_corner.tail_torque_ripple_ratio",
+      "value": 0.00011380137188986294
+    },
+    {
+      "metric_id": "scenario.heavy_corner_no_disturbance.final_position_error_cm",
+      "value": 0.011095257420970667
+    },
+    {
+      "metric_id": "scenario.heavy_corner_no_disturbance.final_speed_rms",
+      "value": 7.538503793271275e-05
+    },
+    {
+      "metric_id": "scenario.heavy_corner_no_disturbance.torque_excess_ratio",
+      "value": 0.0
+    },
+    {
+      "metric_id": "scenario.heavy_corner_no_disturbance.tail_joint_ripple_rad",
+      "value": 2.4574695628394984e-05
+    },
+    {
+      "metric_id": "scenario.heavy_corner_no_disturbance.tail_torque_ripple_ratio",
+      "value": 2.005033991141002e-06
+    },
+    {
+      "metric_id": "scenario.opposite_reach.final_position_error_cm",
+      "value": 0.17875780643891426
+    },
+    {
+      "metric_id": "scenario.opposite_reach.final_speed_rms",
+      "value": 0.0018061164021250361
+    },
+    {
+      "metric_id": "scenario.opposite_reach.torque_excess_ratio",
+      "value": 0.0
+    },
+    {
+      "metric_id": "scenario.opposite_reach.tail_joint_ripple_rad",
+      "value": 0.0006326049748129944
+    },
+    {
+      "metric_id": "scenario.opposite_reach.tail_torque_ripple_ratio",
+      "value": 4.0208274142775584e-05
+    },
+    {
+      "metric_id": "scenario.long_reach_fast.final_position_error_cm",
+      "value": 0.15217308671326446
+    },
+    {
+      "metric_id": "scenario.long_reach_fast.final_speed_rms",
+      "value": 0.0010052773247910907
+    },
+    {
+      "metric_id": "scenario.long_reach_fast.torque_excess_ratio",
+      "value": 0.0
+    },
+    {
+      "metric_id": "scenario.long_reach_fast.tail_joint_ripple_rad",
+      "value": 0.0003133495358402434
+    },
+    {
+      "metric_id": "scenario.long_reach_fast.tail_torque_ripple_ratio",
+      "value": 6.329703237519508e-05
+    },
+    {
+      "metric_id": "scenario.interior_loaded.final_position_error_cm",
+      "value": 0.16518473551776552
+    },
+    {
+      "metric_id": "scenario.interior_loaded.final_speed_rms",
+      "value": 0.0022073514786965444
+    },
+    {
+      "metric_id": "scenario.interior_loaded.torque_excess_ratio",
+      "value": 0.0
+    },
+    {
+      "metric_id": "scenario.interior_loaded.tail_joint_ripple_rad",
+      "value": 0.0007032010969876123
+    },
+    {
+      "metric_id": "scenario.interior_loaded.tail_torque_ripple_ratio",
+      "value": 0.00017359568294267433
+    }
+  ],
+  "measurement_policy": {
+    "wrist_scored": false,
+    "wrist_reason": "public prompt mapping remains ambiguous",
+    "position_closure_scored": false,
+    "position_closure_reason": "hidden fixed-DH and joint-sign convention remains forbidden",
+    "mechanism_replacement": "qualified port graph plus six-channel runtime activity"
+  },
+  "total": 0.0,
+  "status": "SCORED",
+  "protocol_zero": false,
+  "native_groups": {
+    "G": 1,
+    "A": 1.0,
+    "Q": 1.0,
+    "M": 0.0,
+    "R": 1.0,
+    "D": 0.961667258680437
+  },
+  "scenarios": [
+    {
+      "scenario": "nominal",
+      "valid": true,
+      "is_no_disturbance_control": false,
+      "final_position_error_cm": 0.005060549131777493,
+      "final_wrist_error_deg": 30.074027190866985,
+      "final_speed_rms": 7.182659410898625e-05,
+      "tail_joint_ripple_rad": 3.297919203101177e-05,
+      "tail_torque_ripple_ratio": 2.0589837881446306e-06,
+      "torque_excess_ratio": 0,
+      "derivative_residual": 1.135319140626936e-06,
+      "position_closure_cm": 34.51657223202894,
+      "motion_activity_rad": 0.63060915304767,
+      "actuator_activity_ratio": 0.42112137013131257
+    },
+    {
+      "scenario": "heavy_corner",
+      "valid": true,
+      "is_no_disturbance_control": false,
+      "final_position_error_cm": 0.07225101750805177,
+      "final_wrist_error_deg": 32.63431508662438,
+      "final_speed_rms": 0.0007618307703125312,
+      "tail_joint_ripple_rad": 0.00022943673896802917,
+      "tail_torque_ripple_ratio": 0.00011380137188986294,
+      "torque_excess_ratio": 0,
+      "derivative_residual": 0.0022188068045118745,
+      "position_closure_cm": 33.82622237039948,
+      "motion_activity_rad": 0.5610874963919354,
+      "actuator_activity_ratio": 0.7003328954838265
+    },
+    {
+      "scenario": "heavy_corner_no_disturbance",
+      "valid": true,
+      "is_no_disturbance_control": true,
+      "final_position_error_cm": 0.011095257420970667,
+      "final_wrist_error_deg": 32.63431250431785,
+      "final_speed_rms": 7.538503793271275e-05,
+      "tail_joint_ripple_rad": 2.4574695628394984e-05,
+      "tail_torque_ripple_ratio": 2.005033991141002e-06,
+      "torque_excess_ratio": 0,
+      "derivative_residual": 2.175245845520882e-06,
+      "position_closure_cm": 33.85314432030936,
+      "motion_activity_rad": 0.5610252695435676,
+      "actuator_activity_ratio": 0.6072415301823995
+    },
+    {
+      "scenario": "opposite_reach",
+      "valid": true,
+      "is_no_disturbance_control": false,
+      "final_position_error_cm": 0.17875780643891426,
+      "final_wrist_error_deg": 40.23319114162439,
+      "final_speed_rms": 0.0018061164021250361,
+      "tail_joint_ripple_rad": 0.0006326049748129944,
+      "tail_torque_ripple_ratio": 4.0208274142775584e-05,
+      "torque_excess_ratio": 0,
+      "derivative_residual": 0.002339042653420335,
+      "position_closure_cm": 34.62404012966015,
+      "motion_activity_rad": 0.47046980938008903,
+      "actuator_activity_ratio": 0.5518860364669439
+    },
+    {
+      "scenario": "long_reach_fast",
+      "valid": true,
+      "is_no_disturbance_control": false,
+      "final_position_error_cm": 0.15217308671326446,
+      "final_wrist_error_deg": 33.391441592588365,
+      "final_speed_rms": 0.0010052773247910907,
+      "tail_joint_ripple_rad": 0.0003133495358402434,
+      "tail_torque_ripple_ratio": 6.329703237519508e-05,
+      "torque_excess_ratio": 0,
+      "derivative_residual": 0.002577631706385996,
+      "position_closure_cm": 34.134376856278266,
+      "motion_activity_rad": 0.5755199989675274,
+      "actuator_activity_ratio": 0.5924580233160357
+    },
+    {
+      "scenario": "interior_loaded",
+      "valid": true,
+      "is_no_disturbance_control": false,
+      "final_position_error_cm": 0.16518473551776552,
+      "final_wrist_error_deg": 20.478612794148717,
+      "final_speed_rms": 0.0022073514786965444,
+      "tail_joint_ripple_rad": 0.0007032010969876123,
+      "tail_torque_ripple_ratio": 0.00017359568294267433,
+      "torque_excess_ratio": 0,
+      "derivative_residual": 0.00241996540472835,
+      "position_closure_cm": 32.785624069934684,
+      "motion_activity_rad": 0.5249827766213032,
+      "actuator_activity_ratio": 0.5623624164977254
+    }
+  ],
+  "normalization": {
+    "scenarios_source": "evidence.facts.scenario_rows",
+    "scorer_total_or_metrics_modified": false
+  },
+  "policy_id": "simuverity-101-v1:xmech-04:scoring",
+  "evaluation_policy_id": "simuverity-101-v1:xmech-04:scoring"
+}

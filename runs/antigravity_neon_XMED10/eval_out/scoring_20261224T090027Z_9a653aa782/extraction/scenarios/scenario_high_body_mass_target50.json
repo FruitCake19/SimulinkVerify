@@ -1,0 +1,51 @@
+{
+  "id": "high_body_mass_target50",
+  "inputs": {
+    "patient_age_years": 40,
+    "patient_height_cm": 170,
+    "patient_weight_kg": 105,
+    "patient_sex_binary": 1,
+    "bis_target": 50
+  },
+  "simulation_pass": true,
+  "valid": true,
+  "output_contract": {
+    "bis_response": true,
+    "loss_of_consciousness_probability": true,
+    "cardiac_output_L_min": true,
+    "mean_arterial_pressure_mmHg": true,
+    "tolerance_of_laryngoscopy_probability": true,
+    "propofol_infusion_mg_s": true,
+    "remifentanil_infusion_ug_s": true
+  },
+  "metrics": {
+    "bis_target": 50,
+    "bis_tail_mean": 48.066061303948622,
+    "bis_tail_std": 0.54838602261249558,
+    "bis_tail_absolute_error": 1.9339386960513778,
+    "bis_tail_max_absolute_error": 2.5402631153780675,
+    "bis_integral_absolute_error": 6886.2767748224533,
+    "bis_settling_time_s": 866.96800985832374,
+    "bis_induction_to_target_plus5_s": 63.855707439401982,
+    "loc_tail_mean": 0.70272390785635086,
+    "cardiac_output_tail_mean_L_min": 6.1114589691306636,
+    "map_tail_mean_mmHg": 78.592797413998085,
+    "tol_tail_mean": 0.95910113364933092,
+    "propofol_peak_mg_s": 1.5883892817929368,
+    "propofol_min_mg_s": 0,
+    "propofol_tail_mean_mg_s": 0.11068683998180746,
+    "propofol_range_mg_s": 1.5883892817929368,
+    "remifentanil_peak_ug_s": 1.4551773247279276,
+    "remifentanil_min_ug_s": 0.135,
+    "remifentanil_tail_mean_ug_s": 0.31980907799181335,
+    "remifentanil_range_ug_s": 1.3201773247279276,
+    "physiology_summary": 4.806137954475658E+6,
+    "command_summary": 30958.173846326928,
+    "physiology_plausible": true,
+    "commands_bounded": true
+  },
+  "complete_signal_artifact": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/tp5c2f27bc_6c39_4073_9e99_e45f825a902c/scenarios/signals_high_body_mass_target50.mat",
+  "complete_signal_file_presence": "present",
+  "wall_seconds": 0.44391245833333332,
+  "error": {}
+}

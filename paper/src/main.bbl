@@ -1,0 +1,276 @@
+\begin{thebibliography}{32}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Abdalla et~al.(2026)Abdalla, Thie, Schaub, Eisenbarth, Lee, and
+  Andert]{abdalla2026aswe}
+Abdelrahman Abdalla, Vincent Thie, Joschka Schaub, Markus Eisenbarth, Sung-Yong
+  Lee, and Jakob Andert.
+\newblock Multi-agent software development for automotive model-based graphical
+  programming.
+\newblock \emph{IEEE Access}, 14:\penalty0 115016--115028, 2026.
+\newblock \doi{10.1109/ACCESS.2026.3711515}.
+\newblock URL \url{https://doi.org/10.1109/ACCESS.2026.3711515}.
+
+\bibitem[{Anthropic}(2026{\natexlab{a}})]{anthropic2026claudecode}
+{Anthropic}.
+\newblock {Claude Code}: Overview.
+\newblock Official documentation, 2026{\natexlab{a}}.
+\newblock URL \url{https://code.claude.com/docs/en/overview}.
+\newblock Version 2.1.238 used; accessed September 25, 2026.
+
+\bibitem[{Anthropic}(2026{\natexlab{b}})]{anthropic2026opus48}
+{Anthropic}.
+\newblock Introducing {Claude Opus 4.8}.
+\newblock Official release announcement, May 2026{\natexlab{b}}.
+\newblock URL \url{https://www.anthropic.com/news/claude-opus-4-8}.
+\newblock Released May 28, 2026; accessed September 25, 2026.
+
+\bibitem[Chen et~al.(2021)Chen, Tworek, Jun, Yuan, et~al.]{chen2021humaneval}
+Mark Chen, Jerry Tworek, Heewoo Jun, Qiming Yuan, et~al.
+\newblock Evaluating large language models trained on code, 2021.
+\newblock URL \url{https://arxiv.org/abs/2107.03374}.
+
+\bibitem[Chen et~al.(2025)Chen, Chen, Ning, Zhang, Wang, Yu, Li, Liao, Wei, Lu,
+  Dey, Xue, Baker, Burns, Adu-Ampratwum, Huang, Ning, Gao, Su, and
+  Sun]{chen2025scienceagentbench}
+Ziru Chen, Shijie Chen, Yuting Ning, Qianheng Zhang, Boshi Wang, Botao Yu,
+  Yifei Li, Zeyi Liao, Chen Wei, Zitong Lu, Vishal Dey, Mingyi Xue, Frazier~N.
+  Baker, Benjamin Burns, Daniel Adu-Ampratwum, Xuhui Huang, Xia Ning, Song Gao,
+  Yu~Su, and Huan Sun.
+\newblock Scienceagentbench: Toward rigorous assessment of language agents for
+  data-driven scientific discovery.
+\newblock In \emph{International Conference on Learning Representations}, pp.\
+  96934--96990, 2025.
+\newblock URL
+  \url{https://proceedings.iclr.cc/paper_files/paper/2025/file/f12b4df26344f3be803c06b555252efe-Paper-Conference.pdf}.
+
+\bibitem[Cui et~al.(2026)Cui, Hou, Luo, Yin, and Liang]{cui2026hwebench}
+Fan Cui, Hongyuan Hou, Zizhang Luo, Chenyun Yin, and Yun Liang.
+\newblock {HWE-Bench}: Benchmarking {LLM} agents on real-world hardware bug
+  repair tasks, 2026.
+\newblock URL \url{https://arxiv.org/abs/2604.14709}.
+
+\bibitem[{DeepSeek}(2026)]{deepseek2026v4pro}
+{DeepSeek}.
+\newblock {DeepSeek-V4-Pro} {GA} release.
+\newblock Official release note, August 2026.
+\newblock URL \url{https://api-docs.deepseek.com/news/news260813/}.
+\newblock Released August 13, 2026; accessed September 25, 2026.
+
+\bibitem[Dong et~al.(2026)Dong, Li, and Wu]{dong2026muse}
+Xiaoyu Dong, Zhi Li, and Xiao-Ming Wu.
+\newblock {MUSE}: Benchmarking manufacturable, functional, and assemblable
+  text-to-{CAD} generation, 2026.
+\newblock URL \url{https://arxiv.org/abs/2605.28579}.
+
+\bibitem[Guo et~al.(2024)Guo, Keivan, Syed, Qin, Zhang, Dullerud, Seiler, and
+  Hu]{guo2024controlagent}
+Xingang Guo, Darioush Keivan, Usman Syed, Lianhui Qin, Huan Zhang, Geir
+  Dullerud, Peter Seiler, and Bin Hu.
+\newblock {ControlAgent}: Automating control system design via novel
+  integration of {LLM} agents and domain expertise, 2024.
+\newblock URL \url{https://arxiv.org/abs/2410.19811}.
+
+\bibitem[Guo et~al.(2025)Guo, Li, Kong, Jiang, Zhao, Gong, Zhang, Li, Sang,
+  Zhu, Jun, Huang, Liu, Xue, Kundu, Lim, Zhao, Granger, Younis, Keivan,
+  Sabharwal, Sinha, Agarwal, Vandyck, Mai, Wang, Venkatesh, Barik, Yang, Yue,
+  He, Wang, Xu, Chen, Wang, Xu, Shetty, Guo, Song, Jha, Liang, Yan, Zhang,
+  Bhandary~Karnoor, Zhang, Pandya, Gong, Ganesh, Shi, Xu, Zhang, Ouyang, Qin,
+  Rosenbaum, Snyder, Seiler, Dullerud, Zhang, Cheng, Hanumolu, Huang, Kulkarni,
+  Namazifar, Zhang, and Hu]{guo2025engdesign}
+Xingang Guo, Yaxin Li, XiangYi Kong, Yilan Jiang, Xiayu Zhao, Zhihua Gong,
+  Yufan Zhang, Daixuan Li, Tianle Sang, Beixiao Zhu, Gregory Jun, Yingbing
+  Huang, Yiqi Liu, Yuqi Xue, Rahul~Dev Kundu, Qi~Lim, Yizhou Zhao, Luke
+  Granger, Mohamed Younis, Darioush Keivan, Nippun Sabharwal, Shreyanka Sinha,
+  Prakhar Agarwal, Kojo Vandyck, Hanlin Mai, Zichen Wang, Aditya Venkatesh,
+  Ayush Barik, Jiankun Yang, Chongying Yue, Jingjie He, Libin Wang, Licheng Xu,
+  Hao Chen, Jinwen Wang, Liujun Xu, Rushabh Shetty, Ziheng Guo, Dahui Song,
+  Manvi Jha, Weijie Liang, Weiman Yan, Bryan Zhang, Sahil Bhandary~Karnoor,
+  Jialiang Zhang, Rutva Pandya, Xinyi Gong, Mithesh Ganesh, Feize Shi, Ruiling
+  Xu, Yifan Zhang, Yanfeng Ouyang, Lianhui Qin, Elyse Rosenbaum, Corey Snyder,
+  Peter Seiler, Geir Dullerud, Xiaojia Zhang, Zuofu Cheng, Pavan~Kumar
+  Hanumolu, Jian Huang, Mayank Kulkarni, Mahdi Namazifar, Huan Zhang, and Bin
+  Hu.
+\newblock Toward engineering {AGI}: Benchmarking the engineering design
+  capabilities of {LLM}s.
+\newblock In \emph{Advances in Neural Information Processing Systems},
+  volume~38, 2025.
+\newblock \doi{10.52202/085713-2372}.
+
+\bibitem[Kapoor et~al.(2024)Kapoor, Stroebl, Siegel, Nadgir, and
+  Narayanan]{kapoor2024aiagentsmatter}
+Sayash Kapoor, Benedikt Stroebl, Zachary~S. Siegel, Nitya Nadgir, and Arvind
+  Narayanan.
+\newblock {AI Agents That Matter}, 2024.
+\newblock URL \url{https://arxiv.org/abs/2407.01502}.
+
+\bibitem[Kevian et~al.(2024)Kevian, Syed, Guo, Havens, Dullerud, Seiler, Qin,
+  and Hu]{kevian2024controlbench}
+Darioush Kevian, Usman Syed, Xingang Guo, Aaron Havens, Geir Dullerud, Peter
+  Seiler, Lianhui Qin, and Bin Hu.
+\newblock Capabilities of large language models in control engineering: A
+  benchmark study on {GPT-4}, {Claude 3 Opus}, and {Gemini 1.0 Ultra}, 2024.
+\newblock URL \url{https://arxiv.org/abs/2404.03647}.
+
+\bibitem[Liang \& Zhao(2026)Liang and Zhao]{liang2026simuagent}
+Yanchang Liang and Xiaowei Zhao.
+\newblock Simuagent: An {LLM}-based simulink modeling assistant enhanced with
+  reinforcement learning.
+\newblock \emph{arXiv preprint arXiv:2601.05187}, 2026.
+\newblock \doi{10.48550/arXiv.2601.05187}.
+\newblock URL \url{https://arxiv.org/abs/2601.05187}.
+
+\bibitem[Liu et~al.(2023)Liu, Pinckney, Khailany, and Ren]{liu2023verilogeval}
+Mingjie Liu, Nathaniel Pinckney, Brucek Khailany, and Haoxing Ren.
+\newblock {VerilogEval}: Evaluating large language models for {Verilog} code
+  generation.
+\newblock In \emph{2023 IEEE/ACM International Conference on Computer-Aided
+  Design (ICCAD)}, 2023.
+\newblock \doi{10.1109/ICCAD57390.2023.10323812}.
+\newblock URL \url{https://arxiv.org/abs/2309.07544}.
+
+\bibitem[Lu et~al.(2024)Lu, Liu, Zhang, and Xie]{lu2024rtllm}
+Yao Lu, Shang Liu, Qijun Zhang, and Zhiyao Xie.
+\newblock {RTLLM}: An open-source benchmark for design {RTL} generation with
+  large language models.
+\newblock In \emph{2024 29th Asia and South Pacific Design Automation
+  Conference (ASP-DAC)}, pp.\  722--727, 2024.
+\newblock \doi{10.1109/ASP-DAC58780.2024.10473904}.
+\newblock URL \url{https://doi.org/10.1109/ASP-DAC58780.2024.10473904}.
+
+\bibitem[{MathWorks}(2026{\natexlab{a}})]{mathworks2026matlabmcpserver}
+{MathWorks}.
+\newblock {MATLAB MCP Server}.
+\newblock Official software release, June 2026{\natexlab{a}}.
+\newblock URL
+  \url{https://github.com/matlab/matlab-mcp-server/releases/tag/v0.11.0}.
+\newblock Released June 18, 2026; accessed August 18, 2026.
+
+\bibitem[{MathWorks}(2026{\natexlab{b}})]{mathworks2026simulink}
+{MathWorks}.
+\newblock {Simulink}: Simulation and model-based design.
+\newblock Official product documentation, 2026{\natexlab{b}}.
+\newblock URL \url{https://www.mathworks.com/products/simulink.html}.
+\newblock Accessed August 22, 2026.
+
+\bibitem[{MathWorks}(2026{\natexlab{c}})]{mathworks2026simulinkagentictoolkit}
+{MathWorks}.
+\newblock {Simulink Agentic Toolkit}.
+\newblock Official software repository, 2026{\natexlab{c}}.
+\newblock URL \url{https://github.com/matlab/simulink-agentic-toolkit}.
+\newblock Accessed August 18, 2026.
+
+\bibitem[Miller(2024)]{miller2024errorbars}
+Evan Miller.
+\newblock Adding error bars to evals: A statistical approach to language model
+  evaluations, 2024.
+\newblock URL \url{https://arxiv.org/abs/2411.00640}.
+
+\bibitem[{OpenAI}(2026{\natexlab{a}})]{openai2026codexcli}
+{OpenAI}.
+\newblock {Codex}.
+\newblock Official software repository, 2026{\natexlab{a}}.
+\newblock URL \url{https://github.com/openai/codex}.
+\newblock Version 0.149.0 used; accessed September 25, 2026.
+
+\bibitem[{OpenAI}(2026{\natexlab{b}})]{openai2026gpt55}
+{OpenAI}.
+\newblock Introducing {GPT-5.5}.
+\newblock Official release announcement, April 2026{\natexlab{b}}.
+\newblock URL \url{https://openai.com/index/introducing-gpt-5-5/}.
+\newblock Released April 23, 2026; accessed September 25, 2026.
+
+\bibitem[Qin et~al.(2026)Qin, Gu, Jiang, Cai, Zhou, Shuai, Wang, Shen, Li, Li,
+  Zeng, Chen, Gao, Xu, Liao, and Lu]{qin2026structureclaw}
+Sizhong Qin, Yi~Gu, Yao Jiang, Ao~Cai, Changjian Zhou, Shaoxuan Shuai, Jiachang
+  Wang, Tianhao Shen, Yueqiang Li, Xinhao Li, Li~Zeng, Yueshi Chen, Dachen Gao,
+  Genrong Xu, Wenjie Liao, and Xinzheng Lu.
+\newblock Structureclaw: Traceable {LLM} agents and an executable benchmark for
+  structural engineering workflows, 2026.
+\newblock URL \url{https://arxiv.org/abs/2607.14896}.
+
+\bibitem[{Qwen Team}(2026{\natexlab{a}})]{qwen2026qwen3827bfp8}
+{Qwen Team}.
+\newblock {Qwen3.8-27B-FP8}.
+\newblock Model card, Hugging Face, August 2026{\natexlab{a}}.
+\newblock URL \url{https://huggingface.co/Qwen/Qwen3.8-27B-FP8}.
+\newblock Released August 14, 2026; accessed September 25, 2026.
+
+\bibitem[{Qwen Team}(2026{\natexlab{b}})]{qwen2026qwen38max}
+{Qwen Team}.
+\newblock {Qwen3.8-Max}: A new bar for coding and cowork.
+\newblock Official blog post, August 2026{\natexlab{b}}.
+\newblock URL \url{https://qwen.ai/blog?id=qwen3.8}.
+\newblock Accessed September 25, 2026.
+
+\bibitem[Ren et~al.(2025)Ren, Zang, and Guo]{ren2025simugen}
+Xinxing Ren, Qianbo Zang, and Zekun Guo.
+\newblock Simugen: Multi-modal agentic framework for constructing block
+  diagram-based simulation models, 2025.
+\newblock URL \url{https://arxiv.org/abs/2506.15695}.
+
+\bibitem[Shrestha \& Csallner(2021)Shrestha and Csallner]{shrestha2021slgpt}
+Sohil~Lal Shrestha and Christoph Csallner.
+\newblock {SLGPT}: Using transfer learning to directly generate simulink model
+  files and find bugs in the simulink toolchain.
+\newblock In \emph{Evaluation and Assessment in Software Engineering}, pp.\
+  260--265. ACM, 2021.
+\newblock \doi{10.1145/3463274.3463806}.
+\newblock URL \url{https://doi.org/10.1145/3463274.3463806}.
+
+\bibitem[Shrestha et~al.(2022)Shrestha, Chowdhury, and
+  Csallner]{shrestha2022slnet}
+Sohil~Lal Shrestha, Shafiul~Azam Chowdhury, and Christoph Csallner.
+\newblock {SLNET}: A redistributable corpus of 3rd-party simulink models.
+\newblock In \emph{Proceedings of the 19th International Conference on Mining
+  Software Repositories}, pp.\  237--241. Association for Computing Machinery,
+  2022.
+\newblock \doi{10.1145/3524842.3528001}.
+
+\bibitem[Singh et~al.(2026)Singh, Dubey, and Herrera]{singh2026cadengbench}
+Harmanjot Singh, Abhra Dubey, and Jorge Alejandro~Amador Herrera.
+\newblock {CADEngBench}: It looks like {CAD}, but does it work? evaluating
+  parametric design, assembly reasoning, and physics simulation, 2026.
+\newblock URL \url{https://arxiv.org/abs/2608.09296}.
+
+\bibitem[Xiang et~al.(2025)Xiang, Ye, Liu, Zhang, and Wang]{xiang2025modigen}
+Jiahui Xiang, Tong Ye, Peiyu Liu, Yinan Zhang, and Wenhai Wang.
+\newblock {ModiGen}: A large language model-based workflow for multi-task
+  {Modelica} code generation, 2025.
+\newblock URL \url{https://arxiv.org/abs/2503.18460}.
+
+\bibitem[Yang et~al.(2024)Yang, Jimenez, Wettig, Lieret, Yao, Narasimhan, and
+  Press]{yang2024sweagent}
+John Yang, Carlos~E. Jimenez, Alexander Wettig, Kilian Lieret, Shunyu Yao,
+  Karthik Narasimhan, and Ofir Press.
+\newblock {SWE}-agent: Agent-computer interfaces enable automated software
+  engineering.
+\newblock In \emph{Advances in Neural Information Processing Systems}, 2024.
+\newblock URL \url{https://arxiv.org/abs/2405.15793}.
+
+\bibitem[{Z.ai}(2026)]{zai2026glm53flash}
+{Z.ai}.
+\newblock {GLM-5.3-Flash}: Frontier intelligence, flash cost.
+\newblock Official blog post, August 2026.
+\newblock URL \url{https://z.ai/blog/glm-5.3-flash}.
+\newblock Released August 26, 2026; accessed September 25, 2026.
+
+\bibitem[Zhu et~al.(2025)Zhu, Jin, Pruksachatkun, Zhang, Liu, Cui, Kapoor,
+  Longpre, Meng, Weiss, Barez, Gupta, Dhamala, Merizian, Giulianelli, Coppock,
+  Ududec, Sekhon, Steinhardt, Kellermann, Schwettmann, Zaharia, Stoica, Liang,
+  and Kang]{zhu2025agenticbenchbestpractices}
+Yuxuan Zhu, Tengjun Jin, Yada Pruksachatkun, Andy Zhang, Shu Liu, Sasha Cui,
+  Sayash Kapoor, Shayne Longpre, Kevin Meng, Rebecca Weiss, Fazl Barez, Rahul
+  Gupta, Jwala Dhamala, Jacob Merizian, Mario Giulianelli, Harry Coppock,
+  Cozmin Ududec, Jasjeet Sekhon, Jacob Steinhardt, Antony Kellermann, Sarah
+  Schwettmann, Matei Zaharia, Ion Stoica, Percy Liang, and Daniel Kang.
+\newblock Establishing best practices for building rigorous agentic benchmarks.
+\newblock In \emph{Advances in Neural Information Processing Systems, Datasets
+  and Benchmarks Track}, 2025.
+\newblock URL \url{https://arxiv.org/abs/2507.02825}.
+
+\end{thebibliography}

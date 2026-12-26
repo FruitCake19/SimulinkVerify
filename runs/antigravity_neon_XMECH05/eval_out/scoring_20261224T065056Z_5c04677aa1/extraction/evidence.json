@@ -1,0 +1,54 @@
+{
+  "schema": "simuverity.f90-xmech05-evidence.v1",
+  "task_id": "F90-XMECH-05",
+  "generation_run_id": "external_20261224T065056Z_b9e05365ce",
+  "extraction_only": true,
+  "created_at": "2026-12-24T14:52:12+08:00",
+  "model_path": "/Users/ljh/Desktop/SimulinkVerify/runs/antigravity_neon_XMECH05/eval_out/scoring_20261224T065056Z_5c04677aa1/s/cand_XMECH05.slx",
+  "model_file_presence_before": "present",
+  "reference_adapter": false,
+  "runtime": {
+    "matlab_release": "2025b",
+    "matlab_prefdir": "/Users/ljh/.svr/sv-score-scoring_20261224t065056z_5c04677aa1/p",
+    "mcp_port": ""
+  },
+  "integration": {
+    "load_pass": true,
+    "update_pass": false,
+    "compile_pass": false,
+    "simulate_pass": false
+  },
+  "structure": {
+    "block_count": 27,
+    "subsystem_count": 1,
+    "reference_block_count": 0,
+    "joint_count": 0,
+    "solid_count": 0,
+    "spatial_contact_count": 0,
+    "actuation_or_converter_count": 0,
+    "hydraulic_component_count": 0,
+    "physical_port_count": 0,
+    "connected_physical_port_count": 0
+  },
+  "required_scenario_count": 7,
+  "scenarios": [],
+  "errors": {
+    "identifier": "MATLAB:MException:MultipleErrors",
+    "message": "多种原因导致错误。",
+    "stack": [
+      "f90_xmech05_extract_evidence",
+      "f90_xmech05_score_model",
+      "f90_xmech05_extract_candidate_evidence",
+      "run"
+    ]
+  },
+  "valid_scenario_count": 0,
+  "all_scenarios_valid": false,
+  "model_file_presence_after": "present",
+  "reference_binding_preserved": true,
+  "model_closed_without_save": true,
+  "pass": false,
+  "evidence_complete": false,
+  "contains_score_decisions": false,
+  "contains_score_or_threshold_decisions": false
+}

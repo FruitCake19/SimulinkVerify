@@ -1,0 +1,31 @@
+{
+  "schema": "simuverity.evidence-closure-manifest.v1",
+  "task_id": "XMECH-11",
+  "evidence_file": "evidence.json",
+  "files": [
+    {
+      "path": "scenario_combined_robust.json",
+      "size_bytes": 458412
+    },
+    {
+      "path": "scenario_heavy_payload.json",
+      "size_bytes": 372046
+    },
+    {
+      "path": "scenario_low_friction.json",
+      "size_bytes": 603997
+    },
+    {
+      "path": "scenario_low_hrb_precharge.json",
+      "size_bytes": 601945
+    },
+    {
+      "path": "scenario_nominal_y_cycle.json",
+      "size_bytes": 1168289
+    },
+    {
+      "path": "scenario_pump_derate.json",
+      "size_bytes": 372652
+    }
+  ]
+}

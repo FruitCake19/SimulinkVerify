@@ -1,0 +1,30 @@
+{
+  "schema": "simuverity.candidate-clean-replay.v1",
+  "status": "CANDIDATE_CLOSURE_PASSED",
+  "load_passed": true,
+  "update_passed": true,
+  "compile_passed": true,
+  "nominal_simulation_passed": true,
+  "task_id": "XMED-03",
+  "public_input_names": [
+    "target_tv1_initial_mL",
+    "target_tv1_final_mL",
+    "target_tv2_initial_mL",
+    "target_tv2_final_mL",
+    "target_step_time_s",
+    "patient1_resistance_cmH2O_per_Lps",
+    "patient2_resistance_cmH2O_per_Lps",
+    "patient1_compliance_L_per_cmH2O",
+    "patient2_compliance_L_per_cmH2O",
+    "respiratory_rate_bpm",
+    "peep_cmH2O",
+    "max_inspiratory_pressure_cmH2O"
+  ],
+  "nominal_provider": "simuverity_public_nominal_inputs",
+  "reference_setup_used": false,
+  "reference_setup_entrypoint": "",
+  "reference_setup_phase": "",
+  "sealed_candidate_modified": false,
+  "started_at": "2026-12-24T09:19:01.158Z",
+  "ended_at": "2026-12-24T09:19:44.154Z"
+}

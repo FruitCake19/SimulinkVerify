@@ -1,0 +1,478 @@
+\section{Closest-Work Comparison}
+\label{app:closest-work}
+Table~\ref{tab:closest-work} summarizes the scope and evaluation criteria of the most relevant studies.
+\begin{table}[H]
+\centering\small
+\caption{\textbf{Comparison with related executable-engineering and \simulink{} benchmarks.}}
+\label{tab:closest-work}
+\svtablestyle
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}P{0.18\linewidth}P{0.22\linewidth}P{0.22\linewidth}P{0.28\linewidth}@{}}
+\toprule
+\svtablehead{Work} & \svtablehead{Task scope} & \svtablehead{Native execution} & \svtablehead{Evaluation focus} \\
+\midrule
+SLGPT~\citep{shrestha2021slgpt} & \simulink{} file generation & Toolchain execution & Fault discovery \\
+SimuGen~\citep{ren2025simugen} & Image-to-model reconstruction & Basic execution & Blocks and connections \\
+ASWE-Bench~\citep{abdalla2026aswe} & Automotive control logic & \simulink{} simulation & Boundary and time-series tests \\
+SimuBench~\citep{liang2026simuagent} & Multi-domain text-to-model & Basic execution & Reference similarity and completeness \\
+VerilogEval~\citep{liu2023verilogeval} & RTL code generation & Transient simulation & Functional correctness \\
+RTLLM~\citep{lu2024rtllm} & RTL design generation & Compilation and simulation & Syntax, function, and design quality \\
+ModiGen~\citep{xiang2025modigen} & Modelica code generation & Modelica simulation & Simulation success and model quality \\
+\svtablehead{\benchmark{}} & Multi-domain executable models & Loading, compilation, simulation & Requirement-grounded A/Q/M/C/R/D evaluation \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\section{Task Examples}
+\label{app:task-catalog}
+
+\begin{table}[H]
+\centering\small
+\svtablestyle
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}B{0.20\linewidth}P{0.76\linewidth}@{}}
+\toprule
+\multicolumn{2}{@{}l@{}}{\textbf{XAERO-04: Closed-Loop Tiltrotor VTOL Flight}} \\
+\midrule
+Engineering goal & Build a VTOL model coupling flight missions, closed-loop control, tilt actuation, and six-degree-of-freedom vehicle dynamics. Support hover waypoint flight, hover-to-fixed-wing transition, and fixed-wing waypoint or orbit flight. \\
+Inputs and outputs & Inputs are mission type, initial flight mode, mission profile, payload, wind enablement, and simulation duration. Outputs are position-tracking, transition-state, vehicle-state, and actuator-command time series. \\
+Core constraints & Rotor propulsion, independent front-rotor tilt, aerodynamic control surfaces, and vehicle dynamics must form connected paths, with vehicle states participating in feedback control. The model must cover the specified payload and wind conditions, maintain bounded tracking errors and continuous transitions, and avoid prescribed or replayed flight trajectories. \\
+Validation scenarios & Six scenarios: nominal hover, payload boundary, transition with wind, forward transition, combined payload and wind, and a fixed-wing turn. \\
+Applicable dimensions & A/Q/M/R/D. \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+The corresponding task-level execution and scoring walkthrough is shown in Figure~\ref{fig:task-walkthrough}.
+
+\begin{table}[H]
+\centering\small
+\svtablestyle
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}B{0.20\linewidth}P{0.76\linewidth}@{}}
+\toprule
+\multicolumn{2}{@{}l@{}}{\textbf{XAERO-07: Electric-Aircraft Mission and Powertrain}} \\
+\midrule
+Engineering goal & Build an aircraft powertrain coupling the flight mission, aerodynamic loads, electric propulsion, and power distribution. Evaluate how battery capacity and payload affect mission execution. \\
+Inputs and outputs & Inputs are battery capacity and payload. Outputs are flight range, battery state, motor current, and low-voltage auxiliary-load power. \\
+Core constraints & Battery capacity affects both stored energy and mass, while payload affects power demand. Electrical and mechanical paths must actively participate in execution. \\
+Validation scenarios & Five scenarios: nominal design, increased capacity, increased payload, joint variation, and an intermediate design point. \\
+Applicable dimensions & A/Q/M/C/R/D. \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\begin{table}[H]
+\centering\small
+\svtablestyle
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}B{0.20\linewidth}P{0.76\linewidth}@{}}
+\toprule
+\multicolumn{2}{@{}p{\linewidth}@{}}{\textbf{XAUTO-07: Electric Axle Drive with Regenerative Braking}} \\
+\midrule
+Engineering goal & Build a battery-powered electric axle drive coupling closed-loop motor control, the drivetrain, and longitudinal vehicle dynamics for acceleration and regenerative braking. \\
+Inputs and outputs & Inputs scale acceleration and braking demand. Outputs include actual pedal inputs; reference, measured, and estimated torque and torque limits; three-phase currents; and vehicle speed. \\
+Core constraints & A high-voltage source, DC bus, controlled three-phase converter, interior permanent-magnet synchronous motor, reduction gear, and vehicle load form a connected electromechanical path. Phase currents and rotor states participate in feedback control. Vehicle speed follows finite-mass vehicle dynamics, without prescribed speed or replayed torque and current trajectories. \\
+Validation scenarios & Five scenarios: nominal startup and regeneration transition, reduced acceleration demand, reduced regenerative braking, moderate-demand cyclic operation, and asymmetric pedal excitation. \\
+Applicable dimensions & A/Q/M/C/R/D. \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\section{Native Scenarios and Scoring Details}
+\label{app:evaluator-details}
+
+\subsection{Scenario Coverage}
+Each of the 595 formal scenarios is assigned one primary category according to its evaluation focus. Cross-category contributions are not counted twice.
+
+\begin{table}[H]
+\setlength{\abovecaptionskip}{0pt}
+\caption{\textbf{Formal scenarios across the 101 tasks, counted by primary category.}}
+\label{tab:appendix-scenario-coverage}
+\centering\small
+\svtablestyle
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lr@{}}
+\toprule
+\svtablehead{Primary scenario category} & \svtablehead{Count} \\
+\midrule
+Operating-envelope scenarios & 205 \\
+Interaction and fault scenarios & 189 \\
+Temporal-process scenarios & 79 \\
+Mechanism and causal-check scenarios & 122 \\
+\midrule
+\svtablehead{Total} & 595 \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\subsection{Dimension Applicability}
+Domain experts determine applicable dimensions from each task's engineering requirements and system characteristics. The same dimension set applies to every agent system evaluated on that task.
+
+\begin{table}[H]
+\setlength{\abovecaptionskip}{0pt}
+\caption{\textbf{Task counts for the six applicable performance dimensions.}}
+\label{tab:appendix-dimension-applicability}
+\centering\small
+\svtablestyle
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+\svtablehead{Performance dimension} & \svtablehead{A} & \svtablehead{Q} & \svtablehead{M} & \svtablehead{C} & \svtablehead{R} & \svtablehead{D} \\
+\midrule
+Applicable tasks & 101 & 101 & 93 & 35 & 101 & 98 \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\paragraph{Engineering-qualification gate.}
+The G gate evaluates only candidates that have been delivered and execute natively, and returns pass or fail. Its checks are designed by human experts based on the task specification and the executable-system profile, and in general include the presence of the required functional roles, the connectivity of the required signal paths, and the production of valid evaluation evidence according to the task's output contract.
+
+\subsection{Electric-Axle Scoring Example}
+The five scenarios of XAUTO-07 cover all four categories. Table~\ref{tab:appendix-xauto-scenarios} lists their main performance associations.
+
+\begin{table}[H]
+\setlength{\abovecaptionskip}{0pt}
+\caption{\textbf{Electric-axle scenarios, engineering checks, and main performance associations. All scenarios undergo output-completeness checks and contribute to dimension scores and cross-scenario evaluation.}}
+\label{tab:appendix-xauto-scenarios}
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\svtablestyle
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}P{0.14\linewidth}P{0.23\linewidth}P{0.49\linewidth}P{0.07\linewidth}@{}}
+\toprule
+\svtablehead{Primary category} & \svtablehead{Scenario} & \svtablehead{Engineering checks} & \svtablehead{Main dims.} \\
+\midrule
+Temporal process & Nominal startup and regeneration transition & Startup torque establishment, transition timing from motoring to regeneration, and torque tracking. & D \\
+Mechanism and causal check & Reduced acceleration demand & Paired comparison with the nominal scenario of torque and speed responses to acceleration demand, together with electromechanical coupling. & M/C \\
+Mechanism and causal check & Reduced regenerative braking & Paired comparison with the nominal scenario of generating torque, final vehicle speed, and braking-response delay. & C/D \\
+Operating envelope & Moderate-demand cyclic operation & Torque tracking, ripple, and current balance at a moderate operating point within the input range. & A/Q \\
+Interaction and fault & Asymmetric pedal excitation & Output quality and performance retention relative to nominal operation under asymmetric acceleration and braking demands. & R \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\Needspace{12\baselineskip}
+Table~\ref{tab:appendix-xauto-dimensions} reports the six dimension scores and their derivation for the Opus Run~1 candidate on this task.
+
+\begin{table}[H]
+\setlength{\abovecaptionskip}{0pt}
+\caption{\textbf{Six-dimensional performance and score derivation for the Opus Run~1 electric-axle candidate. Scores are rounded to two decimal places.}}
+\label{tab:appendix-xauto-dimensions}
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\svtablestyle
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}P{0.05\linewidth}P{0.24\linewidth}P{0.56\linewidth}r@{}}
+\toprule
+\svtablehead{Dim.} & \svtablehead{Engineering metrics} & \svtablehead{Score derivation for this candidate} & \svtablehead{Score} \\
+\midrule
+A & Torque-tracking and torque-estimation errors & Measured-to-reference tracking error and estimated-to-measured torque error are converted to utilities, then averaged across the five scenarios. & 100.00 \\
+Q & Torque ripple, peak-to-average ratio, phase-current crest factor and balance, and ride smoothness & Torque and current fluctuations, three-phase current imbalance, and vehicle jerk are evaluated. Their utilities are averaged across the five scenarios. & 100.00 \\
+M & Functional-path connectivity, motoring and generating operation, and electromechanical coupling & Connectivity, bidirectional operation, torque--acceleration relationships, and current--torque relationships are combined, with greater weight on weaker components. Electromechanical coupling is the main shortfall here. & 78.25 \\
+C & Acceleration/braking input fidelity and corresponding vehicle responses & Checks assess whether acceleration and braking inputs are applied as required and whether torque and speed respond accordingly. Weaker input responses receive greater weight. Braking-input fidelity and braking response are weaker here. & 71.88 \\
+R & Retention of accuracy, output quality, electromechanical coupling, and bidirectional operation & Performance retention relative to nominal operation is calculated for each scenario, then aggregated through a weighted combination of the minimum and mean. Stronger motoring with light braking gives the lowest retention, although the overall decline is small. & 99.90 \\
+D & Startup torque-establishment and regenerative-braking delays & Three delays are checked: nominal startup, nominal braking, and entry into generating operation under reduced braking demand. & 100.00 \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+After the prerequisite checks, we use a weighted geometric mean so that all applicable dimensions influence the overall score and a high score on one dimension cannot fully compensate for a critical weakness in another. Domain experts set the weights separately for each task according to its engineering objectives, key failure risks, and dimension importance; non-applicable dimensions are excluded from aggregation. For XAUTO-07, the expert-designed weights are $0.25$, $0.10$, $0.25$, $0.20$, $0.10$, and $0.10$ for A/Q/M/C/R/D, respectively, and the task score follows the same form as the main text:
+\begin{equation}
+S_t(x)=\Gamma_t\!\left(r_t^{\mathrm{del}},r_t^{\mathrm{exe}},r_t^G\right)H_t(\mathbf{v}_t),
+\qquad
+H_t(\mathbf{v}_t)=A^{0.25}Q^{0.10}M^{0.25}C^{0.20}R^{0.10}D^{0.10}.
+\label{eq:appendix-xauto-score}
+\end{equation}
+This candidate passes all three prerequisite checks, so $\Gamma_t=1$, and obtains 88.03 when its unrounded dimension scores are aggregated.
+
+\subsection{Expert Validation of Evaluator Validity}
+\label{subsec:expert-validation}
+
+The sample was stratified into 8 high-score candidates, 5 medium-score candidates, 5 low-but-nonzero candidates, 5 candidates that passed the qualification gate but received an overall score of zero, and 7 candidates that failed the qualification gate. For each candidate model, the experts reviewed the task specification, delivered model, and native simulation outputs, and used a five-point scale to rate overall engineering adequacy: 1 point indicates that the task requirements are clearly unmet; 2 points indicate that most requirements are unmet; 3 points indicate a borderline case or insufficient evidence for a determination; 4 points indicate that the task requirements are largely met; and 5 points indicate that the requirements are clearly met with a complete implementation.
+
+The experts did not see evaluator scores, discuss their ratings, or participate in evaluator design. Across the 30 candidate models, the experts assigned the same score in 21 cases, differed by 1 point in 7 cases, and differed by 2 points in 2 cases, with a mean absolute difference of 0.37 points. The weighted Cohen's $\kappa=0.90$ with a 95\% confidence interval of $[0.79,0.96]$; rank correlations for each comparison are reported in Table~\ref{tab:expert-validation}.
+
+\begin{table}[H]
+\setlength{\abovecaptionskip}{0pt}
+\caption{\textbf{Rank correlations between evaluator scores and domain-expert ratings.}}
+\label{tab:expert-validation}
+\centering\small
+\setlength{\tabcolsep}{3pt}
+\svtablestyle
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}P{0.18\linewidth}P{0.47\linewidth}rcr@{}}
+\toprule
+\svtablehead{Statistic} & \svtablehead{Comparison} & \svtablehead{$n$} & \svtablehead{Estimate} & \svtablehead{95\% CI} \\
+\midrule
+Spearman $\rho$ & Expert 1 vs. Expert 2 & 30 & 0.87 & [0.71, 0.96] \\
+Spearman $\rho$ & Evaluator vs. Expert 1 & 30 & 0.88 & [0.71, 0.96] \\
+Spearman $\rho$ & Evaluator vs. Expert 2 & 30 & 0.94 & [0.85, 0.98] \\
+Spearman $\rho$ & Evaluator vs. expert mean & 30 & 0.94 & [0.88, 0.98] \\
+Spearman $\rho$ & Evaluator vs. expert mean (nonzero candidates) & 18 & 0.88 & [0.72, 0.94] \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+The table shows high agreement and rank consistency: evaluator scores correlate strongly with both individual experts and their mean rating, and the correlation remains high after excluding zero-score candidates. Thus, evaluator rankings closely agree with expert judgments and are not driven mainly by the zero-score cases.
+
+\section{Experimental Settings and Supplementary Results}
+\label{app:full-results}
+
+\subsection{Implementation Settings}
+\label{subsec:implementation-settings}
+
+\begin{table}[H]
+\setlength{\abovecaptionskip}{0pt}
+\caption{\textbf{Reasoning effort and context windows. Each model uses its highest supported reasoning level and its official native context-window setting.}}
+\label{tab:appendix-settings}
+\centering\small
+\setlength{\tabcolsep}{3pt}
+\svtablestyle
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lcccccc@{}}
+\toprule
+\svtablehead{Setting} & \svtablehead{\shortstack{Claude\\Opus 4.8}} & \svtablehead{GPT-5.5} & \svtablehead{\shortstack{DeepSeek\\V4-Pro}} & \svtablehead{\shortstack{Qwen3.8\\Max}} & \svtablehead{\shortstack{GLM-5.3\\Flash}} & \svtablehead{\shortstack{Qwen3.8\\27B-FP8}} \\
+\midrule
+Reasoning effort & \texttt{max} & \texttt{xhigh} & \texttt{max} & \texttt{xhigh} & \texttt{max} & \texttt{xhigh} \\
+Context window (tokens) & 1M & 1,050,000 & 1M & 1M & 1,048,576 & 262,144 \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+The agent frameworks are Claude Code~2.1.238 and Codex~0.149.0. Native execution uses MATLAB/\simulink{} R2025a and the products required by each task.
+
+\paragraph{Harness pairing and stopping rule.}
+Every model that can be called through an Anthropic-compatible interface runs in the same harness (Claude Code); GPT-5.5 uses its native Codex. Opus~4.8 and GPT-5.5 therefore both run in their vendors' native agent tools, and the unit of evaluation is the agent system (model + harness). Sampling parameters follow each harness's defaults. Each run stops when the agent declares completion.
+
+\paragraph{Environment isolation.}
+Outbound connections of the agent process and the MATLAB session are blocked, and the harness's built-in web tools are disabled. The \texttt{examples} directory under the MATLAB root, the \texttt{examples} directories of the toolboxes, and the support-package directories are removed. Reference \texttt{.slx} files, scenario definitions, and scoring scripts are stored in directories the agent cannot access and are read only by the evaluation process after the agent run ends. We searched all agent trajectories for attempts to access example directories, reference files, or the network; none succeeded.
+
+\subsection{Statistical Reliability}
+
+Following~\citet{miller2024errorbars}, we report uncertainty at the task level. Each task score is the mean over three independent runs, and the system score is the mean over 101 task scores. We obtain 95\% confidence intervals from 10,000 bootstrap resamples of tasks with replacement and report percentile intervals. For pairwise comparisons, we resample paired task-level differences and compute $p$-values using the Wilcoxon signed-rank test. These intervals quantify uncertainty when resampling similar tasks; run-to-run variation is shown in the Run 1--3 columns.
+
+\begin{table}[H]
+\setlength{\abovecaptionskip}{0pt}
+\caption{\textbf{Scores for the three runs, mean, task-level 95\% confidence interval, and the proportion of tasks with consistent G outcomes across runs.}}
+\label{tab:appendix-main-reliability}
+\centering\small
+\setlength{\tabcolsep}{3pt}
+\svtablestyle
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrcr@{}}
+\toprule
+\svtablehead{System} & \svtablehead{Run 1} & \svtablehead{Run 2} & \svtablehead{Run 3} & \svtablehead{Mean} & \svtablehead{95\% CI} & \svtablehead{Consistent G} \\
+\midrule
+Claude Opus 4.8 & 44.34 & 41.05 & 43.18 & 42.86 & [37.03, 48.73] & 92.08\% \\
+GPT-5.5 & 39.40 & 42.87 & 42.91 & 41.72 & [35.29, 48.31] & 89.11\% \\
+DeepSeek-V4-Pro & 27.35 & 29.52 & 28.32 & 28.40 & [22.01, 34.76] & 82.18\% \\
+Qwen3.8-Max & 24.57 & 25.85 & 24.62 & 25.01 & [18.85, 31.37] & 86.14\% \\
+GLM-5.3-Flash & 3.36 & 6.19 & 5.38 & 4.98 & [2.40, 8.04] & 81.19\% \\
+Qwen3.8-27B-FP8 & 1.58 & 1.56 & 1.67 & 1.60 & [0.41, 2.99] & 89.11\% \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+Across the three runs, only Claude Opus 4.8 and GPT-5.5 exchange positions. Paired task-level comparisons place the six agent systems into four tiers: $\{\text{Claude Opus 4.8},\ \text{GPT-5.5}\} > \{\text{DeepSeek-V4-Pro},\ \text{Qwen3.8-Max}\} > \text{GLM-5.3-Flash} > \text{Qwen3.8-27B-FP8}$. The within-tier pairwise differences are not significant ($p=0.86$ and $0.46$), whereas all adjacent between-tier differences are significant ($p\le 0.012$). The proportion of tasks with consistent G outcomes across runs is 81.19--92.08\%.
+
+\begin{table}[H]
+\setlength{\abovecaptionskip}{0pt}
+\caption{\textbf{Differences between adjacent agent systems. 95\% confidence intervals are obtained by paired task-level bootstrap, and $p$-values are from the Wilcoxon signed-rank test.}}
+\label{tab:appendix-tier-contrasts}
+\centering\small
+\svtablestyle
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+\svtablehead{Comparison} & \svtablehead{Difference} & \svtablehead{95\% CI} & \svtablehead{$p$} \\
+\midrule
+Claude Opus 4.8 -- GPT-5.5 & 1.13 & [-5.80, 7.68] & 0.86 \\
+GPT-5.5 -- DeepSeek-V4-Pro & 13.33 & [6.93, 19.89] & $<0.001$ \\
+DeepSeek-V4-Pro -- Qwen3.8-Max & 3.38 & [-3.63, 10.39] & 0.46 \\
+Qwen3.8-Max -- GLM-5.3-Flash & 20.04 & [13.73, 26.54] & $<0.001$ \\
+GLM-5.3-Flash -- Qwen3.8-27B-FP8 & 3.37 & [0.92, 6.03] & 0.012 \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+System ranking is insensitive to the aggregation rule. Table~\ref{tab:appendix-aggregation-sensitivity} recomputes task scores with the G gate retained, using the arithmetic mean, equal-weight geometric mean, or minimum of applicable dimension scores. The ordering below the top pair is unchanged, and Kendall's $\tau$ with the original ranking is 0.87, 1.00, and 0.87, respectively.
+
+\begin{table}[H]
+\setlength{\abovecaptionskip}{0pt}
+\caption{\textbf{Overall scores under the original and three alternative aggregation rules; candidates failing G receive zero.}}
+\label{tab:appendix-aggregation-sensitivity}
+\centering\small
+\svtablestyle
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+\svtablehead{System} & \svtablehead{Original} & \svtablehead{Arithmetic} & \svtablehead{Equal-weight geometric} & \svtablehead{Minimum} \\
+\midrule
+Claude Opus 4.8 & 42.86 & 50.34 & 44.00 & 25.38 \\
+GPT-5.5 & 41.72 & 50.65 & 42.49 & 26.48 \\
+DeepSeek-V4-Pro & 28.40 & 37.70 & 29.40 & 18.87 \\
+Qwen3.8-Max & 25.01 & 33.01 & 25.61 & 16.06 \\
+GLM-5.3-Flash & 4.98 & 7.37 & 5.38 & 3.20 \\
+Qwen3.8-27B-FP8 & 1.60 & 3.29 & 1.67 & 0.74 \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\begin{table}[H]
+\setlength{\abovecaptionskip}{0pt}
+\caption{\textbf{Scores for the three runs, mean, task-level 95\% confidence interval, and tasks with scores below Full MCP on the tool-ablation subset.}}
+\label{tab:appendix-ablation-reliability}
+\centering\small
+\svtablestyle
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrcr@{}}
+\toprule
+\svtablehead{Condition} & \svtablehead{Run 1} & \svtablehead{Run 2} & \svtablehead{Run 3} & \svtablehead{Mean} & \svtablehead{95\% CI} & \svtablehead{Tasks below Full MCP} \\
+\midrule
+Full MCP & 82.19 & 76.04 & 77.16 & 78.46 & [76.13, 80.93] & --- \\
+No-Simulation MCP & 6.63 & 10.85 & 6.17 & 7.88 & [0.00, 20.06] & 10/10 \\
+Batch-only & 16.81 & 20.67 & 17.22 & 18.23 & [0.00, 40.73] & 8/10 \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+Full MCP exceeds No-Simulation MCP by 70.58 points (95\% CI [58.02, 78.63], Wilcoxon $p=0.002$) and Batch-only by 60.23 points ([37.13, 77.58], $p=0.010$). At the task level, they are lower on 10/10 and 8/10 tasks, respectively.
+
+In summary, the six agent systems fall into four tiers, with significant differences between adjacent tiers. In every run, the mean scores of both restricted conditions are below Full MCP. The conclusion remains consistent across the three runs and continues to hold under task-level bootstrap resampling.
+
+\subsection{Cross-System Domain Results}
+
+Table~\ref{tab:appendix-domain-results} reports end-to-end and post-G overall scores across ten domains for six systems, comparing overall performance and domain performance after qualification.
+
+\begin{table}[H]
+\setlength{\abovecaptionskip}{0pt}
+\caption{\textbf{End-to-end and post-G overall scores across ten domains for six systems.} An em dash indicates no qualified candidate in any run; 0.00 denotes a defined zero score.}
+\label{tab:appendix-domain-results}
+\centering\small
+\setlength{\tabcolsep}{3pt}
+\svtablestyle
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+\multicolumn{7}{c}{\textbf{(a) End-to-end overall score}} \\
+\svtablehead{Domain} & \svtablehead{\shortstack{Claude\\Opus 4.8}} & \svtablehead{GPT-5.5} & \svtablehead{\shortstack{DeepSeek\\V4-Pro}} & \svtablehead{\shortstack{Qwen3.8\\Max}} & \svtablehead{\shortstack{GLM-5.3\\Flash}} & \svtablehead{\shortstack{Qwen3.8\\27B-FP8}} \\
+\midrule
+Power electronics \& control & 25.99 & 30.51 & 21.63 & 1.79 & 5.72 & 0.00 \\
+Mechanical & 32.85 & 34.25 & 23.74 & 35.91 & 0.00 & 0.00 \\
+Robotics & 55.49 & 49.79 & 47.75 & 36.83 & 0.00 & 0.00 \\
+Thermal & 49.44 & 59.48 & 36.13 & 36.52 & 3.52 & 0.00 \\
+Fluid & 48.92 & 46.35 & 39.79 & 24.81 & 19.48 & 5.87 \\
+Automotive & 53.03 & 43.95 & 15.19 & 18.29 & 3.64 & 3.04 \\
+Battery & 33.13 & 36.94 & 31.04 & 5.16 & 10.47 & 0.00 \\
+Aerospace & 42.49 & 35.29 & 6.92 & 21.51 & 2.52 & 0.00 \\
+Communication & 33.16 & 27.56 & 35.34 & 29.41 & 3.14 & 3.76 \\
+Biomedical & 50.91 & 49.68 & 26.13 & 37.76 & 0.00 & 3.33 \\
+\midrule
+\multicolumn{7}{c}{\textbf{(b) Post-G overall score}} \\
+\svtablehead{Domain} & \svtablehead{\shortstack{Claude\\Opus 4.8}} & \svtablehead{GPT-5.5} & \svtablehead{\shortstack{DeepSeek\\V4-Pro}} & \svtablehead{\shortstack{Qwen3.8\\Max}} & \svtablehead{\shortstack{GLM-5.3\\Flash}} & \svtablehead{\shortstack{Qwen3.8\\27B-FP8}} \\
+\midrule
+Power electronics \& control & 58.49 & 54.93 & 64.64 & 16.10 & 77.24 & 0.00 \\
+Mechanical & 47.46 & 59.24 & 46.18 & 49.38 & --- & --- \\
+Robotics & 64.05 & 55.33 & 54.92 & 50.58 & 0.00 & 0.00 \\
+Thermal & 62.90 & 69.99 & 56.78 & 57.76 & 26.24 & 0.00 \\
+Fluid & 67.26 & 80.50 & 65.83 & 74.88 & 79.92 & 41.50 \\
+Automotive & 58.33 & 63.47 & 26.09 & 50.29 & 13.35 & 25.38 \\
+Battery & 38.29 & 44.99 & 36.00 & 9.75 & 43.38 & --- \\
+Aerospace & 47.21 & 35.29 & 15.60 & 37.73 & 37.87 & --- \\
+Communication & 50.08 & 35.43 & 43.40 & 36.14 & 28.24 & 38.90 \\
+Biomedical & 65.45 & 61.18 & 58.78 & 68.72 & 0.00 & 29.96 \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+End-to-end results show that the six systems have different domain-performance profiles. Post-G results further show substantial differences between systems across domains even after engineering qualification.
+
+Claude Opus 4.8's cross-domain capability patterns are analyzed in Section~\ref{sec:cross-domain}; the following paragraph supplements the results for the other agent systems. GPT-5.5 achieves relatively higher end-to-end scores in thermal, robotics, biomedical, and fluid domains, but lower scores in communication and in power electronics and control; after engineering qualification, its stronger domains are fluid and thermal. DeepSeek-V4-Pro is relatively stronger in robotics and fluid, but substantially constrained in aerospace and automotive; its qualified candidates remain comparatively strong in power electronics and control, fluid, and biomedical domains. Qwen3.8-Max's end-to-end scores are concentrated in mechanical, robotics, thermal, and biomedical domains, while power electronics and control and battery remain low; after qualification, fluid and biomedical are stronger, whereas power electronics and control and battery remain constrained. GLM-5.3-Flash and Qwen3.8-27B-FP8 obtain near-zero end-to-end scores in most domains, and several domains lack qualified candidates, indicating that these agent systems have not yet formed stable cross-domain engineering capability.
+
+\begin{table}[H]
+  \caption{\textbf{Cross-domain engineering profiles for Claude Opus 4.8 with Claude Code.} ``Post-G'' averages include only candidates that pass engineering qualification; an em dash marks domains with no dominant bottleneck type.}
+  \label{tab:domain-regimes}
+  \centering
+  \small
+  \setlength{\tabcolsep}{4.5pt}
+  \svtablestyle
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrl@{}}
+    \toprule
+    \svtablehead{Engineering domain} & \svtablehead{$N$} & \svtablehead{Overall} & \svtablehead{G pass} & \svtablehead{Post-G} & \svtablehead{Capability regime} \\
+    \midrule
+    Power electronics \& control & 9  & 25.99 & 44.44\% & 58.49 & Qualification dominated \\
+    Mechanical systems            & 11 & 32.85 & 69.70\% & 47.46 & Compound \\
+    Robotics                      & 10 & 55.49 & 86.67\% & 64.05 & --- \\
+    Thermal systems               & 11 & 49.44 & 78.79\% & 62.90 & --- \\
+    Fluid systems                 & 11 & 48.92 & 72.73\% & 67.26 & Qualification dominated \\
+    Automotive systems            & 11 & 53.03 & 90.91\% & 58.33 & --- \\
+    Battery systems               & 10 & 33.13 & 86.67\% & 38.29 & Post-G performance \\
+    Aerospace systems             & 10 & 42.49 & 90.00\% & 47.21 & Post-G performance \\
+    Communication systems         & 9  & 33.16 & 66.67\% & 50.08 & Compound \\
+    Biomedical systems            & 9  & 50.91 & 77.78\% & 65.45 & --- \\
+    \bottomrule
+  \end{tabular*}
+\end{table}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\linewidth]{appendix/fig_appendix_experimental_summary.pdf}
+  \caption{Summary of the experimental results. (a) Overall performance, (b) structural relation, (c) tool access, and (d) prerequisite-gate outcomes.}
+  \label{fig:appendix-experimental-summary}
+\end{figure}
+
+\section{Structural Relations and Representative Cases}
+\label{app:evaluator-controls}
+
+\subsection{Six-Dimensional Performance}
+
+\begin{table}[H]
+\setlength{\abovecaptionskip}{0pt}
+\caption{\textbf{Six-dimensional scores of the four representative candidates.} All four candidates pass the G gate; an em dash indicates a non-applicable dimension.}
+\label{tab:appendix-structural-dimensions}
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\svtablestyle
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+\svtablehead{Case} & \svtablehead{A} & \svtablehead{Q} & \svtablehead{M} & \svtablehead{C} & \svtablehead{R} & \svtablehead{D} \\
+\midrule
+Wheel-loader coordination (\path{XMECH-11}) & 95.55 & 99.89 & 100.00 & 50.00 & 91.40 & 100.00 \\
+Electric-aircraft mission and powertrain (\path{XAERO-07}) & 100.00 & 33.33 & 75.00 & 100.00 & 66.67 & 100.00 \\
+Serial robotic arm (\path{XMECH-10}) & 0.00 & 0.00 & 0.00 & --- & 0.00 & 0.00 \\
+Radar system (\path{XCOMM-01}) & 0.00 & 55.18 & 25.00 & --- & 0.00 & 63.69 \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\subsection{Structural Features and Engineering Outcomes}
+
+Structural relations are assigned qualitatively from block choices and abstraction level, system topology, subsystem decomposition, and signal and feedback routing. The three mutually exclusive relations are defined below.
+
+\begin{table}[H]
+  \centering
+  \small
+  \caption{\textbf{Three-level structural relation criteria.}}
+  \label{tab:structural-relation-criteria}
+  \setlength{\tabcolsep}{4pt}
+  \svtablestyle
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}P{0.24\linewidth}P{0.70\linewidth}@{}}
+    \toprule
+    \svtablehead{Relation} & \svtablehead{Decision rule} \\
+    \midrule
+    Reference-Aligned (RA) & The candidate preserves a recognizable correspondence in major block choices and abstraction level, system topology, subsystem decomposition, and signal/feedback routing. Differences are limited mainly to local substitutions, parameterization, auxiliary blocks, or bounded reorganization. \\
+    Partially Similar (PS) & The candidate retains some central components or engineering paths, but materially changes the overall architecture, abstraction level, subsystem organization, or signal/feedback routing. Similarity is local rather than system-wide. \\
+    Structurally Distinct (SD) & The candidate differs substantially in system-level formulation, abstraction level, topology, subsystem organization, or signal/feedback routing. Shared elements are mainly task-mandated interfaces, generic domain components, or the engineering objective. \\
+    \bottomrule
+  \end{tabular*}
+  \vspace{2pt}
+  \parbox{\linewidth}{\footnotesize Human domain experts classify candidate results from Opus 4.8 Run~1 according to the qualitative criteria above. Layout coordinates, colors, labels, parameter values, solver settings, and block-count differences alone do not determine a label; the relation is not part of the \benchmark{} score.}
+\end{table}
+
+The following table gives representative valid-diversity and deceptive-similarity cases from the structural-similarity analysis in Section~\ref{sec:evaluator-results}.
+
+\begin{table}[H]
+  \centering
+  \small
+  \caption{\textbf{Representative cases illustrating valid structural diversity and deceptive structural similarity.}}
+  \label{tab:similarity-cases}
+  \setlength{\tabcolsep}{4pt}
+  \svtablestyle
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}>{\raggedright\arraybackslash}p{0.13\linewidth}>{\raggedright\arraybackslash}p{0.19\linewidth}>{\raggedright\arraybackslash}p{0.13\linewidth}cr>{\raggedright\arraybackslash}p{0.34\linewidth}@{}}
+    \toprule
+    \svtablehead{Phenomenon} & \svtablehead{Task} & \svtablehead{Relation} & \svtablehead{G} & \svtablehead{Score} & \svtablehead{Engineering evidence} \\
+    \midrule
+    Valid diversity & \path{XMECH-11} & Structurally Distinct & Pass & 85.10 & Reference: detailed physical loader, engine, transmission, and surface subsystems; candidate: a lumped MATLAB-function plant, a different system-level structural implementation. \\
+    Valid diversity & \path{XAERO-07} & Structurally Distinct & Pass & 80.07 & Reference: physical Simscape aircraft distribution network; candidate: signal-level lumped equations, with different component families, topology, and routing. \\
+    Deceptive similarity & \path{XMECH-10} & Reference-Aligned & Pass & 0.00 & A recognizable serial youBot arm topology extends from the base pivot to the two-finger gripper, but defects in its hierarchy, actuation, and routing cause severely inadequate performance; all performance dimensions are zero. \\
+    Deceptive similarity & \path{XCOMM-01} & Reference-Aligned & Pass & 0.00 & The organization and output paths resemble a single-core radar, but target-range and velocity estimation are defective. Objective accuracy and operating-domain robustness are zero. \\
+    \bottomrule
+  \end{tabular*}
+\end{table}
