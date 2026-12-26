@@ -4,22 +4,268 @@
   "collection": "XMECH",
   "materialization": "bundled",
   "reference_model": "Models/Vehicle/sm_wheel_loader.slx",
-  "exported_at": "2026-12-25T06:13:00.677037Z",
-  "elapsed_seconds": 14.92,
-  "status": "EVALUATION_INFRA_ERROR",
-  "reference_G": null,
-  "reference_total": null,
-  "reference_groups": {},
-  "failure_reasons": [
-    "REFERENCE_SETUP_FAILED:SimuVerity:ReferenceSetup:TaskMismatch"
+  "exported_at": "2026-12-26T05:27:35.813042Z",
+  "elapsed_seconds": 5353.41,
+  "status": "SCORED",
+  "reference_G": true,
+  "reference_total": 100.0,
+  "reference_groups": {
+    "A": 1.0,
+    "Q": 1.0,
+    "M": 1.0,
+    "C": 1.0,
+    "R": 1.0,
+    "D": 1.0
+  },
+  "failure_reasons": [],
+  "waveform_csv_count": 24,
+  "waveforms": [
+    {
+      "csv_file": "nominal_y_cycle__wheel_loader_motion_response.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal_y_cycle",
+      "signal": "wheel_loader_motion_response",
+      "rows": 1401,
+      "channels": 10,
+      "t_start": 0.0,
+      "t_end": 70.0
+    },
+    {
+      "csv_file": "nominal_y_cycle__wheel_loader_hydraulic_response.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal_y_cycle",
+      "signal": "wheel_loader_hydraulic_response",
+      "rows": 1401,
+      "channels": 9,
+      "t_start": 0.0,
+      "t_end": 70.0
+    },
+    {
+      "csv_file": "nominal_y_cycle__wheel_loader_powertrain_response.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal_y_cycle",
+      "signal": "wheel_loader_powertrain_response",
+      "rows": 1401,
+      "channels": 8,
+      "t_start": 0.0,
+      "t_end": 70.0
+    },
+    {
+      "csv_file": "nominal_y_cycle__wheel_loader_clutch_response.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal_y_cycle",
+      "signal": "wheel_loader_clutch_response",
+      "rows": 1401,
+      "channels": 7,
+      "t_start": 0.0,
+      "t_end": 70.0
+    },
+    {
+      "csv_file": "low_friction__wheel_loader_motion_response.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "low_friction",
+      "signal": "wheel_loader_motion_response",
+      "rows": 761,
+      "channels": 10,
+      "t_start": 0.0,
+      "t_end": 38.0
+    },
+    {
+      "csv_file": "low_friction__wheel_loader_hydraulic_response.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "low_friction",
+      "signal": "wheel_loader_hydraulic_response",
+      "rows": 761,
+      "channels": 9,
+      "t_start": 0.0,
+      "t_end": 38.0
+    },
+    {
+      "csv_file": "low_friction__wheel_loader_powertrain_response.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "low_friction",
+      "signal": "wheel_loader_powertrain_response",
+      "rows": 761,
+      "channels": 8,
+      "t_start": 0.0,
+      "t_end": 38.0
+    },
+    {
+      "csv_file": "low_friction__wheel_loader_clutch_response.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "low_friction",
+      "signal": "wheel_loader_clutch_response",
+      "rows": 761,
+      "channels": 7,
+      "t_start": 0.0,
+      "t_end": 38.0
+    },
+    {
+      "csv_file": "heavy_payload__wheel_loader_motion_response.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "heavy_payload",
+      "signal": "wheel_loader_motion_response",
+      "rows": 501,
+      "channels": 10,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "heavy_payload__wheel_loader_hydraulic_response.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "heavy_payload",
+      "signal": "wheel_loader_hydraulic_response",
+      "rows": 501,
+      "channels": 9,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "heavy_payload__wheel_loader_powertrain_response.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "heavy_payload",
+      "signal": "wheel_loader_powertrain_response",
+      "rows": 501,
+      "channels": 8,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "heavy_payload__wheel_loader_clutch_response.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "heavy_payload",
+      "signal": "wheel_loader_clutch_response",
+      "rows": 501,
+      "channels": 7,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "pump_derate__wheel_loader_motion_response.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "pump_derate",
+      "signal": "wheel_loader_motion_response",
+      "rows": 501,
+      "channels": 10,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "pump_derate__wheel_loader_hydraulic_response.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "pump_derate",
+      "signal": "wheel_loader_hydraulic_response",
+      "rows": 501,
+      "channels": 9,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "pump_derate__wheel_loader_powertrain_response.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "pump_derate",
+      "signal": "wheel_loader_powertrain_response",
+      "rows": 501,
+      "channels": 8,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "pump_derate__wheel_loader_clutch_response.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "pump_derate",
+      "signal": "wheel_loader_clutch_response",
+      "rows": 501,
+      "channels": 7,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "low_hrb_precharge__wheel_loader_motion_response.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "low_hrb_precharge",
+      "signal": "wheel_loader_motion_response",
+      "rows": 761,
+      "channels": 10,
+      "t_start": 0.0,
+      "t_end": 38.0
+    },
+    {
+      "csv_file": "low_hrb_precharge__wheel_loader_hydraulic_response.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "low_hrb_precharge",
+      "signal": "wheel_loader_hydraulic_response",
+      "rows": 761,
+      "channels": 9,
+      "t_start": 0.0,
+      "t_end": 38.0
+    },
+    {
+      "csv_file": "low_hrb_precharge__wheel_loader_powertrain_response.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "low_hrb_precharge",
+      "signal": "wheel_loader_powertrain_response",
+      "rows": 761,
+      "channels": 8,
+      "t_start": 0.0,
+      "t_end": 38.0
+    },
+    {
+      "csv_file": "low_hrb_precharge__wheel_loader_clutch_response.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "low_hrb_precharge",
+      "signal": "wheel_loader_clutch_response",
+      "rows": 761,
+      "channels": 7,
+      "t_start": 0.0,
+      "t_end": 38.0
+    },
+    {
+      "csv_file": "combined_robust__wheel_loader_motion_response.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "combined_robust",
+      "signal": "wheel_loader_motion_response",
+      "rows": 601,
+      "channels": 10,
+      "t_start": 0.0,
+      "t_end": 30.0
+    },
+    {
+      "csv_file": "combined_robust__wheel_loader_hydraulic_response.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "combined_robust",
+      "signal": "wheel_loader_hydraulic_response",
+      "rows": 601,
+      "channels": 9,
+      "t_start": 0.0,
+      "t_end": 30.0
+    },
+    {
+      "csv_file": "combined_robust__wheel_loader_powertrain_response.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "combined_robust",
+      "signal": "wheel_loader_powertrain_response",
+      "rows": 601,
+      "channels": 8,
+      "t_start": 0.0,
+      "t_end": 30.0
+    },
+    {
+      "csv_file": "combined_robust__wheel_loader_clutch_response.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "combined_robust",
+      "signal": "wheel_loader_clutch_response",
+      "rows": 601,
+      "channels": 7,
+      "t_start": 0.0,
+      "t_end": 30.0
+    }
   ],
-  "waveform_csv_count": 0,
-  "waveforms": [],
   "portable_files": {
     "evaluation_result": "evaluation_result.json",
-    "evidence": "",
+    "evidence": "evidence.json",
     "official_scenarios": "official_scenarios.json",
     "public_spec": "public_spec.json",
-    "waveforms_dir": ""
+    "waveforms_dir": "waveforms"
   }
 }

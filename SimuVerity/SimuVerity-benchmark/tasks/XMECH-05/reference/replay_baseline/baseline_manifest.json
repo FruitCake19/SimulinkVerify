@@ -17,13 +17,294 @@
     "D": 0.6620286898499996
   },
   "failure_reasons": [],
-  "waveform_csv_count": 0,
-  "waveforms": [],
+  "waveform_csv_count": 28,
+  "waveforms": [
+    {
+      "csv_file": "nominal__vehicle_pose.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal",
+      "signal": "vehicle_pose",
+      "rows": 401,
+      "channels": 7,
+      "t_start": 0.0,
+      "t_end": 53.0
+    },
+    {
+      "csv_file": "nominal__payload_pose.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal",
+      "signal": "payload_pose",
+      "rows": 401,
+      "channels": 7,
+      "t_start": 0.0,
+      "t_end": 53.0
+    },
+    {
+      "csv_file": "nominal__actuator_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal",
+      "signal": "actuator_state",
+      "rows": 401,
+      "channels": 3,
+      "t_start": 0.0,
+      "t_end": 53.0
+    },
+    {
+      "csv_file": "nominal__wheel_contact.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal",
+      "signal": "wheel_contact",
+      "rows": 401,
+      "channels": 8,
+      "t_start": 0.0,
+      "t_end": 53.0
+    },
+    {
+      "csv_file": "light_payload__vehicle_pose.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "light_payload",
+      "signal": "vehicle_pose",
+      "rows": 401,
+      "channels": 7,
+      "t_start": 0.0,
+      "t_end": 53.0
+    },
+    {
+      "csv_file": "light_payload__payload_pose.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "light_payload",
+      "signal": "payload_pose",
+      "rows": 401,
+      "channels": 7,
+      "t_start": 0.0,
+      "t_end": 53.0
+    },
+    {
+      "csv_file": "light_payload__actuator_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "light_payload",
+      "signal": "actuator_state",
+      "rows": 401,
+      "channels": 3,
+      "t_start": 0.0,
+      "t_end": 53.0
+    },
+    {
+      "csv_file": "light_payload__wheel_contact.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "light_payload",
+      "signal": "wheel_contact",
+      "rows": 401,
+      "channels": 8,
+      "t_start": 0.0,
+      "t_end": 53.0
+    },
+    {
+      "csv_file": "heavy_payload__vehicle_pose.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "heavy_payload",
+      "signal": "vehicle_pose",
+      "rows": 401,
+      "channels": 7,
+      "t_start": 0.0,
+      "t_end": 53.0
+    },
+    {
+      "csv_file": "heavy_payload__payload_pose.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "heavy_payload",
+      "signal": "payload_pose",
+      "rows": 401,
+      "channels": 7,
+      "t_start": 0.0,
+      "t_end": 53.0
+    },
+    {
+      "csv_file": "heavy_payload__actuator_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "heavy_payload",
+      "signal": "actuator_state",
+      "rows": 401,
+      "channels": 3,
+      "t_start": 0.0,
+      "t_end": 53.0
+    },
+    {
+      "csv_file": "heavy_payload__wheel_contact.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "heavy_payload",
+      "signal": "wheel_contact",
+      "rows": 401,
+      "channels": 8,
+      "t_start": 0.0,
+      "t_end": 53.0
+    },
+    {
+      "csv_file": "low_friction__vehicle_pose.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "low_friction",
+      "signal": "vehicle_pose",
+      "rows": 401,
+      "channels": 7,
+      "t_start": 0.0,
+      "t_end": 53.0
+    },
+    {
+      "csv_file": "low_friction__payload_pose.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "low_friction",
+      "signal": "payload_pose",
+      "rows": 401,
+      "channels": 7,
+      "t_start": 0.0,
+      "t_end": 53.0
+    },
+    {
+      "csv_file": "low_friction__actuator_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "low_friction",
+      "signal": "actuator_state",
+      "rows": 401,
+      "channels": 3,
+      "t_start": 0.0,
+      "t_end": 53.0
+    },
+    {
+      "csv_file": "low_friction__wheel_contact.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "low_friction",
+      "signal": "wheel_contact",
+      "rows": 401,
+      "channels": 8,
+      "t_start": 0.0,
+      "t_end": 53.0
+    },
+    {
+      "csv_file": "high_friction__vehicle_pose.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "high_friction",
+      "signal": "vehicle_pose",
+      "rows": 401,
+      "channels": 7,
+      "t_start": 0.0,
+      "t_end": 53.0
+    },
+    {
+      "csv_file": "high_friction__payload_pose.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "high_friction",
+      "signal": "payload_pose",
+      "rows": 401,
+      "channels": 7,
+      "t_start": 0.0,
+      "t_end": 53.0
+    },
+    {
+      "csv_file": "high_friction__actuator_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "high_friction",
+      "signal": "actuator_state",
+      "rows": 401,
+      "channels": 3,
+      "t_start": 0.0,
+      "t_end": 53.0
+    },
+    {
+      "csv_file": "high_friction__wheel_contact.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "high_friction",
+      "signal": "wheel_contact",
+      "rows": 401,
+      "channels": 8,
+      "t_start": 0.0,
+      "t_end": 53.0
+    },
+    {
+      "csv_file": "large_bump__vehicle_pose.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "large_bump",
+      "signal": "vehicle_pose",
+      "rows": 401,
+      "channels": 7,
+      "t_start": 0.0,
+      "t_end": 53.0
+    },
+    {
+      "csv_file": "large_bump__payload_pose.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "large_bump",
+      "signal": "payload_pose",
+      "rows": 401,
+      "channels": 7,
+      "t_start": 0.0,
+      "t_end": 53.0
+    },
+    {
+      "csv_file": "large_bump__actuator_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "large_bump",
+      "signal": "actuator_state",
+      "rows": 401,
+      "channels": 3,
+      "t_start": 0.0,
+      "t_end": 53.0
+    },
+    {
+      "csv_file": "large_bump__wheel_contact.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "large_bump",
+      "signal": "wheel_contact",
+      "rows": 401,
+      "channels": 8,
+      "t_start": 0.0,
+      "t_end": 53.0
+    },
+    {
+      "csv_file": "combined_boundary__vehicle_pose.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "combined_boundary",
+      "signal": "vehicle_pose",
+      "rows": 401,
+      "channels": 7,
+      "t_start": 0.0,
+      "t_end": 53.0
+    },
+    {
+      "csv_file": "combined_boundary__payload_pose.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "combined_boundary",
+      "signal": "payload_pose",
+      "rows": 401,
+      "channels": 7,
+      "t_start": 0.0,
+      "t_end": 53.0
+    },
+    {
+      "csv_file": "combined_boundary__actuator_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "combined_boundary",
+      "signal": "actuator_state",
+      "rows": 401,
+      "channels": 3,
+      "t_start": 0.0,
+      "t_end": 53.0
+    },
+    {
+      "csv_file": "combined_boundary__wheel_contact.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "combined_boundary",
+      "signal": "wheel_contact",
+      "rows": 401,
+      "channels": 8,
+      "t_start": 0.0,
+      "t_end": 53.0
+    }
+  ],
   "portable_files": {
     "evaluation_result": "evaluation_result.json",
     "evidence": "evidence.json",
     "official_scenarios": "official_scenarios.json",
     "public_spec": "public_spec.json",
-    "waveforms_dir": ""
+    "waveforms_dir": "waveforms"
   }
 }

@@ -2,7 +2,7 @@
   "schema": "simuverity.f90-xaero03-evidence.v1",
   "formal_id": "F90-XAERO-03",
   "design_revision": "current-design",
-  "model_path": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XAERO-03-lxv97ypb/eval_out/refbas_e6997eed80534a/s/XAERO03_reference.slx",
+  "model_path": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XAERO-03-cy7bxyqw/eval_out/refbas_67fe79d993d841/s/XAERO03_reference.slx",
   "model_file_presence": "present",
   "load_pass": true,
   "update_pass": true,
@@ -708,7 +708,7 @@
     "dynamic_state_evidence": true
   },
   "timeseries_artifact": {
-    "path": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/tpdc7673bb_5ee4_480f_bd41_15f949fe6722/evidence_timeseries.mat",
+    "path": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/tp1c8653c7_0148_46a0_a432_2e0e81eab770/evidence_timeseries.mat",
     "file_presence": "present",
     "format": "MATLAB v7.3 MAT",
     "variable": "runs",
@@ -716,15 +716,15 @@
   },
   "extraction_only": true,
   "contains_score_or_threshold_decisions": false,
-  "extracted_at": "2026-12-25T12:13:06+08:00",
+  "extracted_at": "2026-12-26T11:26:14+08:00",
   "runtime_identity": {
-    "generation_run_id": "refexp_4792ecda97f747",
+    "generation_run_id": "refexp_812b8534505e48",
     "lane": "evaluation",
-    "workspace": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XAERO-03-lxv97ypb/eval_out/refbas_e6997eed80534a/w",
-    "matlab_prefdir": "/Users/ljh/.svr/sv-score-refbas_e6997eed80534a/p",
-    "appdata": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XAERO-03-lxv97ypb/eval_out/refbas_e6997eed80534a/a",
-    "localappdata": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XAERO-03-lxv97ypb/eval_out/refbas_e6997eed80534a/l",
-    "temp": "/Users/ljh/.svr/sv-score-refbas_e6997eed80534a/t",
+    "workspace": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XAERO-03-cy7bxyqw/eval_out/refbas_67fe79d993d841/w",
+    "matlab_prefdir": "/Users/ljh/.svr/sv-score-refbas_67fe79d993d841/p",
+    "appdata": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XAERO-03-cy7bxyqw/eval_out/refbas_67fe79d993d841/a",
+    "localappdata": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XAERO-03-cy7bxyqw/eval_out/refbas_67fe79d993d841/l",
+    "temp": "/Users/ljh/.svr/sv-score-refbas_67fe79d993d841/t",
     "mcp_port": "",
     "matlab_release": "2025b"
   }

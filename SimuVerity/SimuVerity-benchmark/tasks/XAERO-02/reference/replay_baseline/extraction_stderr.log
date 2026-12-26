@@ -1,13 +1,17 @@
-{错误使用 assert
-The public official scenario contract is invalid.
-
-出错 f90_xaero02_extract_reference_evidence>localOfficialScenarios (第 137 行)
-assert(string(contract.task_id) == "F90-XAERO-02" && ...
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-出错 f90_xaero02_extract_reference_evidence (第 16 行)
-scenarioContract = localOfficialScenarios(officialScenarios);
-                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-出错 run (第 53 行)
-        feval('f90_xaero02_extract_reference_evidence', candidatePath, temporaryOutput, scenarioPath, evaluatorAssetRoot);
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-} 
+java.lang.UnsatisfiedLinkError: Can't load library: /private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XAERO-02-7hxmzd20/submission/modules/ladac/libraries/MatlabInputRelease/matlab/lib/libjinput-osx.dylib
+	at java.lang.ClassLoader.loadLibrary(ClassLoader.java:1820)
+	at java.lang.Runtime.load0(Runtime.java:782)
+	at java.lang.System.load(System.java:1100)
+	at net.java.games.input.OSXEnvironmentPlugin$1.run(OSXEnvironmentPlugin.java:76)
+	at java.security.AccessController.doPrivileged(Native Method)
+	at net.java.games.input.OSXEnvironmentPlugin.loadLibrary(OSXEnvironmentPlugin.java:70)
+	at net.java.games.input.OSXEnvironmentPlugin.<clinit>(OSXEnvironmentPlugin.java:110)
+	at java.lang.Class.forName0(Native Method)
+	at java.lang.Class.forName(Class.java:264)
+	at net.java.games.input.DefaultControllerEnvironment.getControllers(DefaultControllerEnvironment.java:159)
+	at us.hebi.matlab.input.JInputUtils$2.call(JInputUtils.java:219)
+	at us.hebi.matlab.input.JInputUtils$2.call(JInputUtils.java:200)
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1149)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+	at java.lang.Thread.run(Thread.java:750)

@@ -1,8 +1,13 @@
 {错误使用 assert
-Extractor implementation not found:
-/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XTHERM-13/vendor/packages/simuverity_public/tasks/XTHERM-13/policy/ext_xtherm_pvtes_extract_evidence.m
+Public task or reference identity is missing or changed.
 
-出错 run (第 14 行)
-assert(isfile(implementationPath), "SimuVerity:Extractor:ImplementationMissing", ...
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+出错 ext_xtherm_pvtes_extract_evidence>localValidateTaskAndScenarioContract (第 98 行)
+assert(string(task.schema) == "simuverity.task.v1" && ...
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+出错 ext_xtherm_pvtes_extract_evidence (第 14 行)
+localValidateTaskAndScenarioContract(officialScenarios);
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+出错 run (第 36 行)
+        evidence = feval('ext_xtherm_pvtes_extract_evidence', candidatePath, temporaryOutput, scenarioPath, evaluatorAssetRoot);
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 } 

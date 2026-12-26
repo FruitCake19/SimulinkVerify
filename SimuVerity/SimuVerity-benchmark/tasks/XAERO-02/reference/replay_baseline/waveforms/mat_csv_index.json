@@ -1,0 +1,152 @@
+[
+  {
+    "csv_file": "baseline__flight_state.csv",
+    "source_mat": "evidence_complete.mat",
+    "scenario": "baseline",
+    "signal": "flight_state",
+    "rows": 301,
+    "channels": 10,
+    "t_start": 0,
+    "t_end": 60
+  },
+  {
+    "csv_file": "baseline__tracking_state.csv",
+    "source_mat": "evidence_complete.mat",
+    "scenario": "baseline",
+    "signal": "tracking_state",
+    "rows": 301,
+    "channels": 7,
+    "t_start": 0,
+    "t_end": 60
+  },
+  {
+    "csv_file": "baseline__actuator_state.csv",
+    "source_mat": "evidence_complete.mat",
+    "scenario": "baseline",
+    "signal": "actuator_state",
+    "rows": 301,
+    "channels": 8,
+    "t_start": 0,
+    "t_end": 60
+  },
+  {
+    "csv_file": "wide_waypoints__flight_state.csv",
+    "source_mat": "evidence_complete.mat",
+    "scenario": "wide_waypoints",
+    "signal": "flight_state",
+    "rows": 301,
+    "channels": 10,
+    "t_start": 0,
+    "t_end": 60
+  },
+  {
+    "csv_file": "wide_waypoints__tracking_state.csv",
+    "source_mat": "evidence_complete.mat",
+    "scenario": "wide_waypoints",
+    "signal": "tracking_state",
+    "rows": 301,
+    "channels": 7,
+    "t_start": 0,
+    "t_end": 60
+  },
+  {
+    "csv_file": "wide_waypoints__actuator_state.csv",
+    "source_mat": "evidence_complete.mat",
+    "scenario": "wide_waypoints",
+    "signal": "actuator_state",
+    "rows": 301,
+    "channels": 8,
+    "t_start": 0,
+    "t_end": 60
+  },
+  {
+    "csv_file": "compact_waypoints__flight_state.csv",
+    "source_mat": "evidence_complete.mat",
+    "scenario": "compact_waypoints",
+    "signal": "flight_state",
+    "rows": 301,
+    "channels": 10,
+    "t_start": 0,
+    "t_end": 60
+  },
+  {
+    "csv_file": "compact_waypoints__tracking_state.csv",
+    "source_mat": "evidence_complete.mat",
+    "scenario": "compact_waypoints",
+    "signal": "tracking_state",
+    "rows": 301,
+    "channels": 7,
+    "t_start": 0,
+    "t_end": 60
+  },
+  {
+    "csv_file": "compact_waypoints__actuator_state.csv",
+    "source_mat": "evidence_complete.mat",
+    "scenario": "compact_waypoints",
+    "signal": "actuator_state",
+    "rows": 301,
+    "channels": 8,
+    "t_start": 0,
+    "t_end": 60
+  },
+  {
+    "csv_file": "crosswind_positive__flight_state.csv",
+    "source_mat": "evidence_complete.mat",
+    "scenario": "crosswind_positive",
+    "signal": "flight_state",
+    "rows": 301,
+    "channels": 10,
+    "t_start": 0,
+    "t_end": 60
+  },
+  {
+    "csv_file": "crosswind_positive__tracking_state.csv",
+    "source_mat": "evidence_complete.mat",
+    "scenario": "crosswind_positive",
+    "signal": "tracking_state",
+    "rows": 301,
+    "channels": 7,
+    "t_start": 0,
+    "t_end": 60
+  },
+  {
+    "csv_file": "crosswind_positive__actuator_state.csv",
+    "source_mat": "evidence_complete.mat",
+    "scenario": "crosswind_positive",
+    "signal": "actuator_state",
+    "rows": 301,
+    "channels": 8,
+    "t_start": 0,
+    "t_end": 60
+  },
+  {
+    "csv_file": "crosswind_negative_low_speed__flight_state.csv",
+    "source_mat": "evidence_complete.mat",
+    "scenario": "crosswind_negative_low_speed",
+    "signal": "flight_state",
+    "rows": 301,
+    "channels": 10,
+    "t_start": 0,
+    "t_end": 60
+  },
+  {
+    "csv_file": "crosswind_negative_low_speed__tracking_state.csv",
+    "source_mat": "evidence_complete.mat",
+    "scenario": "crosswind_negative_low_speed",
+    "signal": "tracking_state",
+    "rows": 301,
+    "channels": 7,
+    "t_start": 0,
+    "t_end": 60
+  },
+  {
+    "csv_file": "crosswind_negative_low_speed__actuator_state.csv",
+    "source_mat": "evidence_complete.mat",
+    "scenario": "crosswind_negative_low_speed",
+    "signal": "actuator_state",
+    "rows": 301,
+    "channels": 8,
+    "t_start": 0,
+    "t_end": 60
+  }
+]

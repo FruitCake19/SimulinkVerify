@@ -1,0 +1,202 @@
+[
+  {
+    "csv_file": "nominal__phase.csv",
+    "source_mat": "evidence_complete.mat",
+    "scenario": "nominal",
+    "signal": "phase",
+    "rows": 501,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 266
+  },
+  {
+    "csv_file": "nominal__flight_state.csv",
+    "source_mat": "evidence_complete.mat",
+    "scenario": "nominal",
+    "signal": "flight_state",
+    "rows": 501,
+    "channels": 5,
+    "t_start": 0,
+    "t_end": 266
+  },
+  {
+    "csv_file": "nominal__propulsion_state.csv",
+    "source_mat": "evidence_complete.mat",
+    "scenario": "nominal",
+    "signal": "propulsion_state",
+    "rows": 501,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 266
+  },
+  {
+    "csv_file": "nominal__guidance_attitude_state.csv",
+    "source_mat": "evidence_complete.mat",
+    "scenario": "nominal",
+    "signal": "guidance_attitude_state",
+    "rows": 501,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 266
+  },
+  {
+    "csv_file": "lower_mass_flow__phase.csv",
+    "source_mat": "evidence_complete.mat",
+    "scenario": "lower_mass_flow",
+    "signal": "phase",
+    "rows": 501,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 231
+  },
+  {
+    "csv_file": "lower_mass_flow__flight_state.csv",
+    "source_mat": "evidence_complete.mat",
+    "scenario": "lower_mass_flow",
+    "signal": "flight_state",
+    "rows": 501,
+    "channels": 5,
+    "t_start": 0,
+    "t_end": 231
+  },
+  {
+    "csv_file": "lower_mass_flow__propulsion_state.csv",
+    "source_mat": "evidence_complete.mat",
+    "scenario": "lower_mass_flow",
+    "signal": "propulsion_state",
+    "rows": 501,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 231
+  },
+  {
+    "csv_file": "lower_mass_flow__guidance_attitude_state.csv",
+    "source_mat": "evidence_complete.mat",
+    "scenario": "lower_mass_flow",
+    "signal": "guidance_attitude_state",
+    "rows": 501,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 231
+  },
+  {
+    "csv_file": "higher_mass_flow__phase.csv",
+    "source_mat": "evidence_complete.mat",
+    "scenario": "higher_mass_flow",
+    "signal": "phase",
+    "rows": 501,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 350
+  },
+  {
+    "csv_file": "higher_mass_flow__flight_state.csv",
+    "source_mat": "evidence_complete.mat",
+    "scenario": "higher_mass_flow",
+    "signal": "flight_state",
+    "rows": 501,
+    "channels": 5,
+    "t_start": 0,
+    "t_end": 350
+  },
+  {
+    "csv_file": "higher_mass_flow__propulsion_state.csv",
+    "source_mat": "evidence_complete.mat",
+    "scenario": "higher_mass_flow",
+    "signal": "propulsion_state",
+    "rows": 501,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 350
+  },
+  {
+    "csv_file": "higher_mass_flow__guidance_attitude_state.csv",
+    "source_mat": "evidence_complete.mat",
+    "scenario": "higher_mass_flow",
+    "signal": "guidance_attitude_state",
+    "rows": 501,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 350
+  },
+  {
+    "csv_file": "heavy_payload__phase.csv",
+    "source_mat": "evidence_complete.mat",
+    "scenario": "heavy_payload",
+    "signal": "phase",
+    "rows": 501,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 168
+  },
+  {
+    "csv_file": "heavy_payload__flight_state.csv",
+    "source_mat": "evidence_complete.mat",
+    "scenario": "heavy_payload",
+    "signal": "flight_state",
+    "rows": 501,
+    "channels": 5,
+    "t_start": 0,
+    "t_end": 168
+  },
+  {
+    "csv_file": "heavy_payload__propulsion_state.csv",
+    "source_mat": "evidence_complete.mat",
+    "scenario": "heavy_payload",
+    "signal": "propulsion_state",
+    "rows": 501,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 168
+  },
+  {
+    "csv_file": "heavy_payload__guidance_attitude_state.csv",
+    "source_mat": "evidence_complete.mat",
+    "scenario": "heavy_payload",
+    "signal": "guidance_attitude_state",
+    "rows": 501,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 168
+  },
+  {
+    "csv_file": "stronger_gravity_turn__phase.csv",
+    "source_mat": "evidence_complete.mat",
+    "scenario": "stronger_gravity_turn",
+    "signal": "phase",
+    "rows": 501,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 210
+  },
+  {
+    "csv_file": "stronger_gravity_turn__flight_state.csv",
+    "source_mat": "evidence_complete.mat",
+    "scenario": "stronger_gravity_turn",
+    "signal": "flight_state",
+    "rows": 501,
+    "channels": 5,
+    "t_start": 0,
+    "t_end": 210
+  },
+  {
+    "csv_file": "stronger_gravity_turn__propulsion_state.csv",
+    "source_mat": "evidence_complete.mat",
+    "scenario": "stronger_gravity_turn",
+    "signal": "propulsion_state",
+    "rows": 501,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 210
+  },
+  {
+    "csv_file": "stronger_gravity_turn__guidance_attitude_state.csv",
+    "source_mat": "evidence_complete.mat",
+    "scenario": "stronger_gravity_turn",
+    "signal": "guidance_attitude_state",
+    "rows": 501,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 210
+  }
+]

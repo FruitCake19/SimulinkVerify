@@ -4,8 +4,8 @@
   "collection": "XMECH",
   "materialization": "bundled",
   "reference_model": "Four-Bar-Optim/sm_four_bar_optim.slx",
-  "exported_at": "2026-12-25T06:18:07.040034Z",
-  "elapsed_seconds": 337.66,
+  "exported_at": "2026-12-26T03:58:22.351508Z",
+  "elapsed_seconds": 134.35,
   "status": "SCORED",
   "reference_G": false,
   "reference_total": 0.0,
@@ -17,13 +17,134 @@
     "D": 0.0
   },
   "failure_reasons": [],
-  "waveform_csv_count": 0,
-  "waveforms": [],
+  "waveform_csv_count": 12,
+  "waveforms": [
+    {
+      "csv_file": "long_coupler__tip_xy.csv",
+      "source_mat": "long_coupler/signals.mat",
+      "scenario": "long_coupler",
+      "signal": "tip_xy",
+      "rows": 101,
+      "channels": 2,
+      "t_start": 0,
+      "t_end": 10
+    },
+    {
+      "csv_file": "long_coupler__drive_state.csv",
+      "source_mat": "long_coupler/signals.mat",
+      "scenario": "long_coupler",
+      "signal": "drive_state",
+      "rows": 101,
+      "channels": 2,
+      "t_start": 0,
+      "t_end": 10
+    },
+    {
+      "csv_file": "long_crank__tip_xy.csv",
+      "source_mat": "long_crank/signals.mat",
+      "scenario": "long_crank",
+      "signal": "tip_xy",
+      "rows": 101,
+      "channels": 2,
+      "t_start": 0,
+      "t_end": 10
+    },
+    {
+      "csv_file": "long_crank__drive_state.csv",
+      "source_mat": "long_crank/signals.mat",
+      "scenario": "long_crank",
+      "signal": "drive_state",
+      "rows": 101,
+      "channels": 2,
+      "t_start": 0,
+      "t_end": 10
+    },
+    {
+      "csv_file": "near_grashof_boundary__tip_xy.csv",
+      "source_mat": "near_grashof_boundary/signals.mat",
+      "scenario": "near_grashof_boundary",
+      "signal": "tip_xy",
+      "rows": 101,
+      "channels": 2,
+      "t_start": 0,
+      "t_end": 10
+    },
+    {
+      "csv_file": "near_grashof_boundary__drive_state.csv",
+      "source_mat": "near_grashof_boundary/signals.mat",
+      "scenario": "near_grashof_boundary",
+      "signal": "drive_state",
+      "rows": 101,
+      "channels": 2,
+      "t_start": 0,
+      "t_end": 10
+    },
+    {
+      "csv_file": "nominal__tip_xy.csv",
+      "source_mat": "nominal/signals.mat",
+      "scenario": "nominal",
+      "signal": "tip_xy",
+      "rows": 101,
+      "channels": 2,
+      "t_start": 0,
+      "t_end": 10
+    },
+    {
+      "csv_file": "nominal__drive_state.csv",
+      "source_mat": "nominal/signals.mat",
+      "scenario": "nominal",
+      "signal": "drive_state",
+      "rows": 101,
+      "channels": 2,
+      "t_start": 0,
+      "t_end": 10
+    },
+    {
+      "csv_file": "short_coupler__tip_xy.csv",
+      "source_mat": "short_coupler/signals.mat",
+      "scenario": "short_coupler",
+      "signal": "tip_xy",
+      "rows": 101,
+      "channels": 2,
+      "t_start": 0,
+      "t_end": 10
+    },
+    {
+      "csv_file": "short_coupler__drive_state.csv",
+      "source_mat": "short_coupler/signals.mat",
+      "scenario": "short_coupler",
+      "signal": "drive_state",
+      "rows": 101,
+      "channels": 2,
+      "t_start": 0,
+      "t_end": 10
+    },
+    {
+      "csv_file": "short_crank__tip_xy.csv",
+      "source_mat": "short_crank/signals.mat",
+      "scenario": "short_crank",
+      "signal": "tip_xy",
+      "rows": 101,
+      "channels": 2,
+      "t_start": 0,
+      "t_end": 10
+    },
+    {
+      "csv_file": "short_crank__drive_state.csv",
+      "source_mat": "short_crank/signals.mat",
+      "scenario": "short_crank",
+      "signal": "drive_state",
+      "rows": 101,
+      "channels": 2,
+      "t_start": 0,
+      "t_end": 10
+    }
+  ],
   "portable_files": {
     "evaluation_result": "evaluation_result.json",
     "evidence": "evidence.json",
     "official_scenarios": "official_scenarios.json",
     "public_spec": "public_spec.json",
-    "waveforms_dir": ""
+    "waveforms_dir": "waveforms"
   }
 }

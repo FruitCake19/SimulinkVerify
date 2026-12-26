@@ -1,0 +1,152 @@
+[
+  {
+    "csv_file": "added_payload__flight_distance_km.csv",
+    "source_mat": "scenario_data/added_payload.mat",
+    "scenario": "added_payload",
+    "signal": "flight_distance_km",
+    "rows": 821,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 1500.8665786150075
+  },
+  {
+    "csv_file": "added_payload__battery_state.csv",
+    "source_mat": "scenario_data/added_payload.mat",
+    "scenario": "added_payload",
+    "signal": "battery_state",
+    "rows": 821,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 1500.8665786150075
+  },
+  {
+    "csv_file": "added_payload__motor_current_A.csv",
+    "source_mat": "scenario_data/added_payload.mat",
+    "scenario": "added_payload",
+    "signal": "motor_current_A",
+    "rows": 821,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 1500.8665786150075
+  },
+  {
+    "csv_file": "capacity_with_payload__flight_distance_km.csv",
+    "source_mat": "scenario_data/capacity_with_payload.mat",
+    "scenario": "capacity_with_payload",
+    "signal": "flight_distance_km",
+    "rows": 1428,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 2560.3198710899255
+  },
+  {
+    "csv_file": "capacity_with_payload__battery_state.csv",
+    "source_mat": "scenario_data/capacity_with_payload.mat",
+    "scenario": "capacity_with_payload",
+    "signal": "battery_state",
+    "rows": 1428,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 2560.3198710899255
+  },
+  {
+    "csv_file": "capacity_with_payload__motor_current_A.csv",
+    "source_mat": "scenario_data/capacity_with_payload.mat",
+    "scenario": "capacity_with_payload",
+    "signal": "motor_current_A",
+    "rows": 1428,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 2560.3198710899255
+  },
+  {
+    "csv_file": "increased_capacity__flight_distance_km.csv",
+    "source_mat": "scenario_data/increased_capacity.mat",
+    "scenario": "increased_capacity",
+    "signal": "flight_distance_km",
+    "rows": 399,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 3216.6396132207278
+  },
+  {
+    "csv_file": "increased_capacity__battery_state.csv",
+    "source_mat": "scenario_data/increased_capacity.mat",
+    "scenario": "increased_capacity",
+    "signal": "battery_state",
+    "rows": 399,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 3216.6396132207278
+  },
+  {
+    "csv_file": "increased_capacity__motor_current_A.csv",
+    "source_mat": "scenario_data/increased_capacity.mat",
+    "scenario": "increased_capacity",
+    "signal": "motor_current_A",
+    "rows": 399,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 3216.6396132207278
+  },
+  {
+    "csv_file": "mid_design__flight_distance_km.csv",
+    "source_mat": "scenario_data/mid_design.mat",
+    "scenario": "mid_design",
+    "signal": "flight_distance_km",
+    "rows": 767,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 2357.7069947858181
+  },
+  {
+    "csv_file": "mid_design__battery_state.csv",
+    "source_mat": "scenario_data/mid_design.mat",
+    "scenario": "mid_design",
+    "signal": "battery_state",
+    "rows": 767,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 2357.7069947858181
+  },
+  {
+    "csv_file": "mid_design__motor_current_A.csv",
+    "source_mat": "scenario_data/mid_design.mat",
+    "scenario": "mid_design",
+    "signal": "motor_current_A",
+    "rows": 767,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 2357.7069947858181
+  },
+  {
+    "csv_file": "nominal_design__flight_distance_km.csv",
+    "source_mat": "scenario_data/nominal_design.mat",
+    "scenario": "nominal_design",
+    "signal": "flight_distance_km",
+    "rows": 451,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 1949.0605701253139
+  },
+  {
+    "csv_file": "nominal_design__battery_state.csv",
+    "source_mat": "scenario_data/nominal_design.mat",
+    "scenario": "nominal_design",
+    "signal": "battery_state",
+    "rows": 451,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 1949.0605701253139
+  },
+  {
+    "csv_file": "nominal_design__motor_current_A.csv",
+    "source_mat": "scenario_data/nominal_design.mat",
+    "scenario": "nominal_design",
+    "signal": "motor_current_A",
+    "rows": 451,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 1949.0605701253139
+  }
+]

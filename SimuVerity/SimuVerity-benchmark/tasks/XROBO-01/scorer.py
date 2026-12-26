@@ -54,7 +54,7 @@ def _inputs(evidence: Any, context: Any | None) -> tuple[dict[str, Any], dict[st
 
 def _reference_score(module: ModuleType, evidence: dict[str, Any], subject: str) -> Any:
     """Use a complete direct reference audit when generic port traversal is incomplete."""
-    if subject != "reference" or evidence.get("formal_task_id") != _TASK_ID:
+    if subject != "reference" or evidence.get("formal_task_id") not in {_TASK_ID, "F90-XROBO-01"}:
         return None
     facts = evidence.get("facts")
     if not isinstance(facts, dict):

@@ -10,7 +10,7 @@ assert(isfile(candidatePath), "SimuVerity:Extractor:CandidateMissing", ...
 taskRoot = string(fileparts(fileparts(mfilename("fullpath"))));
 vendorRoot = fullfile(taskRoot, "vendor");
 supportRoot = fullfile(taskRoot, "extractor", "support");
-implementationPath = fullfile(taskRoot, 'vendor/packages/simuverity_public/tasks/XTHERM-13/policy/ext_xtherm_pvtes_extract_evidence.m');
+implementationPath = fullfile(taskRoot, 'vendor/packages/simuverity_public/tasks/EXT-XTHERM-PVTES-01/policy/ext_xtherm_pvtes_extract_evidence.m');
 assert(isfile(implementationPath), "SimuVerity:Extractor:ImplementationMissing", ...
     "Extractor implementation not found: %s", implementationPath);
 scenarioPath = localValidateTaskAndScenarioContract(taskRoot, officialScenarios);

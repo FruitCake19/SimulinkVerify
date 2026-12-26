@@ -4,7 +4,7 @@
   "model_file": "XBATT02_reference.slx",
   "extractor_file": "f90_xbatt02_extract_evidence.m",
   "measurement_dependency_file": "f90_xbatt02_measurement.m",
-  "generated_at": "2026-12-25T04:20:14Z",
+  "generated_at": "2026-12-26T03:36:32Z",
   "matlab_release": "2025b",
   "platform_valid": true,
   "group_weights": {

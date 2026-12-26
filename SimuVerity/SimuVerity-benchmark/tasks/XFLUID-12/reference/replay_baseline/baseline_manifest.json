@@ -4,22 +4,148 @@
   "collection": "XFLUID",
   "materialization": "bundled",
   "reference_model": "repo/examples/RM3/RM3.slx",
-  "exported_at": "2026-12-25T06:07:09.881635Z",
-  "elapsed_seconds": 8.7,
-  "status": "EVALUATION_INFRA_ERROR",
-  "reference_G": null,
-  "reference_total": null,
-  "reference_groups": {},
-  "failure_reasons": [
-    "REFERENCE_SETUP_FAILED:SimuVerity:ReferenceSetup:TaskMismatch"
+  "exported_at": "2026-12-26T03:56:07.952200Z",
+  "elapsed_seconds": 120.5,
+  "status": "SCORED",
+  "reference_G": true,
+  "reference_total": 95.11150700080381,
+  "reference_groups": {
+    "A": 0.9990690345592493,
+    "Q": 1.0,
+    "M": 1.0,
+    "C": 1.0,
+    "R": 0.9976302697871801,
+    "D": 0.7809085866993751
+  },
+  "failure_reasons": [],
+  "waveform_csv_count": 12,
+  "waveforms": [
+    {
+      "csv_file": "nominal_sea__rm3_body_response.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal_sea",
+      "signal": "rm3_body_response",
+      "rows": 801,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 80.0
+    },
+    {
+      "csv_file": "nominal_sea__rm3_pto_response.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal_sea",
+      "signal": "rm3_pto_response",
+      "rows": 801,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 80.0
+    },
+    {
+      "csv_file": "nominal_sea__rm3_hydrodynamic_response.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal_sea",
+      "signal": "rm3_hydrodynamic_response",
+      "rows": 801,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 80.0
+    },
+    {
+      "csv_file": "low_sea_low_damping__rm3_body_response.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "low_sea_low_damping",
+      "signal": "rm3_body_response",
+      "rows": 801,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 80.0
+    },
+    {
+      "csv_file": "low_sea_low_damping__rm3_pto_response.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "low_sea_low_damping",
+      "signal": "rm3_pto_response",
+      "rows": 801,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 80.0
+    },
+    {
+      "csv_file": "low_sea_low_damping__rm3_hydrodynamic_response.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "low_sea_low_damping",
+      "signal": "rm3_hydrodynamic_response",
+      "rows": 801,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 80.0
+    },
+    {
+      "csv_file": "high_sea_high_damping__rm3_body_response.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "high_sea_high_damping",
+      "signal": "rm3_body_response",
+      "rows": 801,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 80.0
+    },
+    {
+      "csv_file": "high_sea_high_damping__rm3_pto_response.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "high_sea_high_damping",
+      "signal": "rm3_pto_response",
+      "rows": 801,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 80.0
+    },
+    {
+      "csv_file": "high_sea_high_damping__rm3_hydrodynamic_response.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "high_sea_high_damping",
+      "signal": "rm3_hydrodynamic_response",
+      "rows": 801,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 80.0
+    },
+    {
+      "csv_file": "nominal_sea_high_damping__rm3_body_response.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal_sea_high_damping",
+      "signal": "rm3_body_response",
+      "rows": 801,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 80.0
+    },
+    {
+      "csv_file": "nominal_sea_high_damping__rm3_pto_response.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal_sea_high_damping",
+      "signal": "rm3_pto_response",
+      "rows": 801,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 80.0
+    },
+    {
+      "csv_file": "nominal_sea_high_damping__rm3_hydrodynamic_response.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal_sea_high_damping",
+      "signal": "rm3_hydrodynamic_response",
+      "rows": 801,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 80.0
+    }
   ],
-  "waveform_csv_count": 0,
-  "waveforms": [],
   "portable_files": {
     "evaluation_result": "evaluation_result.json",
-    "evidence": "",
+    "evidence": "evidence.json",
     "official_scenarios": "official_scenarios.json",
     "public_spec": "public_spec.json",
-    "waveforms_dir": ""
+    "waveforms_dir": "waveforms"
   }
 }

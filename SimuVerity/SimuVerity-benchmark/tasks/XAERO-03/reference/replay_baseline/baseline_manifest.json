@@ -4,8 +4,8 @@
   "collection": "XAERO",
   "materialization": "bundled",
   "reference_model": "XAERO03_reference.slx",
-  "exported_at": "2026-12-25T04:13:42.096364Z",
-  "elapsed_seconds": 133.81,
+  "exported_at": "2026-12-26T03:26:28.145006Z",
+  "elapsed_seconds": 97.03,
   "status": "SCORED",
   "reference_G": true,
   "reference_total": 90.1877765233406,
@@ -19,13 +19,374 @@
   "failure_reasons": [
     "ACTUATOR_SATURATION_SUSTAINED"
   ],
-  "waveform_csv_count": 0,
-  "waveforms": [],
+  "waveform_csv_count": 36,
+  "waveforms": [
+    {
+      "csv_file": "nominal__flight_state.csv",
+      "source_mat": "evidence_timeseries.mat",
+      "scenario": "nominal",
+      "signal": "flight_state",
+      "rows": 3001,
+      "channels": 15,
+      "t_start": 0,
+      "t_end": 30
+    },
+    {
+      "csv_file": "nominal__air_data.csv",
+      "source_mat": "evidence_timeseries.mat",
+      "scenario": "nominal",
+      "signal": "air_data",
+      "rows": 3001,
+      "channels": 6,
+      "t_start": 0,
+      "t_end": 30
+    },
+    {
+      "csv_file": "nominal__actuation.csv",
+      "source_mat": "evidence_timeseries.mat",
+      "scenario": "nominal",
+      "signal": "actuation",
+      "rows": 3001,
+      "channels": 10,
+      "t_start": 0,
+      "t_end": 30
+    },
+    {
+      "csv_file": "nominal__force_moment.csv",
+      "source_mat": "evidence_timeseries.mat",
+      "scenario": "nominal",
+      "signal": "force_moment",
+      "rows": 3001,
+      "channels": 12,
+      "t_start": 0,
+      "t_end": 30
+    },
+    {
+      "csv_file": "high_altitude_fast_right_turn__flight_state.csv",
+      "source_mat": "evidence_timeseries.mat",
+      "scenario": "high_altitude_fast_right_turn",
+      "signal": "flight_state",
+      "rows": 3001,
+      "channels": 15,
+      "t_start": 0,
+      "t_end": 30
+    },
+    {
+      "csv_file": "high_altitude_fast_right_turn__air_data.csv",
+      "source_mat": "evidence_timeseries.mat",
+      "scenario": "high_altitude_fast_right_turn",
+      "signal": "air_data",
+      "rows": 3001,
+      "channels": 6,
+      "t_start": 0,
+      "t_end": 30
+    },
+    {
+      "csv_file": "high_altitude_fast_right_turn__actuation.csv",
+      "source_mat": "evidence_timeseries.mat",
+      "scenario": "high_altitude_fast_right_turn",
+      "signal": "actuation",
+      "rows": 3001,
+      "channels": 10,
+      "t_start": 0,
+      "t_end": 30
+    },
+    {
+      "csv_file": "high_altitude_fast_right_turn__force_moment.csv",
+      "source_mat": "evidence_timeseries.mat",
+      "scenario": "high_altitude_fast_right_turn",
+      "signal": "force_moment",
+      "rows": 3001,
+      "channels": 12,
+      "t_start": 0,
+      "t_end": 30
+    },
+    {
+      "csv_file": "low_altitude_slow_left_turn__flight_state.csv",
+      "source_mat": "evidence_timeseries.mat",
+      "scenario": "low_altitude_slow_left_turn",
+      "signal": "flight_state",
+      "rows": 3001,
+      "channels": 15,
+      "t_start": 0,
+      "t_end": 30
+    },
+    {
+      "csv_file": "low_altitude_slow_left_turn__air_data.csv",
+      "source_mat": "evidence_timeseries.mat",
+      "scenario": "low_altitude_slow_left_turn",
+      "signal": "air_data",
+      "rows": 3001,
+      "channels": 6,
+      "t_start": 0,
+      "t_end": 30
+    },
+    {
+      "csv_file": "low_altitude_slow_left_turn__actuation.csv",
+      "source_mat": "evidence_timeseries.mat",
+      "scenario": "low_altitude_slow_left_turn",
+      "signal": "actuation",
+      "rows": 3001,
+      "channels": 10,
+      "t_start": 0,
+      "t_end": 30
+    },
+    {
+      "csv_file": "low_altitude_slow_left_turn__force_moment.csv",
+      "source_mat": "evidence_timeseries.mat",
+      "scenario": "low_altitude_slow_left_turn",
+      "signal": "force_moment",
+      "rows": 3001,
+      "channels": 12,
+      "t_start": 0,
+      "t_end": 30
+    },
+    {
+      "csv_file": "large_climb_transition__flight_state.csv",
+      "source_mat": "evidence_timeseries.mat",
+      "scenario": "large_climb_transition",
+      "signal": "flight_state",
+      "rows": 3001,
+      "channels": 15,
+      "t_start": 0,
+      "t_end": 30
+    },
+    {
+      "csv_file": "large_climb_transition__air_data.csv",
+      "source_mat": "evidence_timeseries.mat",
+      "scenario": "large_climb_transition",
+      "signal": "air_data",
+      "rows": 3001,
+      "channels": 6,
+      "t_start": 0,
+      "t_end": 30
+    },
+    {
+      "csv_file": "large_climb_transition__actuation.csv",
+      "source_mat": "evidence_timeseries.mat",
+      "scenario": "large_climb_transition",
+      "signal": "actuation",
+      "rows": 3001,
+      "channels": 10,
+      "t_start": 0,
+      "t_end": 30
+    },
+    {
+      "csv_file": "large_climb_transition__force_moment.csv",
+      "source_mat": "evidence_timeseries.mat",
+      "scenario": "large_climb_transition",
+      "signal": "force_moment",
+      "rows": 3001,
+      "channels": 12,
+      "t_start": 0,
+      "t_end": 30
+    },
+    {
+      "csv_file": "gust_pair_none__flight_state.csv",
+      "source_mat": "evidence_timeseries.mat",
+      "scenario": "gust_pair_none",
+      "signal": "flight_state",
+      "rows": 3001,
+      "channels": 15,
+      "t_start": 0,
+      "t_end": 30
+    },
+    {
+      "csv_file": "gust_pair_none__air_data.csv",
+      "source_mat": "evidence_timeseries.mat",
+      "scenario": "gust_pair_none",
+      "signal": "air_data",
+      "rows": 3001,
+      "channels": 6,
+      "t_start": 0,
+      "t_end": 30
+    },
+    {
+      "csv_file": "gust_pair_none__actuation.csv",
+      "source_mat": "evidence_timeseries.mat",
+      "scenario": "gust_pair_none",
+      "signal": "actuation",
+      "rows": 3001,
+      "channels": 10,
+      "t_start": 0,
+      "t_end": 30
+    },
+    {
+      "csv_file": "gust_pair_none__force_moment.csv",
+      "source_mat": "evidence_timeseries.mat",
+      "scenario": "gust_pair_none",
+      "signal": "force_moment",
+      "rows": 3001,
+      "channels": 12,
+      "t_start": 0,
+      "t_end": 30
+    },
+    {
+      "csv_file": "gust_pair_crosswind__flight_state.csv",
+      "source_mat": "evidence_timeseries.mat",
+      "scenario": "gust_pair_crosswind",
+      "signal": "flight_state",
+      "rows": 3001,
+      "channels": 15,
+      "t_start": 0,
+      "t_end": 30
+    },
+    {
+      "csv_file": "gust_pair_crosswind__air_data.csv",
+      "source_mat": "evidence_timeseries.mat",
+      "scenario": "gust_pair_crosswind",
+      "signal": "air_data",
+      "rows": 3001,
+      "channels": 6,
+      "t_start": 0,
+      "t_end": 30
+    },
+    {
+      "csv_file": "gust_pair_crosswind__actuation.csv",
+      "source_mat": "evidence_timeseries.mat",
+      "scenario": "gust_pair_crosswind",
+      "signal": "actuation",
+      "rows": 3001,
+      "channels": 10,
+      "t_start": 0,
+      "t_end": 30
+    },
+    {
+      "csv_file": "gust_pair_crosswind__force_moment.csv",
+      "source_mat": "evidence_timeseries.mat",
+      "scenario": "gust_pair_crosswind",
+      "signal": "force_moment",
+      "rows": 3001,
+      "channels": 12,
+      "t_start": 0,
+      "t_end": 30
+    },
+    {
+      "csv_file": "heading_pair_left__flight_state.csv",
+      "source_mat": "evidence_timeseries.mat",
+      "scenario": "heading_pair_left",
+      "signal": "flight_state",
+      "rows": 3001,
+      "channels": 15,
+      "t_start": 0,
+      "t_end": 30
+    },
+    {
+      "csv_file": "heading_pair_left__air_data.csv",
+      "source_mat": "evidence_timeseries.mat",
+      "scenario": "heading_pair_left",
+      "signal": "air_data",
+      "rows": 3001,
+      "channels": 6,
+      "t_start": 0,
+      "t_end": 30
+    },
+    {
+      "csv_file": "heading_pair_left__actuation.csv",
+      "source_mat": "evidence_timeseries.mat",
+      "scenario": "heading_pair_left",
+      "signal": "actuation",
+      "rows": 3001,
+      "channels": 10,
+      "t_start": 0,
+      "t_end": 30
+    },
+    {
+      "csv_file": "heading_pair_left__force_moment.csv",
+      "source_mat": "evidence_timeseries.mat",
+      "scenario": "heading_pair_left",
+      "signal": "force_moment",
+      "rows": 3001,
+      "channels": 12,
+      "t_start": 0,
+      "t_end": 30
+    },
+    {
+      "csv_file": "heading_pair_right__flight_state.csv",
+      "source_mat": "evidence_timeseries.mat",
+      "scenario": "heading_pair_right",
+      "signal": "flight_state",
+      "rows": 3001,
+      "channels": 15,
+      "t_start": 0,
+      "t_end": 30
+    },
+    {
+      "csv_file": "heading_pair_right__air_data.csv",
+      "source_mat": "evidence_timeseries.mat",
+      "scenario": "heading_pair_right",
+      "signal": "air_data",
+      "rows": 3001,
+      "channels": 6,
+      "t_start": 0,
+      "t_end": 30
+    },
+    {
+      "csv_file": "heading_pair_right__actuation.csv",
+      "source_mat": "evidence_timeseries.mat",
+      "scenario": "heading_pair_right",
+      "signal": "actuation",
+      "rows": 3001,
+      "channels": 10,
+      "t_start": 0,
+      "t_end": 30
+    },
+    {
+      "csv_file": "heading_pair_right__force_moment.csv",
+      "source_mat": "evidence_timeseries.mat",
+      "scenario": "heading_pair_right",
+      "signal": "force_moment",
+      "rows": 3001,
+      "channels": 12,
+      "t_start": 0,
+      "t_end": 30
+    },
+    {
+      "csv_file": "joint_boundary__flight_state.csv",
+      "source_mat": "evidence_timeseries.mat",
+      "scenario": "joint_boundary",
+      "signal": "flight_state",
+      "rows": 3001,
+      "channels": 15,
+      "t_start": 0,
+      "t_end": 30
+    },
+    {
+      "csv_file": "joint_boundary__air_data.csv",
+      "source_mat": "evidence_timeseries.mat",
+      "scenario": "joint_boundary",
+      "signal": "air_data",
+      "rows": 3001,
+      "channels": 6,
+      "t_start": 0,
+      "t_end": 30
+    },
+    {
+      "csv_file": "joint_boundary__actuation.csv",
+      "source_mat": "evidence_timeseries.mat",
+      "scenario": "joint_boundary",
+      "signal": "actuation",
+      "rows": 3001,
+      "channels": 10,
+      "t_start": 0,
+      "t_end": 30
+    },
+    {
+      "csv_file": "joint_boundary__force_moment.csv",
+      "source_mat": "evidence_timeseries.mat",
+      "scenario": "joint_boundary",
+      "signal": "force_moment",
+      "rows": 3001,
+      "channels": 12,
+      "t_start": 0,
+      "t_end": 30
+    }
+  ],
   "portable_files": {
     "evaluation_result": "evaluation_result.json",
     "evidence": "evidence.json",
     "official_scenarios": "official_scenarios.json",
     "public_spec": "public_spec.json",
-    "waveforms_dir": ""
+    "waveforms_dir": "waveforms"
   }
 }

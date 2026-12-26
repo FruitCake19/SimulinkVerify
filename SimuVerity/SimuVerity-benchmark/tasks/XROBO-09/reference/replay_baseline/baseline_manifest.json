@@ -17,13 +17,264 @@
     "D": 0.9500000000000001
   },
   "failure_reasons": [],
-  "waveform_csv_count": 0,
-  "waveforms": [],
+  "waveform_csv_count": 25,
+  "waveforms": [
+    {
+      "csv_file": "crossing_starboard__vessel_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "crossing_starboard",
+      "signal": "vessel_state",
+      "rows": 1301,
+      "channels": 14,
+      "t_start": 0.0,
+      "t_end": 130.0
+    },
+    {
+      "csv_file": "crossing_starboard__guidance_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "crossing_starboard",
+      "signal": "guidance_state",
+      "rows": 1301,
+      "channels": 7,
+      "t_start": 0.0,
+      "t_end": 130.0
+    },
+    {
+      "csv_file": "crossing_starboard__propulsion_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "crossing_starboard",
+      "signal": "propulsion_state",
+      "rows": 1301,
+      "channels": 6,
+      "t_start": 0.0,
+      "t_end": 130.0
+    },
+    {
+      "csv_file": "crossing_starboard__traffic_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "crossing_starboard",
+      "signal": "traffic_state",
+      "rows": 1301,
+      "channels": 30,
+      "t_start": 0.0,
+      "t_end": 130.0
+    },
+    {
+      "csv_file": "crossing_starboard__operating_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "crossing_starboard",
+      "signal": "operating_state",
+      "rows": 1301,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 130.0
+    },
+    {
+      "csv_file": "crossing_starboard_multiship__vessel_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "crossing_starboard_multiship",
+      "signal": "vessel_state",
+      "rows": 1301,
+      "channels": 14,
+      "t_start": 0.0,
+      "t_end": 130.0
+    },
+    {
+      "csv_file": "crossing_starboard_multiship__guidance_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "crossing_starboard_multiship",
+      "signal": "guidance_state",
+      "rows": 1301,
+      "channels": 7,
+      "t_start": 0.0,
+      "t_end": 130.0
+    },
+    {
+      "csv_file": "crossing_starboard_multiship__propulsion_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "crossing_starboard_multiship",
+      "signal": "propulsion_state",
+      "rows": 1301,
+      "channels": 6,
+      "t_start": 0.0,
+      "t_end": 130.0
+    },
+    {
+      "csv_file": "crossing_starboard_multiship__traffic_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "crossing_starboard_multiship",
+      "signal": "traffic_state",
+      "rows": 1301,
+      "channels": 30,
+      "t_start": 0.0,
+      "t_end": 130.0
+    },
+    {
+      "csv_file": "crossing_starboard_multiship__operating_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "crossing_starboard_multiship",
+      "signal": "operating_state",
+      "rows": 1301,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 130.0
+    },
+    {
+      "csv_file": "crossing_multiship__vessel_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "crossing_multiship",
+      "signal": "vessel_state",
+      "rows": 1301,
+      "channels": 14,
+      "t_start": 0.0,
+      "t_end": 130.0
+    },
+    {
+      "csv_file": "crossing_multiship__guidance_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "crossing_multiship",
+      "signal": "guidance_state",
+      "rows": 1301,
+      "channels": 7,
+      "t_start": 0.0,
+      "t_end": 130.0
+    },
+    {
+      "csv_file": "crossing_multiship__propulsion_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "crossing_multiship",
+      "signal": "propulsion_state",
+      "rows": 1301,
+      "channels": 6,
+      "t_start": 0.0,
+      "t_end": 130.0
+    },
+    {
+      "csv_file": "crossing_multiship__traffic_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "crossing_multiship",
+      "signal": "traffic_state",
+      "rows": 1301,
+      "channels": 30,
+      "t_start": 0.0,
+      "t_end": 130.0
+    },
+    {
+      "csv_file": "crossing_multiship__operating_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "crossing_multiship",
+      "signal": "operating_state",
+      "rows": 1301,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 130.0
+    },
+    {
+      "csv_file": "crossing_current_boundary__vessel_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "crossing_current_boundary",
+      "signal": "vessel_state",
+      "rows": 1301,
+      "channels": 14,
+      "t_start": 0.0,
+      "t_end": 130.0
+    },
+    {
+      "csv_file": "crossing_current_boundary__guidance_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "crossing_current_boundary",
+      "signal": "guidance_state",
+      "rows": 1301,
+      "channels": 7,
+      "t_start": 0.0,
+      "t_end": 130.0
+    },
+    {
+      "csv_file": "crossing_current_boundary__propulsion_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "crossing_current_boundary",
+      "signal": "propulsion_state",
+      "rows": 1301,
+      "channels": 6,
+      "t_start": 0.0,
+      "t_end": 130.0
+    },
+    {
+      "csv_file": "crossing_current_boundary__traffic_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "crossing_current_boundary",
+      "signal": "traffic_state",
+      "rows": 1301,
+      "channels": 30,
+      "t_start": 0.0,
+      "t_end": 130.0
+    },
+    {
+      "csv_file": "crossing_current_boundary__operating_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "crossing_current_boundary",
+      "signal": "operating_state",
+      "rows": 1301,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 130.0
+    },
+    {
+      "csv_file": "multiship_reduced_speed__vessel_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "multiship_reduced_speed",
+      "signal": "vessel_state",
+      "rows": 1301,
+      "channels": 14,
+      "t_start": 0.0,
+      "t_end": 130.0
+    },
+    {
+      "csv_file": "multiship_reduced_speed__guidance_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "multiship_reduced_speed",
+      "signal": "guidance_state",
+      "rows": 1301,
+      "channels": 7,
+      "t_start": 0.0,
+      "t_end": 130.0
+    },
+    {
+      "csv_file": "multiship_reduced_speed__propulsion_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "multiship_reduced_speed",
+      "signal": "propulsion_state",
+      "rows": 1301,
+      "channels": 6,
+      "t_start": 0.0,
+      "t_end": 130.0
+    },
+    {
+      "csv_file": "multiship_reduced_speed__traffic_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "multiship_reduced_speed",
+      "signal": "traffic_state",
+      "rows": 1301,
+      "channels": 30,
+      "t_start": 0.0,
+      "t_end": 130.0
+    },
+    {
+      "csv_file": "multiship_reduced_speed__operating_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "multiship_reduced_speed",
+      "signal": "operating_state",
+      "rows": 1301,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 130.0
+    }
+  ],
   "portable_files": {
     "evaluation_result": "evaluation_result.json",
     "evidence": "evidence.json",
     "official_scenarios": "official_scenarios.json",
     "public_spec": "public_spec.json",
-    "waveforms_dir": ""
+    "waveforms_dir": "waveforms"
   }
 }

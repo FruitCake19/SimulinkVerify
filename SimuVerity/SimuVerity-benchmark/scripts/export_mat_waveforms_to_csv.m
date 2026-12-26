@@ -181,7 +181,7 @@ if isstruct(node) && isscalar(node)
             continue;
         end
         nextSig = fn;
-        if any(strcmp(fn, {'outputs','signals','waveforms','logs','data','scenarios','runs','scenarioArtifacts'}))
+        if any(strcmp(fn, {'outputs','signals','waveforms','logs','data','scenarios','runs','scenarioArtifacts','artifacts'}))
             nextSig = ternary(strcmp(fn,'runs'), 'runs', sigHint);
         elseif ~isempty(sigHint) && ~strcmp(sigHint, 'runs')
             nextSig = [sigHint '_' fn];

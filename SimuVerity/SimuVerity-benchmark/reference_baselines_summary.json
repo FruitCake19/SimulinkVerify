@@ -1,11 +1,11 @@
 {
   "schema": "simuverity.reference-baseline-summary.v1",
-  "generated_at": "2026-12-26T03:19:44.726728Z",
+  "generated_at": "2026-12-26T05:53:28.870697Z",
   "total_tasks": 101,
-  "scored_count": 56,
-  "g_pass_count": 53,
-  "with_waveforms_count": 27,
-  "failed_count": 45,
+  "scored_count": 63,
+  "g_pass_count": 60,
+  "with_waveforms_count": 50,
+  "failed_count": 38,
   "tasks": [
     {
       "task_id": "XAERO-01",
@@ -22,14 +22,12 @@
       "task_id": "XAERO-02",
       "collection": "XAERO",
       "materialization": "bundled",
-      "status": "EVALUATION_INFRA_ERROR",
-      "reference_G": null,
-      "reference_total": null,
-      "waveform_csv_count": 0,
-      "elapsed_seconds": 4181.16,
-      "failure_reasons": [
-        "EXTRACTOR_EXIT_NONZERO:1"
-      ]
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 99.981962137,
+      "waveform_csv_count": 15,
+      "elapsed_seconds": 1548.86,
+      "failure_reasons": []
     },
     {
       "task_id": "XAERO-03",
@@ -38,8 +36,8 @@
       "status": "SCORED",
       "reference_G": true,
       "reference_total": 90.1877765233406,
-      "waveform_csv_count": 0,
-      "elapsed_seconds": 133.81,
+      "waveform_csv_count": 36,
+      "elapsed_seconds": 97.03,
       "failure_reasons": [
         "ACTUATOR_SATURATION_SUSTAINED"
       ]
@@ -74,27 +72,23 @@
       "task_id": "XAERO-07",
       "collection": "XAERO",
       "materialization": "bundled",
-      "status": "EVALUATION_INFRA_ERROR",
-      "reference_G": null,
-      "reference_total": null,
-      "waveform_csv_count": 0,
-      "elapsed_seconds": 1065.33,
-      "failure_reasons": [
-        "EXTRACTOR_EXIT_NONZERO:1"
-      ]
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 100.0,
+      "waveform_csv_count": 15,
+      "elapsed_seconds": 157.95,
+      "failure_reasons": []
     },
     {
       "task_id": "XAERO-08",
       "collection": "XAERO",
       "materialization": "bundled",
-      "status": "EVALUATION_INFRA_ERROR",
-      "reference_G": null,
-      "reference_total": null,
-      "waveform_csv_count": 0,
-      "elapsed_seconds": 1033.88,
-      "failure_reasons": [
-        "EXTRACTOR_EXIT_NONZERO:1"
-      ]
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 97.732378319,
+      "waveform_csv_count": 20,
+      "elapsed_seconds": 130.44,
+      "failure_reasons": []
     },
     {
       "task_id": "XAERO-09",
@@ -127,8 +121,8 @@
       "status": "SCORED",
       "reference_G": true,
       "reference_total": 97.961545576,
-      "waveform_csv_count": 0,
-      "elapsed_seconds": 1988.28,
+      "waveform_csv_count": 30,
+      "elapsed_seconds": 232.01,
       "failure_reasons": []
     },
     {
@@ -270,8 +264,8 @@
       "status": "SCORED",
       "reference_G": true,
       "reference_total": 100.0,
-      "waveform_csv_count": 0,
-      "elapsed_seconds": 109.4,
+      "waveform_csv_count": 36,
+      "elapsed_seconds": 99.15,
       "failure_reasons": []
     },
     {
@@ -305,7 +299,7 @@
       "status": "SCORED",
       "reference_G": true,
       "reference_total": 100.0,
-      "waveform_csv_count": 0,
+      "waveform_csv_count": 21,
       "elapsed_seconds": 2006.97,
       "failure_reasons": []
     },
@@ -316,7 +310,7 @@
       "status": "SCORED",
       "reference_G": true,
       "reference_total": 100.0,
-      "waveform_csv_count": 0,
+      "waveform_csv_count": 25,
       "elapsed_seconds": 791.02,
       "failure_reasons": []
     },
@@ -385,7 +379,7 @@
       "reference_G": true,
       "reference_total": 97.41184091588103,
       "waveform_csv_count": 0,
-      "elapsed_seconds": 1795.55,
+      "elapsed_seconds": 604.79,
       "failure_reasons": []
     },
     {
@@ -395,7 +389,7 @@
       "status": "SCORED",
       "reference_G": true,
       "reference_total": 90.05740683689245,
-      "waveform_csv_count": 0,
+      "waveform_csv_count": 12,
       "elapsed_seconds": 457.75,
       "failure_reasons": []
     },
@@ -619,8 +613,8 @@
       "status": "SCORED",
       "reference_G": true,
       "reference_total": 97.85947581763082,
-      "waveform_csv_count": 0,
-      "elapsed_seconds": 317.37,
+      "waveform_csv_count": 18,
+      "elapsed_seconds": 161.85,
       "failure_reasons": []
     },
     {
@@ -699,27 +693,23 @@
       "task_id": "XFLUID-11",
       "collection": "XFLUID",
       "materialization": "bundled",
-      "status": "EVALUATION_INFRA_ERROR",
-      "reference_G": null,
-      "reference_total": null,
-      "waveform_csv_count": 0,
-      "elapsed_seconds": 9.53,
-      "failure_reasons": [
-        "REFERENCE_SETUP_FAILED:SimuVerity:ReferenceSetup:TaskMismatch"
-      ]
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 92.55041631593305,
+      "waveform_csv_count": 12,
+      "elapsed_seconds": 207.14,
+      "failure_reasons": []
     },
     {
       "task_id": "XFLUID-12",
       "collection": "XFLUID",
       "materialization": "bundled",
-      "status": "EVALUATION_INFRA_ERROR",
-      "reference_G": null,
-      "reference_total": null,
-      "waveform_csv_count": 0,
-      "elapsed_seconds": 8.7,
-      "failure_reasons": [
-        "REFERENCE_SETUP_FAILED:SimuVerity:ReferenceSetup:TaskMismatch"
-      ]
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 95.11150700080381,
+      "waveform_csv_count": 12,
+      "elapsed_seconds": 120.5,
+      "failure_reasons": []
     },
     {
       "task_id": "XMECH-01",
@@ -775,7 +765,7 @@
       "status": "SCORED",
       "reference_G": true,
       "reference_total": 91.36332258593893,
-      "waveform_csv_count": 0,
+      "waveform_csv_count": 28,
       "elapsed_seconds": 1276.35,
       "failure_reasons": []
     },
@@ -797,7 +787,7 @@
       "status": "SCORED",
       "reference_G": true,
       "reference_total": 99.9153213654181,
-      "waveform_csv_count": 0,
+      "waveform_csv_count": 24,
       "elapsed_seconds": 462.52,
       "failure_reasons": []
     },
@@ -808,8 +798,8 @@
       "status": "SCORED",
       "reference_G": false,
       "reference_total": 0.0,
-      "waveform_csv_count": 0,
-      "elapsed_seconds": 337.66,
+      "waveform_csv_count": 12,
+      "elapsed_seconds": 134.35,
       "failure_reasons": []
     },
     {
@@ -840,14 +830,12 @@
       "task_id": "XMECH-11",
       "collection": "XMECH",
       "materialization": "bundled",
-      "status": "EVALUATION_INFRA_ERROR",
-      "reference_G": null,
-      "reference_total": null,
-      "waveform_csv_count": 0,
-      "elapsed_seconds": 14.92,
-      "failure_reasons": [
-        "REFERENCE_SETUP_FAILED:SimuVerity:ReferenceSetup:TaskMismatch"
-      ]
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 100.0,
+      "waveform_csv_count": 24,
+      "elapsed_seconds": 5353.41,
+      "failure_reasons": []
     },
     {
       "task_id": "XMED-01",
@@ -889,7 +877,7 @@
       "status": "SCORED",
       "reference_G": false,
       "reference_total": 0.0,
-      "waveform_csv_count": 0,
+      "waveform_csv_count": 18,
       "elapsed_seconds": 252.86,
       "failure_reasons": [
         "connected physiological feedback path not qualified"
@@ -899,13 +887,13 @@
       "task_id": "XMED-05",
       "collection": "XMED",
       "materialization": "bundled",
-      "status": "EVALUATION_INFRA_ERROR",
+      "status": "EXPORT_FAILED",
       "reference_G": null,
       "reference_total": null,
       "waveform_csv_count": 0,
-      "elapsed_seconds": 358.45,
+      "elapsed_seconds": 424.46,
       "failure_reasons": [
-        "EXTRACTOR_EXIT_NONZERO:1"
+        "InfrastructureError: Offline scorer failed with exit code 1"
       ]
     },
     {
@@ -915,7 +903,7 @@
       "status": "SCORED",
       "reference_G": true,
       "reference_total": 98.00282581742584,
-      "waveform_csv_count": 0,
+      "waveform_csv_count": 21,
       "elapsed_seconds": 773.42,
       "failure_reasons": []
     },
@@ -966,7 +954,7 @@
       "reference_G": null,
       "reference_total": null,
       "waveform_csv_count": 0,
-      "elapsed_seconds": 201.3,
+      "elapsed_seconds": 89.02,
       "failure_reasons": [
         "InfrastructureError: Offline scorer failed with exit code 1"
       ]
@@ -975,13 +963,13 @@
       "task_id": "XROBO-02",
       "collection": "XROBO",
       "materialization": "bundled",
-      "status": "EVALUATION_INFRA_ERROR",
+      "status": "EXPORT_FAILED",
       "reference_G": null,
       "reference_total": null,
       "waveform_csv_count": 0,
-      "elapsed_seconds": 362.84,
+      "elapsed_seconds": 766.05,
       "failure_reasons": [
-        "EXTRACTOR_EXIT_NONZERO:1"
+        "InfrastructureError: Offline scorer failed with exit code 1"
       ]
     },
     {
@@ -1012,14 +1000,12 @@
       "task_id": "XROBO-05",
       "collection": "XROBO",
       "materialization": "bundled",
-      "status": "EVALUATION_INFRA_ERROR",
-      "reference_G": null,
-      "reference_total": null,
-      "waveform_csv_count": 0,
-      "elapsed_seconds": 154.08,
-      "failure_reasons": [
-        "EXTRACTOR_EXIT_NONZERO:1"
-      ]
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 91.54042911849665,
+      "waveform_csv_count": 24,
+      "elapsed_seconds": 160.25,
+      "failure_reasons": []
     },
     {
       "task_id": "XROBO-06",
@@ -1028,7 +1014,7 @@
       "status": "SCORED",
       "reference_G": true,
       "reference_total": 99.97927530883514,
-      "waveform_csv_count": 0,
+      "waveform_csv_count": 36,
       "elapsed_seconds": 1225.4,
       "failure_reasons": []
     },
@@ -1052,7 +1038,7 @@
       "status": "SCORED",
       "reference_G": true,
       "reference_total": 92.22500528180456,
-      "waveform_csv_count": 0,
+      "waveform_csv_count": 42,
       "elapsed_seconds": 344.67,
       "failure_reasons": []
     },
@@ -1063,7 +1049,7 @@
       "status": "SCORED",
       "reference_G": true,
       "reference_total": 97.54882469341823,
-      "waveform_csv_count": 0,
+      "waveform_csv_count": 25,
       "elapsed_seconds": 370.24,
       "failure_reasons": []
     },
@@ -1137,7 +1123,7 @@
       "status": "SCORED",
       "reference_G": true,
       "reference_total": 90.25634729631345,
-      "waveform_csv_count": 0,
+      "waveform_csv_count": 54,
       "elapsed_seconds": 424.64,
       "failure_reasons": []
     },
@@ -1210,7 +1196,7 @@
       "reference_G": null,
       "reference_total": null,
       "waveform_csv_count": 0,
-      "elapsed_seconds": 186.21,
+      "elapsed_seconds": 112.23,
       "failure_reasons": [
         "EXTRACTOR_EXIT_NONZERO:1"
       ]

@@ -621,7 +621,32 @@ def _evaluate_submission_in_layout(
             text=True,
             encoding="utf-8",
             errors="replace",
+            timeout=simulation_timeout_seconds,
         )
+    except subprocess.TimeoutExpired as exc:
+        (extraction_root / "stdout.log").write_text(
+            exc.stdout.decode("utf-8", errors="replace") if isinstance(exc.stdout, bytes) else (exc.stdout or ""),
+            encoding="utf-8", newline="\n",
+        )
+        (extraction_root / "stderr.log").write_text(
+            exc.stderr.decode("utf-8", errors="replace") if isinstance(exc.stderr, bytes) else (exc.stderr or ""),
+            encoding="utf-8", newline="\n",
+        )
+        receipt = {
+            "schema": "simuverity.evaluation-result.v1",
+            "status": "EVALUATION_INFRA_ERROR",
+            "failure_attribution": "evaluation_infrastructure",
+            "failure_reasons": [f"EXTRACTOR_TIMEOUT:{simulation_timeout_seconds}s"],
+            "task_id": task.task_id,
+            "generation_run_id": generation_run_id,
+            "scoring_run_id": scoring_run_id,
+            "candidate_file": task.required_model_file,
+            "evidence_complete": False,
+            "started_at": started_at,
+            "ended_at": _utc_now(),
+        }
+        write_json_exclusive(_receipt_path(layout.root), receipt)
+        return {**receipt, "receipt_path": str(_receipt_path(layout.root))}
     finally:
         if measurement_pack is not None:
             shutil.rmtree(layout.root / "evaluator_inputs")

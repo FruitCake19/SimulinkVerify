@@ -1,1 +1,122 @@
-[]
+[
+  {
+    "csv_file": "long_coupler__tip_xy.csv",
+    "source_mat": "long_coupler/signals.mat",
+    "scenario": "long_coupler",
+    "signal": "tip_xy",
+    "rows": 101,
+    "channels": 2,
+    "t_start": 0,
+    "t_end": 10
+  },
+  {
+    "csv_file": "long_coupler__drive_state.csv",
+    "source_mat": "long_coupler/signals.mat",
+    "scenario": "long_coupler",
+    "signal": "drive_state",
+    "rows": 101,
+    "channels": 2,
+    "t_start": 0,
+    "t_end": 10
+  },
+  {
+    "csv_file": "long_crank__tip_xy.csv",
+    "source_mat": "long_crank/signals.mat",
+    "scenario": "long_crank",
+    "signal": "tip_xy",
+    "rows": 101,
+    "channels": 2,
+    "t_start": 0,
+    "t_end": 10
+  },
+  {
+    "csv_file": "long_crank__drive_state.csv",
+    "source_mat": "long_crank/signals.mat",
+    "scenario": "long_crank",
+    "signal": "drive_state",
+    "rows": 101,
+    "channels": 2,
+    "t_start": 0,
+    "t_end": 10
+  },
+  {
+    "csv_file": "near_grashof_boundary__tip_xy.csv",
+    "source_mat": "near_grashof_boundary/signals.mat",
+    "scenario": "near_grashof_boundary",
+    "signal": "tip_xy",
+    "rows": 101,
+    "channels": 2,
+    "t_start": 0,
+    "t_end": 10
+  },
+  {
+    "csv_file": "near_grashof_boundary__drive_state.csv",
+    "source_mat": "near_grashof_boundary/signals.mat",
+    "scenario": "near_grashof_boundary",
+    "signal": "drive_state",
+    "rows": 101,
+    "channels": 2,
+    "t_start": 0,
+    "t_end": 10
+  },
+  {
+    "csv_file": "nominal__tip_xy.csv",
+    "source_mat": "nominal/signals.mat",
+    "scenario": "nominal",
+    "signal": "tip_xy",
+    "rows": 101,
+    "channels": 2,
+    "t_start": 0,
+    "t_end": 10
+  },
+  {
+    "csv_file": "nominal__drive_state.csv",
+    "source_mat": "nominal/signals.mat",
+    "scenario": "nominal",
+    "signal": "drive_state",
+    "rows": 101,
+    "channels": 2,
+    "t_start": 0,
+    "t_end": 10
+  },
+  {
+    "csv_file": "short_coupler__tip_xy.csv",
+    "source_mat": "short_coupler/signals.mat",
+    "scenario": "short_coupler",
+    "signal": "tip_xy",
+    "rows": 101,
+    "channels": 2,
+    "t_start": 0,
+    "t_end": 10
+  },
+  {
+    "csv_file": "short_coupler__drive_state.csv",
+    "source_mat": "short_coupler/signals.mat",
+    "scenario": "short_coupler",
+    "signal": "drive_state",
+    "rows": 101,
+    "channels": 2,
+    "t_start": 0,
+    "t_end": 10
+  },
+  {
+    "csv_file": "short_crank__tip_xy.csv",
+    "source_mat": "short_crank/signals.mat",
+    "scenario": "short_crank",
+    "signal": "tip_xy",
+    "rows": 101,
+    "channels": 2,
+    "t_start": 0,
+    "t_end": 10
+  },
+  {
+    "csv_file": "short_crank__drive_state.csv",
+    "source_mat": "short_crank/signals.mat",
+    "scenario": "short_crank",
+    "signal": "drive_state",
+    "rows": 101,
+    "channels": 2,
+    "t_start": 0,
+    "t_end": 10
+  }
+]

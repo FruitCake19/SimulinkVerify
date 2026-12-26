@@ -17,13 +17,224 @@
     "D": 0.9975098573147312
   },
   "failure_reasons": [],
-  "waveform_csv_count": 0,
-  "waveforms": [],
+  "waveform_csv_count": 21,
+  "waveforms": [
+    {
+      "csv_file": "nominal_normal_bolus__motion_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal_normal_bolus",
+      "signal": "motion_state",
+      "rows": 4001,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 80.0
+    },
+    {
+      "csv_file": "nominal_normal_bolus__delivery_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal_normal_bolus",
+      "signal": "delivery_state",
+      "rows": 4001,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 80.0
+    },
+    {
+      "csv_file": "nominal_normal_bolus__safety_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal_normal_bolus",
+      "signal": "safety_state",
+      "rows": 4001,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 80.0
+    },
+    {
+      "csv_file": "slow_large_normal_bolus__motion_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "slow_large_normal_bolus",
+      "signal": "motion_state",
+      "rows": 4001,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 80.0
+    },
+    {
+      "csv_file": "slow_large_normal_bolus__delivery_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "slow_large_normal_bolus",
+      "signal": "delivery_state",
+      "rows": 4001,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 80.0
+    },
+    {
+      "csv_file": "slow_large_normal_bolus__safety_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "slow_large_normal_bolus",
+      "signal": "safety_state",
+      "rows": 4001,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 80.0
+    },
+    {
+      "csv_file": "quick_bolus_profile__motion_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "quick_bolus_profile",
+      "signal": "motion_state",
+      "rows": 4001,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 80.0
+    },
+    {
+      "csv_file": "quick_bolus_profile__delivery_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "quick_bolus_profile",
+      "signal": "delivery_state",
+      "rows": 4001,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 80.0
+    },
+    {
+      "csv_file": "quick_bolus_profile__safety_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "quick_bolus_profile",
+      "signal": "safety_state",
+      "rows": 4001,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 80.0
+    },
+    {
+      "csv_file": "basal_delivery__motion_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "basal_delivery",
+      "signal": "motion_state",
+      "rows": 3001,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 60.0
+    },
+    {
+      "csv_file": "basal_delivery__delivery_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "basal_delivery",
+      "signal": "delivery_state",
+      "rows": 3001,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 60.0
+    },
+    {
+      "csv_file": "basal_delivery__safety_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "basal_delivery",
+      "signal": "safety_state",
+      "rows": 3001,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 60.0
+    },
+    {
+      "csv_file": "high_backpressure_basal__motion_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "high_backpressure_basal",
+      "signal": "motion_state",
+      "rows": 3001,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 60.0
+    },
+    {
+      "csv_file": "high_backpressure_basal__delivery_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "high_backpressure_basal",
+      "signal": "delivery_state",
+      "rows": 3001,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 60.0
+    },
+    {
+      "csv_file": "high_backpressure_basal__safety_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "high_backpressure_basal",
+      "signal": "safety_state",
+      "rows": 3001,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 60.0
+    },
+    {
+      "csv_file": "moderate_restriction_no_alarm__motion_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "moderate_restriction_no_alarm",
+      "signal": "motion_state",
+      "rows": 6001,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 120.0
+    },
+    {
+      "csv_file": "moderate_restriction_no_alarm__delivery_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "moderate_restriction_no_alarm",
+      "signal": "delivery_state",
+      "rows": 6001,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 120.0
+    },
+    {
+      "csv_file": "moderate_restriction_no_alarm__safety_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "moderate_restriction_no_alarm",
+      "signal": "safety_state",
+      "rows": 6001,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 120.0
+    },
+    {
+      "csv_file": "severe_occlusion__motion_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "severe_occlusion",
+      "signal": "motion_state",
+      "rows": 6001,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 120.0
+    },
+    {
+      "csv_file": "severe_occlusion__delivery_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "severe_occlusion",
+      "signal": "delivery_state",
+      "rows": 6001,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 120.0
+    },
+    {
+      "csv_file": "severe_occlusion__safety_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "severe_occlusion",
+      "signal": "safety_state",
+      "rows": 6001,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 120.0
+    }
+  ],
   "portable_files": {
     "evaluation_result": "evaluation_result.json",
     "evidence": "evidence.json",
     "official_scenarios": "official_scenarios.json",
     "public_spec": "public_spec.json",
-    "waveforms_dir": ""
+    "waveforms_dir": "waveforms"
   }
 }

@@ -4,22 +4,148 @@
   "collection": "XFLUID",
   "materialization": "bundled",
   "reference_model": "applications/Desalination/OSWEC_RO.slx",
-  "exported_at": "2026-12-25T06:07:08.986344Z",
-  "elapsed_seconds": 9.53,
-  "status": "EVALUATION_INFRA_ERROR",
-  "reference_G": null,
-  "reference_total": null,
-  "reference_groups": {},
-  "failure_reasons": [
-    "REFERENCE_SETUP_FAILED:SimuVerity:ReferenceSetup:TaskMismatch"
+  "exported_at": "2026-12-26T03:54:07.396893Z",
+  "elapsed_seconds": 207.14,
+  "status": "SCORED",
+  "reference_G": true,
+  "reference_total": 92.55041631593305,
+  "reference_groups": {
+    "A": 1.0,
+    "Q": 1.0,
+    "M": 1.0,
+    "C": 0.7033547736968945,
+    "R": 1.0,
+    "D": 1.0
+  },
+  "failure_reasons": [],
+  "waveform_csv_count": 12,
+  "waveforms": [
+    {
+      "csv_file": "nominal_sea__desal_mechanical_response.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal_sea",
+      "signal": "desal_mechanical_response",
+      "rows": 601,
+      "channels": 3,
+      "t_start": 0.0,
+      "t_end": 60.0
+    },
+    {
+      "csv_file": "nominal_sea__desal_hydraulic_response.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal_sea",
+      "signal": "desal_hydraulic_response",
+      "rows": 601,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 60.0
+    },
+    {
+      "csv_file": "nominal_sea__desal_recovery_response.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal_sea",
+      "signal": "desal_recovery_response",
+      "rows": 601,
+      "channels": 3,
+      "t_start": 0.0,
+      "t_end": 60.0
+    },
+    {
+      "csv_file": "low_sea__desal_mechanical_response.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "low_sea",
+      "signal": "desal_mechanical_response",
+      "rows": 601,
+      "channels": 3,
+      "t_start": 0.0,
+      "t_end": 60.0
+    },
+    {
+      "csv_file": "low_sea__desal_hydraulic_response.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "low_sea",
+      "signal": "desal_hydraulic_response",
+      "rows": 601,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 60.0
+    },
+    {
+      "csv_file": "low_sea__desal_recovery_response.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "low_sea",
+      "signal": "desal_recovery_response",
+      "rows": 601,
+      "channels": 3,
+      "t_start": 0.0,
+      "t_end": 60.0
+    },
+    {
+      "csv_file": "high_sea__desal_mechanical_response.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "high_sea",
+      "signal": "desal_mechanical_response",
+      "rows": 601,
+      "channels": 3,
+      "t_start": 0.0,
+      "t_end": 60.0
+    },
+    {
+      "csv_file": "high_sea__desal_hydraulic_response.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "high_sea",
+      "signal": "desal_hydraulic_response",
+      "rows": 601,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 60.0
+    },
+    {
+      "csv_file": "high_sea__desal_recovery_response.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "high_sea",
+      "signal": "desal_recovery_response",
+      "rows": 601,
+      "channels": 3,
+      "t_start": 0.0,
+      "t_end": 60.0
+    },
+    {
+      "csv_file": "height_intervention__desal_mechanical_response.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "height_intervention",
+      "signal": "desal_mechanical_response",
+      "rows": 601,
+      "channels": 3,
+      "t_start": 0.0,
+      "t_end": 60.0
+    },
+    {
+      "csv_file": "height_intervention__desal_hydraulic_response.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "height_intervention",
+      "signal": "desal_hydraulic_response",
+      "rows": 601,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 60.0
+    },
+    {
+      "csv_file": "height_intervention__desal_recovery_response.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "height_intervention",
+      "signal": "desal_recovery_response",
+      "rows": 601,
+      "channels": 3,
+      "t_start": 0.0,
+      "t_end": 60.0
+    }
   ],
-  "waveform_csv_count": 0,
-  "waveforms": [],
   "portable_files": {
     "evaluation_result": "evaluation_result.json",
-    "evidence": "",
+    "evidence": "evidence.json",
     "official_scenarios": "official_scenarios.json",
     "public_spec": "public_spec.json",
-    "waveforms_dir": ""
+    "waveforms_dir": "waveforms"
   }
 }

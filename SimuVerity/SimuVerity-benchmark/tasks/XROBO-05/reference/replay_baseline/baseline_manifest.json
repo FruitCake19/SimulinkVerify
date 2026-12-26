@@ -4,22 +4,268 @@
   "collection": "XROBO",
   "materialization": "bundled",
   "reference_model": "MSS/SIMULINK/mssSimulinkDemos/demoAUVdepthHeadingControl.slx",
-  "exported_at": "2026-12-25T06:32:38.288117Z",
-  "elapsed_seconds": 154.08,
-  "status": "EVALUATION_INFRA_ERROR",
-  "reference_G": null,
-  "reference_total": null,
-  "reference_groups": {},
-  "failure_reasons": [
-    "EXTRACTOR_EXIT_NONZERO:1"
+  "exported_at": "2026-12-26T05:51:36.379960Z",
+  "elapsed_seconds": 160.25,
+  "status": "SCORED",
+  "reference_G": true,
+  "reference_total": 91.54042911849665,
+  "reference_groups": {
+    "A": 0.9987545978812415,
+    "Q": 0.9090893383604749,
+    "M": 0.8636340075407123,
+    "C": 0.7279727883371925,
+    "R": 0.973330138667168,
+    "D": 0.9822200924447787
+  },
+  "failure_reasons": [],
+  "waveform_csv_count": 24,
+  "waveforms": [
+    {
+      "csv_file": "native_nominal_dual_step__reference_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "native_nominal_dual_step",
+      "signal": "reference_state",
+      "rows": 8001,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 400.0
+    },
+    {
+      "csv_file": "native_nominal_dual_step__vehicle_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "native_nominal_dual_step",
+      "signal": "vehicle_state",
+      "rows": 8001,
+      "channels": 12,
+      "t_start": 0.0,
+      "t_end": 400.0
+    },
+    {
+      "csv_file": "native_nominal_dual_step__actuation_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "native_nominal_dual_step",
+      "signal": "actuation_state",
+      "rows": 8001,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 400.0
+    },
+    {
+      "csv_file": "native_nominal_dual_step__environment_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "native_nominal_dual_step",
+      "signal": "environment_state",
+      "rows": 8001,
+      "channels": 3,
+      "t_start": 0.0,
+      "t_end": 400.0
+    },
+    {
+      "csv_file": "moderate_heading_boundary__reference_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "moderate_heading_boundary",
+      "signal": "reference_state",
+      "rows": 8001,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 400.0
+    },
+    {
+      "csv_file": "moderate_heading_boundary__vehicle_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "moderate_heading_boundary",
+      "signal": "vehicle_state",
+      "rows": 8001,
+      "channels": 12,
+      "t_start": 0.0,
+      "t_end": 400.0
+    },
+    {
+      "csv_file": "moderate_heading_boundary__actuation_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "moderate_heading_boundary",
+      "signal": "actuation_state",
+      "rows": 8001,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 400.0
+    },
+    {
+      "csv_file": "moderate_heading_boundary__environment_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "moderate_heading_boundary",
+      "signal": "environment_state",
+      "rows": 8001,
+      "channels": 3,
+      "t_start": 0.0,
+      "t_end": 400.0
+    },
+    {
+      "csv_file": "moderate_depth_boundary__reference_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "moderate_depth_boundary",
+      "signal": "reference_state",
+      "rows": 8001,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 400.0
+    },
+    {
+      "csv_file": "moderate_depth_boundary__vehicle_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "moderate_depth_boundary",
+      "signal": "vehicle_state",
+      "rows": 8001,
+      "channels": 12,
+      "t_start": 0.0,
+      "t_end": 400.0
+    },
+    {
+      "csv_file": "moderate_depth_boundary__actuation_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "moderate_depth_boundary",
+      "signal": "actuation_state",
+      "rows": 8001,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 400.0
+    },
+    {
+      "csv_file": "moderate_depth_boundary__environment_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "moderate_depth_boundary",
+      "signal": "environment_state",
+      "rows": 8001,
+      "channels": 3,
+      "t_start": 0.0,
+      "t_end": 400.0
+    },
+    {
+      "csv_file": "current_magnitude_boundary__reference_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "current_magnitude_boundary",
+      "signal": "reference_state",
+      "rows": 8001,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 400.0
+    },
+    {
+      "csv_file": "current_magnitude_boundary__vehicle_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "current_magnitude_boundary",
+      "signal": "vehicle_state",
+      "rows": 8001,
+      "channels": 12,
+      "t_start": 0.0,
+      "t_end": 400.0
+    },
+    {
+      "csv_file": "current_magnitude_boundary__actuation_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "current_magnitude_boundary",
+      "signal": "actuation_state",
+      "rows": 8001,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 400.0
+    },
+    {
+      "csv_file": "current_magnitude_boundary__environment_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "current_magnitude_boundary",
+      "signal": "environment_state",
+      "rows": 8001,
+      "channels": 3,
+      "t_start": 0.0,
+      "t_end": 400.0
+    },
+    {
+      "csv_file": "current_direction_boundary__reference_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "current_direction_boundary",
+      "signal": "reference_state",
+      "rows": 8001,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 400.0
+    },
+    {
+      "csv_file": "current_direction_boundary__vehicle_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "current_direction_boundary",
+      "signal": "vehicle_state",
+      "rows": 8001,
+      "channels": 12,
+      "t_start": 0.0,
+      "t_end": 400.0
+    },
+    {
+      "csv_file": "current_direction_boundary__actuation_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "current_direction_boundary",
+      "signal": "actuation_state",
+      "rows": 8001,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 400.0
+    },
+    {
+      "csv_file": "current_direction_boundary__environment_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "current_direction_boundary",
+      "signal": "environment_state",
+      "rows": 8001,
+      "channels": 3,
+      "t_start": 0.0,
+      "t_end": 400.0
+    },
+    {
+      "csv_file": "reduced_propulsive_authority__reference_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "reduced_propulsive_authority",
+      "signal": "reference_state",
+      "rows": 8001,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 400.0
+    },
+    {
+      "csv_file": "reduced_propulsive_authority__vehicle_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "reduced_propulsive_authority",
+      "signal": "vehicle_state",
+      "rows": 8001,
+      "channels": 12,
+      "t_start": 0.0,
+      "t_end": 400.0
+    },
+    {
+      "csv_file": "reduced_propulsive_authority__actuation_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "reduced_propulsive_authority",
+      "signal": "actuation_state",
+      "rows": 8001,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 400.0
+    },
+    {
+      "csv_file": "reduced_propulsive_authority__environment_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "reduced_propulsive_authority",
+      "signal": "environment_state",
+      "rows": 8001,
+      "channels": 3,
+      "t_start": 0.0,
+      "t_end": 400.0
+    }
   ],
-  "waveform_csv_count": 0,
-  "waveforms": [],
   "portable_files": {
     "evaluation_result": "evaluation_result.json",
-    "evidence": "",
+    "evidence": "evidence.json",
     "official_scenarios": "official_scenarios.json",
     "public_spec": "public_spec.json",
-    "waveforms_dir": ""
+    "waveforms_dir": "waveforms"
   }
 }

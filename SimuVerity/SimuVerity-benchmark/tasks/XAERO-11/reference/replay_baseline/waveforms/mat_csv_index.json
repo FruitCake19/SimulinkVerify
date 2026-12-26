@@ -1,1 +1,302 @@
-[]
+[
+  {
+    "csv_file": "combined_stress__attitude_state.csv",
+    "source_mat": "scenario_data/combined_stress.mat",
+    "scenario": "combined_stress",
+    "signal": "attitude_state",
+    "rows": 503,
+    "channels": 7,
+    "t_start": 0,
+    "t_end": 100
+  },
+  {
+    "csv_file": "combined_stress__estimation_state.csv",
+    "source_mat": "scenario_data/combined_stress.mat",
+    "scenario": "combined_stress",
+    "signal": "estimation_state",
+    "rows": 503,
+    "channels": 5,
+    "t_start": 0,
+    "t_end": 100
+  },
+  {
+    "csv_file": "combined_stress__actuator_state.csv",
+    "source_mat": "scenario_data/combined_stress.mat",
+    "scenario": "combined_stress",
+    "signal": "actuator_state",
+    "rows": 503,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 100
+  },
+  {
+    "csv_file": "combined_stress__environment_state.csv",
+    "source_mat": "scenario_data/combined_stress.mat",
+    "scenario": "combined_stress",
+    "signal": "environment_state",
+    "rows": 503,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 100
+  },
+  {
+    "csv_file": "combined_stress__attitude_error_native.csv",
+    "source_mat": "scenario_data/combined_stress.mat",
+    "scenario": "combined_stress",
+    "signal": "attitude_error_native",
+    "rows": 503,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 100
+  },
+  {
+    "csv_file": "high_disturbance__attitude_state.csv",
+    "source_mat": "scenario_data/high_disturbance.mat",
+    "scenario": "high_disturbance",
+    "signal": "attitude_state",
+    "rows": 706,
+    "channels": 7,
+    "t_start": 0,
+    "t_end": 100
+  },
+  {
+    "csv_file": "high_disturbance__estimation_state.csv",
+    "source_mat": "scenario_data/high_disturbance.mat",
+    "scenario": "high_disturbance",
+    "signal": "estimation_state",
+    "rows": 706,
+    "channels": 5,
+    "t_start": 0,
+    "t_end": 100
+  },
+  {
+    "csv_file": "high_disturbance__actuator_state.csv",
+    "source_mat": "scenario_data/high_disturbance.mat",
+    "scenario": "high_disturbance",
+    "signal": "actuator_state",
+    "rows": 706,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 100
+  },
+  {
+    "csv_file": "high_disturbance__environment_state.csv",
+    "source_mat": "scenario_data/high_disturbance.mat",
+    "scenario": "high_disturbance",
+    "signal": "environment_state",
+    "rows": 706,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 100
+  },
+  {
+    "csv_file": "high_disturbance__attitude_error_native.csv",
+    "source_mat": "scenario_data/high_disturbance.mat",
+    "scenario": "high_disturbance",
+    "signal": "attitude_error_native",
+    "rows": 706,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 100
+  },
+  {
+    "csv_file": "high_sensor_noise__attitude_state.csv",
+    "source_mat": "scenario_data/high_sensor_noise.mat",
+    "scenario": "high_sensor_noise",
+    "signal": "attitude_state",
+    "rows": 669,
+    "channels": 7,
+    "t_start": 0,
+    "t_end": 100
+  },
+  {
+    "csv_file": "high_sensor_noise__estimation_state.csv",
+    "source_mat": "scenario_data/high_sensor_noise.mat",
+    "scenario": "high_sensor_noise",
+    "signal": "estimation_state",
+    "rows": 669,
+    "channels": 5,
+    "t_start": 0,
+    "t_end": 100
+  },
+  {
+    "csv_file": "high_sensor_noise__actuator_state.csv",
+    "source_mat": "scenario_data/high_sensor_noise.mat",
+    "scenario": "high_sensor_noise",
+    "signal": "actuator_state",
+    "rows": 669,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 100
+  },
+  {
+    "csv_file": "high_sensor_noise__environment_state.csv",
+    "source_mat": "scenario_data/high_sensor_noise.mat",
+    "scenario": "high_sensor_noise",
+    "signal": "environment_state",
+    "rows": 669,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 100
+  },
+  {
+    "csv_file": "high_sensor_noise__attitude_error_native.csv",
+    "source_mat": "scenario_data/high_sensor_noise.mat",
+    "scenario": "high_sensor_noise",
+    "signal": "attitude_error_native",
+    "rows": 669,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 100
+  },
+  {
+    "csv_file": "nominal_slew__attitude_state.csv",
+    "source_mat": "scenario_data/nominal_slew.mat",
+    "scenario": "nominal_slew",
+    "signal": "attitude_state",
+    "rows": 669,
+    "channels": 7,
+    "t_start": 0,
+    "t_end": 100
+  },
+  {
+    "csv_file": "nominal_slew__estimation_state.csv",
+    "source_mat": "scenario_data/nominal_slew.mat",
+    "scenario": "nominal_slew",
+    "signal": "estimation_state",
+    "rows": 669,
+    "channels": 5,
+    "t_start": 0,
+    "t_end": 100
+  },
+  {
+    "csv_file": "nominal_slew__actuator_state.csv",
+    "source_mat": "scenario_data/nominal_slew.mat",
+    "scenario": "nominal_slew",
+    "signal": "actuator_state",
+    "rows": 669,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 100
+  },
+  {
+    "csv_file": "nominal_slew__environment_state.csv",
+    "source_mat": "scenario_data/nominal_slew.mat",
+    "scenario": "nominal_slew",
+    "signal": "environment_state",
+    "rows": 669,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 100
+  },
+  {
+    "csv_file": "nominal_slew__attitude_error_native.csv",
+    "source_mat": "scenario_data/nominal_slew.mat",
+    "scenario": "nominal_slew",
+    "signal": "attitude_error_native",
+    "rows": 669,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 100
+  },
+  {
+    "csv_file": "skew_rate_recovery__attitude_state.csv",
+    "source_mat": "scenario_data/skew_rate_recovery.mat",
+    "scenario": "skew_rate_recovery",
+    "signal": "attitude_state",
+    "rows": 482,
+    "channels": 7,
+    "t_start": 0,
+    "t_end": 100
+  },
+  {
+    "csv_file": "skew_rate_recovery__estimation_state.csv",
+    "source_mat": "scenario_data/skew_rate_recovery.mat",
+    "scenario": "skew_rate_recovery",
+    "signal": "estimation_state",
+    "rows": 482,
+    "channels": 5,
+    "t_start": 0,
+    "t_end": 100
+  },
+  {
+    "csv_file": "skew_rate_recovery__actuator_state.csv",
+    "source_mat": "scenario_data/skew_rate_recovery.mat",
+    "scenario": "skew_rate_recovery",
+    "signal": "actuator_state",
+    "rows": 482,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 100
+  },
+  {
+    "csv_file": "skew_rate_recovery__environment_state.csv",
+    "source_mat": "scenario_data/skew_rate_recovery.mat",
+    "scenario": "skew_rate_recovery",
+    "signal": "environment_state",
+    "rows": 482,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 100
+  },
+  {
+    "csv_file": "skew_rate_recovery__attitude_error_native.csv",
+    "source_mat": "scenario_data/skew_rate_recovery.mat",
+    "scenario": "skew_rate_recovery",
+    "signal": "attitude_error_native",
+    "rows": 482,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 100
+  },
+  {
+    "csv_file": "three_axis_detumble__attitude_state.csv",
+    "source_mat": "scenario_data/three_axis_detumble.mat",
+    "scenario": "three_axis_detumble",
+    "signal": "attitude_state",
+    "rows": 469,
+    "channels": 7,
+    "t_start": 0,
+    "t_end": 100
+  },
+  {
+    "csv_file": "three_axis_detumble__estimation_state.csv",
+    "source_mat": "scenario_data/three_axis_detumble.mat",
+    "scenario": "three_axis_detumble",
+    "signal": "estimation_state",
+    "rows": 469,
+    "channels": 5,
+    "t_start": 0,
+    "t_end": 100
+  },
+  {
+    "csv_file": "three_axis_detumble__actuator_state.csv",
+    "source_mat": "scenario_data/three_axis_detumble.mat",
+    "scenario": "three_axis_detumble",
+    "signal": "actuator_state",
+    "rows": 469,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 100
+  },
+  {
+    "csv_file": "three_axis_detumble__environment_state.csv",
+    "source_mat": "scenario_data/three_axis_detumble.mat",
+    "scenario": "three_axis_detumble",
+    "signal": "environment_state",
+    "rows": 469,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 100
+  },
+  {
+    "csv_file": "three_axis_detumble__attitude_error_native.csv",
+    "source_mat": "scenario_data/three_axis_detumble.mat",
+    "scenario": "three_axis_detumble",
+    "signal": "attitude_error_native",
+    "rows": 469,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 100
+  }
+]

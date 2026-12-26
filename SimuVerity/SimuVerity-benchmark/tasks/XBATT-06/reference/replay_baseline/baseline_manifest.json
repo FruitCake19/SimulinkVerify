@@ -18,13 +18,264 @@
     "D": 1.0
   },
   "failure_reasons": [],
-  "waveform_csv_count": 0,
-  "waveforms": [],
+  "waveform_csv_count": 25,
+  "waveforms": [
+    {
+      "csv_file": "nominal_long_flight__battery_input.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal_long_flight",
+      "signal": "battery_input",
+      "rows": 2001,
+      "channels": 2,
+      "t_start": 0.0,
+      "t_end": 5939.296000000002
+    },
+    {
+      "csv_file": "nominal_long_flight__experimental_voltage_V.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal_long_flight",
+      "signal": "experimental_voltage_V",
+      "rows": 2001,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 5939.296000000002
+    },
+    {
+      "csv_file": "nominal_long_flight__electrical_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal_long_flight",
+      "signal": "electrical_state",
+      "rows": 2001,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 5939.296000000002
+    },
+    {
+      "csv_file": "nominal_long_flight__identified_3rc.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal_long_flight",
+      "signal": "identified_3rc",
+      "rows": 2001,
+      "channels": 8,
+      "t_start": 0.0,
+      "t_end": 5939.296000000002
+    },
+    {
+      "csv_file": "nominal_long_flight__rul_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal_long_flight",
+      "signal": "rul_state",
+      "rows": 2001,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 5939.296000000002
+    },
+    {
+      "csv_file": "cold_short_high_pulse__battery_input.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "cold_short_high_pulse",
+      "signal": "battery_input",
+      "rows": 2001,
+      "channels": 2,
+      "t_start": 0.0,
+      "t_end": 1392.0859999999957
+    },
+    {
+      "csv_file": "cold_short_high_pulse__experimental_voltage_V.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "cold_short_high_pulse",
+      "signal": "experimental_voltage_V",
+      "rows": 2001,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 1392.0859999999957
+    },
+    {
+      "csv_file": "cold_short_high_pulse__electrical_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "cold_short_high_pulse",
+      "signal": "electrical_state",
+      "rows": 2001,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 1392.0859999999957
+    },
+    {
+      "csv_file": "cold_short_high_pulse__identified_3rc.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "cold_short_high_pulse",
+      "signal": "identified_3rc",
+      "rows": 2001,
+      "channels": 8,
+      "t_start": 0.0,
+      "t_end": 1392.0859999999957
+    },
+    {
+      "csv_file": "cold_short_high_pulse__rul_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "cold_short_high_pulse",
+      "signal": "rul_state",
+      "rows": 2001,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 1392.0859999999957
+    },
+    {
+      "csv_file": "hot_high_rms_flight__battery_input.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "hot_high_rms_flight",
+      "signal": "battery_input",
+      "rows": 2001,
+      "channels": 2,
+      "t_start": 0.0,
+      "t_end": 1712.4779999999955
+    },
+    {
+      "csv_file": "hot_high_rms_flight__experimental_voltage_V.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "hot_high_rms_flight",
+      "signal": "experimental_voltage_V",
+      "rows": 2001,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 1712.4779999999955
+    },
+    {
+      "csv_file": "hot_high_rms_flight__electrical_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "hot_high_rms_flight",
+      "signal": "electrical_state",
+      "rows": 2001,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 1712.4779999999955
+    },
+    {
+      "csv_file": "hot_high_rms_flight__identified_3rc.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "hot_high_rms_flight",
+      "signal": "identified_3rc",
+      "rows": 2001,
+      "channels": 8,
+      "t_start": 0.0,
+      "t_end": 1712.4779999999955
+    },
+    {
+      "csv_file": "hot_high_rms_flight__rul_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "hot_high_rms_flight",
+      "signal": "rul_state",
+      "rows": 2001,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 1712.4779999999955
+    },
+    {
+      "csv_file": "moderate_profile_high_forecast__battery_input.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "moderate_profile_high_forecast",
+      "signal": "battery_input",
+      "rows": 2001,
+      "channels": 2,
+      "t_start": 0.0,
+      "t_end": 1660.9939999999988
+    },
+    {
+      "csv_file": "moderate_profile_high_forecast__experimental_voltage_V.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "moderate_profile_high_forecast",
+      "signal": "experimental_voltage_V",
+      "rows": 2001,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 1660.9939999999988
+    },
+    {
+      "csv_file": "moderate_profile_high_forecast__electrical_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "moderate_profile_high_forecast",
+      "signal": "electrical_state",
+      "rows": 2001,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 1660.9939999999988
+    },
+    {
+      "csv_file": "moderate_profile_high_forecast__identified_3rc.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "moderate_profile_high_forecast",
+      "signal": "identified_3rc",
+      "rows": 2001,
+      "channels": 8,
+      "t_start": 0.0,
+      "t_end": 1660.9939999999988
+    },
+    {
+      "csv_file": "moderate_profile_high_forecast__rul_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "moderate_profile_high_forecast",
+      "signal": "rul_state",
+      "rows": 2001,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 1660.9939999999988
+    },
+    {
+      "csv_file": "aged_capacity_long_flight__battery_input.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "aged_capacity_long_flight",
+      "signal": "battery_input",
+      "rows": 2001,
+      "channels": 2,
+      "t_start": 0.0,
+      "t_end": 5041.9130000000005
+    },
+    {
+      "csv_file": "aged_capacity_long_flight__experimental_voltage_V.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "aged_capacity_long_flight",
+      "signal": "experimental_voltage_V",
+      "rows": 2001,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 5041.9130000000005
+    },
+    {
+      "csv_file": "aged_capacity_long_flight__electrical_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "aged_capacity_long_flight",
+      "signal": "electrical_state",
+      "rows": 2001,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 5041.9130000000005
+    },
+    {
+      "csv_file": "aged_capacity_long_flight__identified_3rc.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "aged_capacity_long_flight",
+      "signal": "identified_3rc",
+      "rows": 2001,
+      "channels": 8,
+      "t_start": 0.0,
+      "t_end": 5041.9130000000005
+    },
+    {
+      "csv_file": "aged_capacity_long_flight__rul_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "aged_capacity_long_flight",
+      "signal": "rul_state",
+      "rows": 2001,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 5041.9130000000005
+    }
+  ],
   "portable_files": {
     "evaluation_result": "evaluation_result.json",
     "evidence": "evidence.json",
     "official_scenarios": "official_scenarios.json",
     "public_spec": "public_spec.json",
-    "waveforms_dir": ""
+    "waveforms_dir": "waveforms"
   }
 }

@@ -17,13 +17,554 @@
     "D": 0.8748720471871467
   },
   "failure_reasons": [],
-  "waveform_csv_count": 0,
-  "waveforms": [],
+  "waveform_csv_count": 54,
+  "waveforms": [
+    {
+      "csv_file": "nominal__speed_reference.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal",
+      "signal": "speed_reference",
+      "rows": 1441,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 720.0
+    },
+    {
+      "csv_file": "nominal__vehicle_speed.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal",
+      "signal": "vehicle_speed",
+      "rows": 1441,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 720.0
+    },
+    {
+      "csv_file": "nominal__motor_torque_request.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal",
+      "signal": "motor_torque_request",
+      "rows": 1441,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 720.0
+    },
+    {
+      "csv_file": "nominal__motor_torque_actual.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal",
+      "signal": "motor_torque_actual",
+      "rows": 1441,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 720.0
+    },
+    {
+      "csv_file": "nominal__motor_temperature.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal",
+      "signal": "motor_temperature",
+      "rows": 1441,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 720.0
+    },
+    {
+      "csv_file": "nominal__casing_temperature.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal",
+      "signal": "casing_temperature",
+      "rows": 1441,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 720.0
+    },
+    {
+      "csv_file": "nominal__coolant_inlet_temperature.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal",
+      "signal": "coolant_inlet_temperature",
+      "rows": 1441,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 720.0
+    },
+    {
+      "csv_file": "nominal__coolant_outlet_temperature.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal",
+      "signal": "coolant_outlet_temperature",
+      "rows": 1441,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 720.0
+    },
+    {
+      "csv_file": "nominal__coolant_mass_flow.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal",
+      "signal": "coolant_mass_flow",
+      "rows": 1441,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 720.0
+    },
+    {
+      "csv_file": "cool_boundary__speed_reference.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "cool_boundary",
+      "signal": "speed_reference",
+      "rows": 1441,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 720.0
+    },
+    {
+      "csv_file": "cool_boundary__vehicle_speed.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "cool_boundary",
+      "signal": "vehicle_speed",
+      "rows": 1441,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 720.0
+    },
+    {
+      "csv_file": "cool_boundary__motor_torque_request.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "cool_boundary",
+      "signal": "motor_torque_request",
+      "rows": 1441,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 720.0
+    },
+    {
+      "csv_file": "cool_boundary__motor_torque_actual.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "cool_boundary",
+      "signal": "motor_torque_actual",
+      "rows": 1441,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 720.0
+    },
+    {
+      "csv_file": "cool_boundary__motor_temperature.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "cool_boundary",
+      "signal": "motor_temperature",
+      "rows": 1441,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 720.0
+    },
+    {
+      "csv_file": "cool_boundary__casing_temperature.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "cool_boundary",
+      "signal": "casing_temperature",
+      "rows": 1441,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 720.0
+    },
+    {
+      "csv_file": "cool_boundary__coolant_inlet_temperature.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "cool_boundary",
+      "signal": "coolant_inlet_temperature",
+      "rows": 1441,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 720.0
+    },
+    {
+      "csv_file": "cool_boundary__coolant_outlet_temperature.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "cool_boundary",
+      "signal": "coolant_outlet_temperature",
+      "rows": 1441,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 720.0
+    },
+    {
+      "csv_file": "cool_boundary__coolant_mass_flow.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "cool_boundary",
+      "signal": "coolant_mass_flow",
+      "rows": 1441,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 720.0
+    },
+    {
+      "csv_file": "hot_boundary__speed_reference.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "hot_boundary",
+      "signal": "speed_reference",
+      "rows": 1441,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 720.0
+    },
+    {
+      "csv_file": "hot_boundary__vehicle_speed.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "hot_boundary",
+      "signal": "vehicle_speed",
+      "rows": 1441,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 720.0
+    },
+    {
+      "csv_file": "hot_boundary__motor_torque_request.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "hot_boundary",
+      "signal": "motor_torque_request",
+      "rows": 1441,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 720.0
+    },
+    {
+      "csv_file": "hot_boundary__motor_torque_actual.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "hot_boundary",
+      "signal": "motor_torque_actual",
+      "rows": 1441,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 720.0
+    },
+    {
+      "csv_file": "hot_boundary__motor_temperature.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "hot_boundary",
+      "signal": "motor_temperature",
+      "rows": 1441,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 720.0
+    },
+    {
+      "csv_file": "hot_boundary__casing_temperature.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "hot_boundary",
+      "signal": "casing_temperature",
+      "rows": 1441,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 720.0
+    },
+    {
+      "csv_file": "hot_boundary__coolant_inlet_temperature.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "hot_boundary",
+      "signal": "coolant_inlet_temperature",
+      "rows": 1441,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 720.0
+    },
+    {
+      "csv_file": "hot_boundary__coolant_outlet_temperature.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "hot_boundary",
+      "signal": "coolant_outlet_temperature",
+      "rows": 1441,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 720.0
+    },
+    {
+      "csv_file": "hot_boundary__coolant_mass_flow.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "hot_boundary",
+      "signal": "coolant_mass_flow",
+      "rows": 1441,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 720.0
+    },
+    {
+      "csv_file": "low_flow__speed_reference.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "low_flow",
+      "signal": "speed_reference",
+      "rows": 1441,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 720.0
+    },
+    {
+      "csv_file": "low_flow__vehicle_speed.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "low_flow",
+      "signal": "vehicle_speed",
+      "rows": 1441,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 720.0
+    },
+    {
+      "csv_file": "low_flow__motor_torque_request.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "low_flow",
+      "signal": "motor_torque_request",
+      "rows": 1441,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 720.0
+    },
+    {
+      "csv_file": "low_flow__motor_torque_actual.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "low_flow",
+      "signal": "motor_torque_actual",
+      "rows": 1441,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 720.0
+    },
+    {
+      "csv_file": "low_flow__motor_temperature.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "low_flow",
+      "signal": "motor_temperature",
+      "rows": 1441,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 720.0
+    },
+    {
+      "csv_file": "low_flow__casing_temperature.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "low_flow",
+      "signal": "casing_temperature",
+      "rows": 1441,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 720.0
+    },
+    {
+      "csv_file": "low_flow__coolant_inlet_temperature.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "low_flow",
+      "signal": "coolant_inlet_temperature",
+      "rows": 1441,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 720.0
+    },
+    {
+      "csv_file": "low_flow__coolant_outlet_temperature.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "low_flow",
+      "signal": "coolant_outlet_temperature",
+      "rows": 1441,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 720.0
+    },
+    {
+      "csv_file": "low_flow__coolant_mass_flow.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "low_flow",
+      "signal": "coolant_mass_flow",
+      "rows": 1441,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 720.0
+    },
+    {
+      "csv_file": "cooling_loss__speed_reference.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "cooling_loss",
+      "signal": "speed_reference",
+      "rows": 1441,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 720.0
+    },
+    {
+      "csv_file": "cooling_loss__vehicle_speed.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "cooling_loss",
+      "signal": "vehicle_speed",
+      "rows": 1441,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 720.0
+    },
+    {
+      "csv_file": "cooling_loss__motor_torque_request.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "cooling_loss",
+      "signal": "motor_torque_request",
+      "rows": 1441,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 720.0
+    },
+    {
+      "csv_file": "cooling_loss__motor_torque_actual.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "cooling_loss",
+      "signal": "motor_torque_actual",
+      "rows": 1441,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 720.0
+    },
+    {
+      "csv_file": "cooling_loss__motor_temperature.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "cooling_loss",
+      "signal": "motor_temperature",
+      "rows": 1441,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 720.0
+    },
+    {
+      "csv_file": "cooling_loss__casing_temperature.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "cooling_loss",
+      "signal": "casing_temperature",
+      "rows": 1441,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 720.0
+    },
+    {
+      "csv_file": "cooling_loss__coolant_inlet_temperature.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "cooling_loss",
+      "signal": "coolant_inlet_temperature",
+      "rows": 1441,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 720.0
+    },
+    {
+      "csv_file": "cooling_loss__coolant_outlet_temperature.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "cooling_loss",
+      "signal": "coolant_outlet_temperature",
+      "rows": 1441,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 720.0
+    },
+    {
+      "csv_file": "cooling_loss__coolant_mass_flow.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "cooling_loss",
+      "signal": "coolant_mass_flow",
+      "rows": 1441,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 720.0
+    },
+    {
+      "csv_file": "hot_low_flow__speed_reference.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "hot_low_flow",
+      "signal": "speed_reference",
+      "rows": 1441,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 720.0
+    },
+    {
+      "csv_file": "hot_low_flow__vehicle_speed.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "hot_low_flow",
+      "signal": "vehicle_speed",
+      "rows": 1441,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 720.0
+    },
+    {
+      "csv_file": "hot_low_flow__motor_torque_request.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "hot_low_flow",
+      "signal": "motor_torque_request",
+      "rows": 1441,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 720.0
+    },
+    {
+      "csv_file": "hot_low_flow__motor_torque_actual.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "hot_low_flow",
+      "signal": "motor_torque_actual",
+      "rows": 1441,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 720.0
+    },
+    {
+      "csv_file": "hot_low_flow__motor_temperature.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "hot_low_flow",
+      "signal": "motor_temperature",
+      "rows": 1441,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 720.0
+    },
+    {
+      "csv_file": "hot_low_flow__casing_temperature.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "hot_low_flow",
+      "signal": "casing_temperature",
+      "rows": 1441,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 720.0
+    },
+    {
+      "csv_file": "hot_low_flow__coolant_inlet_temperature.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "hot_low_flow",
+      "signal": "coolant_inlet_temperature",
+      "rows": 1441,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 720.0
+    },
+    {
+      "csv_file": "hot_low_flow__coolant_outlet_temperature.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "hot_low_flow",
+      "signal": "coolant_outlet_temperature",
+      "rows": 1441,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 720.0
+    },
+    {
+      "csv_file": "hot_low_flow__coolant_mass_flow.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "hot_low_flow",
+      "signal": "coolant_mass_flow",
+      "rows": 1441,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 720.0
+    }
+  ],
   "portable_files": {
     "evaluation_result": "evaluation_result.json",
     "evidence": "evidence.json",
     "official_scenarios": "official_scenarios.json",
     "public_spec": "public_spec.json",
-    "waveforms_dir": ""
+    "waveforms_dir": "waveforms"
   }
 }

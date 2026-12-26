@@ -1,7 +1,7 @@
 {
   "schema": "simuverity.f90-xaero11-fixed-evidence.v1",
   "task_id": "F90-XAERO-11",
-  "scoring_run_id": "refbas_e565f6ca381b40",
+  "scoring_run_id": "refbas_c1af42b259ad4c",
   "current_phase": "reference",
   "matlab_release": "2025b",
   "source_identity": "Meisam-Tavakoli-97-spacecraft-adcs-f1675f2348a8be8aa9e45b49de37fbbec3710ce4",
@@ -51,7 +51,7 @@
         "sensor_noise_scale": 1,
         "disturbance_scale": 1
       },
-      "simulate_s": 2.4572543333333332,
+      "simulate_s": 2.2072314166666667,
       "data_file": "scenario_data/nominal_slew.mat",
       "data_file_file_presence": "present",
       "canonical_data_file_presence": "present",
@@ -142,7 +142,7 @@
         "sensor_noise_scale": 1,
         "disturbance_scale": 1
       },
-      "simulate_s": 1.069989375,
+      "simulate_s": 0.935840875,
       "data_file": "scenario_data/three_axis_detumble.mat",
       "data_file_file_presence": "present",
       "canonical_data_file_presence": "present",
@@ -233,7 +233,7 @@
         "sensor_noise_scale": 1,
         "disturbance_scale": 1
       },
-      "simulate_s": 0.92916554166666665,
+      "simulate_s": 0.7738675,
       "data_file": "scenario_data/skew_rate_recovery.mat",
       "data_file_file_presence": "present",
       "canonical_data_file_presence": "present",
@@ -324,7 +324,7 @@
         "sensor_noise_scale": 5,
         "disturbance_scale": 1
       },
-      "simulate_s": 0.80711366666666662,
+      "simulate_s": 0.70538491666666669,
       "data_file": "scenario_data/high_sensor_noise.mat",
       "data_file_file_presence": "present",
       "canonical_data_file_presence": "present",
@@ -415,7 +415,7 @@
         "sensor_noise_scale": 1,
         "disturbance_scale": 2
       },
-      "simulate_s": 0.71911866666666668,
+      "simulate_s": 0.66915483333333337,
       "data_file": "scenario_data/high_disturbance.mat",
       "data_file_file_presence": "present",
       "canonical_data_file_presence": "present",
@@ -506,7 +506,7 @@
         "sensor_noise_scale": 3,
         "disturbance_scale": 1.8
       },
-      "simulate_s": 0.9026254583333333,
+      "simulate_s": 0.738870125,
       "data_file": "scenario_data/combined_stress.mat",
       "data_file_file_presence": "present",
       "canonical_data_file_presence": "present",
@@ -595,14 +595,14 @@
     "operation_mode_0": "Manual Switch sw=1: Detumbler",
     "operation_mode_1": "Manual Switch sw=0: Slew eigenaxis"
   },
-  "load_s": 12.663901083333334,
+  "load_s": 8.333277875,
   "evaluator_owned_signal_taps": [
     "Disturbances/Sum1 output as disturbance_torque_tap"
   ],
-  "update_s": 97.262398875,
-  "compile_s": 3.1615444583333332,
-  "simulation_seconds": 6.8852670416666673,
-  "total_wall_clock_s": 122.99734075,
+  "update_s": 78.50151725,
+  "compile_s": 2.2222582083333333,
+  "simulation_seconds": 6.0303496666666678,
+  "total_wall_clock_s": 97.179738833333332,
   "source_file_presence_after": {
     "LICENSE": "present",
     "README_md": "present",

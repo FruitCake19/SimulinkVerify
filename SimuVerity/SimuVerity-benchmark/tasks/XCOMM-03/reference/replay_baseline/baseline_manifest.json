@@ -17,13 +17,134 @@
     "D": 0.7602629892652486
   },
   "failure_reasons": [],
-  "waveform_csv_count": 0,
-  "waveforms": [],
+  "waveform_csv_count": 12,
+  "waveforms": [
+    {
+      "csv_file": "nominal__received_range_power.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal",
+      "signal": "received_range_power",
+      "rows": 200,
+      "channels": 3,
+      "t_start": 0.0,
+      "t_end": 4975.0
+    },
+    {
+      "csv_file": "nominal__suppressed_range_power.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal",
+      "signal": "suppressed_range_power",
+      "rows": 200,
+      "channels": 3,
+      "t_start": 0.0,
+      "t_end": 4975.0
+    },
+    {
+      "csv_file": "range_boundary__received_range_power.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "range_boundary",
+      "signal": "received_range_power",
+      "rows": 200,
+      "channels": 3,
+      "t_start": 0.0,
+      "t_end": 4975.0
+    },
+    {
+      "csv_file": "range_boundary__suppressed_range_power.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "range_boundary",
+      "signal": "suppressed_range_power",
+      "rows": 200,
+      "channels": 3,
+      "t_start": 0.0,
+      "t_end": 4975.0
+    },
+    {
+      "csv_file": "doppler_boundary__received_range_power.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "doppler_boundary",
+      "signal": "received_range_power",
+      "rows": 200,
+      "channels": 3,
+      "t_start": 0.0,
+      "t_end": 4975.0
+    },
+    {
+      "csv_file": "doppler_boundary__suppressed_range_power.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "doppler_boundary",
+      "signal": "suppressed_range_power",
+      "rows": 200,
+      "channels": 3,
+      "t_start": 0.0,
+      "t_end": 4975.0
+    },
+    {
+      "csv_file": "jammer_geometry__received_range_power.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "jammer_geometry",
+      "signal": "received_range_power",
+      "rows": 200,
+      "channels": 3,
+      "t_start": 0.0,
+      "t_end": 4975.0
+    },
+    {
+      "csv_file": "jammer_geometry__suppressed_range_power.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "jammer_geometry",
+      "signal": "suppressed_range_power",
+      "rows": 200,
+      "channels": 3,
+      "t_start": 0.0,
+      "t_end": 4975.0
+    },
+    {
+      "csv_file": "weak_target_strong_clutter__received_range_power.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "weak_target_strong_clutter",
+      "signal": "received_range_power",
+      "rows": 200,
+      "channels": 3,
+      "t_start": 0.0,
+      "t_end": 4975.0
+    },
+    {
+      "csv_file": "weak_target_strong_clutter__suppressed_range_power.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "weak_target_strong_clutter",
+      "signal": "suppressed_range_power",
+      "rows": 200,
+      "channels": 3,
+      "t_start": 0.0,
+      "t_end": 4975.0
+    },
+    {
+      "csv_file": "joint_service__received_range_power.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "joint_service",
+      "signal": "received_range_power",
+      "rows": 200,
+      "channels": 3,
+      "t_start": 0.0,
+      "t_end": 4975.0
+    },
+    {
+      "csv_file": "joint_service__suppressed_range_power.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "joint_service",
+      "signal": "suppressed_range_power",
+      "rows": 200,
+      "channels": 3,
+      "t_start": 0.0,
+      "t_end": 4975.0
+    }
+  ],
   "portable_files": {
     "evaluation_result": "evaluation_result.json",
     "evidence": "evidence.json",
     "official_scenarios": "official_scenarios.json",
     "public_spec": "public_spec.json",
-    "waveforms_dir": ""
+    "waveforms_dir": "waveforms"
   }
 }

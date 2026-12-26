@@ -1,1 +1,362 @@
-[]
+[
+  {
+    "csv_file": "nominal__pack.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "nominal",
+    "signal": "pack",
+    "rows": 7201,
+    "channels": 8,
+    "t_start": 0,
+    "t_end": 360
+  },
+  {
+    "csv_file": "nominal__modules.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "nominal",
+    "signal": "modules",
+    "rows": 7201,
+    "channels": 24,
+    "t_start": 0,
+    "t_end": 360
+  },
+  {
+    "csv_file": "nominal__cooling.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "nominal",
+    "signal": "cooling",
+    "rows": 7201,
+    "channels": 19,
+    "t_start": 0,
+    "t_end": 360
+  },
+  {
+    "csv_file": "nominal__flux.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "nominal",
+    "signal": "flux",
+    "rows": 7201,
+    "channels": 16,
+    "t_start": 0,
+    "t_end": 360
+  },
+  {
+    "csv_file": "hot_high_discharge__pack.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "hot_high_discharge",
+    "signal": "pack",
+    "rows": 7201,
+    "channels": 8,
+    "t_start": 0,
+    "t_end": 360
+  },
+  {
+    "csv_file": "hot_high_discharge__modules.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "hot_high_discharge",
+    "signal": "modules",
+    "rows": 7201,
+    "channels": 24,
+    "t_start": 0,
+    "t_end": 360
+  },
+  {
+    "csv_file": "hot_high_discharge__cooling.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "hot_high_discharge",
+    "signal": "cooling",
+    "rows": 7201,
+    "channels": 19,
+    "t_start": 0,
+    "t_end": 360
+  },
+  {
+    "csv_file": "hot_high_discharge__flux.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "hot_high_discharge",
+    "signal": "flux",
+    "rows": 7201,
+    "channels": 16,
+    "t_start": 0,
+    "t_end": 360
+  },
+  {
+    "csv_file": "low_soc_supervision__pack.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "low_soc_supervision",
+    "signal": "pack",
+    "rows": 7201,
+    "channels": 8,
+    "t_start": 0,
+    "t_end": 360
+  },
+  {
+    "csv_file": "low_soc_supervision__modules.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "low_soc_supervision",
+    "signal": "modules",
+    "rows": 7201,
+    "channels": 24,
+    "t_start": 0,
+    "t_end": 360
+  },
+  {
+    "csv_file": "low_soc_supervision__cooling.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "low_soc_supervision",
+    "signal": "cooling",
+    "rows": 7201,
+    "channels": 19,
+    "t_start": 0,
+    "t_end": 360
+  },
+  {
+    "csv_file": "low_soc_supervision__flux.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "low_soc_supervision",
+    "signal": "flux",
+    "rows": 7201,
+    "channels": 16,
+    "t_start": 0,
+    "t_end": 360
+  },
+  {
+    "csv_file": "cold_regeneration__pack.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "cold_regeneration",
+    "signal": "pack",
+    "rows": 7201,
+    "channels": 8,
+    "t_start": 0,
+    "t_end": 360
+  },
+  {
+    "csv_file": "cold_regeneration__modules.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "cold_regeneration",
+    "signal": "modules",
+    "rows": 7201,
+    "channels": 24,
+    "t_start": 0,
+    "t_end": 360
+  },
+  {
+    "csv_file": "cold_regeneration__cooling.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "cold_regeneration",
+    "signal": "cooling",
+    "rows": 7201,
+    "channels": 19,
+    "t_start": 0,
+    "t_end": 360
+  },
+  {
+    "csv_file": "cold_regeneration__flux.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "cold_regeneration",
+    "signal": "flux",
+    "rows": 7201,
+    "channels": 16,
+    "t_start": 0,
+    "t_end": 360
+  },
+  {
+    "csv_file": "maldistribution_pair_low__pack.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "maldistribution_pair_low",
+    "signal": "pack",
+    "rows": 7201,
+    "channels": 8,
+    "t_start": 0,
+    "t_end": 360
+  },
+  {
+    "csv_file": "maldistribution_pair_low__modules.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "maldistribution_pair_low",
+    "signal": "modules",
+    "rows": 7201,
+    "channels": 24,
+    "t_start": 0,
+    "t_end": 360
+  },
+  {
+    "csv_file": "maldistribution_pair_low__cooling.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "maldistribution_pair_low",
+    "signal": "cooling",
+    "rows": 7201,
+    "channels": 19,
+    "t_start": 0,
+    "t_end": 360
+  },
+  {
+    "csv_file": "maldistribution_pair_low__flux.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "maldistribution_pair_low",
+    "signal": "flux",
+    "rows": 7201,
+    "channels": 16,
+    "t_start": 0,
+    "t_end": 360
+  },
+  {
+    "csv_file": "maldistribution_pair_high__pack.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "maldistribution_pair_high",
+    "signal": "pack",
+    "rows": 7201,
+    "channels": 8,
+    "t_start": 0,
+    "t_end": 360
+  },
+  {
+    "csv_file": "maldistribution_pair_high__modules.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "maldistribution_pair_high",
+    "signal": "modules",
+    "rows": 7201,
+    "channels": 24,
+    "t_start": 0,
+    "t_end": 360
+  },
+  {
+    "csv_file": "maldistribution_pair_high__cooling.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "maldistribution_pair_high",
+    "signal": "cooling",
+    "rows": 7201,
+    "channels": 19,
+    "t_start": 0,
+    "t_end": 360
+  },
+  {
+    "csv_file": "maldistribution_pair_high__flux.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "maldistribution_pair_high",
+    "signal": "flux",
+    "rows": 7201,
+    "channels": 16,
+    "t_start": 0,
+    "t_end": 360
+  },
+  {
+    "csv_file": "demand_pair_low__pack.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "demand_pair_low",
+    "signal": "pack",
+    "rows": 7201,
+    "channels": 8,
+    "t_start": 0,
+    "t_end": 360
+  },
+  {
+    "csv_file": "demand_pair_low__modules.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "demand_pair_low",
+    "signal": "modules",
+    "rows": 7201,
+    "channels": 24,
+    "t_start": 0,
+    "t_end": 360
+  },
+  {
+    "csv_file": "demand_pair_low__cooling.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "demand_pair_low",
+    "signal": "cooling",
+    "rows": 7201,
+    "channels": 19,
+    "t_start": 0,
+    "t_end": 360
+  },
+  {
+    "csv_file": "demand_pair_low__flux.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "demand_pair_low",
+    "signal": "flux",
+    "rows": 7201,
+    "channels": 16,
+    "t_start": 0,
+    "t_end": 360
+  },
+  {
+    "csv_file": "demand_pair_high__pack.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "demand_pair_high",
+    "signal": "pack",
+    "rows": 7201,
+    "channels": 8,
+    "t_start": 0,
+    "t_end": 360
+  },
+  {
+    "csv_file": "demand_pair_high__modules.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "demand_pair_high",
+    "signal": "modules",
+    "rows": 7201,
+    "channels": 24,
+    "t_start": 0,
+    "t_end": 360
+  },
+  {
+    "csv_file": "demand_pair_high__cooling.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "demand_pair_high",
+    "signal": "cooling",
+    "rows": 7201,
+    "channels": 19,
+    "t_start": 0,
+    "t_end": 360
+  },
+  {
+    "csv_file": "demand_pair_high__flux.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "demand_pair_high",
+    "signal": "flux",
+    "rows": 7201,
+    "channels": 16,
+    "t_start": 0,
+    "t_end": 360
+  },
+  {
+    "csv_file": "joint_boundary__pack.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "joint_boundary",
+    "signal": "pack",
+    "rows": 7201,
+    "channels": 8,
+    "t_start": 0,
+    "t_end": 360
+  },
+  {
+    "csv_file": "joint_boundary__modules.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "joint_boundary",
+    "signal": "modules",
+    "rows": 7201,
+    "channels": 24,
+    "t_start": 0,
+    "t_end": 360
+  },
+  {
+    "csv_file": "joint_boundary__cooling.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "joint_boundary",
+    "signal": "cooling",
+    "rows": 7201,
+    "channels": 19,
+    "t_start": 0,
+    "t_end": 360
+  },
+  {
+    "csv_file": "joint_boundary__flux.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "joint_boundary",
+    "signal": "flux",
+    "rows": 7201,
+    "channels": 16,
+    "t_start": 0,
+    "t_end": 360
+  }
+]

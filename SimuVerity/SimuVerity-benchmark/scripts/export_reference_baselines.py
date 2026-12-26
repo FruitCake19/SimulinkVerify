@@ -100,25 +100,50 @@ def export_inline_json_waveforms(evidence: dict[str, Any], out_csv_dir: Path) ->
                 "t_end": float(t[-1]),
             })
 
-        # Pattern A: nested outputs/waveforms/signals dicts
-        for container_key in ("outputs", "waveforms", "signals"):
+        # Pattern A: nested outputs/waveforms/signals dicts of {time, values}
+        # Pattern C: container dict with a shared axis vector (time_s/time/t/time_min/range_axis_m) + sibling arrays
+        # Pattern D: top-level scenario time vector + container dict mapping sig_name -> list[N]
+        sc_time = sc.get("time_s") or sc.get("time") or sc.get("t") or sc.get("time_min")
+        axis_keys = ("time_s", "time", "Time", "t", "time_min", "time_ms", "range_axis_m", "frequency_hz")
+        meta_keys = {
+            "time_s", "time", "Time", "t", "time_min", "time_ms", "range_axis_m", "frequency_hz",
+            "inputs", "metrics", "output_contract", "native_sample_counts", "logged_signal_names",
+            "native_auxiliary", "derived", "valid", "id", "scenario", "error", "class",
+        }
+        for container_key in ("outputs", "waveforms", "signals", "profiles"):
             container = sc.get(container_key)
             if not isinstance(container, dict):
                 continue
+            # Detect shared axis inside container
+            c_axis = None
+            for ak in axis_keys:
+                av = container.get(ak)
+                if isinstance(av, list) and len(av) >= 2 and isinstance(av[0], (int, float)):
+                    c_axis = av
+                    break
+            eff_time = c_axis if c_axis is not None else (
+                sc_time if isinstance(sc_time, list) and len(sc_time) >= 2 and isinstance(sc_time[0], (int, float)) else None
+            )
             for sig_name, sig_obj in container.items():
-                if not isinstance(sig_obj, dict):
+                if sig_name in meta_keys:
                     continue
-                t = sig_obj.get("time") or sig_obj.get("Time") or sig_obj.get("t") or sig_obj.get("time_s")
-                v = sig_obj.get("values") or sig_obj.get("Values") or sig_obj.get("data") or sig_obj.get("Data")
-                _write_csv(sig_name, t, v)
+                if isinstance(sig_obj, dict):
+                    t = sig_obj.get("time") or sig_obj.get("Time") or sig_obj.get("t") or sig_obj.get("time_s")
+                    v = sig_obj.get("values") or sig_obj.get("Values") or sig_obj.get("data") or sig_obj.get("Data")
+                    _write_csv(sig_name, t, v)
+                elif isinstance(sig_obj, list) and len(sig_obj) >= 2:
+                    if eff_time is not None and (len(sig_obj) == len(eff_time) or (isinstance(sig_obj[0], list) and len(sig_obj[0]) == len(eff_time))):
+                        _write_csv(sig_name, eff_time, sig_obj)
+                    elif eff_time is None and isinstance(sig_obj[0], (int, float)):
+                        # Sample-indexed profile (e.g., XMED-04 profiles without explicit time vector)
+                        _write_csv(sig_name, list(range(len(sig_obj))), sig_obj)
 
         # Pattern B: top-level scenario time_s / time vector with sibling signal arrays (e.g. XAUTO-10)
-        sc_time = sc.get("time_s") or sc.get("time") or sc.get("t")
         if isinstance(sc_time, list) and len(sc_time) >= 2 and isinstance(sc_time[0], (int, float)):
             for k, val in sc.items():
-                if k in ("time_s", "time", "t", "inputs", "metrics", "output_contract"):
+                if k in meta_keys:
                     continue
-                if isinstance(val, list) and len(val) == len(sc_time):
+                if isinstance(val, list) and (len(val) == len(sc_time) or (val and isinstance(val[0], list) and len(val[0]) == len(sc_time))):
                     _write_csv(k, sc_time, val)
     return records
 

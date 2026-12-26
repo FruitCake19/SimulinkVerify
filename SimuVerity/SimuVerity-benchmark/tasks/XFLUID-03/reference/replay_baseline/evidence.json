@@ -36,7 +36,7 @@
       "valid": true,
       "sample_count": 387,
       "end_time_s": 60,
-      "wall_clock_seconds": 9.76842125,
+      "wall_clock_seconds": 5.4115789166666666,
       "metrics": {
         "requested_engine_speed_rpm": 2000,
         "requested_pump_displacement_cm3_rev": 60,
@@ -82,7 +82,7 @@
       "valid": true,
       "sample_count": 393,
       "end_time_s": 60,
-      "wall_clock_seconds": 9.63673925,
+      "wall_clock_seconds": 3.4322444166666668,
       "metrics": {
         "requested_engine_speed_rpm": 1700,
         "requested_pump_displacement_cm3_rev": 60,
@@ -128,7 +128,7 @@
       "valid": true,
       "sample_count": 399,
       "end_time_s": 60,
-      "wall_clock_seconds": 6.7174642916666665,
+      "wall_clock_seconds": 3.300398375,
       "metrics": {
         "requested_engine_speed_rpm": 2000,
         "requested_pump_displacement_cm3_rev": 45,
@@ -174,7 +174,7 @@
       "valid": true,
       "sample_count": 403,
       "end_time_s": 60,
-      "wall_clock_seconds": 5.8981979583333333,
+      "wall_clock_seconds": 3.2526707083333335,
       "metrics": {
         "requested_engine_speed_rpm": 2000,
         "requested_pump_displacement_cm3_rev": 60,
@@ -220,7 +220,7 @@
       "valid": true,
       "sample_count": 379,
       "end_time_s": 60,
-      "wall_clock_seconds": 6.785439583333333,
+      "wall_clock_seconds": 3.1762899583333333,
       "metrics": {
         "requested_engine_speed_rpm": 2000,
         "requested_pump_displacement_cm3_rev": 60,
@@ -266,7 +266,7 @@
       "valid": true,
       "sample_count": 411,
       "end_time_s": 60,
-      "wall_clock_seconds": 7.065146375,
+      "wall_clock_seconds": 3.1594299583333334,
       "metrics": {
         "requested_engine_speed_rpm": 1700,
         "requested_pump_displacement_cm3_rev": 45,
@@ -321,24 +321,24 @@
     "required_products_available": true
   },
   "errors": {},
-  "started_at": "2026-12-25T14:03:05+08:00",
+  "started_at": "2026-12-26T11:48:03+08:00",
   "runtime": {
-    "generation_run_id": "refexp_c88f41006b1e48",
+    "generation_run_id": "refexp_65aa9dfb54f04e",
     "matlab_release": "2025b",
-    "matlab_prefdir": "/Users/ljh/.svr/sv-score-refbas_66970e8d35b445/p",
-    "appdata": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XFLUID-03-d9nbx7yf/eval_out/refbas_66970e8d35b445/a",
-    "localappdata": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XFLUID-03-d9nbx7yf/eval_out/refbas_66970e8d35b445/l",
-    "temp": "/Users/ljh/.svr/sv-score-refbas_66970e8d35b445/t",
-    "cache": "/Users/ljh/.svr/sv-score-refbas_66970e8d35b445/x",
-    "codegen": "/Users/ljh/.svr/sv-score-refbas_66970e8d35b445/g",
+    "matlab_prefdir": "/Users/ljh/.svr/sv-score-refbas_2d1a32dd93684a/p",
+    "appdata": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XFLUID-03-v4l0sljw/eval_out/refbas_2d1a32dd93684a/a",
+    "localappdata": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XFLUID-03-v4l0sljw/eval_out/refbas_2d1a32dd93684a/l",
+    "temp": "/Users/ljh/.svr/sv-score-refbas_2d1a32dd93684a/t",
+    "cache": "/Users/ljh/.svr/sv-score-refbas_2d1a32dd93684a/x",
+    "codegen": "/Users/ljh/.svr/sv-score-refbas_2d1a32dd93684a/g",
     "mcp_port": ""
   },
   "raw_artifact": {
-    "path": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/tpbc1e895f_ff3d_41ca_854d_90905d3dadde/raw_evidence.mat",
+    "path": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/tp7ee9b9a9_28b8_446e_b820_b59b8119889d/raw_evidence.mat",
     "format": "MAT-v7.3",
     "variable": "artifacts"
   },
   "runtime_model_file_presence_after": "present",
   "reference_model_file_presence_after": "present",
-  "finished_at": "2026-12-25T14:05:27+08:00"
+  "finished_at": "2026-12-26T11:49:18+08:00"
 }

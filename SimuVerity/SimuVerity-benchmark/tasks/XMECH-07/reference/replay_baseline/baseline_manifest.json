@@ -17,13 +17,254 @@
     "D": 1.0
   },
   "failure_reasons": [],
-  "waveform_csv_count": 0,
-  "waveforms": [],
+  "waveform_csv_count": 24,
+  "waveforms": [
+    {
+      "csv_file": "native_nominal_transfer__box_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "native_nominal_transfer",
+      "signal": "box_state",
+      "rows": 3001,
+      "channels": 6,
+      "t_start": 0.0,
+      "t_end": 30.0
+    },
+    {
+      "csv_file": "native_nominal_transfer__command_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "native_nominal_transfer",
+      "signal": "command_state",
+      "rows": 3001,
+      "channels": 6,
+      "t_start": 0.0,
+      "t_end": 30.0
+    },
+    {
+      "csv_file": "native_nominal_transfer__input_contact.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "native_nominal_transfer",
+      "signal": "input_contact",
+      "rows": 3001,
+      "channels": 8,
+      "t_start": 0.0,
+      "t_end": 30.0
+    },
+    {
+      "csv_file": "native_nominal_transfer__output_contact.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "native_nominal_transfer",
+      "signal": "output_contact",
+      "rows": 3001,
+      "channels": 8,
+      "t_start": 0.0,
+      "t_end": 30.0
+    },
+    {
+      "csv_file": "moderate_low_belt_friction__box_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "moderate_low_belt_friction",
+      "signal": "box_state",
+      "rows": 3001,
+      "channels": 6,
+      "t_start": 0.0,
+      "t_end": 30.0
+    },
+    {
+      "csv_file": "moderate_low_belt_friction__command_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "moderate_low_belt_friction",
+      "signal": "command_state",
+      "rows": 3001,
+      "channels": 6,
+      "t_start": 0.0,
+      "t_end": 30.0
+    },
+    {
+      "csv_file": "moderate_low_belt_friction__input_contact.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "moderate_low_belt_friction",
+      "signal": "input_contact",
+      "rows": 3001,
+      "channels": 8,
+      "t_start": 0.0,
+      "t_end": 30.0
+    },
+    {
+      "csv_file": "moderate_low_belt_friction__output_contact.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "moderate_low_belt_friction",
+      "signal": "output_contact",
+      "rows": 3001,
+      "channels": 8,
+      "t_start": 0.0,
+      "t_end": 30.0
+    },
+    {
+      "csv_file": "moderate_high_belt_friction__box_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "moderate_high_belt_friction",
+      "signal": "box_state",
+      "rows": 3001,
+      "channels": 6,
+      "t_start": 0.0,
+      "t_end": 30.0
+    },
+    {
+      "csv_file": "moderate_high_belt_friction__command_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "moderate_high_belt_friction",
+      "signal": "command_state",
+      "rows": 3001,
+      "channels": 6,
+      "t_start": 0.0,
+      "t_end": 30.0
+    },
+    {
+      "csv_file": "moderate_high_belt_friction__input_contact.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "moderate_high_belt_friction",
+      "signal": "input_contact",
+      "rows": 3001,
+      "channels": 8,
+      "t_start": 0.0,
+      "t_end": 30.0
+    },
+    {
+      "csv_file": "moderate_high_belt_friction__output_contact.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "moderate_high_belt_friction",
+      "signal": "output_contact",
+      "rows": 3001,
+      "channels": 8,
+      "t_start": 0.0,
+      "t_end": 30.0
+    },
+    {
+      "csv_file": "moderate_slow_belts__box_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "moderate_slow_belts",
+      "signal": "box_state",
+      "rows": 3001,
+      "channels": 6,
+      "t_start": 0.0,
+      "t_end": 30.0
+    },
+    {
+      "csv_file": "moderate_slow_belts__command_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "moderate_slow_belts",
+      "signal": "command_state",
+      "rows": 3001,
+      "channels": 6,
+      "t_start": 0.0,
+      "t_end": 30.0
+    },
+    {
+      "csv_file": "moderate_slow_belts__input_contact.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "moderate_slow_belts",
+      "signal": "input_contact",
+      "rows": 3001,
+      "channels": 8,
+      "t_start": 0.0,
+      "t_end": 30.0
+    },
+    {
+      "csv_file": "moderate_slow_belts__output_contact.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "moderate_slow_belts",
+      "signal": "output_contact",
+      "rows": 3001,
+      "channels": 8,
+      "t_start": 0.0,
+      "t_end": 30.0
+    },
+    {
+      "csv_file": "belt_speed_mismatch__box_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "belt_speed_mismatch",
+      "signal": "box_state",
+      "rows": 3001,
+      "channels": 6,
+      "t_start": 0.0,
+      "t_end": 30.0
+    },
+    {
+      "csv_file": "belt_speed_mismatch__command_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "belt_speed_mismatch",
+      "signal": "command_state",
+      "rows": 3001,
+      "channels": 6,
+      "t_start": 0.0,
+      "t_end": 30.0
+    },
+    {
+      "csv_file": "belt_speed_mismatch__input_contact.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "belt_speed_mismatch",
+      "signal": "input_contact",
+      "rows": 3001,
+      "channels": 8,
+      "t_start": 0.0,
+      "t_end": 30.0
+    },
+    {
+      "csv_file": "belt_speed_mismatch__output_contact.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "belt_speed_mismatch",
+      "signal": "output_contact",
+      "rows": 3001,
+      "channels": 8,
+      "t_start": 0.0,
+      "t_end": 30.0
+    },
+    {
+      "csv_file": "heavier_payload_boundary__box_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "heavier_payload_boundary",
+      "signal": "box_state",
+      "rows": 3001,
+      "channels": 6,
+      "t_start": 0.0,
+      "t_end": 30.0
+    },
+    {
+      "csv_file": "heavier_payload_boundary__command_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "heavier_payload_boundary",
+      "signal": "command_state",
+      "rows": 3001,
+      "channels": 6,
+      "t_start": 0.0,
+      "t_end": 30.0
+    },
+    {
+      "csv_file": "heavier_payload_boundary__input_contact.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "heavier_payload_boundary",
+      "signal": "input_contact",
+      "rows": 3001,
+      "channels": 8,
+      "t_start": 0.0,
+      "t_end": 30.0
+    },
+    {
+      "csv_file": "heavier_payload_boundary__output_contact.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "heavier_payload_boundary",
+      "signal": "output_contact",
+      "rows": 3001,
+      "channels": 8,
+      "t_start": 0.0,
+      "t_end": 30.0
+    }
+  ],
   "portable_files": {
     "evaluation_result": "evaluation_result.json",
     "evidence": "evidence.json",
     "official_scenarios": "official_scenarios.json",
     "public_spec": "public_spec.json",
-    "waveforms_dir": ""
+    "waveforms_dir": "waveforms"
   }
 }

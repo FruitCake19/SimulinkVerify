@@ -19,13 +19,194 @@
   "failure_reasons": [
     "connected physiological feedback path not qualified"
   ],
-  "waveform_csv_count": 0,
-  "waveforms": [],
+  "waveform_csv_count": 18,
+  "waveforms": [
+    {
+      "csv_file": "nominal__true_glucose_mg_dL.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal",
+      "signal": "true_glucose_mg_dL",
+      "rows": 283,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 282.0
+    },
+    {
+      "csv_file": "nominal__observed_glucose_mg_dL.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal",
+      "signal": "observed_glucose_mg_dL",
+      "rows": 283,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 282.0
+    },
+    {
+      "csv_file": "nominal__insulin_infusion_mU_min.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal",
+      "signal": "insulin_infusion_mU_min",
+      "rows": 283,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 282.0
+    },
+    {
+      "csv_file": "high_carbohydrate__true_glucose_mg_dL.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "high_carbohydrate",
+      "signal": "true_glucose_mg_dL",
+      "rows": 283,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 282.0
+    },
+    {
+      "csv_file": "high_carbohydrate__observed_glucose_mg_dL.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "high_carbohydrate",
+      "signal": "observed_glucose_mg_dL",
+      "rows": 283,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 282.0
+    },
+    {
+      "csv_file": "high_carbohydrate__insulin_infusion_mU_min.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "high_carbohydrate",
+      "signal": "insulin_infusion_mU_min",
+      "rows": 283,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 282.0
+    },
+    {
+      "csv_file": "shifted_meals__true_glucose_mg_dL.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "shifted_meals",
+      "signal": "true_glucose_mg_dL",
+      "rows": 283,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 282.0
+    },
+    {
+      "csv_file": "shifted_meals__observed_glucose_mg_dL.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "shifted_meals",
+      "signal": "observed_glucose_mg_dL",
+      "rows": 283,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 282.0
+    },
+    {
+      "csv_file": "shifted_meals__insulin_infusion_mU_min.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "shifted_meals",
+      "signal": "insulin_infusion_mU_min",
+      "rows": 283,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 282.0
+    },
+    {
+      "csv_file": "low_weight__true_glucose_mg_dL.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "low_weight",
+      "signal": "true_glucose_mg_dL",
+      "rows": 283,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 282.0
+    },
+    {
+      "csv_file": "low_weight__observed_glucose_mg_dL.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "low_weight",
+      "signal": "observed_glucose_mg_dL",
+      "rows": 283,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 282.0
+    },
+    {
+      "csv_file": "low_weight__insulin_infusion_mU_min.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "low_weight",
+      "signal": "insulin_infusion_mU_min",
+      "rows": 283,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 282.0
+    },
+    {
+      "csv_file": "slow_sensor__true_glucose_mg_dL.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "slow_sensor",
+      "signal": "true_glucose_mg_dL",
+      "rows": 283,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 282.0
+    },
+    {
+      "csv_file": "slow_sensor__observed_glucose_mg_dL.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "slow_sensor",
+      "signal": "observed_glucose_mg_dL",
+      "rows": 283,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 282.0
+    },
+    {
+      "csv_file": "slow_sensor__insulin_infusion_mU_min.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "slow_sensor",
+      "signal": "insulin_infusion_mU_min",
+      "rows": 283,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 282.0
+    },
+    {
+      "csv_file": "joint_service__true_glucose_mg_dL.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "joint_service",
+      "signal": "true_glucose_mg_dL",
+      "rows": 283,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 282.0
+    },
+    {
+      "csv_file": "joint_service__observed_glucose_mg_dL.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "joint_service",
+      "signal": "observed_glucose_mg_dL",
+      "rows": 283,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 282.0
+    },
+    {
+      "csv_file": "joint_service__insulin_infusion_mU_min.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "joint_service",
+      "signal": "insulin_infusion_mU_min",
+      "rows": 283,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 282.0
+    }
+  ],
   "portable_files": {
     "evaluation_result": "evaluation_result.json",
     "evidence": "evidence.json",
     "official_scenarios": "official_scenarios.json",
     "public_spec": "public_spec.json",
-    "waveforms_dir": ""
+    "waveforms_dir": "waveforms"
   }
 }

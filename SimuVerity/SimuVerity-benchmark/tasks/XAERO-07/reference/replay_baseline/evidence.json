@@ -1,0 +1,409 @@
+{
+  "schema": "simuverity.f90-xaero07-fixed-evidence.v1",
+  "task_id": "F90-XAERO-07",
+  "scoring_run_id": "refbas_28954f765b1043",
+  "current_phase": "reference",
+  "matlab_release": "2025b",
+  "source_identity": "MathWorks-Simscape-Air-Taxi-25.1.4.0-c5714d9f7a53f149d3b32e11760dd4e7776bf0ef",
+  "source_tree_file_presence": "present",
+  "source_file_count": 343,
+  "core_source_modifications": 0,
+  "runtime_parameter_overrides_only": true,
+  "open_plant_not_fcc_or_ndi": true,
+  "load_pass": true,
+  "update_pass": true,
+  "compile_pass": true,
+  "simulate_pass": true,
+  "all_scenarios_valid": true,
+  "evidence_complete": true,
+  "error_identifier": "",
+  "error_message": "",
+  "source_file_presence": {
+    "ssc_aircraft_elec_slx": "present",
+    "Libraries_ssc_aircraft_elec_lib_slx": "present",
+    "Scripts_Data_ssc_aircraft_elec_configs_m": "present",
+    "Scripts_Data_ssc_aircraft_elec_default_params_m": "present",
+    "LICENSE_md": "present"
+  },
+  "scenarios": [
+    {
+      "id": "nominal_design",
+      "inputs": {
+        "battery_capacity_Ah": 100,
+        "payload_mass_kg": 0
+      },
+      "simulate_s": 4.5436879166666664,
+      "data_file": "scenario_data/nominal_design.mat",
+      "data_file_file_presence": "present",
+      "canonical_data_file_presence": "present",
+      "logs": {
+        "flight_distance": {
+          "channels": 1,
+          "samples": 451,
+          "units": [
+            "km"
+          ]
+        },
+        "battery_state": {
+          "channels": 3,
+          "samples": 451,
+          "units": [
+            "A*h",
+            "V",
+            "A"
+          ]
+        },
+        "motor_current": {
+          "channels": 1,
+          "samples": 451,
+          "units": [
+            "A"
+          ]
+        },
+        "low_voltage_load_power": {
+          "channels": 3,
+          "samples": 451,
+          "units": [
+            "W",
+            "W",
+            "W"
+          ]
+        }
+      },
+      "metrics": {
+        "flight_distance_km": 76.937808927876887,
+        "flight_duration_s": 1949.0605701253139,
+        "battery_charge_initial_Ah": 100,
+        "battery_charge_final_Ah": 19.999999999999996,
+        "battery_charge_used_Ah": 80,
+        "battery_voltage_min_V": 105.53103736966132,
+        "battery_voltage_max_V": 201.20561872639061,
+        "battery_current_rms_A": 129.18094597357987,
+        "battery_current_abs_max_A": 216.47524288623859,
+        "motor_current_rms_A": 78.5604820315199,
+        "motor_current_abs_max_A": 100.55406448674316,
+        "load_power_mean_W": [
+          746.446853425397,
+          334.88414290680646,
+          497.96282397580512
+        ],
+        "load_power_max_W": [
+          777.24546184656606,
+          749.06309680661661,
+          518.50891101405728
+        ],
+        "load_switching_present": true,
+        "all_finite": true
+      },
+      "valid": true
+    },
+    {
+      "id": "increased_capacity",
+      "inputs": {
+        "battery_capacity_Ah": 160,
+        "payload_mass_kg": 0
+      },
+      "simulate_s": 0.471468875,
+      "data_file": "scenario_data/increased_capacity.mat",
+      "data_file_file_presence": "present",
+      "canonical_data_file_presence": "present",
+      "logs": {
+        "flight_distance": {
+          "channels": 1,
+          "samples": 399,
+          "units": [
+            "km"
+          ]
+        },
+        "battery_state": {
+          "channels": 3,
+          "samples": 399,
+          "units": [
+            "A*h",
+            "V",
+            "A"
+          ]
+        },
+        "motor_current": {
+          "channels": 1,
+          "samples": 399,
+          "units": [
+            "A"
+          ]
+        },
+        "low_voltage_load_power": {
+          "channels": 3,
+          "samples": 399,
+          "units": [
+            "W",
+            "W",
+            "W"
+          ]
+        }
+      },
+      "metrics": {
+        "flight_distance_km": 136.01204364352034,
+        "flight_duration_s": 3216.6396132207278,
+        "battery_charge_initial_Ah": 160,
+        "battery_charge_final_Ah": 19.999999999998405,
+        "battery_charge_used_Ah": 140.00000000000159,
+        "battery_voltage_min_V": 136.47345086529754,
+        "battery_voltage_max_V": 201.20562512613455,
+        "battery_current_rms_A": 132.74898496195988,
+        "battery_current_abs_max_A": 198.38155264153329,
+        "motor_current_rms_A": 92.118291116459375,
+        "motor_current_abs_max_A": 118.92465266315493,
+        "load_power_mean_W": [
+          746.37368513377157,
+          355.89739333214453,
+          497.914012612079
+        ],
+        "load_power_max_W": [
+          777.24546184656606,
+          749.06013808749276,
+          518.50891101405728
+        ],
+        "load_switching_present": true,
+        "all_finite": true
+      },
+      "valid": true
+    },
+    {
+      "id": "added_payload",
+      "inputs": {
+        "battery_capacity_Ah": 100,
+        "payload_mass_kg": 80
+      },
+      "simulate_s": 0.320044375,
+      "data_file": "scenario_data/added_payload.mat",
+      "data_file_file_presence": "present",
+      "canonical_data_file_presence": "present",
+      "logs": {
+        "flight_distance": {
+          "channels": 1,
+          "samples": 821,
+          "units": [
+            "km"
+          ]
+        },
+        "battery_state": {
+          "channels": 3,
+          "samples": 821,
+          "units": [
+            "A*h",
+            "V",
+            "A"
+          ]
+        },
+        "motor_current": {
+          "channels": 1,
+          "samples": 821,
+          "units": [
+            "A"
+          ]
+        },
+        "low_voltage_load_power": {
+          "channels": 3,
+          "samples": 821,
+          "units": [
+            "W",
+            "W",
+            "W"
+          ]
+        }
+      },
+      "metrics": {
+        "flight_distance_km": 63.947379409514554,
+        "flight_duration_s": 1500.8665786150075,
+        "battery_charge_initial_Ah": 100,
+        "battery_charge_final_Ah": 19.99999999999897,
+        "battery_charge_used_Ah": 80.000000000001023,
+        "battery_voltage_min_V": 102.34224404261715,
+        "battery_voltage_max_V": 201.20554646228268,
+        "battery_current_rms_A": 295.62819730222952,
+        "battery_current_abs_max_A": 532.46286321577713,
+        "motor_current_rms_A": 199.09050676319447,
+        "motor_current_abs_max_A": 362.002441568408,
+        "load_power_mean_W": [
+          747.93373335612966,
+          226.32540671270522,
+          498.95473776496033
+        ],
+        "load_power_max_W": [
+          777.24546184656606,
+          749.05922037146547,
+          518.50891101405728
+        ],
+        "load_switching_present": true,
+        "all_finite": true
+      },
+      "valid": true
+    },
+    {
+      "id": "capacity_with_payload",
+      "inputs": {
+        "battery_capacity_Ah": 160,
+        "payload_mass_kg": 80
+      },
+      "simulate_s": 0.3427025,
+      "data_file": "scenario_data/capacity_with_payload.mat",
+      "data_file_file_presence": "present",
+      "canonical_data_file_presence": "present",
+      "logs": {
+        "flight_distance": {
+          "channels": 1,
+          "samples": 1428,
+          "units": [
+            "km"
+          ]
+        },
+        "battery_state": {
+          "channels": 3,
+          "samples": 1428,
+          "units": [
+            "A*h",
+            "V",
+            "A"
+          ]
+        },
+        "motor_current": {
+          "channels": 1,
+          "samples": 1428,
+          "units": [
+            "A"
+          ]
+        },
+        "low_voltage_load_power": {
+          "channels": 3,
+          "samples": 1428,
+          "units": [
+            "W",
+            "W",
+            "W"
+          ]
+        }
+      },
+      "metrics": {
+        "flight_distance_km": 116.07758204190429,
+        "flight_duration_s": 2560.3198710899255,
+        "battery_charge_initial_Ah": 160,
+        "battery_charge_final_Ah": 19.999999999999794,
+        "battery_charge_used_Ah": 140.0000000000002,
+        "battery_voltage_min_V": 133.95772295227724,
+        "battery_voltage_max_V": 201.20554646228268,
+        "battery_current_rms_A": 262.00293261272321,
+        "battery_current_abs_max_A": 539.3215836647795,
+        "motor_current_rms_A": 184.37902381258553,
+        "motor_current_abs_max_A": 365.99248689985342,
+        "load_power_mean_W": [
+          748.53150665098849,
+          179.36907032081822,
+          499.35351883836665
+        ],
+        "load_power_max_W": [
+          777.24546184656606,
+          749.0567594837629,
+          518.50891101405728
+        ],
+        "load_switching_present": true,
+        "all_finite": true
+      },
+      "valid": true
+    },
+    {
+      "id": "mid_design",
+      "inputs": {
+        "battery_capacity_Ah": 130,
+        "payload_mass_kg": 40
+      },
+      "simulate_s": 0.29187670833333335,
+      "data_file": "scenario_data/mid_design.mat",
+      "data_file_file_presence": "present",
+      "canonical_data_file_presence": "present",
+      "logs": {
+        "flight_distance": {
+          "channels": 1,
+          "samples": 767,
+          "units": [
+            "km"
+          ]
+        },
+        "battery_state": {
+          "channels": 3,
+          "samples": 767,
+          "units": [
+            "A*h",
+            "V",
+            "A"
+          ]
+        },
+        "motor_current": {
+          "channels": 1,
+          "samples": 767,
+          "units": [
+            "A"
+          ]
+        },
+        "low_voltage_load_power": {
+          "channels": 3,
+          "samples": 767,
+          "units": [
+            "W",
+            "W",
+            "W"
+          ]
+        }
+      },
+      "metrics": {
+        "flight_distance_km": 100.29088011798723,
+        "flight_duration_s": 2357.7069947858181,
+        "battery_charge_initial_Ah": 130,
+        "battery_charge_final_Ah": 19.999999999999993,
+        "battery_charge_used_Ah": 110,
+        "battery_voltage_min_V": 127.27727895106574,
+        "battery_voltage_max_V": 201.20554646228268,
+        "battery_current_rms_A": 288.65470049771483,
+        "battery_current_abs_max_A": 536.58455152418048,
+        "motor_current_rms_A": 201.81464525973175,
+        "motor_current_abs_max_A": 364.40238927448297,
+        "load_power_mean_W": [
+          748.13240925798857,
+          221.374446366496,
+          499.08727662332825
+        ],
+        "load_power_max_W": [
+          777.24546184656606,
+          749.05961754796,
+          518.50891101405728
+        ],
+        "load_switching_present": true,
+        "all_finite": true
+      },
+      "valid": true
+    }
+  ],
+  "structure": {
+    "height_based_flight_cycle": true,
+    "finite_mass_aerodynamic_aircraft_load": true,
+    "thrust_and_shaft_load_conversion": true,
+    "controlled_motor_and_drive": true,
+    "high_voltage_battery": true,
+    "dc_conversion_and_distribution": true,
+    "switched_lamp_heater_avionics_loads": true,
+    "open_plant_not_fcc_or_ndi": true
+  },
+  "load_s": 8.999325625,
+  "update_s": 16.903144333333334,
+  "compile_s": 3.6640823333333334,
+  "simulation_seconds": 5.969780375,
+  "total_wall_clock_s": 37.435124916666666,
+  "source_file_presence_after": {
+    "ssc_aircraft_elec_slx": "present",
+    "Libraries_ssc_aircraft_elec_lib_slx": "present",
+    "Scripts_Data_ssc_aircraft_elec_configs_m": "present",
+    "Scripts_Data_ssc_aircraft_elec_default_params_m": "present",
+    "LICENSE_md": "present"
+  },
+  "runtime_model_unchanged": true,
+  "load_update_compile_simulate": true
+}

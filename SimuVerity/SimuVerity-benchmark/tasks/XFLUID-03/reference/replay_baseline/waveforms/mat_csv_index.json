@@ -1,1 +1,182 @@
-[]
+[
+  {
+    "csv_file": "nominal__tractor_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "nominal",
+    "signal": "tractor_state",
+    "rows": 387,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 60
+  },
+  {
+    "csv_file": "nominal__hydraulic_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "nominal",
+    "signal": "hydraulic_state",
+    "rows": 387,
+    "channels": 5,
+    "t_start": 0,
+    "t_end": 60
+  },
+  {
+    "csv_file": "nominal__drivetrain_effort.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "nominal",
+    "signal": "drivetrain_effort",
+    "rows": 387,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 60
+  },
+  {
+    "csv_file": "low_engine_speed__tractor_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "low_engine_speed",
+    "signal": "tractor_state",
+    "rows": 393,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 60
+  },
+  {
+    "csv_file": "low_engine_speed__hydraulic_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "low_engine_speed",
+    "signal": "hydraulic_state",
+    "rows": 393,
+    "channels": 5,
+    "t_start": 0,
+    "t_end": 60
+  },
+  {
+    "csv_file": "low_engine_speed__drivetrain_effort.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "low_engine_speed",
+    "signal": "drivetrain_effort",
+    "rows": 393,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 60
+  },
+  {
+    "csv_file": "reduced_pump_displacement__tractor_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "reduced_pump_displacement",
+    "signal": "tractor_state",
+    "rows": 399,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 60
+  },
+  {
+    "csv_file": "reduced_pump_displacement__hydraulic_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "reduced_pump_displacement",
+    "signal": "hydraulic_state",
+    "rows": 399,
+    "channels": 5,
+    "t_start": 0,
+    "t_end": 60
+  },
+  {
+    "csv_file": "reduced_pump_displacement__drivetrain_effort.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "reduced_pump_displacement",
+    "signal": "drivetrain_effort",
+    "rows": 399,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 60
+  },
+  {
+    "csv_file": "deep_implement__tractor_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "deep_implement",
+    "signal": "tractor_state",
+    "rows": 403,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 60
+  },
+  {
+    "csv_file": "deep_implement__hydraulic_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "deep_implement",
+    "signal": "hydraulic_state",
+    "rows": 403,
+    "channels": 5,
+    "t_start": 0,
+    "t_end": 60
+  },
+  {
+    "csv_file": "deep_implement__drivetrain_effort.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "deep_implement",
+    "signal": "drivetrain_effort",
+    "rows": 403,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 60
+  },
+  {
+    "csv_file": "cohesive_soil__tractor_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "cohesive_soil",
+    "signal": "tractor_state",
+    "rows": 379,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 60
+  },
+  {
+    "csv_file": "cohesive_soil__hydraulic_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "cohesive_soil",
+    "signal": "hydraulic_state",
+    "rows": 379,
+    "channels": 5,
+    "t_start": 0,
+    "t_end": 60
+  },
+  {
+    "csv_file": "cohesive_soil__drivetrain_effort.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "cohesive_soil",
+    "signal": "drivetrain_effort",
+    "rows": 379,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 60
+  },
+  {
+    "csv_file": "combined_boundary__tractor_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "combined_boundary",
+    "signal": "tractor_state",
+    "rows": 411,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 60
+  },
+  {
+    "csv_file": "combined_boundary__hydraulic_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "combined_boundary",
+    "signal": "hydraulic_state",
+    "rows": 411,
+    "channels": 5,
+    "t_start": 0,
+    "t_end": 60
+  },
+  {
+    "csv_file": "combined_boundary__drivetrain_effort.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "combined_boundary",
+    "signal": "drivetrain_effort",
+    "rows": 411,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 60
+  }
+]

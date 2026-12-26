@@ -17,13 +17,224 @@
     "D": 1.0
   },
   "failure_reasons": [],
-  "waveform_csv_count": 0,
-  "waveforms": [],
+  "waveform_csv_count": 21,
+  "waveforms": [
+    {
+      "csv_file": "nominal__cell_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal",
+      "signal": "cell_state",
+      "rows": 5000,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 1000000.0
+    },
+    {
+      "csv_file": "nominal__charger_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal",
+      "signal": "charger_state",
+      "rows": 5000,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 1000000.0
+    },
+    {
+      "csv_file": "nominal__electrochemical_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal",
+      "signal": "electrochemical_state",
+      "rows": 5000,
+      "channels": 8,
+      "t_start": 0.0,
+      "t_end": 1000000.0
+    },
+    {
+      "csv_file": "low_initial_soc__cell_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "low_initial_soc",
+      "signal": "cell_state",
+      "rows": 5000,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 1000000.0
+    },
+    {
+      "csv_file": "low_initial_soc__charger_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "low_initial_soc",
+      "signal": "charger_state",
+      "rows": 5000,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 1000000.0
+    },
+    {
+      "csv_file": "low_initial_soc__electrochemical_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "low_initial_soc",
+      "signal": "electrochemical_state",
+      "rows": 5000,
+      "channels": 8,
+      "t_start": 0.0,
+      "t_end": 1000000.0
+    },
+    {
+      "csv_file": "high_initial_soc__cell_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "high_initial_soc",
+      "signal": "cell_state",
+      "rows": 5000,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 1000000.0
+    },
+    {
+      "csv_file": "high_initial_soc__charger_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "high_initial_soc",
+      "signal": "charger_state",
+      "rows": 5000,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 1000000.0
+    },
+    {
+      "csv_file": "high_initial_soc__electrochemical_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "high_initial_soc",
+      "signal": "electrochemical_state",
+      "rows": 5000,
+      "channels": 8,
+      "t_start": 0.0,
+      "t_end": 1000000.0
+    },
+    {
+      "csv_file": "cold_cell_and_ambient__cell_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "cold_cell_and_ambient",
+      "signal": "cell_state",
+      "rows": 5000,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 1000000.0
+    },
+    {
+      "csv_file": "cold_cell_and_ambient__charger_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "cold_cell_and_ambient",
+      "signal": "charger_state",
+      "rows": 5000,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 1000000.0
+    },
+    {
+      "csv_file": "cold_cell_and_ambient__electrochemical_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "cold_cell_and_ambient",
+      "signal": "electrochemical_state",
+      "rows": 5000,
+      "channels": 8,
+      "t_start": 0.0,
+      "t_end": 1000000.0
+    },
+    {
+      "csv_file": "warm_cell_and_ambient__cell_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "warm_cell_and_ambient",
+      "signal": "cell_state",
+      "rows": 5000,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 1000000.0
+    },
+    {
+      "csv_file": "warm_cell_and_ambient__charger_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "warm_cell_and_ambient",
+      "signal": "charger_state",
+      "rows": 5000,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 1000000.0
+    },
+    {
+      "csv_file": "warm_cell_and_ambient__electrochemical_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "warm_cell_and_ambient",
+      "signal": "electrochemical_state",
+      "rows": 5000,
+      "channels": 8,
+      "t_start": 0.0,
+      "t_end": 1000000.0
+    },
+    {
+      "csv_file": "hot_weak_heat_rejection__cell_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "hot_weak_heat_rejection",
+      "signal": "cell_state",
+      "rows": 5000,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 1000000.0
+    },
+    {
+      "csv_file": "hot_weak_heat_rejection__charger_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "hot_weak_heat_rejection",
+      "signal": "charger_state",
+      "rows": 5000,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 1000000.0
+    },
+    {
+      "csv_file": "hot_weak_heat_rejection__electrochemical_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "hot_weak_heat_rejection",
+      "signal": "electrochemical_state",
+      "rows": 5000,
+      "channels": 8,
+      "t_start": 0.0,
+      "t_end": 1000000.0
+    },
+    {
+      "csv_file": "hot_strong_heat_rejection__cell_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "hot_strong_heat_rejection",
+      "signal": "cell_state",
+      "rows": 5000,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 1000000.0
+    },
+    {
+      "csv_file": "hot_strong_heat_rejection__charger_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "hot_strong_heat_rejection",
+      "signal": "charger_state",
+      "rows": 5000,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 1000000.0
+    },
+    {
+      "csv_file": "hot_strong_heat_rejection__electrochemical_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "hot_strong_heat_rejection",
+      "signal": "electrochemical_state",
+      "rows": 5000,
+      "channels": 8,
+      "t_start": 0.0,
+      "t_end": 1000000.0
+    }
+  ],
   "portable_files": {
     "evaluation_result": "evaluation_result.json",
     "evidence": "evidence.json",
     "official_scenarios": "official_scenarios.json",
     "public_spec": "public_spec.json",
-    "waveforms_dir": ""
+    "waveforms_dir": "waveforms"
   }
 }

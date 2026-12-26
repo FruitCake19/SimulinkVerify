@@ -17,13 +17,374 @@
     "D": 1.0
   },
   "failure_reasons": [],
-  "waveform_csv_count": 0,
-  "waveforms": [],
+  "waveform_csv_count": 36,
+  "waveforms": [
+    {
+      "csv_file": "native_nominal_walk__foot_contact.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "native_nominal_walk",
+      "signal": "foot_contact",
+      "rows": 801,
+      "channels": 2,
+      "t_start": 0.0,
+      "t_end": 20.0
+    },
+    {
+      "csv_file": "native_nominal_walk__torso_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "native_nominal_walk",
+      "signal": "torso_state",
+      "rows": 801,
+      "channels": 11,
+      "t_start": 0.0,
+      "t_end": 20.0
+    },
+    {
+      "csv_file": "native_nominal_walk__joint_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "native_nominal_walk",
+      "signal": "joint_state",
+      "rows": 801,
+      "channels": 12,
+      "t_start": 0.0,
+      "t_end": 20.0
+    },
+    {
+      "csv_file": "native_nominal_walk__control_action.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "native_nominal_walk",
+      "signal": "control_action",
+      "rows": 801,
+      "channels": 6,
+      "t_start": 0.0,
+      "t_end": 20.0
+    },
+    {
+      "csv_file": "native_nominal_walk__joint_torque.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "native_nominal_walk",
+      "signal": "joint_torque",
+      "rows": 801,
+      "channels": 6,
+      "t_start": 0.0,
+      "t_end": 20.0
+    },
+    {
+      "csv_file": "native_nominal_walk__forward_position_m.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "native_nominal_walk",
+      "signal": "forward_position_m",
+      "rows": 801,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 20.0
+    },
+    {
+      "csv_file": "native_nominal_walk__power_w.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "native_nominal_walk",
+      "signal": "power_w",
+      "rows": 801,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 20.0
+    },
+    {
+      "csv_file": "native_nominal_walk__reward.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "native_nominal_walk",
+      "signal": "reward",
+      "rows": 801,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 20.0
+    },
+    {
+      "csv_file": "native_nominal_walk__done.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "native_nominal_walk",
+      "signal": "done",
+      "rows": 801,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 20.0
+    },
+    {
+      "csv_file": "moderate_low_friction__foot_contact.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "moderate_low_friction",
+      "signal": "foot_contact",
+      "rows": 801,
+      "channels": 2,
+      "t_start": 0.0,
+      "t_end": 20.0
+    },
+    {
+      "csv_file": "moderate_low_friction__torso_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "moderate_low_friction",
+      "signal": "torso_state",
+      "rows": 801,
+      "channels": 11,
+      "t_start": 0.0,
+      "t_end": 20.0
+    },
+    {
+      "csv_file": "moderate_low_friction__joint_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "moderate_low_friction",
+      "signal": "joint_state",
+      "rows": 801,
+      "channels": 12,
+      "t_start": 0.0,
+      "t_end": 20.0
+    },
+    {
+      "csv_file": "moderate_low_friction__control_action.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "moderate_low_friction",
+      "signal": "control_action",
+      "rows": 801,
+      "channels": 6,
+      "t_start": 0.0,
+      "t_end": 20.0
+    },
+    {
+      "csv_file": "moderate_low_friction__joint_torque.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "moderate_low_friction",
+      "signal": "joint_torque",
+      "rows": 801,
+      "channels": 6,
+      "t_start": 0.0,
+      "t_end": 20.0
+    },
+    {
+      "csv_file": "moderate_low_friction__forward_position_m.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "moderate_low_friction",
+      "signal": "forward_position_m",
+      "rows": 801,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 20.0
+    },
+    {
+      "csv_file": "moderate_low_friction__power_w.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "moderate_low_friction",
+      "signal": "power_w",
+      "rows": 801,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 20.0
+    },
+    {
+      "csv_file": "moderate_low_friction__reward.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "moderate_low_friction",
+      "signal": "reward",
+      "rows": 801,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 20.0
+    },
+    {
+      "csv_file": "moderate_low_friction__done.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "moderate_low_friction",
+      "signal": "done",
+      "rows": 801,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 20.0
+    },
+    {
+      "csv_file": "moderate_actuator_derating__foot_contact.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "moderate_actuator_derating",
+      "signal": "foot_contact",
+      "rows": 801,
+      "channels": 2,
+      "t_start": 0.0,
+      "t_end": 20.0
+    },
+    {
+      "csv_file": "moderate_actuator_derating__torso_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "moderate_actuator_derating",
+      "signal": "torso_state",
+      "rows": 801,
+      "channels": 11,
+      "t_start": 0.0,
+      "t_end": 20.0
+    },
+    {
+      "csv_file": "moderate_actuator_derating__joint_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "moderate_actuator_derating",
+      "signal": "joint_state",
+      "rows": 801,
+      "channels": 12,
+      "t_start": 0.0,
+      "t_end": 20.0
+    },
+    {
+      "csv_file": "moderate_actuator_derating__control_action.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "moderate_actuator_derating",
+      "signal": "control_action",
+      "rows": 801,
+      "channels": 6,
+      "t_start": 0.0,
+      "t_end": 20.0
+    },
+    {
+      "csv_file": "moderate_actuator_derating__joint_torque.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "moderate_actuator_derating",
+      "signal": "joint_torque",
+      "rows": 801,
+      "channels": 6,
+      "t_start": 0.0,
+      "t_end": 20.0
+    },
+    {
+      "csv_file": "moderate_actuator_derating__forward_position_m.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "moderate_actuator_derating",
+      "signal": "forward_position_m",
+      "rows": 801,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 20.0
+    },
+    {
+      "csv_file": "moderate_actuator_derating__power_w.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "moderate_actuator_derating",
+      "signal": "power_w",
+      "rows": 801,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 20.0
+    },
+    {
+      "csv_file": "moderate_actuator_derating__reward.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "moderate_actuator_derating",
+      "signal": "reward",
+      "rows": 801,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 20.0
+    },
+    {
+      "csv_file": "moderate_actuator_derating__done.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "moderate_actuator_derating",
+      "signal": "done",
+      "rows": 801,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 20.0
+    },
+    {
+      "csv_file": "cold_start_height_offset__foot_contact.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "cold_start_height_offset",
+      "signal": "foot_contact",
+      "rows": 801,
+      "channels": 2,
+      "t_start": 0.0,
+      "t_end": 20.0
+    },
+    {
+      "csv_file": "cold_start_height_offset__torso_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "cold_start_height_offset",
+      "signal": "torso_state",
+      "rows": 801,
+      "channels": 11,
+      "t_start": 0.0,
+      "t_end": 20.0
+    },
+    {
+      "csv_file": "cold_start_height_offset__joint_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "cold_start_height_offset",
+      "signal": "joint_state",
+      "rows": 801,
+      "channels": 12,
+      "t_start": 0.0,
+      "t_end": 20.0
+    },
+    {
+      "csv_file": "cold_start_height_offset__control_action.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "cold_start_height_offset",
+      "signal": "control_action",
+      "rows": 801,
+      "channels": 6,
+      "t_start": 0.0,
+      "t_end": 20.0
+    },
+    {
+      "csv_file": "cold_start_height_offset__joint_torque.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "cold_start_height_offset",
+      "signal": "joint_torque",
+      "rows": 801,
+      "channels": 6,
+      "t_start": 0.0,
+      "t_end": 20.0
+    },
+    {
+      "csv_file": "cold_start_height_offset__forward_position_m.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "cold_start_height_offset",
+      "signal": "forward_position_m",
+      "rows": 801,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 20.0
+    },
+    {
+      "csv_file": "cold_start_height_offset__power_w.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "cold_start_height_offset",
+      "signal": "power_w",
+      "rows": 801,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 20.0
+    },
+    {
+      "csv_file": "cold_start_height_offset__reward.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "cold_start_height_offset",
+      "signal": "reward",
+      "rows": 801,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 20.0
+    },
+    {
+      "csv_file": "cold_start_height_offset__done.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "cold_start_height_offset",
+      "signal": "done",
+      "rows": 801,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 20.0
+    }
+  ],
   "portable_files": {
     "evaluation_result": "evaluation_result.json",
     "evidence": "evidence.json",
     "official_scenarios": "official_scenarios.json",
     "public_spec": "public_spec.json",
-    "waveforms_dir": ""
+    "waveforms_dir": "waveforms"
   }
 }

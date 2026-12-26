@@ -44,7 +44,7 @@ def _inputs(evidence: Any, context: Any | None) -> tuple[dict[str, Any], dict[st
 
 def _reference_receipt(evidence: dict[str, Any], subject: str) -> dict[str, Any] | None:
     """Map complete reference evidence to the direct-audit scorer interface."""
-    if subject != "reference" or evidence.get("formal_task_id") != _TASK_ID:
+    if subject != "reference" or evidence.get("formal_task_id") not in {_TASK_ID, "F90-XROBO-02"}:
         return None
     facts = evidence.get("facts")
     if not isinstance(facts, dict):

@@ -17,13 +17,434 @@
     "D": 1.0
   },
   "failure_reasons": [],
-  "waveform_csv_count": 0,
-  "waveforms": [],
+  "waveform_csv_count": 42,
+  "waveforms": [
+    {
+      "csv_file": "nominal_offset__ball_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal_offset",
+      "signal": "ball_state",
+      "rows": 501,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 10.0
+    },
+    {
+      "csv_file": "nominal_offset__plate_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal_offset",
+      "signal": "plate_state",
+      "rows": 501,
+      "channels": 8,
+      "t_start": 0.0,
+      "t_end": 10.0
+    },
+    {
+      "csv_file": "nominal_offset__actuated_joint_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal_offset",
+      "signal": "actuated_joint_state",
+      "rows": 501,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 10.0
+    },
+    {
+      "csv_file": "nominal_offset__control_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal_offset",
+      "signal": "control_state",
+      "rows": 501,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 10.0
+    },
+    {
+      "csv_file": "nominal_offset__task_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal_offset",
+      "signal": "task_state",
+      "rows": 501,
+      "channels": 2,
+      "t_start": 0.0,
+      "t_end": 10.0
+    },
+    {
+      "csv_file": "nominal_offset__observation_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal_offset",
+      "signal": "observation_state",
+      "rows": 501,
+      "channels": 22,
+      "t_start": 0.0,
+      "t_end": 10.0
+    },
+    {
+      "csv_file": "opposite_quadrant__ball_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "opposite_quadrant",
+      "signal": "ball_state",
+      "rows": 501,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 10.0
+    },
+    {
+      "csv_file": "opposite_quadrant__plate_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "opposite_quadrant",
+      "signal": "plate_state",
+      "rows": 501,
+      "channels": 8,
+      "t_start": 0.0,
+      "t_end": 10.0
+    },
+    {
+      "csv_file": "opposite_quadrant__actuated_joint_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "opposite_quadrant",
+      "signal": "actuated_joint_state",
+      "rows": 501,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 10.0
+    },
+    {
+      "csv_file": "opposite_quadrant__control_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "opposite_quadrant",
+      "signal": "control_state",
+      "rows": 501,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 10.0
+    },
+    {
+      "csv_file": "opposite_quadrant__task_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "opposite_quadrant",
+      "signal": "task_state",
+      "rows": 501,
+      "channels": 2,
+      "t_start": 0.0,
+      "t_end": 10.0
+    },
+    {
+      "csv_file": "opposite_quadrant__observation_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "opposite_quadrant",
+      "signal": "observation_state",
+      "rows": 501,
+      "channels": 22,
+      "t_start": 0.0,
+      "t_end": 10.0
+    },
+    {
+      "csv_file": "near_edge_recovery__ball_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "near_edge_recovery",
+      "signal": "ball_state",
+      "rows": 501,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 10.0
+    },
+    {
+      "csv_file": "near_edge_recovery__plate_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "near_edge_recovery",
+      "signal": "plate_state",
+      "rows": 501,
+      "channels": 8,
+      "t_start": 0.0,
+      "t_end": 10.0
+    },
+    {
+      "csv_file": "near_edge_recovery__actuated_joint_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "near_edge_recovery",
+      "signal": "actuated_joint_state",
+      "rows": 501,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 10.0
+    },
+    {
+      "csv_file": "near_edge_recovery__control_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "near_edge_recovery",
+      "signal": "control_state",
+      "rows": 501,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 10.0
+    },
+    {
+      "csv_file": "near_edge_recovery__task_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "near_edge_recovery",
+      "signal": "task_state",
+      "rows": 501,
+      "channels": 2,
+      "t_start": 0.0,
+      "t_end": 10.0
+    },
+    {
+      "csv_file": "near_edge_recovery__observation_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "near_edge_recovery",
+      "signal": "observation_state",
+      "rows": 501,
+      "channels": 22,
+      "t_start": 0.0,
+      "t_end": 10.0
+    },
+    {
+      "csv_file": "initial_velocity_recovery__ball_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "initial_velocity_recovery",
+      "signal": "ball_state",
+      "rows": 501,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 10.0
+    },
+    {
+      "csv_file": "initial_velocity_recovery__plate_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "initial_velocity_recovery",
+      "signal": "plate_state",
+      "rows": 501,
+      "channels": 8,
+      "t_start": 0.0,
+      "t_end": 10.0
+    },
+    {
+      "csv_file": "initial_velocity_recovery__actuated_joint_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "initial_velocity_recovery",
+      "signal": "actuated_joint_state",
+      "rows": 501,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 10.0
+    },
+    {
+      "csv_file": "initial_velocity_recovery__control_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "initial_velocity_recovery",
+      "signal": "control_state",
+      "rows": 501,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 10.0
+    },
+    {
+      "csv_file": "initial_velocity_recovery__task_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "initial_velocity_recovery",
+      "signal": "task_state",
+      "rows": 501,
+      "channels": 2,
+      "t_start": 0.0,
+      "t_end": 10.0
+    },
+    {
+      "csv_file": "initial_velocity_recovery__observation_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "initial_velocity_recovery",
+      "signal": "observation_state",
+      "rows": 501,
+      "channels": 22,
+      "t_start": 0.0,
+      "t_end": 10.0
+    },
+    {
+      "csv_file": "ball_mass_margin__ball_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "ball_mass_margin",
+      "signal": "ball_state",
+      "rows": 501,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 10.0
+    },
+    {
+      "csv_file": "ball_mass_margin__plate_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "ball_mass_margin",
+      "signal": "plate_state",
+      "rows": 501,
+      "channels": 8,
+      "t_start": 0.0,
+      "t_end": 10.0
+    },
+    {
+      "csv_file": "ball_mass_margin__actuated_joint_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "ball_mass_margin",
+      "signal": "actuated_joint_state",
+      "rows": 501,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 10.0
+    },
+    {
+      "csv_file": "ball_mass_margin__control_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "ball_mass_margin",
+      "signal": "control_state",
+      "rows": 501,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 10.0
+    },
+    {
+      "csv_file": "ball_mass_margin__task_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "ball_mass_margin",
+      "signal": "task_state",
+      "rows": 501,
+      "channels": 2,
+      "t_start": 0.0,
+      "t_end": 10.0
+    },
+    {
+      "csv_file": "ball_mass_margin__observation_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "ball_mass_margin",
+      "signal": "observation_state",
+      "rows": 501,
+      "channels": 22,
+      "t_start": 0.0,
+      "t_end": 10.0
+    },
+    {
+      "csv_file": "contact_friction_margin__ball_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "contact_friction_margin",
+      "signal": "ball_state",
+      "rows": 501,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 10.0
+    },
+    {
+      "csv_file": "contact_friction_margin__plate_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "contact_friction_margin",
+      "signal": "plate_state",
+      "rows": 501,
+      "channels": 8,
+      "t_start": 0.0,
+      "t_end": 10.0
+    },
+    {
+      "csv_file": "contact_friction_margin__actuated_joint_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "contact_friction_margin",
+      "signal": "actuated_joint_state",
+      "rows": 501,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 10.0
+    },
+    {
+      "csv_file": "contact_friction_margin__control_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "contact_friction_margin",
+      "signal": "control_state",
+      "rows": 501,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 10.0
+    },
+    {
+      "csv_file": "contact_friction_margin__task_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "contact_friction_margin",
+      "signal": "task_state",
+      "rows": 501,
+      "channels": 2,
+      "t_start": 0.0,
+      "t_end": 10.0
+    },
+    {
+      "csv_file": "contact_friction_margin__observation_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "contact_friction_margin",
+      "signal": "observation_state",
+      "rows": 501,
+      "channels": 22,
+      "t_start": 0.0,
+      "t_end": 10.0
+    },
+    {
+      "csv_file": "actuator_derating__ball_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "actuator_derating",
+      "signal": "ball_state",
+      "rows": 501,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 10.0
+    },
+    {
+      "csv_file": "actuator_derating__plate_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "actuator_derating",
+      "signal": "plate_state",
+      "rows": 501,
+      "channels": 8,
+      "t_start": 0.0,
+      "t_end": 10.0
+    },
+    {
+      "csv_file": "actuator_derating__actuated_joint_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "actuator_derating",
+      "signal": "actuated_joint_state",
+      "rows": 501,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 10.0
+    },
+    {
+      "csv_file": "actuator_derating__control_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "actuator_derating",
+      "signal": "control_state",
+      "rows": 501,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 10.0
+    },
+    {
+      "csv_file": "actuator_derating__task_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "actuator_derating",
+      "signal": "task_state",
+      "rows": 501,
+      "channels": 2,
+      "t_start": 0.0,
+      "t_end": 10.0
+    },
+    {
+      "csv_file": "actuator_derating__observation_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "actuator_derating",
+      "signal": "observation_state",
+      "rows": 501,
+      "channels": 22,
+      "t_start": 0.0,
+      "t_end": 10.0
+    }
+  ],
   "portable_files": {
     "evaluation_result": "evaluation_result.json",
     "evidence": "evidence.json",
     "official_scenarios": "official_scenarios.json",
     "public_spec": "public_spec.json",
-    "waveforms_dir": ""
+    "waveforms_dir": "waveforms"
   }
 }

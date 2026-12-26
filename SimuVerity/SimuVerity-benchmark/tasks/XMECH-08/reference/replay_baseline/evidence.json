@@ -1,8 +1,8 @@
 {
   "schema": "simuverity.f90-xmech08-evidence.v1",
   "task_id": "F90-XMECH-08",
-  "generation_run_id": "refexp_0a094274da064e",
-  "model_path": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XMECH-08-30n1s9ow/eval_out/refbas_feed21c003104e/s/sm_four_bar_optim.slx",
+  "generation_run_id": "refexp_dadce035c5924d",
+  "model_path": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XMECH-08-ncv1yot2/eval_out/refbas_082f72db09544f/s/sm_four_bar_optim.slx",
   "model_file_presence": "present",
   "reference_subject": true,
   "adapter": "native_length_mapping_and_measured_xy_log",
@@ -23,7 +23,7 @@
       },
       "simulation_pass": true,
       "outputs_valid": true,
-      "wall_seconds": 19.648396625,
+      "wall_seconds": 2.7010800416666667,
       "metrics": {
         "sample_count_tip": 101,
         "sample_count_drive": 101,
@@ -1232,7 +1232,7 @@
       },
       "simulation_pass": true,
       "outputs_valid": true,
-      "wall_seconds": 5.974906625,
+      "wall_seconds": 2.234945125,
       "metrics": {
         "sample_count_tip": 101,
         "sample_count_drive": 101,
@@ -2441,7 +2441,7 @@
       },
       "simulation_pass": true,
       "outputs_valid": true,
-      "wall_seconds": 5.7091445,
+      "wall_seconds": 1.7048182083333334,
       "metrics": {
         "sample_count_tip": 101,
         "sample_count_drive": 101,
@@ -3650,7 +3650,7 @@
       },
       "simulation_pass": true,
       "outputs_valid": true,
-      "wall_seconds": 4.2303735416666663,
+      "wall_seconds": 2.008573875,
       "metrics": {
         "sample_count_tip": 101,
         "sample_count_drive": 101,
@@ -4859,7 +4859,7 @@
       },
       "simulation_pass": true,
       "outputs_valid": true,
-      "wall_seconds": 4.6167667916666666,
+      "wall_seconds": 1.393427125,
       "metrics": {
         "sample_count_tip": 101,
         "sample_count_drive": 101,
@@ -6068,7 +6068,7 @@
       },
       "simulation_pass": true,
       "outputs_valid": true,
-      "wall_seconds": 8.49631725,
+      "wall_seconds": 1.890516,
       "metrics": {
         "sample_count_tip": 101,
         "sample_count_drive": 101,
@@ -7321,14 +7321,14 @@
   "errors": [],
   "model_closed_without_save": true,
   "reference_binding_preserved": true,
-  "started_at": "2026-12-25T14:15:45+08:00",
+  "started_at": "2026-12-26T11:57:41+08:00",
   "runtime": {
     "matlab_start_count": 1,
-    "generation_run_id": "refexp_0a094274da064e",
+    "generation_run_id": "refexp_dadce035c5924d",
     "one_session_all_scenarios": true,
     "evidence_is_current_after_success": true
   },
-  "finished_at": "2026-12-25T14:17:12+08:00",
+  "finished_at": "2026-12-26T11:58:01+08:00",
   "structure_evidence_schema": "simuverity.f90-xmech08-structure-evidence.v1",
   "structure_evidence_prelock": true,
   "candidate_evidence_ready": true,
