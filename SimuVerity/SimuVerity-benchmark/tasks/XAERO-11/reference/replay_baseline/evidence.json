@@ -1,0 +1,622 @@
+{
+  "schema": "simuverity.f90-xaero11-fixed-evidence.v1",
+  "task_id": "F90-XAERO-11",
+  "scoring_run_id": "refbas_e565f6ca381b40",
+  "current_phase": "reference",
+  "matlab_release": "2025b",
+  "source_identity": "Meisam-Tavakoli-97-spacecraft-adcs-f1675f2348a8be8aa9e45b49de37fbbec3710ce4",
+  "source_tree_file_presence": "present",
+  "source_file_count": 53,
+  "core_source_modifications": 0,
+  "runtime_parameter_and_logging_overrides_only": true,
+  "reference_source_modified_or_saved": false,
+  "reference_model_file_presence": "present",
+  "load_pass": true,
+  "update_pass": true,
+  "compile_pass": true,
+  "simulate_pass": true,
+  "all_scenarios_valid": true,
+  "evidence_complete": true,
+  "error_identifier": "",
+  "error_message": "",
+  "source_file_presence": {
+    "LICENSE": "present",
+    "README_md": "present",
+    "src_matlab_BFN_00_main_m": "present",
+    "src_simulink_BFN_00_zfull_system_slx": "present",
+    "funs_sh2020_mat": "present"
+  },
+  "runtime_file_presence": {
+    "LICENSE": "present",
+    "README_md": "present",
+    "src_matlab_BFN_00_main_m": "present",
+    "src_simulink_BFN_00_zfull_system_slx": "present",
+    "funs_sh2020_mat": "present"
+  },
+  "scenarios": [
+    {
+      "id": "nominal_slew",
+      "inputs": {
+        "operation_mode": 1,
+        "initial_body_rate_rad_s": [
+          0,
+          0,
+          0
+        ],
+        "target_inertial_unit_vector": [
+          1,
+          0,
+          0
+        ],
+        "sensor_noise_scale": 1,
+        "disturbance_scale": 1
+      },
+      "simulate_s": 2.4572543333333332,
+      "data_file": "scenario_data/nominal_slew.mat",
+      "data_file_file_presence": "present",
+      "canonical_data_file_presence": "present",
+      "logs": {
+        "attitude_state": {
+          "channels": 7,
+          "samples": 669,
+          "units": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "rad/s",
+            "rad/s",
+            "rad/s"
+          ]
+        },
+        "estimation_state": {
+          "channels": 5,
+          "samples": 669,
+          "units": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "rad"
+          ]
+        },
+        "actuator_state": {
+          "channels": 6,
+          "samples": 669,
+          "units": [
+            "N*m",
+            "N*m",
+            "N*m",
+            "N*m",
+            "N*m",
+            "N*m"
+          ]
+        },
+        "environment_state": {
+          "channels": 6,
+          "samples": 669,
+          "units": [
+            "A*m^2",
+            "A*m^2",
+            "A*m^2",
+            "N*m",
+            "N*m",
+            "N*m"
+          ]
+        }
+      },
+      "metrics": {
+        "true_quaternion_norm_max_error": 2.2204460492503131E-16,
+        "estimated_quaternion_norm_max_error": 4.4408920985006262E-16,
+        "initial_body_rate_norm_rad_s": 0,
+        "tail_body_rate_rms_rad_s": 7.1816164213286921E-6,
+        "peak_body_rate_rad_s": 7.93847286006663E-6,
+        "tail_attitude_error_rms": 47.56464732845604,
+        "attitude_estimation_error_rms": 9.2670188688199633E-6,
+        "control_torque_rms_Nm": 8.7814510365974027E-9,
+        "control_torque_peak_Nm": 1.0573594897871068E-8,
+        "magnetorquer_torque_peak_Nm": 1.0573594897871068E-8,
+        "thruster_torque_peak_Nm": 0,
+        "magnetic_dipole_peak_Am2": 0.00029681544062403923,
+        "disturbance_torque_rms_Nm": 9.6802985489923812E-9,
+        "attitude_dynamic_range": 0.00017664772105341342,
+        "actuator_dynamic_range_Nm": 8.1559271783321845E-9,
+        "all_finite": true
+      },
+      "valid": true
+    },
+    {
+      "id": "three_axis_detumble",
+      "inputs": {
+        "operation_mode": 0,
+        "initial_body_rate_rad_s": [
+          0.035,
+          -0.025,
+          0.045
+        ],
+        "target_inertial_unit_vector": [
+          1,
+          0,
+          0
+        ],
+        "sensor_noise_scale": 1,
+        "disturbance_scale": 1
+      },
+      "simulate_s": 1.069989375,
+      "data_file": "scenario_data/three_axis_detumble.mat",
+      "data_file_file_presence": "present",
+      "canonical_data_file_presence": "present",
+      "logs": {
+        "attitude_state": {
+          "channels": 7,
+          "samples": 469,
+          "units": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "rad/s",
+            "rad/s",
+            "rad/s"
+          ]
+        },
+        "estimation_state": {
+          "channels": 5,
+          "samples": 469,
+          "units": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "rad"
+          ]
+        },
+        "actuator_state": {
+          "channels": 6,
+          "samples": 469,
+          "units": [
+            "N*m",
+            "N*m",
+            "N*m",
+            "N*m",
+            "N*m",
+            "N*m"
+          ]
+        },
+        "environment_state": {
+          "channels": 6,
+          "samples": 469,
+          "units": [
+            "A*m^2",
+            "A*m^2",
+            "A*m^2",
+            "N*m",
+            "N*m",
+            "N*m"
+          ]
+        }
+      },
+      "metrics": {
+        "true_quaternion_norm_max_error": 2.2204460492503131E-16,
+        "estimated_quaternion_norm_max_error": 5.5511151231257827E-16,
+        "initial_body_rate_norm_rad_s": 0.062249497989943663,
+        "tail_body_rate_rms_rad_s": 0.016719873305141821,
+        "peak_body_rate_rad_s": 0.062249497989943663,
+        "tail_attitude_error_rms": 14.230627957186664,
+        "attitude_estimation_error_rms": 7.52900291797189E-6,
+        "control_torque_rms_Nm": 0.00054158075306165259,
+        "control_torque_peak_Nm": 0.0025377354423562395,
+        "magnetorquer_torque_peak_Nm": 7.9825173661918127E-5,
+        "thruster_torque_peak_Nm": 0.0025365379941443451,
+        "magnetic_dipole_peak_Am2": 2.598076211353316,
+        "disturbance_torque_rms_Nm": 1.2162945999976115E-8,
+        "attitude_dynamic_range": 0.58736096501293755,
+        "actuator_dynamic_range_Nm": 0.001704620062242054,
+        "all_finite": true
+      },
+      "valid": true
+    },
+    {
+      "id": "skew_rate_recovery",
+      "inputs": {
+        "operation_mode": 0,
+        "initial_body_rate_rad_s": [
+          -0.05,
+          0.04,
+          -0.03
+        ],
+        "target_inertial_unit_vector": [
+          1,
+          0,
+          0
+        ],
+        "sensor_noise_scale": 1,
+        "disturbance_scale": 1
+      },
+      "simulate_s": 0.92916554166666665,
+      "data_file": "scenario_data/skew_rate_recovery.mat",
+      "data_file_file_presence": "present",
+      "canonical_data_file_presence": "present",
+      "logs": {
+        "attitude_state": {
+          "channels": 7,
+          "samples": 482,
+          "units": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "rad/s",
+            "rad/s",
+            "rad/s"
+          ]
+        },
+        "estimation_state": {
+          "channels": 5,
+          "samples": 482,
+          "units": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "rad"
+          ]
+        },
+        "actuator_state": {
+          "channels": 6,
+          "samples": 482,
+          "units": [
+            "N*m",
+            "N*m",
+            "N*m",
+            "N*m",
+            "N*m",
+            "N*m"
+          ]
+        },
+        "environment_state": {
+          "channels": 6,
+          "samples": 482,
+          "units": [
+            "A*m^2",
+            "A*m^2",
+            "A*m^2",
+            "N*m",
+            "N*m",
+            "N*m"
+          ]
+        }
+      },
+      "metrics": {
+        "true_quaternion_norm_max_error": 2.2204460492503131E-16,
+        "estimated_quaternion_norm_max_error": 4.4408920985006262E-16,
+        "initial_body_rate_norm_rad_s": 0.070710678118654752,
+        "tail_body_rate_rms_rad_s": 0.016592833654777494,
+        "peak_body_rate_rad_s": 0.070710678118654752,
+        "tail_attitude_error_rms": 17.805094495944875,
+        "attitude_estimation_error_rms": 7.91067889921264E-6,
+        "control_torque_rms_Nm": 0.00060464543154401711,
+        "control_torque_peak_Nm": 0.0026054158654012618,
+        "magnetorquer_torque_peak_Nm": 9.14683255271096E-5,
+        "thruster_torque_peak_Nm": 0.0026038433132583071,
+        "magnetic_dipole_peak_Am2": 2.598076211353316,
+        "disturbance_torque_rms_Nm": 1.147722851245763E-8,
+        "attitude_dynamic_range": 0.58209317586815768,
+        "actuator_dynamic_range_Nm": 0.0018689502916778645,
+        "all_finite": true
+      },
+      "valid": true
+    },
+    {
+      "id": "high_sensor_noise",
+      "inputs": {
+        "operation_mode": 1,
+        "initial_body_rate_rad_s": [
+          0,
+          0,
+          0
+        ],
+        "target_inertial_unit_vector": [
+          0,
+          1,
+          0
+        ],
+        "sensor_noise_scale": 5,
+        "disturbance_scale": 1
+      },
+      "simulate_s": 0.80711366666666662,
+      "data_file": "scenario_data/high_sensor_noise.mat",
+      "data_file_file_presence": "present",
+      "canonical_data_file_presence": "present",
+      "logs": {
+        "attitude_state": {
+          "channels": 7,
+          "samples": 669,
+          "units": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "rad/s",
+            "rad/s",
+            "rad/s"
+          ]
+        },
+        "estimation_state": {
+          "channels": 5,
+          "samples": 669,
+          "units": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "rad"
+          ]
+        },
+        "actuator_state": {
+          "channels": 6,
+          "samples": 669,
+          "units": [
+            "N*m",
+            "N*m",
+            "N*m",
+            "N*m",
+            "N*m",
+            "N*m"
+          ]
+        },
+        "environment_state": {
+          "channels": 6,
+          "samples": 669,
+          "units": [
+            "A*m^2",
+            "A*m^2",
+            "A*m^2",
+            "N*m",
+            "N*m",
+            "N*m"
+          ]
+        }
+      },
+      "metrics": {
+        "true_quaternion_norm_max_error": 3.3306690738754696E-16,
+        "estimated_quaternion_norm_max_error": 5.5511151231257827E-16,
+        "initial_body_rate_norm_rad_s": 0,
+        "tail_body_rate_rms_rad_s": 7.1816220363661383E-6,
+        "peak_body_rate_rad_s": 7.938482159353558E-6,
+        "tail_attitude_error_rms": 30.804169594777093,
+        "attitude_estimation_error_rms": 4.6335192942871833E-5,
+        "control_torque_rms_Nm": 8.7814151974455928E-9,
+        "control_torque_peak_Nm": 1.0576069337157174E-8,
+        "magnetorquer_torque_peak_Nm": 1.0576069337157174E-8,
+        "thruster_torque_peak_Nm": 0,
+        "magnetic_dipole_peak_Am2": 0.00029688490268621519,
+        "disturbance_torque_rms_Nm": 9.6802987504351166E-9,
+        "attitude_dynamic_range": 0.00017664801040478961,
+        "actuator_dynamic_range_Nm": 8.1593951709872363E-9,
+        "all_finite": true
+      },
+      "valid": true
+    },
+    {
+      "id": "high_disturbance",
+      "inputs": {
+        "operation_mode": 1,
+        "initial_body_rate_rad_s": [
+          0,
+          0,
+          0
+        ],
+        "target_inertial_unit_vector": [
+          0,
+          0,
+          1
+        ],
+        "sensor_noise_scale": 1,
+        "disturbance_scale": 2
+      },
+      "simulate_s": 0.71911866666666668,
+      "data_file": "scenario_data/high_disturbance.mat",
+      "data_file_file_presence": "present",
+      "canonical_data_file_presence": "present",
+      "logs": {
+        "attitude_state": {
+          "channels": 7,
+          "samples": 706,
+          "units": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "rad/s",
+            "rad/s",
+            "rad/s"
+          ]
+        },
+        "estimation_state": {
+          "channels": 5,
+          "samples": 706,
+          "units": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "rad"
+          ]
+        },
+        "actuator_state": {
+          "channels": 6,
+          "samples": 706,
+          "units": [
+            "N*m",
+            "N*m",
+            "N*m",
+            "N*m",
+            "N*m",
+            "N*m"
+          ]
+        },
+        "environment_state": {
+          "channels": 6,
+          "samples": 706,
+          "units": [
+            "A*m^2",
+            "A*m^2",
+            "A*m^2",
+            "N*m",
+            "N*m",
+            "N*m"
+          ]
+        }
+      },
+      "metrics": {
+        "true_quaternion_norm_max_error": 2.2204460492503131E-16,
+        "estimated_quaternion_norm_max_error": 4.4408920985006262E-16,
+        "initial_body_rate_norm_rad_s": 0,
+        "tail_body_rate_rms_rad_s": 6.3577729396549434E-6,
+        "peak_body_rate_rad_s": 6.9698407199772352E-6,
+        "tail_attitude_error_rms": 10.647288194243655,
+        "attitude_estimation_error_rms": 9.2668522083757459E-6,
+        "control_torque_rms_Nm": 1.663220295239806E-8,
+        "control_torque_peak_Nm": 1.9154589579850916E-8,
+        "magnetorquer_torque_peak_Nm": 1.9154589579850916E-8,
+        "thruster_torque_peak_Nm": 0,
+        "magnetic_dipole_peak_Am2": 0.0005376958358020474,
+        "disturbance_torque_rms_Nm": 1.7236690711875296E-8,
+        "attitude_dynamic_range": 0.00016343170994054246,
+        "actuator_dynamic_range_Nm": 1.5189053789696984E-8,
+        "all_finite": true
+      },
+      "valid": true
+    },
+    {
+      "id": "combined_stress",
+      "inputs": {
+        "operation_mode": 1,
+        "initial_body_rate_rad_s": [
+          0.02,
+          -0.015,
+          0.03
+        ],
+        "target_inertial_unit_vector": [
+          0.57735026918962584,
+          0.57735026918962584,
+          0.57735026918962584
+        ],
+        "sensor_noise_scale": 3,
+        "disturbance_scale": 1.8
+      },
+      "simulate_s": 0.9026254583333333,
+      "data_file": "scenario_data/combined_stress.mat",
+      "data_file_file_presence": "present",
+      "canonical_data_file_presence": "present",
+      "logs": {
+        "attitude_state": {
+          "channels": 7,
+          "samples": 503,
+          "units": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "rad/s",
+            "rad/s",
+            "rad/s"
+          ]
+        },
+        "estimation_state": {
+          "channels": 5,
+          "samples": 503,
+          "units": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "rad"
+          ]
+        },
+        "actuator_state": {
+          "channels": 6,
+          "samples": 503,
+          "units": [
+            "N*m",
+            "N*m",
+            "N*m",
+            "N*m",
+            "N*m",
+            "N*m"
+          ]
+        },
+        "environment_state": {
+          "channels": 6,
+          "samples": 503,
+          "units": [
+            "A*m^2",
+            "A*m^2",
+            "A*m^2",
+            "N*m",
+            "N*m",
+            "N*m"
+          ]
+        }
+      },
+      "metrics": {
+        "true_quaternion_norm_max_error": 2.2204460492503131E-16,
+        "estimated_quaternion_norm_max_error": 4.4408920985006262E-16,
+        "initial_body_rate_norm_rad_s": 0.03905124837953327,
+        "tail_body_rate_rms_rad_s": 0.00018185436807648339,
+        "peak_body_rate_rad_s": 0.03905124837953327,
+        "tail_attitude_error_rms": 33.00365210984544,
+        "attitude_estimation_error_rms": 2.5533606071817351E-5,
+        "control_torque_rms_Nm": 0.000329207790823711,
+        "control_torque_peak_Nm": 0.0017023000675820406,
+        "magnetorquer_torque_peak_Nm": 8.8461969737394788E-5,
+        "thruster_torque_peak_Nm": 0.0017,
+        "magnetic_dipole_peak_Am2": 2.4908721605735344,
+        "disturbance_torque_rms_Nm": 1.5633984782865451E-8,
+        "attitude_dynamic_range": 0.19538382120556708,
+        "actuator_dynamic_range_Nm": 0.001760760511557878,
+        "all_finite": true
+      },
+      "valid": true
+    }
+  ],
+  "structure": {
+    "orbit_and_ephemeris_propagation": true,
+    "quaternion_rigid_body_dynamics": true,
+    "environmental_disturbance_torques": true,
+    "noisy_sensors_and_filtering": true,
+    "dynamic_attitude_determination": true,
+    "detumbling_and_eigenaxis_slew_modes": true,
+    "magnetorquer_and_thruster_allocation": true,
+    "closed_feedback_paths": true
+  },
+  "mode_switch_mapping": {
+    "operation_mode_0": "Manual Switch sw=1: Detumbler",
+    "operation_mode_1": "Manual Switch sw=0: Slew eigenaxis"
+  },
+  "load_s": 12.663901083333334,
+  "evaluator_owned_signal_taps": [
+    "Disturbances/Sum1 output as disturbance_torque_tap"
+  ],
+  "update_s": 97.262398875,
+  "compile_s": 3.1615444583333332,
+  "simulation_seconds": 6.8852670416666673,
+  "total_wall_clock_s": 122.99734075,
+  "source_file_presence_after": {
+    "LICENSE": "present",
+    "README_md": "present",
+    "src_matlab_BFN_00_main_m": "present",
+    "src_simulink_BFN_00_zfull_system_slx": "present",
+    "funs_sh2020_mat": "present"
+  },
+  "runtime_file_presence_after": {
+    "LICENSE": "present",
+    "README_md": "present",
+    "src_matlab_BFN_00_main_m": "present",
+    "src_simulink_BFN_00_zfull_system_slx": "present",
+    "funs_sh2020_mat": "present"
+  },
+  "runtime_model_unchanged": true,
+  "load_update_compile_simulate": true
+}

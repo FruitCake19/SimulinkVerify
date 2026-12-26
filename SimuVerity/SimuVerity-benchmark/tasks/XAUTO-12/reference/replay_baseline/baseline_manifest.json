@@ -1,0 +1,25 @@
+{
+  "schema": "simuverity.reference-replay-baseline.v1",
+  "task_id": "XAUTO-12",
+  "collection": "XAUTO",
+  "materialization": "bundled",
+  "reference_model": "ext_xauto_multiagent_cbf_vo_reference.slx",
+  "exported_at": "2026-12-25T04:50:54.297228Z",
+  "elapsed_seconds": 6.71,
+  "status": "EVALUATION_INFRA_ERROR",
+  "reference_G": null,
+  "reference_total": null,
+  "reference_groups": {},
+  "failure_reasons": [
+    "REFERENCE_SETUP_FAILED:SimuVerity:ReferenceSetup:TaskMismatch"
+  ],
+  "waveform_csv_count": 0,
+  "waveforms": [],
+  "portable_files": {
+    "evaluation_result": "evaluation_result.json",
+    "evidence": "",
+    "official_scenarios": "official_scenarios.json",
+    "public_spec": "public_spec.json",
+    "waveforms_dir": ""
+  }
+}

@@ -1,0 +1,13 @@
+{错误使用 assert
+The public official scenario contract is invalid.
+
+出错 f90_xaero02_extract_reference_evidence>localOfficialScenarios (第 137 行)
+assert(string(contract.task_id) == "F90-XAERO-02" && ...
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+出错 f90_xaero02_extract_reference_evidence (第 16 行)
+scenarioContract = localOfficialScenarios(officialScenarios);
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+出错 run (第 53 行)
+        feval('f90_xaero02_extract_reference_evidence', candidatePath, temporaryOutput, scenarioPath, evaluatorAssetRoot);
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+} 

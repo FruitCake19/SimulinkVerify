@@ -1,0 +1,16 @@
+{错误使用 assert
+The public task or importer recipe identity is missing or changed.
+
+出错 f90_xaero04_definition (第 17 行)
+assert(string(task.task_id) == "F90-XAERO-04" && ...
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+出错 f90_xaero04_extract_evidence (第 8 行)
+def = f90_xaero04_definition;
+      ^^^^^^^^^^^^^^^^^^^^^^
+出错 f90_xaero04_extract_candidate_evidence (第 11 行)
+evidence = f90_xaero04_extract_evidence(modelPath, outDir);
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+出错 run (第 45 行)
+evidence = feval('f90_xaero04_extract_candidate_evidence', candidatePath, temporaryOutput);
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+} 

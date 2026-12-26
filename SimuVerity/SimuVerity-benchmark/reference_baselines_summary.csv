@@ -1,0 +1,109 @@
+task_id,collection,materialization,status,reference_G,reference_total,waveform_csv_count,elapsed_s,failure_reason
+XAERO-01,XAERO,bundled,SCORED,True,97.30,15,126.12,
+XAERO-02,XAERO,bundled,EVALUATION_INFRA_ERROR,,,0,4181.16,EXTRACTOR_EXIT_NONZERO:1
+XAERO-03,XAERO,bundled,SCORED,True,90.19,0,133.81,ACTUATOR_SATURATION_SUSTAINED
+XAERO-04,XAERO,local_importer,EVALUATION_INFRA_ERROR,,,0,383.98,EXTRACTOR_EXIT_NONZERO:1
+XAERO-06,XAERO,local_importer,EXPORT_FAILED,,,0,90.13,"TimeoutExpired: Command '['/Applications/MATLAB_R2025b.app/bin/matlab', '-batch', ""addpath('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/src/simuverity/runtime/matlab','-begin');simuverity_prepare_importer('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XAERO-06/reference/importer_recipe.json','/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XAERO-06/reference/transform.m','transform','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XAERO-06-y6b8mek2/materialized_files','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XAERO-06-y6b8mek2/import_receipt.json');""]' timed out after 90 seconds"
+XAERO-07,XAERO,bundled,EVALUATION_INFRA_ERROR,,,0,1065.33,EXTRACTOR_EXIT_NONZERO:1
+XAERO-08,XAERO,bundled,EVALUATION_INFRA_ERROR,,,0,1033.88,EXTRACTOR_EXIT_NONZERO:1
+XAERO-09,XAERO,local_importer,CANDIDATE_CLOSURE_FAILED,,,0,129.8,CANDIDATE_CLEAN_REPLAY_FAILED:MATLAB:MException:MultipleErrors
+XAERO-10,XAERO,bundled,SCORED,True,100.00,15,163.68,
+XAERO-11,XAERO,bundled,SCORED,True,97.96,0,1988.28,
+XAUTO-01,XAUTO,bundled,SCORED,True,98.38,28,111.85,
+XAUTO-02,XAUTO,bundled,SCORED,True,92.40,0,123.73,
+XAUTO-03,XAUTO,bundled,SCORED,True,99.22,12,153.05,
+XAUTO-04,XAUTO,local_importer,EXPORT_FAILED,,,0,6.13,"RuntimeError: Importer failed (rc=1): {错误使用 assert
+Transformed asset omits required output path:
+resources/project/LUgSFhI3RPozNzNcutxrczVe6f0/9XFBHzMw8H_GnvXTm5x1F5v6qngd.xml
+
+出错 simuverity_prepare_importer (第 183 行)
+    assert(present, ""SimuVerity:Importer:OutputMissing"", ...
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+}"
+XAUTO-06,XAUTO,bundled,EXPORT_FAILED,,,0,1142.1,InfrastructureError: Offline scorer failed with exit code 1
+XAUTO-07,XAUTO,local_importer,EXPORT_FAILED,,,0,90.13,"TimeoutExpired: Command '['/Applications/MATLAB_R2025b.app/bin/matlab', '-batch', ""addpath('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/src/simuverity/runtime/matlab','-begin');simuverity_prepare_importer('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XAUTO-07/reference/importer_recipe.json','/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XAUTO-07/reference/transform.m','transform','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XAUTO-07-7807v1ik/materialized_files','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XAUTO-07-7807v1ik/import_receipt.json');""]' timed out after 90 seconds"
+XAUTO-09,XAUTO,local_importer,SCORED,True,94.06,45,1463.22,
+XAUTO-10,XAUTO,bundled,SCORED,True,100.00,18,100.99,
+XAUTO-11,XAUTO,local_importer,SCORED,True,99.29,12,199.85,
+XAUTO-12,XAUTO,bundled,EVALUATION_INFRA_ERROR,,,0,6.71,REFERENCE_SETUP_FAILED:SimuVerity:ReferenceSetup:TaskMismatch
+XAUTO-13,XAUTO,bundled,SCORED,True,100.00,16,1137.58,
+XBATT-01,XBATT,bundled,SCORED,True,96.62,36,136.24,
+XBATT-02,XBATT,bundled,SCORED,True,100.00,0,109.4,
+XBATT-03,XBATT,bundled,SCORED,True,90.21,0,3628.75,
+XBATT-04,XBATT,bundled,CANDIDATE_TIMEOUT,,,0,979.84,NOMINAL_SIMULATION_EXCEEDED_TIMEOUT
+XBATT-05,XBATT,bundled,SCORED,True,100.00,0,2006.97,
+XBATT-06,XBATT,bundled,SCORED,True,100.00,0,791.02,
+XBATT-07,XBATT,bundled,SCORED,True,100.00,150,1170.79,
+XBATT-08,XBATT,local_importer,SCORED,True,95.63,30,206.29,
+XBATT-09,XBATT,local_importer,EXPORT_FAILED,,,0,90.16,"TimeoutExpired: Command '['/Applications/MATLAB_R2025b.app/bin/matlab', '-batch', ""addpath('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/src/simuverity/runtime/matlab','-begin');simuverity_prepare_importer('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XBATT-09/reference/importer_recipe.json','/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XBATT-09/reference/transform.m','transform','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XBATT-09-nlv6v007/materialized_files','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XBATT-09-nlv6v007/import_receipt.json');""]' timed out after 90 seconds"
+XBATT-10,XBATT,bundled,SCORED,True,100.00,24,2583.58,
+XCOMM-01,XCOMM,bundled,SCORED,True,97.00,45,1190.46,
+XCOMM-02,XCOMM,bundled,SCORED,True,97.41,0,1795.55,
+XCOMM-03,XCOMM,local_importer,SCORED,True,90.06,0,457.75,
+XCOMM-04,XCOMM,local_importer,CANDIDATE_TIMEOUT,,,0,1146.11,NOMINAL_SIMULATION_EXCEEDED_TIMEOUT
+XCOMM-05,XCOMM,local_importer,SCORED,True,96.64,0,1353.63,
+XCOMM-06,XCOMM,local_importer,EXPORT_FAILED,,,0,90.1,"TimeoutExpired: Command '['/Applications/MATLAB_R2025b.app/bin/matlab', '-batch', ""addpath('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/src/simuverity/runtime/matlab','-begin');simuverity_prepare_importer('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XCOMM-06/reference/importer_recipe.json','/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XCOMM-06/reference/transform.m','transform','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XCOMM-06-jyn8idal/materialized_files','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XCOMM-06-jyn8idal/import_receipt.json');""]' timed out after 90 seconds"
+XCOMM-07,XCOMM,local_importer,EVALUATION_INFRA_ERROR,,,0,47.52,REFERENCE_SETUP_FAILED:SimuVerity:ReferenceSetup:ExecutionFailed
+XCOMM-08,XCOMM,local_importer,SCORED,True,100.00,0,331.11,
+XCOMM-09,XCOMM,local_importer,EVALUATION_INFRA_ERROR,,,0,2766.43,EXTRACTOR_EXIT_NONZERO:-9
+XELEC-06,XELEC,bundled,CANDIDATE_CLOSURE_FAILED,,,0,57.39,CANDIDATE_CLEAN_REPLAY_FAILED:physmod:ee:elecassistant:SpecializedTechnologyHasBeenDeprecated
+XELEC-07,XELEC,bundled,CANDIDATE_CLOSURE_FAILED,,,0,33.8,CANDIDATE_CLEAN_REPLAY_FAILED:physmod:ee:elecassistant:SpecializedTechnologyHasBeenDeprecated
+XELEC-08,XELEC,bundled,CANDIDATE_CLOSURE_FAILED,,,0,36.64,CANDIDATE_CLEAN_REPLAY_FAILED:physmod:ee:elecassistant:SpecializedTechnologyHasBeenDeprecated
+XELEC-11,XELEC,bundled,CANDIDATE_CLOSURE_FAILED,,,0,36.57,CANDIDATE_CLEAN_REPLAY_FAILED:physmod:ee:elecassistant:SpecializedTechnologyHasBeenDeprecated
+XELEC-14,XELEC,bundled,CANDIDATE_CLOSURE_FAILED,,,0,815.79,CANDIDATE_CLEAN_REPLAY_FAILED:physmod:ee:elecassistant:SpecializedTechnologyHasBeenDeprecated
+XELEC-19,XELEC,bundled,CANDIDATE_CLOSURE_FAILED,,,0,794.56,CANDIDATE_CLEAN_REPLAY_FAILED:physmod:ee:elecassistant:SpecializedTechnologyHasBeenDeprecated
+XELEC-22,XELEC,bundled,CANDIDATE_CLOSURE_FAILED,,,0,42.19,CANDIDATE_CLEAN_REPLAY_FAILED:physmod:ee:elecassistant:SpecializedTechnologyHasBeenDeprecated
+XELEC-23,XELEC,bundled,CANDIDATE_CLOSURE_FAILED,,,0,39.75,CANDIDATE_CLEAN_REPLAY_FAILED:physmod:ee:elecassistant:SpecializedTechnologyHasBeenDeprecated
+XELEC-27,XELEC,bundled,CANDIDATE_CLOSURE_FAILED,,,0,37.0,CANDIDATE_CLEAN_REPLAY_FAILED:physmod:ee:elecassistant:SpecializedTechnologyHasBeenDeprecated
+XFLUID-01,XFLUID,bundled,SCORED,True,98.17,28,205.62,
+XFLUID-02,XFLUID,bundled,SCORED,True,90.46,0,422.32,
+XFLUID-03,XFLUID,bundled,SCORED,True,97.86,0,317.37,
+XFLUID-04,XFLUID,bundled,SCORED,True,92.52,0,424.91,
+XFLUID-05,XFLUID,local_importer,SCORED,True,92.93,0,337.58,
+XFLUID-07,XFLUID,bundled,EVALUATION_INFRA_ERROR,,,0,111.46,EXTRACTOR_EXIT_NONZERO:1
+XFLUID-08,XFLUID,local_importer,SCORED,True,97.46,0,323.98,
+XFLUID-09,XFLUID,local_importer,EXPORT_FAILED,,,0,90.15,"TimeoutExpired: Command '['/Applications/MATLAB_R2025b.app/bin/matlab', '-batch', ""addpath('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/src/simuverity/runtime/matlab','-begin');simuverity_prepare_importer('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XFLUID-09/reference/importer_recipe.json','/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XFLUID-09/reference/transform.m','transform','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XFLUID-09-kexv40ww/materialized_files','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XFLUID-09-kexv40ww/import_receipt.json');""]' timed out after 90 seconds"
+XFLUID-10,XFLUID,local_importer,EXPORT_FAILED,,,0,90.11,"TimeoutExpired: Command '['/Applications/MATLAB_R2025b.app/bin/matlab', '-batch', ""addpath('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/src/simuverity/runtime/matlab','-begin');simuverity_prepare_importer('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XFLUID-10/reference/importer_recipe.json','/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XFLUID-10/reference/transform.m','transform','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XFLUID-10-7ie0l9_s/materialized_files','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XFLUID-10-7ie0l9_s/import_receipt.json');""]' timed out after 90 seconds"
+XFLUID-11,XFLUID,bundled,EVALUATION_INFRA_ERROR,,,0,9.53,REFERENCE_SETUP_FAILED:SimuVerity:ReferenceSetup:TaskMismatch
+XFLUID-12,XFLUID,bundled,EVALUATION_INFRA_ERROR,,,0,8.7,REFERENCE_SETUP_FAILED:SimuVerity:ReferenceSetup:TaskMismatch
+XMECH-01,XMECH,bundled,SCORED,True,99.49,32,148.08,
+XMECH-02,XMECH,bundled,SCORED,True,95.04,30,1534.42,
+XMECH-03,XMECH,bundled,SCORED,True,91.51,0,307.43,
+XMECH-04,XMECH,bundled,SCORED,True,0.00,18,246.42,mechanism:structure:six_closed_loop_joint_paths; mechanism:structure:six_independent_measurement_channels
+XMECH-05,XMECH,local_importer,SCORED,True,91.36,0,1276.35,
+XMECH-06,XMECH,bundled,SCORED,True,90.50,0,3083.28,
+XMECH-07,XMECH,bundled,SCORED,True,99.92,0,462.52,
+XMECH-08,XMECH,bundled,SCORED,False,0.00,0,337.66,
+XMECH-09,XMECH,local_importer,SCORED,True,94.01,0,503.88,
+XMECH-10,XMECH,bundled,EVALUATION_INFRA_ERROR,,,0,1047.12,EXTRACTOR_EXIT_NONZERO:-9
+XMECH-11,XMECH,bundled,EVALUATION_INFRA_ERROR,,,0,14.92,REFERENCE_SETUP_FAILED:SimuVerity:ReferenceSetup:TaskMismatch
+XMED-01,XMED,bundled,SCORED,True,97.59,24,105.95,
+XMED-02,XMED,bundled,SCORED,True,93.08,0,401.8,
+XMED-03,XMED,bundled,SCORED,True,90.14,0,279.11,
+XMED-04,XMED,bundled,SCORED,False,0.00,0,252.86,connected physiological feedback path not qualified
+XMED-05,XMED,bundled,EVALUATION_INFRA_ERROR,,,0,358.45,EXTRACTOR_EXIT_NONZERO:1
+XMED-07,XMED,bundled,SCORED,True,98.00,0,773.42,
+XMED-08,XMED,local_importer,CANDIDATE_CLOSURE_FAILED,,,0,155.2,CANDIDATE_CLEAN_REPLAY_FAILED:MATLAB:MException:MultipleErrors
+XMED-09,XMED,bundled,CANDIDATE_CLOSURE_FAILED,,,0,94.51,CANDIDATE_CLEAN_REPLAY_FAILED:physmod:ee:elecassistant:SpecializedTechnologyHasBeenDeprecated
+XMED-10,XMED,bundled,EVALUATION_INFRA_ERROR,,,0,57.67,REFERENCE_SETUP_FAILED:SimuVerity:ReferenceSetup:ExecutionFailed
+XROBO-01,XROBO,bundled,EXPORT_FAILED,,,0,201.3,InfrastructureError: Offline scorer failed with exit code 1
+XROBO-02,XROBO,bundled,EVALUATION_INFRA_ERROR,,,0,362.84,EXTRACTOR_EXIT_NONZERO:1
+XROBO-03,XROBO,local_importer,SCORED,False,0.00,36,888.35,
+XROBO-04,XROBO,bundled,EVALUATION_INFRA_ERROR,,,0,5333.59,EXTRACTOR_EXIT_NONZERO:-9
+XROBO-05,XROBO,bundled,EVALUATION_INFRA_ERROR,,,0,154.08,EXTRACTOR_EXIT_NONZERO:1
+XROBO-06,XROBO,local_importer,SCORED,True,99.98,0,1225.4,
+XROBO-07,XROBO,local_importer,EXPORT_FAILED,,,0,90.18,"TimeoutExpired: Command '['/Applications/MATLAB_R2025b.app/bin/matlab', '-batch', ""addpath('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/src/simuverity/runtime/matlab','-begin');simuverity_prepare_importer('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XROBO-07/reference/importer_recipe.json','/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XROBO-07/reference/transform.m','transform','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XROBO-07-bnrzsr8d/materialized_files','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XROBO-07-bnrzsr8d/import_receipt.json');""]' timed out after 90 seconds"
+XROBO-08,XROBO,local_importer,SCORED,True,92.23,0,344.67,
+XROBO-09,XROBO,local_importer,SCORED,True,97.55,0,370.24,
+XROBO-10,XROBO,local_importer,EXPORT_FAILED,,,0,90.14,"TimeoutExpired: Command '['/Applications/MATLAB_R2025b.app/bin/matlab', '-batch', ""addpath('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/src/simuverity/runtime/matlab','-begin');simuverity_prepare_importer('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XROBO-10/reference/importer_recipe.json','/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XROBO-10/reference/transform.m','transform','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XROBO-10-uwxppwxj/materialized_files','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XROBO-10-uwxppwxj/import_receipt.json');""]' timed out after 90 seconds"
+XTHERM-01,XTHERM,bundled,SCORED,True,91.07,28,160.86,
+XTHERM-03,XTHERM,bundled,CANDIDATE_CLOSURE_FAILED,,,0,50.73,CANDIDATE_CLEAN_REPLAY_FAILED:MATLAB:MException:MultipleErrors
+XTHERM-04,XTHERM,local_importer,EXPORT_FAILED,,,0,90.19,"TimeoutExpired: Command '['/Applications/MATLAB_R2025b.app/bin/matlab', '-batch', ""addpath('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/src/simuverity/runtime/matlab','-begin');simuverity_prepare_importer('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XTHERM-04/reference/importer_recipe.json','/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XTHERM-04/reference/transform.m','transform','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XTHERM-04-1xb19xay/materialized_files','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XTHERM-04-1xb19xay/import_receipt.json');""]' timed out after 90 seconds"
+XTHERM-05,XTHERM,bundled,CANDIDATE_CLOSURE_FAILED,,,0,4096.46,CANDIDATE_CLEAN_REPLAY_FAILED:
+XTHERM-06,XTHERM,bundled,SCORED,True,90.26,0,424.64,
+XTHERM-07,XTHERM,local_importer,EXPORT_FAILED,,,0,90.24,"TimeoutExpired: Command '['/Applications/MATLAB_R2025b.app/bin/matlab', '-batch', ""addpath('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/src/simuverity/runtime/matlab','-begin');simuverity_prepare_importer('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XTHERM-07/reference/importer_recipe.json','/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XTHERM-07/reference/transform.m','transform','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XTHERM-07-0awruj0e/materialized_files','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XTHERM-07-0awruj0e/import_receipt.json');""]' timed out after 90 seconds"
+XTHERM-08,XTHERM,local_importer,EXPORT_FAILED,,,0,90.16,"TimeoutExpired: Command '['/Applications/MATLAB_R2025b.app/bin/matlab', '-batch', ""addpath('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/src/simuverity/runtime/matlab','-begin');simuverity_prepare_importer('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XTHERM-08/reference/importer_recipe.json','/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XTHERM-08/reference/transform.m','transform','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XTHERM-08-9vhut2z6/materialized_files','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XTHERM-08-9vhut2z6/import_receipt.json');""]' timed out after 90 seconds"
+XTHERM-09,XTHERM,local_importer,EXPORT_FAILED,,,0,90.12,"TimeoutExpired: Command '['/Applications/MATLAB_R2025b.app/bin/matlab', '-batch', ""addpath('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/src/simuverity/runtime/matlab','-begin');simuverity_prepare_importer('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XTHERM-09/reference/importer_recipe.json','/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XTHERM-09/reference/transform.m','transform','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XTHERM-09-yvnwzor7/materialized_files','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XTHERM-09-yvnwzor7/import_receipt.json');""]' timed out after 90 seconds"
+XTHERM-11,XTHERM,bundled,SCORED,True,96.05,18,406.53,
+XTHERM-12,XTHERM,bundled,SCORED,True,100.00,24,1163.42,
+XTHERM-13,XTHERM,bundled,EVALUATION_INFRA_ERROR,,,0,186.21,EXTRACTOR_EXIT_NONZERO:1

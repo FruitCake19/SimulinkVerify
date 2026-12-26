@@ -1,0 +1,1228 @@
+{
+  "schema": "simuverity.reference-baseline-summary.v1",
+  "generated_at": "2026-12-25T07:57:15.876542Z",
+  "total_tasks": 101,
+  "scored_count": 52,
+  "g_pass_count": 49,
+  "with_waveforms_count": 22,
+  "failed_count": 49,
+  "tasks": [
+    {
+      "task_id": "XAERO-01",
+      "collection": "XAERO",
+      "materialization": "bundled",
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 97.29709957716165,
+      "waveform_csv_count": 15,
+      "elapsed_seconds": 126.12,
+      "failure_reasons": []
+    },
+    {
+      "task_id": "XAERO-02",
+      "collection": "XAERO",
+      "materialization": "bundled",
+      "status": "EVALUATION_INFRA_ERROR",
+      "reference_G": null,
+      "reference_total": null,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 4181.16,
+      "failure_reasons": [
+        "EXTRACTOR_EXIT_NONZERO:1"
+      ]
+    },
+    {
+      "task_id": "XAERO-03",
+      "collection": "XAERO",
+      "materialization": "bundled",
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 90.1877765233406,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 133.81,
+      "failure_reasons": [
+        "ACTUATOR_SATURATION_SUSTAINED"
+      ]
+    },
+    {
+      "task_id": "XAERO-04",
+      "collection": "XAERO",
+      "materialization": "local_importer",
+      "status": "EVALUATION_INFRA_ERROR",
+      "reference_G": null,
+      "reference_total": null,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 383.98,
+      "failure_reasons": [
+        "EXTRACTOR_EXIT_NONZERO:1"
+      ]
+    },
+    {
+      "task_id": "XAERO-06",
+      "collection": "XAERO",
+      "materialization": "local_importer",
+      "status": "EXPORT_FAILED",
+      "reference_G": null,
+      "reference_total": null,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 90.13,
+      "failure_reasons": [
+        "TimeoutExpired: Command '['/Applications/MATLAB_R2025b.app/bin/matlab', '-batch', \"addpath('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/src/simuverity/runtime/matlab','-begin');simuverity_prepare_importer('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XAERO-06/reference/importer_recipe.json','/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XAERO-06/reference/transform.m','transform','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XAERO-06-y6b8mek2/materialized_files','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XAERO-06-y6b8mek2/import_receipt.json');\"]' timed out after 90 seconds"
+      ]
+    },
+    {
+      "task_id": "XAERO-07",
+      "collection": "XAERO",
+      "materialization": "bundled",
+      "status": "EVALUATION_INFRA_ERROR",
+      "reference_G": null,
+      "reference_total": null,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 1065.33,
+      "failure_reasons": [
+        "EXTRACTOR_EXIT_NONZERO:1"
+      ]
+    },
+    {
+      "task_id": "XAERO-08",
+      "collection": "XAERO",
+      "materialization": "bundled",
+      "status": "EVALUATION_INFRA_ERROR",
+      "reference_G": null,
+      "reference_total": null,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 1033.88,
+      "failure_reasons": [
+        "EXTRACTOR_EXIT_NONZERO:1"
+      ]
+    },
+    {
+      "task_id": "XAERO-09",
+      "collection": "XAERO",
+      "materialization": "local_importer",
+      "status": "CANDIDATE_CLOSURE_FAILED",
+      "reference_G": null,
+      "reference_total": null,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 129.8,
+      "failure_reasons": [
+        "CANDIDATE_CLEAN_REPLAY_FAILED:MATLAB:MException:MultipleErrors"
+      ]
+    },
+    {
+      "task_id": "XAERO-10",
+      "collection": "XAERO",
+      "materialization": "bundled",
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 99.999999996,
+      "waveform_csv_count": 15,
+      "elapsed_seconds": 163.68,
+      "failure_reasons": []
+    },
+    {
+      "task_id": "XAERO-11",
+      "collection": "XAERO",
+      "materialization": "bundled",
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 97.961545576,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 1988.28,
+      "failure_reasons": []
+    },
+    {
+      "task_id": "XAUTO-01",
+      "collection": "XAUTO",
+      "materialization": "bundled",
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 98.3848917949669,
+      "waveform_csv_count": 28,
+      "elapsed_seconds": 111.85,
+      "failure_reasons": []
+    },
+    {
+      "task_id": "XAUTO-02",
+      "collection": "XAUTO",
+      "materialization": "bundled",
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 92.40235400220922,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 123.73,
+      "failure_reasons": []
+    },
+    {
+      "task_id": "XAUTO-03",
+      "collection": "XAUTO",
+      "materialization": "bundled",
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 99.21742376469274,
+      "waveform_csv_count": 12,
+      "elapsed_seconds": 153.05,
+      "failure_reasons": []
+    },
+    {
+      "task_id": "XAUTO-04",
+      "collection": "XAUTO",
+      "materialization": "local_importer",
+      "status": "EXPORT_FAILED",
+      "reference_G": null,
+      "reference_total": null,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 6.13,
+      "failure_reasons": [
+        "RuntimeError: Importer failed (rc=1): {\b错误使用 assert\nTransformed asset omits required output path:\nresources/project/LUgSFhI3RPozNzNcutxrczVe6f0/9XFBHzMw8H_GnvXTm5x1F5v6qngd.xml\n\n出错 simuverity_prepare_importer (第 183 行)\n    assert(present, \"SimuVerity:Importer:OutputMissing\", ...\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n}\b"
+      ]
+    },
+    {
+      "task_id": "XAUTO-06",
+      "collection": "XAUTO",
+      "materialization": "bundled",
+      "status": "EXPORT_FAILED",
+      "reference_G": null,
+      "reference_total": null,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 1142.1,
+      "failure_reasons": [
+        "InfrastructureError: Offline scorer failed with exit code 1"
+      ]
+    },
+    {
+      "task_id": "XAUTO-07",
+      "collection": "XAUTO",
+      "materialization": "local_importer",
+      "status": "EXPORT_FAILED",
+      "reference_G": null,
+      "reference_total": null,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 90.13,
+      "failure_reasons": [
+        "TimeoutExpired: Command '['/Applications/MATLAB_R2025b.app/bin/matlab', '-batch', \"addpath('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/src/simuverity/runtime/matlab','-begin');simuverity_prepare_importer('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XAUTO-07/reference/importer_recipe.json','/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XAUTO-07/reference/transform.m','transform','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XAUTO-07-7807v1ik/materialized_files','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XAUTO-07-7807v1ik/import_receipt.json');\"]' timed out after 90 seconds"
+      ]
+    },
+    {
+      "task_id": "XAUTO-09",
+      "collection": "XAUTO",
+      "materialization": "local_importer",
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 94.063955078,
+      "waveform_csv_count": 45,
+      "elapsed_seconds": 1463.22,
+      "failure_reasons": []
+    },
+    {
+      "task_id": "XAUTO-10",
+      "collection": "XAUTO",
+      "materialization": "bundled",
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 100.0,
+      "waveform_csv_count": 18,
+      "elapsed_seconds": 100.99,
+      "failure_reasons": []
+    },
+    {
+      "task_id": "XAUTO-11",
+      "collection": "XAUTO",
+      "materialization": "local_importer",
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 99.294385978,
+      "waveform_csv_count": 12,
+      "elapsed_seconds": 199.85,
+      "failure_reasons": []
+    },
+    {
+      "task_id": "XAUTO-12",
+      "collection": "XAUTO",
+      "materialization": "bundled",
+      "status": "EVALUATION_INFRA_ERROR",
+      "reference_G": null,
+      "reference_total": null,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 6.71,
+      "failure_reasons": [
+        "REFERENCE_SETUP_FAILED:SimuVerity:ReferenceSetup:TaskMismatch"
+      ]
+    },
+    {
+      "task_id": "XAUTO-13",
+      "collection": "XAUTO",
+      "materialization": "bundled",
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 100.0,
+      "waveform_csv_count": 16,
+      "elapsed_seconds": 1137.58,
+      "failure_reasons": []
+    },
+    {
+      "task_id": "XBATT-01",
+      "collection": "XBATT",
+      "materialization": "bundled",
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 96.61956311449933,
+      "waveform_csv_count": 36,
+      "elapsed_seconds": 136.24,
+      "failure_reasons": []
+    },
+    {
+      "task_id": "XBATT-02",
+      "collection": "XBATT",
+      "materialization": "bundled",
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 100.0,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 109.4,
+      "failure_reasons": []
+    },
+    {
+      "task_id": "XBATT-03",
+      "collection": "XBATT",
+      "materialization": "bundled",
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 90.21218019378607,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 3628.75,
+      "failure_reasons": []
+    },
+    {
+      "task_id": "XBATT-04",
+      "collection": "XBATT",
+      "materialization": "bundled",
+      "status": "CANDIDATE_TIMEOUT",
+      "reference_G": null,
+      "reference_total": null,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 979.84,
+      "failure_reasons": [
+        "NOMINAL_SIMULATION_EXCEEDED_TIMEOUT"
+      ]
+    },
+    {
+      "task_id": "XBATT-05",
+      "collection": "XBATT",
+      "materialization": "bundled",
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 100.0,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 2006.97,
+      "failure_reasons": []
+    },
+    {
+      "task_id": "XBATT-06",
+      "collection": "XBATT",
+      "materialization": "bundled",
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 100.0,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 791.02,
+      "failure_reasons": []
+    },
+    {
+      "task_id": "XBATT-07",
+      "collection": "XBATT",
+      "materialization": "bundled",
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 100.0,
+      "waveform_csv_count": 150,
+      "elapsed_seconds": 1170.79,
+      "failure_reasons": []
+    },
+    {
+      "task_id": "XBATT-08",
+      "collection": "XBATT",
+      "materialization": "local_importer",
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 95.629870053,
+      "waveform_csv_count": 30,
+      "elapsed_seconds": 206.29,
+      "failure_reasons": []
+    },
+    {
+      "task_id": "XBATT-09",
+      "collection": "XBATT",
+      "materialization": "local_importer",
+      "status": "EXPORT_FAILED",
+      "reference_G": null,
+      "reference_total": null,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 90.16,
+      "failure_reasons": [
+        "TimeoutExpired: Command '['/Applications/MATLAB_R2025b.app/bin/matlab', '-batch', \"addpath('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/src/simuverity/runtime/matlab','-begin');simuverity_prepare_importer('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XBATT-09/reference/importer_recipe.json','/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XBATT-09/reference/transform.m','transform','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XBATT-09-nlv6v007/materialized_files','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XBATT-09-nlv6v007/import_receipt.json');\"]' timed out after 90 seconds"
+      ]
+    },
+    {
+      "task_id": "XBATT-10",
+      "collection": "XBATT",
+      "materialization": "bundled",
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 100.0,
+      "waveform_csv_count": 24,
+      "elapsed_seconds": 2583.58,
+      "failure_reasons": []
+    },
+    {
+      "task_id": "XCOMM-01",
+      "collection": "XCOMM",
+      "materialization": "bundled",
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 97.00117395306378,
+      "waveform_csv_count": 45,
+      "elapsed_seconds": 1190.46,
+      "failure_reasons": []
+    },
+    {
+      "task_id": "XCOMM-02",
+      "collection": "XCOMM",
+      "materialization": "bundled",
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 97.41184091588103,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 1795.55,
+      "failure_reasons": []
+    },
+    {
+      "task_id": "XCOMM-03",
+      "collection": "XCOMM",
+      "materialization": "local_importer",
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 90.05740683689245,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 457.75,
+      "failure_reasons": []
+    },
+    {
+      "task_id": "XCOMM-04",
+      "collection": "XCOMM",
+      "materialization": "local_importer",
+      "status": "CANDIDATE_TIMEOUT",
+      "reference_G": null,
+      "reference_total": null,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 1146.11,
+      "failure_reasons": [
+        "NOMINAL_SIMULATION_EXCEEDED_TIMEOUT"
+      ]
+    },
+    {
+      "task_id": "XCOMM-05",
+      "collection": "XCOMM",
+      "materialization": "local_importer",
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 96.64137736343949,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 1353.63,
+      "failure_reasons": []
+    },
+    {
+      "task_id": "XCOMM-06",
+      "collection": "XCOMM",
+      "materialization": "local_importer",
+      "status": "EXPORT_FAILED",
+      "reference_G": null,
+      "reference_total": null,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 90.1,
+      "failure_reasons": [
+        "TimeoutExpired: Command '['/Applications/MATLAB_R2025b.app/bin/matlab', '-batch', \"addpath('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/src/simuverity/runtime/matlab','-begin');simuverity_prepare_importer('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XCOMM-06/reference/importer_recipe.json','/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XCOMM-06/reference/transform.m','transform','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XCOMM-06-jyn8idal/materialized_files','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XCOMM-06-jyn8idal/import_receipt.json');\"]' timed out after 90 seconds"
+      ]
+    },
+    {
+      "task_id": "XCOMM-07",
+      "collection": "XCOMM",
+      "materialization": "local_importer",
+      "status": "EVALUATION_INFRA_ERROR",
+      "reference_G": null,
+      "reference_total": null,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 47.52,
+      "failure_reasons": [
+        "REFERENCE_SETUP_FAILED:SimuVerity:ReferenceSetup:ExecutionFailed"
+      ]
+    },
+    {
+      "task_id": "XCOMM-08",
+      "collection": "XCOMM",
+      "materialization": "local_importer",
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 100.0,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 331.11,
+      "failure_reasons": []
+    },
+    {
+      "task_id": "XCOMM-09",
+      "collection": "XCOMM",
+      "materialization": "local_importer",
+      "status": "EVALUATION_INFRA_ERROR",
+      "reference_G": null,
+      "reference_total": null,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 2766.43,
+      "failure_reasons": [
+        "EXTRACTOR_EXIT_NONZERO:-9"
+      ]
+    },
+    {
+      "task_id": "XELEC-06",
+      "collection": "XELEC",
+      "materialization": "bundled",
+      "status": "CANDIDATE_CLOSURE_FAILED",
+      "reference_G": null,
+      "reference_total": null,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 57.39,
+      "failure_reasons": [
+        "CANDIDATE_CLEAN_REPLAY_FAILED:physmod:ee:elecassistant:SpecializedTechnologyHasBeenDeprecated"
+      ]
+    },
+    {
+      "task_id": "XELEC-07",
+      "collection": "XELEC",
+      "materialization": "bundled",
+      "status": "CANDIDATE_CLOSURE_FAILED",
+      "reference_G": null,
+      "reference_total": null,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 33.8,
+      "failure_reasons": [
+        "CANDIDATE_CLEAN_REPLAY_FAILED:physmod:ee:elecassistant:SpecializedTechnologyHasBeenDeprecated"
+      ]
+    },
+    {
+      "task_id": "XELEC-08",
+      "collection": "XELEC",
+      "materialization": "bundled",
+      "status": "CANDIDATE_CLOSURE_FAILED",
+      "reference_G": null,
+      "reference_total": null,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 36.64,
+      "failure_reasons": [
+        "CANDIDATE_CLEAN_REPLAY_FAILED:physmod:ee:elecassistant:SpecializedTechnologyHasBeenDeprecated"
+      ]
+    },
+    {
+      "task_id": "XELEC-11",
+      "collection": "XELEC",
+      "materialization": "bundled",
+      "status": "CANDIDATE_CLOSURE_FAILED",
+      "reference_G": null,
+      "reference_total": null,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 36.57,
+      "failure_reasons": [
+        "CANDIDATE_CLEAN_REPLAY_FAILED:physmod:ee:elecassistant:SpecializedTechnologyHasBeenDeprecated"
+      ]
+    },
+    {
+      "task_id": "XELEC-14",
+      "collection": "XELEC",
+      "materialization": "bundled",
+      "status": "CANDIDATE_CLOSURE_FAILED",
+      "reference_G": null,
+      "reference_total": null,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 815.79,
+      "failure_reasons": [
+        "CANDIDATE_CLEAN_REPLAY_FAILED:physmod:ee:elecassistant:SpecializedTechnologyHasBeenDeprecated"
+      ]
+    },
+    {
+      "task_id": "XELEC-19",
+      "collection": "XELEC",
+      "materialization": "bundled",
+      "status": "CANDIDATE_CLOSURE_FAILED",
+      "reference_G": null,
+      "reference_total": null,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 794.56,
+      "failure_reasons": [
+        "CANDIDATE_CLEAN_REPLAY_FAILED:physmod:ee:elecassistant:SpecializedTechnologyHasBeenDeprecated"
+      ]
+    },
+    {
+      "task_id": "XELEC-22",
+      "collection": "XELEC",
+      "materialization": "bundled",
+      "status": "CANDIDATE_CLOSURE_FAILED",
+      "reference_G": null,
+      "reference_total": null,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 42.19,
+      "failure_reasons": [
+        "CANDIDATE_CLEAN_REPLAY_FAILED:physmod:ee:elecassistant:SpecializedTechnologyHasBeenDeprecated"
+      ]
+    },
+    {
+      "task_id": "XELEC-23",
+      "collection": "XELEC",
+      "materialization": "bundled",
+      "status": "CANDIDATE_CLOSURE_FAILED",
+      "reference_G": null,
+      "reference_total": null,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 39.75,
+      "failure_reasons": [
+        "CANDIDATE_CLEAN_REPLAY_FAILED:physmod:ee:elecassistant:SpecializedTechnologyHasBeenDeprecated"
+      ]
+    },
+    {
+      "task_id": "XELEC-27",
+      "collection": "XELEC",
+      "materialization": "bundled",
+      "status": "CANDIDATE_CLOSURE_FAILED",
+      "reference_G": null,
+      "reference_total": null,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 37.0,
+      "failure_reasons": [
+        "CANDIDATE_CLEAN_REPLAY_FAILED:physmod:ee:elecassistant:SpecializedTechnologyHasBeenDeprecated"
+      ]
+    },
+    {
+      "task_id": "XFLUID-01",
+      "collection": "XFLUID",
+      "materialization": "bundled",
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 98.16606148304197,
+      "waveform_csv_count": 28,
+      "elapsed_seconds": 205.62,
+      "failure_reasons": []
+    },
+    {
+      "task_id": "XFLUID-02",
+      "collection": "XFLUID",
+      "materialization": "bundled",
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 90.4637043469648,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 422.32,
+      "failure_reasons": []
+    },
+    {
+      "task_id": "XFLUID-03",
+      "collection": "XFLUID",
+      "materialization": "bundled",
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 97.85947581763082,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 317.37,
+      "failure_reasons": []
+    },
+    {
+      "task_id": "XFLUID-04",
+      "collection": "XFLUID",
+      "materialization": "bundled",
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 92.52497641465385,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 424.91,
+      "failure_reasons": []
+    },
+    {
+      "task_id": "XFLUID-05",
+      "collection": "XFLUID",
+      "materialization": "local_importer",
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 92.93092122376993,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 337.58,
+      "failure_reasons": []
+    },
+    {
+      "task_id": "XFLUID-07",
+      "collection": "XFLUID",
+      "materialization": "bundled",
+      "status": "EVALUATION_INFRA_ERROR",
+      "reference_G": null,
+      "reference_total": null,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 111.46,
+      "failure_reasons": [
+        "EXTRACTOR_EXIT_NONZERO:1"
+      ]
+    },
+    {
+      "task_id": "XFLUID-08",
+      "collection": "XFLUID",
+      "materialization": "local_importer",
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 97.46354510293378,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 323.98,
+      "failure_reasons": []
+    },
+    {
+      "task_id": "XFLUID-09",
+      "collection": "XFLUID",
+      "materialization": "local_importer",
+      "status": "EXPORT_FAILED",
+      "reference_G": null,
+      "reference_total": null,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 90.15,
+      "failure_reasons": [
+        "TimeoutExpired: Command '['/Applications/MATLAB_R2025b.app/bin/matlab', '-batch', \"addpath('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/src/simuverity/runtime/matlab','-begin');simuverity_prepare_importer('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XFLUID-09/reference/importer_recipe.json','/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XFLUID-09/reference/transform.m','transform','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XFLUID-09-kexv40ww/materialized_files','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XFLUID-09-kexv40ww/import_receipt.json');\"]' timed out after 90 seconds"
+      ]
+    },
+    {
+      "task_id": "XFLUID-10",
+      "collection": "XFLUID",
+      "materialization": "local_importer",
+      "status": "EXPORT_FAILED",
+      "reference_G": null,
+      "reference_total": null,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 90.11,
+      "failure_reasons": [
+        "TimeoutExpired: Command '['/Applications/MATLAB_R2025b.app/bin/matlab', '-batch', \"addpath('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/src/simuverity/runtime/matlab','-begin');simuverity_prepare_importer('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XFLUID-10/reference/importer_recipe.json','/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XFLUID-10/reference/transform.m','transform','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XFLUID-10-7ie0l9_s/materialized_files','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XFLUID-10-7ie0l9_s/import_receipt.json');\"]' timed out after 90 seconds"
+      ]
+    },
+    {
+      "task_id": "XFLUID-11",
+      "collection": "XFLUID",
+      "materialization": "bundled",
+      "status": "EVALUATION_INFRA_ERROR",
+      "reference_G": null,
+      "reference_total": null,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 9.53,
+      "failure_reasons": [
+        "REFERENCE_SETUP_FAILED:SimuVerity:ReferenceSetup:TaskMismatch"
+      ]
+    },
+    {
+      "task_id": "XFLUID-12",
+      "collection": "XFLUID",
+      "materialization": "bundled",
+      "status": "EVALUATION_INFRA_ERROR",
+      "reference_G": null,
+      "reference_total": null,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 8.7,
+      "failure_reasons": [
+        "REFERENCE_SETUP_FAILED:SimuVerity:ReferenceSetup:TaskMismatch"
+      ]
+    },
+    {
+      "task_id": "XMECH-01",
+      "collection": "XMECH",
+      "materialization": "bundled",
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 99.49394800904588,
+      "waveform_csv_count": 32,
+      "elapsed_seconds": 148.08,
+      "failure_reasons": []
+    },
+    {
+      "task_id": "XMECH-02",
+      "collection": "XMECH",
+      "materialization": "bundled",
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 95.0444179855445,
+      "waveform_csv_count": 30,
+      "elapsed_seconds": 1534.42,
+      "failure_reasons": []
+    },
+    {
+      "task_id": "XMECH-03",
+      "collection": "XMECH",
+      "materialization": "bundled",
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 91.51288337814383,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 307.43,
+      "failure_reasons": []
+    },
+    {
+      "task_id": "XMECH-04",
+      "collection": "XMECH",
+      "materialization": "bundled",
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 0.0,
+      "waveform_csv_count": 18,
+      "elapsed_seconds": 246.42,
+      "failure_reasons": [
+        "mechanism:structure:six_closed_loop_joint_paths",
+        "mechanism:structure:six_independent_measurement_channels"
+      ]
+    },
+    {
+      "task_id": "XMECH-05",
+      "collection": "XMECH",
+      "materialization": "local_importer",
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 91.36332258593893,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 1276.35,
+      "failure_reasons": []
+    },
+    {
+      "task_id": "XMECH-06",
+      "collection": "XMECH",
+      "materialization": "bundled",
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 90.4989718102934,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 3083.28,
+      "failure_reasons": []
+    },
+    {
+      "task_id": "XMECH-07",
+      "collection": "XMECH",
+      "materialization": "bundled",
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 99.9153213654181,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 462.52,
+      "failure_reasons": []
+    },
+    {
+      "task_id": "XMECH-08",
+      "collection": "XMECH",
+      "materialization": "bundled",
+      "status": "SCORED",
+      "reference_G": false,
+      "reference_total": 0.0,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 337.66,
+      "failure_reasons": []
+    },
+    {
+      "task_id": "XMECH-09",
+      "collection": "XMECH",
+      "materialization": "local_importer",
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 94.00952884551232,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 503.88,
+      "failure_reasons": []
+    },
+    {
+      "task_id": "XMECH-10",
+      "collection": "XMECH",
+      "materialization": "bundled",
+      "status": "EVALUATION_INFRA_ERROR",
+      "reference_G": null,
+      "reference_total": null,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 1047.12,
+      "failure_reasons": [
+        "EXTRACTOR_EXIT_NONZERO:-9"
+      ]
+    },
+    {
+      "task_id": "XMECH-11",
+      "collection": "XMECH",
+      "materialization": "bundled",
+      "status": "EVALUATION_INFRA_ERROR",
+      "reference_G": null,
+      "reference_total": null,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 14.92,
+      "failure_reasons": [
+        "REFERENCE_SETUP_FAILED:SimuVerity:ReferenceSetup:TaskMismatch"
+      ]
+    },
+    {
+      "task_id": "XMED-01",
+      "collection": "XMED",
+      "materialization": "bundled",
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 97.58829689981866,
+      "waveform_csv_count": 24,
+      "elapsed_seconds": 105.95,
+      "failure_reasons": []
+    },
+    {
+      "task_id": "XMED-02",
+      "collection": "XMED",
+      "materialization": "bundled",
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 93.0820558258062,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 401.8,
+      "failure_reasons": []
+    },
+    {
+      "task_id": "XMED-03",
+      "collection": "XMED",
+      "materialization": "bundled",
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 90.13618878043634,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 279.11,
+      "failure_reasons": []
+    },
+    {
+      "task_id": "XMED-04",
+      "collection": "XMED",
+      "materialization": "bundled",
+      "status": "SCORED",
+      "reference_G": false,
+      "reference_total": 0.0,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 252.86,
+      "failure_reasons": [
+        "connected physiological feedback path not qualified"
+      ]
+    },
+    {
+      "task_id": "XMED-05",
+      "collection": "XMED",
+      "materialization": "bundled",
+      "status": "EVALUATION_INFRA_ERROR",
+      "reference_G": null,
+      "reference_total": null,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 358.45,
+      "failure_reasons": [
+        "EXTRACTOR_EXIT_NONZERO:1"
+      ]
+    },
+    {
+      "task_id": "XMED-07",
+      "collection": "XMED",
+      "materialization": "bundled",
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 98.00282581742584,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 773.42,
+      "failure_reasons": []
+    },
+    {
+      "task_id": "XMED-08",
+      "collection": "XMED",
+      "materialization": "local_importer",
+      "status": "CANDIDATE_CLOSURE_FAILED",
+      "reference_G": null,
+      "reference_total": null,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 155.2,
+      "failure_reasons": [
+        "CANDIDATE_CLEAN_REPLAY_FAILED:MATLAB:MException:MultipleErrors"
+      ]
+    },
+    {
+      "task_id": "XMED-09",
+      "collection": "XMED",
+      "materialization": "bundled",
+      "status": "CANDIDATE_CLOSURE_FAILED",
+      "reference_G": null,
+      "reference_total": null,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 94.51,
+      "failure_reasons": [
+        "CANDIDATE_CLEAN_REPLAY_FAILED:physmod:ee:elecassistant:SpecializedTechnologyHasBeenDeprecated"
+      ]
+    },
+    {
+      "task_id": "XMED-10",
+      "collection": "XMED",
+      "materialization": "bundled",
+      "status": "EVALUATION_INFRA_ERROR",
+      "reference_G": null,
+      "reference_total": null,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 57.67,
+      "failure_reasons": [
+        "REFERENCE_SETUP_FAILED:SimuVerity:ReferenceSetup:ExecutionFailed"
+      ]
+    },
+    {
+      "task_id": "XROBO-01",
+      "collection": "XROBO",
+      "materialization": "bundled",
+      "status": "EXPORT_FAILED",
+      "reference_G": null,
+      "reference_total": null,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 201.3,
+      "failure_reasons": [
+        "InfrastructureError: Offline scorer failed with exit code 1"
+      ]
+    },
+    {
+      "task_id": "XROBO-02",
+      "collection": "XROBO",
+      "materialization": "bundled",
+      "status": "EVALUATION_INFRA_ERROR",
+      "reference_G": null,
+      "reference_total": null,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 362.84,
+      "failure_reasons": [
+        "EXTRACTOR_EXIT_NONZERO:1"
+      ]
+    },
+    {
+      "task_id": "XROBO-03",
+      "collection": "XROBO",
+      "materialization": "local_importer",
+      "status": "SCORED",
+      "reference_G": false,
+      "reference_total": 0.0,
+      "waveform_csv_count": 36,
+      "elapsed_seconds": 888.35,
+      "failure_reasons": []
+    },
+    {
+      "task_id": "XROBO-04",
+      "collection": "XROBO",
+      "materialization": "bundled",
+      "status": "EVALUATION_INFRA_ERROR",
+      "reference_G": null,
+      "reference_total": null,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 5333.59,
+      "failure_reasons": [
+        "EXTRACTOR_EXIT_NONZERO:-9"
+      ]
+    },
+    {
+      "task_id": "XROBO-05",
+      "collection": "XROBO",
+      "materialization": "bundled",
+      "status": "EVALUATION_INFRA_ERROR",
+      "reference_G": null,
+      "reference_total": null,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 154.08,
+      "failure_reasons": [
+        "EXTRACTOR_EXIT_NONZERO:1"
+      ]
+    },
+    {
+      "task_id": "XROBO-06",
+      "collection": "XROBO",
+      "materialization": "local_importer",
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 99.97927530883514,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 1225.4,
+      "failure_reasons": []
+    },
+    {
+      "task_id": "XROBO-07",
+      "collection": "XROBO",
+      "materialization": "local_importer",
+      "status": "EXPORT_FAILED",
+      "reference_G": null,
+      "reference_total": null,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 90.18,
+      "failure_reasons": [
+        "TimeoutExpired: Command '['/Applications/MATLAB_R2025b.app/bin/matlab', '-batch', \"addpath('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/src/simuverity/runtime/matlab','-begin');simuverity_prepare_importer('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XROBO-07/reference/importer_recipe.json','/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XROBO-07/reference/transform.m','transform','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XROBO-07-bnrzsr8d/materialized_files','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XROBO-07-bnrzsr8d/import_receipt.json');\"]' timed out after 90 seconds"
+      ]
+    },
+    {
+      "task_id": "XROBO-08",
+      "collection": "XROBO",
+      "materialization": "local_importer",
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 92.22500528180456,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 344.67,
+      "failure_reasons": []
+    },
+    {
+      "task_id": "XROBO-09",
+      "collection": "XROBO",
+      "materialization": "local_importer",
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 97.54882469341823,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 370.24,
+      "failure_reasons": []
+    },
+    {
+      "task_id": "XROBO-10",
+      "collection": "XROBO",
+      "materialization": "local_importer",
+      "status": "EXPORT_FAILED",
+      "reference_G": null,
+      "reference_total": null,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 90.14,
+      "failure_reasons": [
+        "TimeoutExpired: Command '['/Applications/MATLAB_R2025b.app/bin/matlab', '-batch', \"addpath('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/src/simuverity/runtime/matlab','-begin');simuverity_prepare_importer('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XROBO-10/reference/importer_recipe.json','/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XROBO-10/reference/transform.m','transform','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XROBO-10-uwxppwxj/materialized_files','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XROBO-10-uwxppwxj/import_receipt.json');\"]' timed out after 90 seconds"
+      ]
+    },
+    {
+      "task_id": "XTHERM-01",
+      "collection": "XTHERM",
+      "materialization": "bundled",
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 91.06889047041629,
+      "waveform_csv_count": 28,
+      "elapsed_seconds": 160.86,
+      "failure_reasons": []
+    },
+    {
+      "task_id": "XTHERM-03",
+      "collection": "XTHERM",
+      "materialization": "bundled",
+      "status": "CANDIDATE_CLOSURE_FAILED",
+      "reference_G": null,
+      "reference_total": null,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 50.73,
+      "failure_reasons": [
+        "CANDIDATE_CLEAN_REPLAY_FAILED:MATLAB:MException:MultipleErrors"
+      ]
+    },
+    {
+      "task_id": "XTHERM-04",
+      "collection": "XTHERM",
+      "materialization": "local_importer",
+      "status": "EXPORT_FAILED",
+      "reference_G": null,
+      "reference_total": null,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 90.19,
+      "failure_reasons": [
+        "TimeoutExpired: Command '['/Applications/MATLAB_R2025b.app/bin/matlab', '-batch', \"addpath('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/src/simuverity/runtime/matlab','-begin');simuverity_prepare_importer('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XTHERM-04/reference/importer_recipe.json','/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XTHERM-04/reference/transform.m','transform','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XTHERM-04-1xb19xay/materialized_files','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XTHERM-04-1xb19xay/import_receipt.json');\"]' timed out after 90 seconds"
+      ]
+    },
+    {
+      "task_id": "XTHERM-05",
+      "collection": "XTHERM",
+      "materialization": "bundled",
+      "status": "CANDIDATE_CLOSURE_FAILED",
+      "reference_G": null,
+      "reference_total": null,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 4096.46,
+      "failure_reasons": [
+        "CANDIDATE_CLEAN_REPLAY_FAILED:"
+      ]
+    },
+    {
+      "task_id": "XTHERM-06",
+      "collection": "XTHERM",
+      "materialization": "bundled",
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 90.25634729631345,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 424.64,
+      "failure_reasons": []
+    },
+    {
+      "task_id": "XTHERM-07",
+      "collection": "XTHERM",
+      "materialization": "local_importer",
+      "status": "EXPORT_FAILED",
+      "reference_G": null,
+      "reference_total": null,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 90.24,
+      "failure_reasons": [
+        "TimeoutExpired: Command '['/Applications/MATLAB_R2025b.app/bin/matlab', '-batch', \"addpath('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/src/simuverity/runtime/matlab','-begin');simuverity_prepare_importer('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XTHERM-07/reference/importer_recipe.json','/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XTHERM-07/reference/transform.m','transform','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XTHERM-07-0awruj0e/materialized_files','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XTHERM-07-0awruj0e/import_receipt.json');\"]' timed out after 90 seconds"
+      ]
+    },
+    {
+      "task_id": "XTHERM-08",
+      "collection": "XTHERM",
+      "materialization": "local_importer",
+      "status": "EXPORT_FAILED",
+      "reference_G": null,
+      "reference_total": null,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 90.16,
+      "failure_reasons": [
+        "TimeoutExpired: Command '['/Applications/MATLAB_R2025b.app/bin/matlab', '-batch', \"addpath('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/src/simuverity/runtime/matlab','-begin');simuverity_prepare_importer('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XTHERM-08/reference/importer_recipe.json','/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XTHERM-08/reference/transform.m','transform','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XTHERM-08-9vhut2z6/materialized_files','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XTHERM-08-9vhut2z6/import_receipt.json');\"]' timed out after 90 seconds"
+      ]
+    },
+    {
+      "task_id": "XTHERM-09",
+      "collection": "XTHERM",
+      "materialization": "local_importer",
+      "status": "EXPORT_FAILED",
+      "reference_G": null,
+      "reference_total": null,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 90.12,
+      "failure_reasons": [
+        "TimeoutExpired: Command '['/Applications/MATLAB_R2025b.app/bin/matlab', '-batch', \"addpath('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/src/simuverity/runtime/matlab','-begin');simuverity_prepare_importer('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XTHERM-09/reference/importer_recipe.json','/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XTHERM-09/reference/transform.m','transform','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XTHERM-09-yvnwzor7/materialized_files','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XTHERM-09-yvnwzor7/import_receipt.json');\"]' timed out after 90 seconds"
+      ]
+    },
+    {
+      "task_id": "XTHERM-11",
+      "collection": "XTHERM",
+      "materialization": "bundled",
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 96.05390748496752,
+      "waveform_csv_count": 18,
+      "elapsed_seconds": 406.53,
+      "failure_reasons": []
+    },
+    {
+      "task_id": "XTHERM-12",
+      "collection": "XTHERM",
+      "materialization": "bundled",
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 100.0,
+      "waveform_csv_count": 24,
+      "elapsed_seconds": 1163.42,
+      "failure_reasons": []
+    },
+    {
+      "task_id": "XTHERM-13",
+      "collection": "XTHERM",
+      "materialization": "bundled",
+      "status": "EVALUATION_INFRA_ERROR",
+      "reference_G": null,
+      "reference_total": null,
+      "waveform_csv_count": 0,
+      "elapsed_seconds": 186.21,
+      "failure_reasons": [
+        "EXTRACTOR_EXIT_NONZERO:1"
+      ]
+    }
+  ],
+  "total_waveform_csv_files": 684
+}

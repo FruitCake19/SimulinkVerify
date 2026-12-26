@@ -1,0 +1,1139 @@
+{
+  "schema": "simuverity.formal90-evidence-input.v1",
+  "formal_task_id": "F90-XAERO-01",
+  "source_task_id": "XAERO-01",
+  "model_path": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XAERO-01-pkq08j1j/eval_out/refbas_35f17309802b44/s/XAERO01_reference.slx",
+  "model_file_presence": "present",
+  "spec_path": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/tp43f7e3de_a0b2_415c_9c5b_c7bc0eb5b189.json",
+  "spec_file_presence": "present",
+  "builder_path": "/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XAERO-01/vendor/scripts/formal90/tasks/f90_xaero01/f90_xaero01_build_evidence.m",
+  "builder_file_presence": "present",
+  "extractor_path": "/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XAERO-01/vendor/scripts/formal90/formal90_extract_xp9_evidence.m",
+  "extractor_file_presence": "present",
+  "output_compat_policy": {
+    "policy_id": "simuverity-101-v1:p9-xaero01:scoring",
+    "lossless_only": true,
+    "padding_truncation_interpolation_forbidden": true,
+    "helper_path": "/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XAERO-01/vendor/scripts/unified/public_output/simuverity_public_output_compatibility.m",
+    "helper_file_presence": "present"
+  },
+  "generated_at": "2026-12-25T12:13:22+08:00",
+  "matlab_release": "2025b",
+  "platform_valid": true,
+  "group_weights": {
+    "A": 0.2,
+    "Q": 0.1,
+    "M": 0.3,
+    "R": 0.2,
+    "D": 0.2
+  },
+  "runs": [
+    {
+      "scenario": "nominal",
+      "stage": "simulated",
+      "error": "",
+      "failure_attribution": "",
+      "inputs": {
+        "target_x": 8,
+        "target_y": 4,
+        "target_z": 7,
+        "payload_mass": 1.1,
+        "wind_speed": 7,
+        "wind_heading": 30,
+        "gust_factor": 0.55,
+        "gust_time": 6,
+        "payload_release_time": 10
+      },
+      "solver": {
+        "type_at_load": "Fixed-step",
+        "name_at_load": "FixedStepDiscrete",
+        "fixed_step": 0.002,
+        "max_step": 0.002,
+        "type_after_sim": "Fixed-step",
+        "name_after_sim": "FixedStepDiscrete"
+      },
+      "output_adapters": {
+        "flight_state": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-101-v1:p9-xaero01:scoring",
+          "output_name": "flight_state",
+          "allowed_widths": 12,
+          "accepted": true,
+          "applied": true,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 12,
+          "target_channels": 12,
+          "actions": "move_unique_time_dimension_first",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        },
+        "propulsion": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-101-v1:p9-xaero01:scoring",
+          "output_name": "propulsion",
+          "allowed_widths": 10,
+          "accepted": true,
+          "applied": true,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 10,
+          "target_channels": 10,
+          "actions": "move_unique_time_dimension_first",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        },
+        "environment_state": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-101-v1:p9-xaero01:scoring",
+          "output_name": "environment_state",
+          "allowed_widths": 4,
+          "accepted": true,
+          "applied": true,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 4,
+          "target_channels": 4,
+          "actions": "move_unique_time_dimension_first",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        }
+      }
+    },
+    {
+      "scenario": "heavy_strong_crosswind",
+      "stage": "simulated",
+      "error": "",
+      "failure_attribution": "",
+      "inputs": {
+        "target_x": 12.2,
+        "target_y": -6.4,
+        "target_z": 9.8,
+        "payload_mass": 2.08,
+        "wind_speed": 16.8,
+        "wind_heading": 112,
+        "gust_factor": 0.78,
+        "gust_time": 5.1,
+        "payload_release_time": 10.8
+      },
+      "solver": {
+        "type_at_load": "Fixed-step",
+        "name_at_load": "FixedStepDiscrete",
+        "fixed_step": 0.002,
+        "max_step": 0.002,
+        "type_after_sim": "Fixed-step",
+        "name_after_sim": "FixedStepDiscrete"
+      },
+      "output_adapters": {
+        "flight_state": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-101-v1:p9-xaero01:scoring",
+          "output_name": "flight_state",
+          "allowed_widths": 12,
+          "accepted": true,
+          "applied": true,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 12,
+          "target_channels": 12,
+          "actions": "move_unique_time_dimension_first",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        },
+        "propulsion": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-101-v1:p9-xaero01:scoring",
+          "output_name": "propulsion",
+          "allowed_widths": 10,
+          "accepted": true,
+          "applied": true,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 10,
+          "target_channels": 10,
+          "actions": "move_unique_time_dimension_first",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        },
+        "environment_state": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-101-v1:p9-xaero01:scoring",
+          "output_name": "environment_state",
+          "allowed_widths": 4,
+          "accepted": true,
+          "applied": true,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 4,
+          "target_channels": 4,
+          "actions": "move_unique_time_dimension_first",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        }
+      }
+    },
+    {
+      "scenario": "high_altitude_reverse_wind",
+      "stage": "simulated",
+      "error": "",
+      "failure_attribution": "",
+      "inputs": {
+        "target_x": 6.1,
+        "target_y": 7.3,
+        "target_z": 10.6,
+        "payload_mass": 1.72,
+        "wind_speed": 14.2,
+        "wind_heading": -142,
+        "gust_factor": 0.64,
+        "gust_time": 7.55,
+        "payload_release_time": 11.7
+      },
+      "solver": {
+        "type_at_load": "Fixed-step",
+        "name_at_load": "FixedStepDiscrete",
+        "fixed_step": 0.002,
+        "max_step": 0.002,
+        "type_after_sim": "Fixed-step",
+        "name_after_sim": "FixedStepDiscrete"
+      },
+      "output_adapters": {
+        "flight_state": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-101-v1:p9-xaero01:scoring",
+          "output_name": "flight_state",
+          "allowed_widths": 12,
+          "accepted": true,
+          "applied": true,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 12,
+          "target_channels": 12,
+          "actions": "move_unique_time_dimension_first",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        },
+        "propulsion": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-101-v1:p9-xaero01:scoring",
+          "output_name": "propulsion",
+          "allowed_widths": 10,
+          "accepted": true,
+          "applied": true,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 10,
+          "target_channels": 10,
+          "actions": "move_unique_time_dimension_first",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        },
+        "environment_state": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-101-v1:p9-xaero01:scoring",
+          "output_name": "environment_state",
+          "allowed_widths": 4,
+          "accepted": true,
+          "applied": true,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 4,
+          "target_channels": 4,
+          "actions": "move_unique_time_dimension_first",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        }
+      }
+    },
+    {
+      "scenario": "fast_event_light_payload",
+      "stage": "simulated",
+      "error": "",
+      "failure_attribution": "",
+      "inputs": {
+        "target_x": 11.4,
+        "target_y": 2.2,
+        "target_z": 5.2,
+        "payload_mass": 0.58,
+        "wind_speed": 9.5,
+        "wind_heading": -28,
+        "gust_factor": 0.83,
+        "gust_time": 4.65,
+        "payload_release_time": 8.7
+      },
+      "solver": {
+        "type_at_load": "Fixed-step",
+        "name_at_load": "FixedStepDiscrete",
+        "fixed_step": 0.002,
+        "max_step": 0.002,
+        "type_after_sim": "Fixed-step",
+        "name_after_sim": "FixedStepDiscrete"
+      },
+      "output_adapters": {
+        "flight_state": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-101-v1:p9-xaero01:scoring",
+          "output_name": "flight_state",
+          "allowed_widths": 12,
+          "accepted": true,
+          "applied": true,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 12,
+          "target_channels": 12,
+          "actions": "move_unique_time_dimension_first",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        },
+        "propulsion": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-101-v1:p9-xaero01:scoring",
+          "output_name": "propulsion",
+          "allowed_widths": 10,
+          "accepted": true,
+          "applied": true,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 10,
+          "target_channels": 10,
+          "actions": "move_unique_time_dimension_first",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        },
+        "environment_state": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-101-v1:p9-xaero01:scoring",
+          "output_name": "environment_state",
+          "allowed_widths": 4,
+          "accepted": true,
+          "applied": true,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 4,
+          "target_channels": 4,
+          "actions": "move_unique_time_dimension_first",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        }
+      }
+    },
+    {
+      "scenario": "joint_interior",
+      "stage": "simulated",
+      "error": "",
+      "failure_attribution": "",
+      "inputs": {
+        "target_x": 9.7,
+        "target_y": -3.5,
+        "target_z": 8.4,
+        "payload_mass": 1.42,
+        "wind_speed": 11.7,
+        "wind_heading": 67,
+        "gust_factor": 0.39,
+        "gust_time": 6.85,
+        "payload_release_time": 9.35
+      },
+      "solver": {
+        "type_at_load": "Fixed-step",
+        "name_at_load": "FixedStepDiscrete",
+        "fixed_step": 0.002,
+        "max_step": 0.002,
+        "type_after_sim": "Fixed-step",
+        "name_after_sim": "FixedStepDiscrete"
+      },
+      "output_adapters": {
+        "flight_state": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-101-v1:p9-xaero01:scoring",
+          "output_name": "flight_state",
+          "allowed_widths": 12,
+          "accepted": true,
+          "applied": true,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 12,
+          "target_channels": 12,
+          "actions": "move_unique_time_dimension_first",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        },
+        "propulsion": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-101-v1:p9-xaero01:scoring",
+          "output_name": "propulsion",
+          "allowed_widths": 10,
+          "accepted": true,
+          "applied": true,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 10,
+          "target_channels": 10,
+          "actions": "move_unique_time_dimension_first",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        },
+        "environment_state": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-101-v1:p9-xaero01:scoring",
+          "output_name": "environment_state",
+          "allowed_widths": 4,
+          "accepted": true,
+          "applied": true,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 4,
+          "target_channels": 4,
+          "actions": "move_unique_time_dimension_first",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        }
+      }
+    }
+  ],
+  "facts": {
+    "score_inputs_valid": true,
+    "diagnostics_valid": true,
+    "gate_reasons": [],
+    "scenario_rows": [
+      {
+        "scenario": "nominal",
+        "valid": true,
+        "hover_error": 0.0014459171183046308,
+        "hover_speed": 0.00017440382346819473,
+        "hover_attitude": 6.122819159437668E-5,
+        "max_tilt": 0.25807884697849615,
+        "motor_saturation_fraction": 0,
+        "path_overshoot": 0.0047326008451356039,
+        "path_orthogonal_deviation": 0.014755588618922703,
+        "energy_used_Wh": 3.4991497997971521,
+        "initial_position_error": 2.7026474565545346E-6,
+        "initial_speed_error": 0.0013513237282772672,
+        "propulsion_rating_violation": 0,
+        "thrust_rating_violation": 0,
+        "rotor_speed_rating_violation": 0,
+        "power_rating_violation": 0,
+        "energy_nonnegative_violation": 0,
+        "baseline_wind_error": 0,
+        "energy_balance_residual": 0.00012621671691506292,
+        "gust_signature_error": 2.3069569342860393E-16,
+        "payload_signature_error": 0,
+        "payload_schedule_error": 0,
+        "gust_physical_response_deficit": 0,
+        "payload_physical_response_deficit": 0,
+        "event_consistency_error": 2.3069569342860393E-16,
+        "gust_recovery_time": 0,
+        "payload_recovery_time": 0
+      },
+      {
+        "scenario": "heavy_strong_crosswind",
+        "valid": true,
+        "hover_error": 0.29367965384420969,
+        "hover_speed": 0.0045393968142728161,
+        "hover_attitude": 0.00121521108988885,
+        "max_tilt": 0.6059488992228681,
+        "motor_saturation_fraction": 0,
+        "path_overshoot": 0.0094312001210952179,
+        "path_orthogonal_deviation": 0.044177902147315741,
+        "energy_used_Wh": 5.1875504022457619,
+        "initial_position_error": 1.3968930776091081E-5,
+        "initial_speed_error": 0.0069844653880455406,
+        "propulsion_rating_violation": 0,
+        "thrust_rating_violation": 0,
+        "rotor_speed_rating_violation": 0,
+        "power_rating_violation": 0,
+        "energy_nonnegative_violation": 0,
+        "baseline_wind_error": 0,
+        "energy_balance_residual": 0.00031846032338942332,
+        "gust_signature_error": 1.3555836686509847E-16,
+        "payload_signature_error": 0,
+        "payload_schedule_error": 0,
+        "gust_physical_response_deficit": 0,
+        "payload_physical_response_deficit": 0,
+        "event_consistency_error": 1.3555836686509847E-16,
+        "gust_recovery_time": 0.984,
+        "payload_recovery_time": 0
+      },
+      {
+        "scenario": "high_altitude_reverse_wind",
+        "valid": true,
+        "hover_error": 0.078351232703099266,
+        "hover_speed": 0.0037945902038769995,
+        "hover_attitude": 0.0018158681368833677,
+        "max_tilt": 0.47460445736595064,
+        "motor_saturation_fraction": 0,
+        "path_overshoot": 0.0097514710167312391,
+        "path_orthogonal_deviation": 0.028066141928302032,
+        "energy_used_Wh": 4.5230230868984052,
+        "initial_position_error": 8.9448781702678046E-6,
+        "initial_speed_error": 0.0044724390851339016,
+        "propulsion_rating_violation": 0,
+        "thrust_rating_violation": 0,
+        "rotor_speed_rating_violation": 0,
+        "power_rating_violation": 0,
+        "energy_nonnegative_violation": 0,
+        "baseline_wind_error": 0,
+        "energy_balance_residual": 0.00026813368804302613,
+        "gust_signature_error": 0,
+        "payload_signature_error": 0,
+        "payload_schedule_error": 0,
+        "gust_physical_response_deficit": 0,
+        "payload_physical_response_deficit": 0,
+        "event_consistency_error": 0,
+        "gust_recovery_time": 0.77200000000000024,
+        "payload_recovery_time": 1.7763568394002505E-15
+      },
+      {
+        "scenario": "fast_event_light_payload",
+        "valid": true,
+        "hover_error": 0.0095407292793233921,
+        "hover_speed": 3.7203508190585204E-5,
+        "hover_attitude": 1.3493954902553176E-5,
+        "max_tilt": 0.47361267769580084,
+        "motor_saturation_fraction": 0,
+        "path_overshoot": 0.0074046190680996382,
+        "path_orthogonal_deviation": 0.010512569512596158,
+        "energy_used_Wh": 3.09910963348824,
+        "initial_position_error": 5.8029155577275881E-6,
+        "initial_speed_error": 0.0029014577788637943,
+        "propulsion_rating_violation": 0,
+        "thrust_rating_violation": 0,
+        "rotor_speed_rating_violation": 0,
+        "power_rating_violation": 0,
+        "energy_nonnegative_violation": 0,
+        "baseline_wind_error": 0,
+        "energy_balance_residual": 0.00012090957027792635,
+        "gust_signature_error": 0,
+        "payload_signature_error": 0,
+        "payload_schedule_error": 0,
+        "gust_physical_response_deficit": 0,
+        "payload_physical_response_deficit": 0,
+        "event_consistency_error": 0,
+        "gust_recovery_time": 0,
+        "payload_recovery_time": 1.7763568394002505E-15
+      },
+      {
+        "scenario": "joint_interior",
+        "valid": true,
+        "hover_error": 0.037327899009497532,
+        "hover_speed": 0.00030795789365383196,
+        "hover_attitude": 9.3150287595221374E-5,
+        "max_tilt": 0.31222949489797358,
+        "motor_saturation_fraction": 0,
+        "path_overshoot": 0.0043440174188618119,
+        "path_orthogonal_deviation": 0.020077512837855926,
+        "energy_used_Wh": 3.8475143221672283,
+        "initial_position_error": 7.65323280284714E-6,
+        "initial_speed_error": 0.0038266164014235707,
+        "propulsion_rating_violation": 0,
+        "thrust_rating_violation": 0,
+        "rotor_speed_rating_violation": 0,
+        "power_rating_violation": 0,
+        "energy_nonnegative_violation": 0,
+        "baseline_wind_error": 0,
+        "energy_balance_residual": 0.00017974236466976876,
+        "gust_signature_error": 0,
+        "payload_signature_error": 0,
+        "payload_schedule_error": 0,
+        "gust_physical_response_deficit": 0,
+        "payload_physical_response_deficit": 0,
+        "event_consistency_error": 0,
+        "gust_recovery_time": 1.7763568394002505E-15,
+        "payload_recovery_time": 0
+      }
+    ],
+    "flight_evidence": {
+      "error": 0.023312531356336052,
+      "force_balance_residual": 0.023312531356336052,
+      "relative_wind_direction_error": 0,
+      "selected_drag_family": "world-linear-plus-quadratic",
+      "drag_family_candidates": [
+        {
+          "name": "world-linear",
+          "residual": 0.23108962832167448,
+          "coefficients": [
+            [
+              0.64015923631246852,
+              -0.16893577868454909,
+              0.0014169371329602813
+            ],
+            [
+              0.0628502469627807,
+              0.96689673295420608,
+              0.00025963936813944795
+            ],
+            [
+              0.85282492514686226,
+              -0.4279035752241539,
+              0.18188938986327338
+            ]
+          ]
+        },
+        {
+          "name": "world-quadratic",
+          "residual": 0.0246497756591717,
+          "coefficients": [
+            [
+              0.073356819188919287,
+              -2.192822915519685E-5,
+              -7.0733398406695577E-6
+            ],
+            [
+              0.0010680060053933358,
+              0.075033377309339233,
+              2.3815930170156288E-6
+            ],
+            [
+              -0.0032208453239765287,
+              0.00012643422969988623,
+              0.076078083644422534
+            ]
+          ]
+        },
+        {
+          "name": "world-linear-plus-quadratic",
+          "residual": 0.023312531356336052,
+          "coefficients": [
+            [
+              -0.0044597480847966206,
+              -0.00095065836212378208,
+              0.00016326285597443769
+            ],
+            [
+              -0.029982308668766181,
+              -0.00027141715556440308,
+              2.829402675446536E-5
+            ],
+            [
+              -0.18346268719375577,
+              -0.012462541707298524,
+              -0.0034575107518002271
+            ],
+            [
+              0.074315636998415827,
+              8.1596964449290974E-5,
+              -2.5733082503350322E-5
+            ],
+            [
+              0.0031566697632962764,
+              0.07504427495732785,
+              4.6081161350111574E-7
+            ],
+            [
+              0.0655152141555404,
+              0.0044455668152459668,
+              0.077459804357770043
+            ]
+          ]
+        },
+        {
+          "name": "body-linear",
+          "residual": 0.2117282466102085,
+          "coefficients": [
+            [
+              0.59958910320210046,
+              -0.051236514026708396,
+              0.070351918347381012
+            ],
+            [
+              0.10418359407890676,
+              0.86114710154846519,
+              -0.0809639365862371
+            ],
+            [
+              0.23168484215907742,
+              -0.42907571879114642,
+              0.78535676230560247
+            ]
+          ]
+        },
+        {
+          "name": "body-quadratic",
+          "residual": 0.10828867535155343,
+          "coefficients": [
+            [
+              0.077434011949884932,
+              0.001932167697293918,
+              0.0075403644593455121
+            ],
+            [
+              0.0011156289030479808,
+              0.0807758274152071,
+              -0.0094359168071561049
+            ],
+            [
+              -0.0026839918395223147,
+              -0.022379176451735545,
+              0.091835290250135426
+            ]
+          ]
+        },
+        {
+          "name": "body-linear-plus-quadratic",
+          "residual": 0.065579149197362283,
+          "coefficients": [
+            [
+              -0.07634432500290389,
+              0.054585029859336373,
+              0.34043473089136239
+            ],
+            [
+              0.0069052440986157046,
+              -0.080548942352150973,
+              -0.0025029734914224309
+            ],
+            [
+              -0.004399084183397288,
+              0.24716511658477053,
+              0.83548794210534494
+            ],
+            [
+              0.085778382536653236,
+              -0.0051574161213653351,
+              -0.0348615744293597
+            ],
+            [
+              -2.7672766388101187E-5,
+              0.089363307132908187,
+              -0.0035337255873908193
+            ],
+            [
+              -0.0035860029332589341,
+              -0.045464602319344558,
+              0.0063771333465824174
+            ]
+          ]
+        }
+      ],
+      "euler_kinematic_error": 0.0026478423100240829
+    },
+    "angular_evidence": {
+      "error": 0.0084478514303002426,
+      "rigid_body_residual": 0.0084478514303002426,
+      "inertia_positive_definite_violation": 0,
+      "damping_sign_violation": 0,
+      "fitted_inertia": [
+        [
+          0.092537761051236414,
+          -3.0172940361032111E-7,
+          -1.2235894781717418E-5
+        ],
+        [
+          -3.0172940361032111E-7,
+          0.098121239794115689,
+          2.7349132761234689E-5
+        ],
+        [
+          -1.2235894781717418E-5,
+          2.7349132761234689E-5,
+          0.16482305857901494
+        ]
+      ],
+      "inertia_eigenvalues": [
+        0.0925377589642302,
+        0.098121228596172061,
+        0.16482307186396478
+      ],
+      "fitted_damping": [
+        [
+          0.12265829152533077,
+          0.00013169544815592907,
+          -0.00089333855448241824
+        ],
+        [
+          -0.00016823350462143909,
+          0.12174983500566045,
+          -0.0010391931887331477
+        ],
+        [
+          3.7401585911251851E-5,
+          0.00011381778205573461,
+          0.080905330332655012
+        ]
+      ],
+      "external_moment_family": "scenario-plus-world-combined",
+      "external_moment_coefficients": [
+        -0.000412253037517274,
+        -0.0018958159393129784,
+        0.0012190929486963873,
+        0.00064841266825472956,
+        -0.0013527449666866527,
+        -1.4040702041032383E-5,
+        0.00014399357094517235,
+        -2.1319430057966341E-5,
+        1.179308310085391E-6,
+        -1.4930879835188618E-6,
+        1.3247612828654997E-5,
+        0.0018185892788003986,
+        -0.00058234827199854966,
+        -0.0032191822421157872,
+        0.0014854552451193568,
+        0.0019929748652823993,
+        -0.0002748361908063889,
+        -0.00011610252121686124,
+        0.00038095808665587511,
+        4.608306728299578E-6,
+        3.2898606258086152E-6,
+        -8.8851074150255984E-5,
+        5.9813733367249583E-5,
+        8.9691807833417882E-5,
+        -0.00011236896753608369,
+        -0.00012817492996537879,
+        0.00012838751798011972,
+        2.7747880314487233E-6,
+        -2.9779629964002415E-5,
+        -1.1388916568518684E-5,
+        3.6204390299770718E-9,
+        1.5422036559179496E-6,
+        3.6413450909642662E-6
+      ],
+      "roll_mixing_sign": 1,
+      "pitch_mixing_sign": 1,
+      "yaw_mixing_sign": 1,
+      "effective_arm": 0.32,
+      "arm_representation": "axis-projected",
+      "mixing_candidates": [
+        {
+          "roll_mixing_sign": -1,
+          "pitch_mixing_sign": -1,
+          "yaw_mixing_sign": -1,
+          "effective_arm": 0.32,
+          "arm_representation": "axis-projected",
+          "error": 1
+        },
+        {
+          "roll_mixing_sign": -1,
+          "pitch_mixing_sign": -1,
+          "yaw_mixing_sign": 1,
+          "effective_arm": 0.32,
+          "arm_representation": "axis-projected",
+          "error": 1
+        },
+        {
+          "roll_mixing_sign": -1,
+          "pitch_mixing_sign": 1,
+          "yaw_mixing_sign": -1,
+          "effective_arm": 0.32,
+          "arm_representation": "axis-projected",
+          "error": 1
+        },
+        {
+          "roll_mixing_sign": -1,
+          "pitch_mixing_sign": 1,
+          "yaw_mixing_sign": 1,
+          "effective_arm": 0.32,
+          "arm_representation": "axis-projected",
+          "error": 0.94311777025038812
+        },
+        {
+          "roll_mixing_sign": 1,
+          "pitch_mixing_sign": -1,
+          "yaw_mixing_sign": -1,
+          "effective_arm": 0.32,
+          "arm_representation": "axis-projected",
+          "error": 1
+        },
+        {
+          "roll_mixing_sign": 1,
+          "pitch_mixing_sign": -1,
+          "yaw_mixing_sign": 1,
+          "effective_arm": 0.32,
+          "arm_representation": "axis-projected",
+          "error": 1
+        },
+        {
+          "roll_mixing_sign": 1,
+          "pitch_mixing_sign": 1,
+          "yaw_mixing_sign": -1,
+          "effective_arm": 0.32,
+          "arm_representation": "axis-projected",
+          "error": 1
+        },
+        {
+          "roll_mixing_sign": 1,
+          "pitch_mixing_sign": 1,
+          "yaw_mixing_sign": 1,
+          "effective_arm": 0.32,
+          "arm_representation": "axis-projected",
+          "error": 0.0084478514303002426
+        },
+        {
+          "roll_mixing_sign": -1,
+          "pitch_mixing_sign": -1,
+          "yaw_mixing_sign": -1,
+          "effective_arm": 0.22627416997969518,
+          "arm_representation": "x-layout-radial-arm",
+          "error": 1
+        },
+        {
+          "roll_mixing_sign": -1,
+          "pitch_mixing_sign": -1,
+          "yaw_mixing_sign": 1,
+          "effective_arm": 0.22627416997969518,
+          "arm_representation": "x-layout-radial-arm",
+          "error": 1
+        },
+        {
+          "roll_mixing_sign": -1,
+          "pitch_mixing_sign": 1,
+          "yaw_mixing_sign": -1,
+          "effective_arm": 0.22627416997969518,
+          "arm_representation": "x-layout-radial-arm",
+          "error": 1
+        },
+        {
+          "roll_mixing_sign": -1,
+          "pitch_mixing_sign": 1,
+          "yaw_mixing_sign": 1,
+          "effective_arm": 0.22627416997969518,
+          "arm_representation": "x-layout-radial-arm",
+          "error": 0.92996071594337049
+        },
+        {
+          "roll_mixing_sign": 1,
+          "pitch_mixing_sign": -1,
+          "yaw_mixing_sign": -1,
+          "effective_arm": 0.22627416997969518,
+          "arm_representation": "x-layout-radial-arm",
+          "error": 1
+        },
+        {
+          "roll_mixing_sign": 1,
+          "pitch_mixing_sign": -1,
+          "yaw_mixing_sign": 1,
+          "effective_arm": 0.22627416997969518,
+          "arm_representation": "x-layout-radial-arm",
+          "error": 1
+        },
+        {
+          "roll_mixing_sign": 1,
+          "pitch_mixing_sign": 1,
+          "yaw_mixing_sign": -1,
+          "effective_arm": 0.22627416997969518,
+          "arm_representation": "x-layout-radial-arm",
+          "error": 1
+        },
+        {
+          "roll_mixing_sign": 1,
+          "pitch_mixing_sign": 1,
+          "yaw_mixing_sign": 1,
+          "effective_arm": 0.22627416997969518,
+          "arm_representation": "x-layout-radial-arm",
+          "error": 0.015795008496840113
+        }
+      ],
+      "yaw_plus_candidate_error": 0.0084478514303002426,
+      "yaw_minus_candidate_error": 1,
+      "core_dynamics_supported": true,
+      "mechanism_completion_cap": 1
+    },
+    "propulsion_evidence": {
+      "error": 1.6966061843015324E-15,
+      "rotor_log_residual": 1.3696566961343178E-14,
+      "shared_rotor_exponent": 2.0000000000000027,
+      "rotor_monotone_correlation": 0.99999999999999956,
+      "power_residual": 1.6966061843015324E-15,
+      "rotor_relation_error_diagnostic": 1.3696566961343178E-14,
+      "rotor_speed_coefficient_of_variation": 0.11264255544108705,
+      "speed_thrust_correlation": 0.99857827234846808,
+      "speed_representation": "positive-speed-thrust-law",
+      "speed_thrust_relation_is_diagnostic": true,
+      "selected_power_feature": "sum-thrust-3-over-2",
+      "selected_power_family": "quadratic",
+      "power_direction_error": 0,
+      "power_coefficients": [
+        509.32883688886994,
+        1272.8084911302381,
+        -3.6890979971761458E-13
+      ],
+      "power_family_candidates": [
+        {
+          "feature": "total-thrust",
+          "family": "affine",
+          "residual": 0.054108952037062265,
+          "direction_error": 0,
+          "score": 0.054108952037062265,
+          "coefficients": [
+            491.7481627742111,
+            1205.1105216657927
+          ]
+        },
+        {
+          "feature": "total-thrust",
+          "family": "quadratic",
+          "residual": 0.0022783493181665038,
+          "direction_error": 0,
+          "score": 0.0022783493181665038,
+          "coefficients": [
+            508.51219976525,
+            1013.2152340496426,
+            263.26800642396421
+          ]
+        },
+        {
+          "feature": "total-thrust",
+          "family": "logarithmic",
+          "residual": 0.054232514080825057,
+          "direction_error": 0,
+          "score": 0.054232514080825057,
+          "coefficients": [
+            491.7118235475163,
+            1.205541566765401E+6,
+            0.001
+          ]
+        },
+        {
+          "feature": "total-thrust",
+          "family": "shape-constrained",
+          "residual": 0.0055709976593206565,
+          "direction_error": 0,
+          "score": 0.0055709976593206565,
+          "coefficients": null
+        },
+        {
+          "feature": "sum-thrust-3-over-2",
+          "family": "affine",
+          "residual": 1.7775212878999847E-15,
+          "direction_error": 0,
+          "score": 1.7775212878999847E-15,
+          "coefficients": [
+            509.32883688887006,
+            1272.8084911302378
+          ]
+        },
+        {
+          "feature": "sum-thrust-3-over-2",
+          "family": "quadratic",
+          "residual": 1.6966061843015324E-15,
+          "direction_error": 0,
+          "score": 1.6966061843015324E-15,
+          "coefficients": [
+            509.32883688886994,
+            1272.8084911302381,
+            -3.6890979971761458E-13
+          ]
+        },
+        {
+          "feature": "sum-thrust-3-over-2",
+          "family": "logarithmic",
+          "residual": 0.00012690400752058553,
+          "direction_error": 0,
+          "score": 0.00012690400752058553,
+          "coefficients": [
+            509.29293215143809,
+            1.2732553832991396E+6,
+            0.001
+          ]
+        },
+        {
+          "feature": "sum-thrust-3-over-2",
+          "family": "shape-constrained",
+          "residual": 8.2574362950155621E-15,
+          "direction_error": 0,
+          "score": 8.2574362950155621E-15,
+          "coefficients": null
+        },
+        {
+          "feature": "sum-thrust-squared",
+          "family": "affine",
+          "residual": 0.055383374139479108,
+          "direction_error": 0,
+          "score": 0.055383374139479108,
+          "coefficients": [
+            527.37067632454193,
+            1343.3408828760073
+          ]
+        },
+        {
+          "feature": "sum-thrust-squared",
+          "family": "quadratic",
+          "residual": 0.0099785750560217185,
+          "direction_error": 0,
+          "score": 0.0099785750560217185,
+          "coefficients": [
+            513.27880102910115,
+            1534.4334372590665,
+            -281.22958942482535
+          ]
+        },
+        {
+          "feature": "sum-thrust-squared",
+          "family": "logarithmic",
+          "residual": 0.010096279133526226,
+          "direction_error": 0,
+          "score": 0.010096279133526226,
+          "coefficients": [
+            509.28626499373195,
+            2554.7689452450568,
+            0.63095734448019325
+          ]
+        },
+        {
+          "feature": "sum-thrust-squared",
+          "family": "shape-constrained",
+          "residual": 0.0055278330012045306,
+          "direction_error": 0,
+          "score": 0.0055278330012045306,
+          "coefficients": null
+        },
+        {
+          "feature": "thrust-speed-load",
+          "family": "affine",
+          "residual": 2.598201832529738E-15,
+          "direction_error": 0,
+          "score": 2.598201832529738E-15,
+          "coefficients": [
+            509.32883688886972,
+            1272.8084911302383
+          ]
+        },
+        {
+          "feature": "thrust-speed-load",
+          "family": "quadratic",
+          "residual": 2.598201832529738E-15,
+          "direction_error": 0,
+          "score": 2.598201832529738E-15,
+          "coefficients": [
+            509.32883688886972,
+            1272.8084911302383,
+            8.8563623518027388E-14
+          ]
+        },
+        {
+          "feature": "thrust-speed-load",
+          "family": "logarithmic",
+          "residual": 0.00012690400752063947,
+          "direction_error": 0,
+          "score": 0.00012690400752063947,
+          "coefficients": [
+            509.29293215143764,
+            1.2732553832991405E+6,
+            0.001
+          ]
+        },
+        {
+          "feature": "thrust-speed-load",
+          "family": "shape-constrained",
+          "residual": 2.700024254156137E-15,
+          "direction_error": 0,
+          "score": 2.700024254156137E-15,
+          "coefficients": null
+        }
+      ]
+    }
+  },
+  "score_fields_present": false
+}

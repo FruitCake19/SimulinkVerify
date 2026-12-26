@@ -1,0 +1,362 @@
+{
+  "schema": "simuverity.f90-xauto03-evidence.v1",
+  "task_id": "F90-XAUTO-03",
+  "evidence_complete": true,
+  "extraction_only": true,
+  "contains_score_decisions": false,
+  "reference_substantive_modifications": 0,
+  "reference_binding_before": "present",
+  "load_pass": true,
+  "update_pass": true,
+  "compile_pass": true,
+  "nominal_smoke_pass": true,
+  "preflight": {
+    "static": {
+      "schema": "simuverity.formal90.nonfailfast-preflight.v1",
+      "pass": true,
+      "issues": [],
+      "checks": [
+        {
+          "id": "pinned_model",
+          "category": "path",
+          "passed": true,
+          "observed": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XAUTO-03-byiu9i9n/eval_out/refbas_bab797fff32942/s/source/automotive-electrical-system/ssc_battery_management_R2019b.slx",
+          "detail": "required pinned asset"
+        },
+        {
+          "id": "reference_initializer",
+          "category": "dependency",
+          "passed": true,
+          "observed": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XAUTO-03-byiu9i9n/eval_out/refbas_bab797fff32942/s/source/automotive-electrical-system/ssc_battery_management_R2012b_ini.m",
+          "detail": "required pinned asset"
+        },
+        {
+          "id": "alternator_table",
+          "category": "dependency",
+          "passed": true,
+          "observed": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XAUTO-03-byiu9i9n/eval_out/refbas_bab797fff32942/s/source/automotive-electrical-system/AlternatorTableData.mat",
+          "detail": "required pinned asset"
+        },
+        {
+          "id": "evidence_output_directory",
+          "category": "path",
+          "passed": true,
+          "observed": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/tp3da1bcf3_91e8_41ac_bfed_749033a3f06f",
+          "detail": "writable"
+        },
+        {
+          "id": "simulink_api",
+          "category": "api",
+          "passed": true,
+          "observed": "2025b",
+          "detail": "Simulink load/sim/tap APIs available"
+        },
+        {
+          "id": "variant_workspace_input",
+          "category": "workspace",
+          "passed": true,
+          "observed": "1",
+          "detail": "native alternator variant workspace input"
+        },
+        {
+          "id": "native_driver_profile_groups",
+          "category": "workspace",
+          "passed": true,
+          "observed": "3",
+          "detail": "native Signal Builder groups available for official scenarios"
+        },
+        {
+          "id": "alternator_locator",
+          "category": "locator",
+          "passed": true,
+          "observed": "ssc_battery_management_R2019b/Alternator Variants",
+          "detail": "required locator"
+        },
+        {
+          "id": "battery_locator",
+          "category": "locator",
+          "passed": true,
+          "observed": "ssc_battery_management_R2019b/Lead-Acid\nBattery",
+          "detail": "required locator"
+        },
+        {
+          "id": "driver_profile_locator",
+          "category": "locator",
+          "passed": true,
+          "observed": "ssc_battery_management_R2019b/Driver Inputs",
+          "detail": "required locator"
+        },
+        {
+          "id": "vehicle_profile_locator",
+          "category": "locator",
+          "passed": true,
+          "observed": "ssc_battery_management_R2019b/Vehicle Inputs",
+          "detail": "required locator"
+        },
+        {
+          "id": "battery_voltage_locator",
+          "category": "locator",
+          "passed": true,
+          "observed": "ssc_battery_management_R2019b/V_batt/PS-S",
+          "detail": "required locator"
+        },
+        {
+          "id": "alternator_voltage_locator",
+          "category": "locator",
+          "passed": true,
+          "observed": "ssc_battery_management_R2019b/V_alt/PS-S",
+          "detail": "required locator"
+        },
+        {
+          "id": "load_voltage_locator",
+          "category": "locator",
+          "passed": true,
+          "observed": "ssc_battery_management_R2019b/V_loads/PS-S",
+          "detail": "required locator"
+        },
+        {
+          "id": "load_current_locator",
+          "category": "locator",
+          "passed": true,
+          "observed": "ssc_battery_management_R2019b/i_loads/PS-S",
+          "detail": "required locator"
+        },
+        {
+          "id": "battery_voltage_port",
+          "category": "port",
+          "passed": true,
+          "observed": "outports=1",
+          "detail": "scalar Simulink measurement output"
+        },
+        {
+          "id": "alternator_voltage_port",
+          "category": "port",
+          "passed": true,
+          "observed": "outports=1",
+          "detail": "scalar Simulink measurement output"
+        },
+        {
+          "id": "load_voltage_port",
+          "category": "port",
+          "passed": true,
+          "observed": "outports=1",
+          "detail": "scalar Simulink measurement output"
+        },
+        {
+          "id": "load_current_port",
+          "category": "port",
+          "passed": true,
+          "observed": "outports=1",
+          "detail": "scalar Simulink measurement output"
+        },
+        {
+          "id": "battery_tap_log_object",
+          "category": "log_object",
+          "passed": true,
+          "observed": "ssc_battery_management_R2019b/V_batt/F90TapVBatt -> f90_xauto_v_batt (Timeseries)",
+          "detail": "full-duration Timeseries log object"
+        },
+        {
+          "id": "alternator_tap_log_object",
+          "category": "log_object",
+          "passed": true,
+          "observed": "ssc_battery_management_R2019b/V_alt/F90TapVAlt -> f90_xauto_v_alt (Timeseries)",
+          "detail": "full-duration Timeseries log object"
+        },
+        {
+          "id": "load_voltage_tap_log_object",
+          "category": "log_object",
+          "passed": true,
+          "observed": "ssc_battery_management_R2019b/V_loads/F90TapVLoads -> f90_xauto_v_loads (Timeseries)",
+          "detail": "full-duration Timeseries log object"
+        },
+        {
+          "id": "load_current_tap_log_object",
+          "category": "log_object",
+          "passed": true,
+          "observed": "ssc_battery_management_R2019b/i_loads/F90TapILoads -> f90_xauto_i_loads (Timeseries)",
+          "detail": "full-duration Timeseries log object"
+        }
+      ],
+      "checked_at": "2026-12-25T12:17:35+08:00"
+    },
+    "compiled": {
+      "schema": "simuverity.formal90.nonfailfast-preflight.v1",
+      "pass": true,
+      "issues": [],
+      "checks": [
+        {
+          "id": "battery_voltage_dimensions_and_type",
+          "category": "compiled_dimensions",
+          "passed": true,
+          "observed": "      Inport: []\n     Outport: [1 1]\n      Enable: []\n     Trigger: []\n       State: []\n       LConn: 4.2760e+03\n       RConn: []\n    Ifaction: []\n       Reset: []\n       Event: []\n\n |       Inport: []\n     Outport: {'double'}\n      Enable: []\n     Trigger: []\n       State: []\n       LConn: 4.2760e+03\n       RConn: []\n    Ifaction: []\n       Reset: []\n       Event: []\n\n",
+          "detail": "compiled dimensions and data type"
+        },
+        {
+          "id": "alternator_voltage_dimensions_and_type",
+          "category": "compiled_dimensions",
+          "passed": true,
+          "observed": "      Inport: []\n     Outport: [1 1]\n      Enable: []\n     Trigger: []\n       State: []\n       LConn: 4.2480e+03\n       RConn: []\n    Ifaction: []\n       Reset: []\n       Event: []\n\n |       Inport: []\n     Outport: {'double'}\n      Enable: []\n     Trigger: []\n       State: []\n       LConn: 4.2480e+03\n       RConn: []\n    Ifaction: []\n       Reset: []\n       Event: []\n\n",
+          "detail": "compiled dimensions and data type"
+        },
+        {
+          "id": "load_voltage_dimensions_and_type",
+          "category": "compiled_dimensions",
+          "passed": true,
+          "observed": "      Inport: []\n     Outport: [1 1]\n      Enable: []\n     Trigger: []\n       State: []\n       LConn: 4.3040e+03\n       RConn: []\n    Ifaction: []\n       Reset: []\n       Event: []\n\n |       Inport: []\n     Outport: {'double'}\n      Enable: []\n     Trigger: []\n       State: []\n       LConn: 4.3040e+03\n       RConn: []\n    Ifaction: []\n       Reset: []\n       Event: []\n\n",
+          "detail": "compiled dimensions and data type"
+        },
+        {
+          "id": "load_current_dimensions_and_type",
+          "category": "compiled_dimensions",
+          "passed": true,
+          "observed": "      Inport: []\n     Outport: [1 1]\n      Enable: []\n     Trigger: []\n       State: []\n       LConn: 4.5170e+03\n       RConn: []\n    Ifaction: []\n       Reset: []\n       Event: []\n\n |       Inport: []\n     Outport: {'double'}\n      Enable: []\n     Trigger: []\n       State: []\n       LConn: 4.5170e+03\n       RConn: []\n    Ifaction: []\n       Reset: []\n       Event: []\n\n",
+          "detail": "compiled dimensions and data type"
+        },
+        {
+          "id": "battery_voltage_not_bus",
+          "category": "bus",
+          "passed": true,
+          "observed": "double",
+          "detail": "required scalar physical measurement, not a bus"
+        },
+        {
+          "id": "alternator_voltage_not_bus",
+          "category": "bus",
+          "passed": true,
+          "observed": "double",
+          "detail": "required scalar physical measurement, not a bus"
+        },
+        {
+          "id": "load_voltage_not_bus",
+          "category": "bus",
+          "passed": true,
+          "observed": "double",
+          "detail": "required scalar physical measurement, not a bus"
+        },
+        {
+          "id": "load_current_not_bus",
+          "category": "bus",
+          "passed": true,
+          "observed": "double",
+          "detail": "required scalar physical measurement, not a bus"
+        }
+      ],
+      "checked_at": "2026-12-25T12:17:53+08:00"
+    }
+  },
+  "static_audit": {
+    "alternator_voltage_feedback": true,
+    "alternator_to_dc_bus": true,
+    "battery_to_dc_bus": true,
+    "load_to_dc_bus": true,
+    "native_dynamic_load_profile": true,
+    "measured_battery_voltage": true,
+    "measured_load_current": true
+  },
+  "scenarios": [
+    {
+      "id": "nominal_dynamic_load",
+      "class": "nominal_dynamic_load",
+      "requested_inputs": {
+        "id": "nominal_dynamic_load",
+        "class": "nominal_dynamic_load",
+        "alternator_selection": 1,
+        "driver_group": 1
+      },
+      "valid": true,
+      "simulation_wall_clock_s": 4.506803125,
+      "metrics": {
+        "all_finite": true,
+        "time_coverage_ratio": 1,
+        "battery_voltage_mean_v": 13.65195886998457,
+        "battery_voltage_tail_mean_v": 13.818065612729347,
+        "battery_voltage_min_v": 12.699689488952396,
+        "battery_voltage_max_v": 14.515162037619147,
+        "alternator_voltage_mean_v": 13.857891385524061,
+        "load_voltage_mean_v": 13.7513210568944,
+        "load_voltage_min_v": 12.3763654339708,
+        "load_voltage_max_v": 14.913502183498011,
+        "load_current_peak_a": 72.9798608452554,
+        "load_current_mean_a": 35.523442876555464,
+        "load_current_std_a": 21.772672652480413,
+        "load_current_shape_signature": -0.019307249035287785,
+        "load_step_recovery_error_v": 0.3345817850267192
+      },
+      "signal_file": "scenario_nominal_dynamic_load_signals.mat",
+      "error": {}
+    },
+    {
+      "id": "accessory_profile_2",
+      "class": "accessory_load_boundary",
+      "requested_inputs": {
+        "id": "accessory_profile_2",
+        "class": "accessory_load_boundary",
+        "alternator_selection": 1,
+        "driver_group": 2
+      },
+      "valid": true,
+      "simulation_wall_clock_s": 2.3605035416666666,
+      "metrics": {
+        "all_finite": true,
+        "time_coverage_ratio": 1,
+        "battery_voltage_mean_v": 13.891076802497675,
+        "battery_voltage_tail_mean_v": 14.160495761485025,
+        "battery_voltage_min_v": 12.786580511268271,
+        "battery_voltage_max_v": 14.515162037619147,
+        "alternator_voltage_mean_v": 14.162281610336585,
+        "load_voltage_mean_v": 14.103562687920814,
+        "load_voltage_min_v": 12.639006138482006,
+        "load_voltage_max_v": 14.913502183498011,
+        "load_current_peak_a": 33.2627544739111,
+        "load_current_mean_a": 19.57297413858959,
+        "load_current_std_a": 7.7412586883975125,
+        "load_current_shape_signature": -0.0011921854883435497,
+        "load_step_recovery_error_v": 0.13582820706565535
+      },
+      "signal_file": "scenario_accessory_profile_2_signals.mat",
+      "error": {}
+    },
+    {
+      "id": "accessory_profile_3",
+      "class": "combined_capacity_load_boundary",
+      "requested_inputs": {
+        "id": "accessory_profile_3",
+        "class": "combined_capacity_load_boundary",
+        "alternator_selection": 2,
+        "driver_group": 3
+      },
+      "valid": true,
+      "simulation_wall_clock_s": 2.3514312083333335,
+      "metrics": {
+        "all_finite": true,
+        "time_coverage_ratio": 1,
+        "battery_voltage_mean_v": 13.69277835888697,
+        "battery_voltage_tail_mean_v": 14.130409200650606,
+        "battery_voltage_min_v": 12.555245364033903,
+        "battery_voltage_max_v": 14.515162037619147,
+        "alternator_voltage_mean_v": 13.896663094538603,
+        "load_voltage_mean_v": 13.789495566415031,
+        "load_voltage_min_v": 12.003501633832865,
+        "load_voltage_max_v": 14.913502183498011,
+        "load_current_peak_a": 69.307303220199813,
+        "load_current_mean_a": 35.72250937453,
+        "load_current_std_a": 22.088851705939135,
+        "load_current_shape_signature": 0.01751058452224695,
+        "load_step_recovery_error_v": 0.14490504526962411
+      },
+      "signal_file": "scenario_accessory_profile_3_signals.mat",
+      "error": {}
+    }
+  ],
+  "errors": {},
+  "runtime": {
+    "generation_run_id": "refexp_f38e4ef013244f",
+    "matlab_release": "2025b",
+    "matlab_pid": 92102,
+    "started_at": "2026-12-25T12:17:12+08:00",
+    "finished_at": "2026-12-25T12:18:26+08:00"
+  },
+  "scenario_diversity_pass": true,
+  "reference_binding_after": "present"
+}

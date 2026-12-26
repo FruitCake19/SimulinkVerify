@@ -1,0 +1,1531 @@
+{
+  "schema": "simuverity.reference-replay-baseline.v1",
+  "task_id": "XBATT-07",
+  "collection": "XBATT",
+  "materialization": "bundled",
+  "reference_model": "XBATT07_reference_harness.slx",
+  "exported_at": "2026-12-25T05:42:33.803181Z",
+  "elapsed_seconds": 1170.79,
+  "status": "SCORED",
+  "reference_G": true,
+  "reference_total": 100.0,
+  "reference_groups": {
+    "A": 1.0,
+    "C": 1.0,
+    "D": 1.0,
+    "M": 1.0,
+    "Q": 1.0,
+    "R": 1.0
+  },
+  "failure_reasons": [],
+  "waveform_csv_count": 150,
+  "waveforms": [
+    {
+      "csv_file": "nominal_standby__log_bms_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal_standby",
+      "signal": "log_bms_state",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "nominal_standby__log_charger_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal_standby",
+      "signal": "log_charger_state",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "nominal_standby__log_inverter_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal_standby",
+      "signal": "log_inverter_state",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "nominal_standby__log_cmd_PosCntctChgrCmd.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal_standby",
+      "signal": "log_cmd_PosCntctChgrCmd",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "nominal_standby__log_cmd_PreChrgRelayChgrCmd.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal_standby",
+      "signal": "log_cmd_PreChrgRelayChgrCmd",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "nominal_standby__log_cmd_NegCntctChgrCmd.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal_standby",
+      "signal": "log_cmd_NegCntctChgrCmd",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "nominal_standby__log_cmd_PosCntctInvtrCmd.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal_standby",
+      "signal": "log_cmd_PosCntctInvtrCmd",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "nominal_standby__log_cmd_PreChrgRelayInvtrCmd.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal_standby",
+      "signal": "log_cmd_PreChrgRelayInvtrCmd",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "nominal_standby__log_cmd_NegCntctInvtrCmd.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal_standby",
+      "signal": "log_cmd_NegCntctInvtrCmd",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "nominal_standby__log_limit_DischargeCurrentLimit.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal_standby",
+      "signal": "log_limit_DischargeCurrentLimit",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "nominal_standby__log_limit_ChargeCurrentLimit.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal_standby",
+      "signal": "log_limit_ChargeCurrentLimit",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "nominal_standby__log_extrema_MinCellVolt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal_standby",
+      "signal": "log_extrema_MinCellVolt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "nominal_standby__log_extrema_MaxCellVolt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal_standby",
+      "signal": "log_extrema_MaxCellVolt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "nominal_standby__log_extrema_MinCellTemp.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal_standby",
+      "signal": "log_extrema_MinCellTemp",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "nominal_standby__log_extrema_MaxCellTemp.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal_standby",
+      "signal": "log_extrema_MaxCellTemp",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "nominal_standby__log_critical_fault.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal_standby",
+      "signal": "log_critical_fault",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "nominal_standby__log_limp_mode.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal_standby",
+      "signal": "log_limp_mode",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "nominal_standby__log_fault_PackOverCurrFlt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal_standby",
+      "signal": "log_fault_PackOverCurrFlt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "nominal_standby__log_fault_CellHighTempFlt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal_standby",
+      "signal": "log_fault_CellHighTempFlt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "nominal_standby__log_fault_CellLowTempFlt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal_standby",
+      "signal": "log_fault_CellLowTempFlt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "nominal_standby__log_fault_VoltSensorFlt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal_standby",
+      "signal": "log_fault_VoltSensorFlt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "nominal_standby__log_fault_CellOverVoltFlt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal_standby",
+      "signal": "log_fault_CellOverVoltFlt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "nominal_standby__log_fault_CellUnderVoltFlt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal_standby",
+      "signal": "log_fault_CellUnderVoltFlt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "nominal_standby__log_fault_ChrgCntctFlt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal_standby",
+      "signal": "log_fault_ChrgCntctFlt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "nominal_standby__log_fault_InvtrCntctFlt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal_standby",
+      "signal": "log_fault_InvtrCntctFlt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "drive_precharge_ready__log_bms_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "drive_precharge_ready",
+      "signal": "log_bms_state",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "drive_precharge_ready__log_charger_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "drive_precharge_ready",
+      "signal": "log_charger_state",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "drive_precharge_ready__log_inverter_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "drive_precharge_ready",
+      "signal": "log_inverter_state",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "drive_precharge_ready__log_cmd_PosCntctChgrCmd.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "drive_precharge_ready",
+      "signal": "log_cmd_PosCntctChgrCmd",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "drive_precharge_ready__log_cmd_PreChrgRelayChgrCmd.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "drive_precharge_ready",
+      "signal": "log_cmd_PreChrgRelayChgrCmd",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "drive_precharge_ready__log_cmd_NegCntctChgrCmd.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "drive_precharge_ready",
+      "signal": "log_cmd_NegCntctChgrCmd",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "drive_precharge_ready__log_cmd_PosCntctInvtrCmd.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "drive_precharge_ready",
+      "signal": "log_cmd_PosCntctInvtrCmd",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "drive_precharge_ready__log_cmd_PreChrgRelayInvtrCmd.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "drive_precharge_ready",
+      "signal": "log_cmd_PreChrgRelayInvtrCmd",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "drive_precharge_ready__log_cmd_NegCntctInvtrCmd.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "drive_precharge_ready",
+      "signal": "log_cmd_NegCntctInvtrCmd",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "drive_precharge_ready__log_limit_DischargeCurrentLimit.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "drive_precharge_ready",
+      "signal": "log_limit_DischargeCurrentLimit",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "drive_precharge_ready__log_limit_ChargeCurrentLimit.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "drive_precharge_ready",
+      "signal": "log_limit_ChargeCurrentLimit",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "drive_precharge_ready__log_extrema_MinCellVolt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "drive_precharge_ready",
+      "signal": "log_extrema_MinCellVolt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "drive_precharge_ready__log_extrema_MaxCellVolt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "drive_precharge_ready",
+      "signal": "log_extrema_MaxCellVolt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "drive_precharge_ready__log_extrema_MinCellTemp.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "drive_precharge_ready",
+      "signal": "log_extrema_MinCellTemp",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "drive_precharge_ready__log_extrema_MaxCellTemp.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "drive_precharge_ready",
+      "signal": "log_extrema_MaxCellTemp",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "drive_precharge_ready__log_critical_fault.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "drive_precharge_ready",
+      "signal": "log_critical_fault",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "drive_precharge_ready__log_limp_mode.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "drive_precharge_ready",
+      "signal": "log_limp_mode",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "drive_precharge_ready__log_fault_PackOverCurrFlt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "drive_precharge_ready",
+      "signal": "log_fault_PackOverCurrFlt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "drive_precharge_ready__log_fault_CellHighTempFlt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "drive_precharge_ready",
+      "signal": "log_fault_CellHighTempFlt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "drive_precharge_ready__log_fault_CellLowTempFlt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "drive_precharge_ready",
+      "signal": "log_fault_CellLowTempFlt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "drive_precharge_ready__log_fault_VoltSensorFlt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "drive_precharge_ready",
+      "signal": "log_fault_VoltSensorFlt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "drive_precharge_ready__log_fault_CellOverVoltFlt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "drive_precharge_ready",
+      "signal": "log_fault_CellOverVoltFlt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "drive_precharge_ready__log_fault_CellUnderVoltFlt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "drive_precharge_ready",
+      "signal": "log_fault_CellUnderVoltFlt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "drive_precharge_ready__log_fault_ChrgCntctFlt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "drive_precharge_ready",
+      "signal": "log_fault_ChrgCntctFlt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "drive_precharge_ready__log_fault_InvtrCntctFlt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "drive_precharge_ready",
+      "signal": "log_fault_InvtrCntctFlt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "drive_precharge_incomplete__log_bms_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "drive_precharge_incomplete",
+      "signal": "log_bms_state",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "drive_precharge_incomplete__log_charger_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "drive_precharge_incomplete",
+      "signal": "log_charger_state",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "drive_precharge_incomplete__log_inverter_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "drive_precharge_incomplete",
+      "signal": "log_inverter_state",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "drive_precharge_incomplete__log_cmd_PosCntctChgrCmd.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "drive_precharge_incomplete",
+      "signal": "log_cmd_PosCntctChgrCmd",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "drive_precharge_incomplete__log_cmd_PreChrgRelayChgrCmd.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "drive_precharge_incomplete",
+      "signal": "log_cmd_PreChrgRelayChgrCmd",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "drive_precharge_incomplete__log_cmd_NegCntctChgrCmd.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "drive_precharge_incomplete",
+      "signal": "log_cmd_NegCntctChgrCmd",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "drive_precharge_incomplete__log_cmd_PosCntctInvtrCmd.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "drive_precharge_incomplete",
+      "signal": "log_cmd_PosCntctInvtrCmd",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "drive_precharge_incomplete__log_cmd_PreChrgRelayInvtrCmd.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "drive_precharge_incomplete",
+      "signal": "log_cmd_PreChrgRelayInvtrCmd",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "drive_precharge_incomplete__log_cmd_NegCntctInvtrCmd.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "drive_precharge_incomplete",
+      "signal": "log_cmd_NegCntctInvtrCmd",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "drive_precharge_incomplete__log_limit_DischargeCurrentLimit.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "drive_precharge_incomplete",
+      "signal": "log_limit_DischargeCurrentLimit",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "drive_precharge_incomplete__log_limit_ChargeCurrentLimit.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "drive_precharge_incomplete",
+      "signal": "log_limit_ChargeCurrentLimit",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "drive_precharge_incomplete__log_extrema_MinCellVolt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "drive_precharge_incomplete",
+      "signal": "log_extrema_MinCellVolt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "drive_precharge_incomplete__log_extrema_MaxCellVolt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "drive_precharge_incomplete",
+      "signal": "log_extrema_MaxCellVolt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "drive_precharge_incomplete__log_extrema_MinCellTemp.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "drive_precharge_incomplete",
+      "signal": "log_extrema_MinCellTemp",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "drive_precharge_incomplete__log_extrema_MaxCellTemp.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "drive_precharge_incomplete",
+      "signal": "log_extrema_MaxCellTemp",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "drive_precharge_incomplete__log_critical_fault.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "drive_precharge_incomplete",
+      "signal": "log_critical_fault",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "drive_precharge_incomplete__log_limp_mode.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "drive_precharge_incomplete",
+      "signal": "log_limp_mode",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "drive_precharge_incomplete__log_fault_PackOverCurrFlt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "drive_precharge_incomplete",
+      "signal": "log_fault_PackOverCurrFlt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "drive_precharge_incomplete__log_fault_CellHighTempFlt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "drive_precharge_incomplete",
+      "signal": "log_fault_CellHighTempFlt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "drive_precharge_incomplete__log_fault_CellLowTempFlt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "drive_precharge_incomplete",
+      "signal": "log_fault_CellLowTempFlt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "drive_precharge_incomplete__log_fault_VoltSensorFlt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "drive_precharge_incomplete",
+      "signal": "log_fault_VoltSensorFlt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "drive_precharge_incomplete__log_fault_CellOverVoltFlt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "drive_precharge_incomplete",
+      "signal": "log_fault_CellOverVoltFlt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "drive_precharge_incomplete__log_fault_CellUnderVoltFlt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "drive_precharge_incomplete",
+      "signal": "log_fault_CellUnderVoltFlt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "drive_precharge_incomplete__log_fault_ChrgCntctFlt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "drive_precharge_incomplete",
+      "signal": "log_fault_ChrgCntctFlt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "drive_precharge_incomplete__log_fault_InvtrCntctFlt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "drive_precharge_incomplete",
+      "signal": "log_fault_InvtrCntctFlt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "charge_precharge_ready__log_bms_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "charge_precharge_ready",
+      "signal": "log_bms_state",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "charge_precharge_ready__log_charger_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "charge_precharge_ready",
+      "signal": "log_charger_state",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "charge_precharge_ready__log_inverter_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "charge_precharge_ready",
+      "signal": "log_inverter_state",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "charge_precharge_ready__log_cmd_PosCntctChgrCmd.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "charge_precharge_ready",
+      "signal": "log_cmd_PosCntctChgrCmd",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "charge_precharge_ready__log_cmd_PreChrgRelayChgrCmd.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "charge_precharge_ready",
+      "signal": "log_cmd_PreChrgRelayChgrCmd",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "charge_precharge_ready__log_cmd_NegCntctChgrCmd.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "charge_precharge_ready",
+      "signal": "log_cmd_NegCntctChgrCmd",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "charge_precharge_ready__log_cmd_PosCntctInvtrCmd.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "charge_precharge_ready",
+      "signal": "log_cmd_PosCntctInvtrCmd",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "charge_precharge_ready__log_cmd_PreChrgRelayInvtrCmd.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "charge_precharge_ready",
+      "signal": "log_cmd_PreChrgRelayInvtrCmd",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "charge_precharge_ready__log_cmd_NegCntctInvtrCmd.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "charge_precharge_ready",
+      "signal": "log_cmd_NegCntctInvtrCmd",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "charge_precharge_ready__log_limit_DischargeCurrentLimit.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "charge_precharge_ready",
+      "signal": "log_limit_DischargeCurrentLimit",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "charge_precharge_ready__log_limit_ChargeCurrentLimit.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "charge_precharge_ready",
+      "signal": "log_limit_ChargeCurrentLimit",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "charge_precharge_ready__log_extrema_MinCellVolt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "charge_precharge_ready",
+      "signal": "log_extrema_MinCellVolt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "charge_precharge_ready__log_extrema_MaxCellVolt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "charge_precharge_ready",
+      "signal": "log_extrema_MaxCellVolt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "charge_precharge_ready__log_extrema_MinCellTemp.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "charge_precharge_ready",
+      "signal": "log_extrema_MinCellTemp",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "charge_precharge_ready__log_extrema_MaxCellTemp.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "charge_precharge_ready",
+      "signal": "log_extrema_MaxCellTemp",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "charge_precharge_ready__log_critical_fault.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "charge_precharge_ready",
+      "signal": "log_critical_fault",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "charge_precharge_ready__log_limp_mode.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "charge_precharge_ready",
+      "signal": "log_limp_mode",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "charge_precharge_ready__log_fault_PackOverCurrFlt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "charge_precharge_ready",
+      "signal": "log_fault_PackOverCurrFlt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "charge_precharge_ready__log_fault_CellHighTempFlt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "charge_precharge_ready",
+      "signal": "log_fault_CellHighTempFlt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "charge_precharge_ready__log_fault_CellLowTempFlt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "charge_precharge_ready",
+      "signal": "log_fault_CellLowTempFlt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "charge_precharge_ready__log_fault_VoltSensorFlt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "charge_precharge_ready",
+      "signal": "log_fault_VoltSensorFlt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "charge_precharge_ready__log_fault_CellOverVoltFlt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "charge_precharge_ready",
+      "signal": "log_fault_CellOverVoltFlt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "charge_precharge_ready__log_fault_CellUnderVoltFlt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "charge_precharge_ready",
+      "signal": "log_fault_CellUnderVoltFlt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "charge_precharge_ready__log_fault_ChrgCntctFlt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "charge_precharge_ready",
+      "signal": "log_fault_ChrgCntctFlt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "charge_precharge_ready__log_fault_InvtrCntctFlt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "charge_precharge_ready",
+      "signal": "log_fault_InvtrCntctFlt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "voltage_temperature_derating__log_bms_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "voltage_temperature_derating",
+      "signal": "log_bms_state",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "voltage_temperature_derating__log_charger_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "voltage_temperature_derating",
+      "signal": "log_charger_state",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "voltage_temperature_derating__log_inverter_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "voltage_temperature_derating",
+      "signal": "log_inverter_state",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "voltage_temperature_derating__log_cmd_PosCntctChgrCmd.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "voltage_temperature_derating",
+      "signal": "log_cmd_PosCntctChgrCmd",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "voltage_temperature_derating__log_cmd_PreChrgRelayChgrCmd.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "voltage_temperature_derating",
+      "signal": "log_cmd_PreChrgRelayChgrCmd",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "voltage_temperature_derating__log_cmd_NegCntctChgrCmd.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "voltage_temperature_derating",
+      "signal": "log_cmd_NegCntctChgrCmd",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "voltage_temperature_derating__log_cmd_PosCntctInvtrCmd.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "voltage_temperature_derating",
+      "signal": "log_cmd_PosCntctInvtrCmd",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "voltage_temperature_derating__log_cmd_PreChrgRelayInvtrCmd.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "voltage_temperature_derating",
+      "signal": "log_cmd_PreChrgRelayInvtrCmd",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "voltage_temperature_derating__log_cmd_NegCntctInvtrCmd.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "voltage_temperature_derating",
+      "signal": "log_cmd_NegCntctInvtrCmd",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "voltage_temperature_derating__log_limit_DischargeCurrentLimit.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "voltage_temperature_derating",
+      "signal": "log_limit_DischargeCurrentLimit",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "voltage_temperature_derating__log_limit_ChargeCurrentLimit.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "voltage_temperature_derating",
+      "signal": "log_limit_ChargeCurrentLimit",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "voltage_temperature_derating__log_extrema_MinCellVolt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "voltage_temperature_derating",
+      "signal": "log_extrema_MinCellVolt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "voltage_temperature_derating__log_extrema_MaxCellVolt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "voltage_temperature_derating",
+      "signal": "log_extrema_MaxCellVolt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "voltage_temperature_derating__log_extrema_MinCellTemp.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "voltage_temperature_derating",
+      "signal": "log_extrema_MinCellTemp",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "voltage_temperature_derating__log_extrema_MaxCellTemp.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "voltage_temperature_derating",
+      "signal": "log_extrema_MaxCellTemp",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "voltage_temperature_derating__log_critical_fault.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "voltage_temperature_derating",
+      "signal": "log_critical_fault",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "voltage_temperature_derating__log_limp_mode.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "voltage_temperature_derating",
+      "signal": "log_limp_mode",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "voltage_temperature_derating__log_fault_PackOverCurrFlt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "voltage_temperature_derating",
+      "signal": "log_fault_PackOverCurrFlt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "voltage_temperature_derating__log_fault_CellHighTempFlt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "voltage_temperature_derating",
+      "signal": "log_fault_CellHighTempFlt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "voltage_temperature_derating__log_fault_CellLowTempFlt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "voltage_temperature_derating",
+      "signal": "log_fault_CellLowTempFlt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "voltage_temperature_derating__log_fault_VoltSensorFlt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "voltage_temperature_derating",
+      "signal": "log_fault_VoltSensorFlt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "voltage_temperature_derating__log_fault_CellOverVoltFlt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "voltage_temperature_derating",
+      "signal": "log_fault_CellOverVoltFlt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "voltage_temperature_derating__log_fault_CellUnderVoltFlt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "voltage_temperature_derating",
+      "signal": "log_fault_CellUnderVoltFlt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "voltage_temperature_derating__log_fault_ChrgCntctFlt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "voltage_temperature_derating",
+      "signal": "log_fault_ChrgCntctFlt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "voltage_temperature_derating__log_fault_InvtrCntctFlt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "voltage_temperature_derating",
+      "signal": "log_fault_InvtrCntctFlt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "overvoltage_overtemperature_fault__log_bms_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "overvoltage_overtemperature_fault",
+      "signal": "log_bms_state",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "overvoltage_overtemperature_fault__log_charger_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "overvoltage_overtemperature_fault",
+      "signal": "log_charger_state",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "overvoltage_overtemperature_fault__log_inverter_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "overvoltage_overtemperature_fault",
+      "signal": "log_inverter_state",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "overvoltage_overtemperature_fault__log_cmd_PosCntctChgrCmd.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "overvoltage_overtemperature_fault",
+      "signal": "log_cmd_PosCntctChgrCmd",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "overvoltage_overtemperature_fault__log_cmd_PreChrgRelayChgrCmd.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "overvoltage_overtemperature_fault",
+      "signal": "log_cmd_PreChrgRelayChgrCmd",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "overvoltage_overtemperature_fault__log_cmd_NegCntctChgrCmd.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "overvoltage_overtemperature_fault",
+      "signal": "log_cmd_NegCntctChgrCmd",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "overvoltage_overtemperature_fault__log_cmd_PosCntctInvtrCmd.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "overvoltage_overtemperature_fault",
+      "signal": "log_cmd_PosCntctInvtrCmd",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "overvoltage_overtemperature_fault__log_cmd_PreChrgRelayInvtrCmd.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "overvoltage_overtemperature_fault",
+      "signal": "log_cmd_PreChrgRelayInvtrCmd",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "overvoltage_overtemperature_fault__log_cmd_NegCntctInvtrCmd.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "overvoltage_overtemperature_fault",
+      "signal": "log_cmd_NegCntctInvtrCmd",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "overvoltage_overtemperature_fault__log_limit_DischargeCurrentLimit.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "overvoltage_overtemperature_fault",
+      "signal": "log_limit_DischargeCurrentLimit",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "overvoltage_overtemperature_fault__log_limit_ChargeCurrentLimit.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "overvoltage_overtemperature_fault",
+      "signal": "log_limit_ChargeCurrentLimit",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "overvoltage_overtemperature_fault__log_extrema_MinCellVolt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "overvoltage_overtemperature_fault",
+      "signal": "log_extrema_MinCellVolt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "overvoltage_overtemperature_fault__log_extrema_MaxCellVolt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "overvoltage_overtemperature_fault",
+      "signal": "log_extrema_MaxCellVolt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "overvoltage_overtemperature_fault__log_extrema_MinCellTemp.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "overvoltage_overtemperature_fault",
+      "signal": "log_extrema_MinCellTemp",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "overvoltage_overtemperature_fault__log_extrema_MaxCellTemp.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "overvoltage_overtemperature_fault",
+      "signal": "log_extrema_MaxCellTemp",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "overvoltage_overtemperature_fault__log_critical_fault.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "overvoltage_overtemperature_fault",
+      "signal": "log_critical_fault",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "overvoltage_overtemperature_fault__log_limp_mode.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "overvoltage_overtemperature_fault",
+      "signal": "log_limp_mode",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "overvoltage_overtemperature_fault__log_fault_PackOverCurrFlt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "overvoltage_overtemperature_fault",
+      "signal": "log_fault_PackOverCurrFlt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "overvoltage_overtemperature_fault__log_fault_CellHighTempFlt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "overvoltage_overtemperature_fault",
+      "signal": "log_fault_CellHighTempFlt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "overvoltage_overtemperature_fault__log_fault_CellLowTempFlt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "overvoltage_overtemperature_fault",
+      "signal": "log_fault_CellLowTempFlt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "overvoltage_overtemperature_fault__log_fault_VoltSensorFlt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "overvoltage_overtemperature_fault",
+      "signal": "log_fault_VoltSensorFlt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "overvoltage_overtemperature_fault__log_fault_CellOverVoltFlt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "overvoltage_overtemperature_fault",
+      "signal": "log_fault_CellOverVoltFlt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "overvoltage_overtemperature_fault__log_fault_CellUnderVoltFlt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "overvoltage_overtemperature_fault",
+      "signal": "log_fault_CellUnderVoltFlt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "overvoltage_overtemperature_fault__log_fault_ChrgCntctFlt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "overvoltage_overtemperature_fault",
+      "signal": "log_fault_ChrgCntctFlt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    },
+    {
+      "csv_file": "overvoltage_overtemperature_fault__log_fault_InvtrCntctFlt.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "overvoltage_overtemperature_fault",
+      "signal": "log_fault_InvtrCntctFlt",
+      "rows": 251,
+      "channels": 1,
+      "t_start": 0.0,
+      "t_end": 25.0
+    }
+  ],
+  "portable_files": {
+    "evaluation_result": "evaluation_result.json",
+    "evidence": "evidence.json",
+    "official_scenarios": "official_scenarios.json",
+    "public_spec": "public_spec.json",
+    "waveforms_dir": "waveforms"
+  }
+}

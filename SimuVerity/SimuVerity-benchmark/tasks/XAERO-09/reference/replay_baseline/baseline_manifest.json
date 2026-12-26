@@ -1,0 +1,25 @@
+{
+  "schema": "simuverity.reference-replay-baseline.v1",
+  "task_id": "XAERO-09",
+  "collection": "XAERO",
+  "materialization": "local_importer",
+  "reference_model": "aero_dap3dof.slx",
+  "exported_at": "2026-12-25T06:47:20.110054Z",
+  "elapsed_seconds": 129.8,
+  "status": "CANDIDATE_CLOSURE_FAILED",
+  "reference_G": null,
+  "reference_total": null,
+  "reference_groups": {},
+  "failure_reasons": [
+    "CANDIDATE_CLEAN_REPLAY_FAILED:MATLAB:MException:MultipleErrors"
+  ],
+  "waveform_csv_count": 0,
+  "waveforms": [],
+  "portable_files": {
+    "evaluation_result": "evaluation_result.json",
+    "evidence": "",
+    "official_scenarios": "official_scenarios.json",
+    "public_spec": "public_spec.json",
+    "waveforms_dir": ""
+  }
+}

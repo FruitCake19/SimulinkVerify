@@ -1,0 +1,331 @@
+{
+  "schema": "simuverity.reference-replay-baseline.v1",
+  "task_id": "XBATT-08",
+  "collection": "XBATT",
+  "materialization": "local_importer",
+  "reference_model": "KineticEnergyRecovery.slx",
+  "exported_at": "2026-12-25T06:55:42.573152Z",
+  "elapsed_seconds": 206.29,
+  "status": "SCORED",
+  "reference_G": true,
+  "reference_total": 95.629870053,
+  "reference_groups": {
+    "A": 0.9659275403600001,
+    "C": 0.94829486394,
+    "D": 0.9467411558800001,
+    "M": 0.9488739062,
+    "Q": 1.0,
+    "R": 0.93418947783
+  },
+  "failure_reasons": [],
+  "waveform_csv_count": 30,
+  "waveforms": [
+    {
+      "csv_file": "baseline_all__vehicle_speed.csv",
+      "source_mat": "baseline_all.mat",
+      "scenario": "baseline_all",
+      "signal": "vehicle_speed",
+      "rows": 10835,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 94.75
+    },
+    {
+      "csv_file": "baseline_all__traction.csv",
+      "source_mat": "baseline_all.mat",
+      "scenario": "baseline_all",
+      "signal": "traction",
+      "rows": 10835,
+      "channels": 3,
+      "t_start": 0,
+      "t_end": 94.75
+    },
+    {
+      "csv_file": "baseline_all__storage_voltage.csv",
+      "source_mat": "baseline_all.mat",
+      "scenario": "baseline_all",
+      "signal": "storage_voltage",
+      "rows": 10835,
+      "channels": 3,
+      "t_start": 0,
+      "t_end": 94.75
+    },
+    {
+      "csv_file": "baseline_all__storage_current.csv",
+      "source_mat": "baseline_all.mat",
+      "scenario": "baseline_all",
+      "signal": "storage_current",
+      "rows": 10835,
+      "channels": 2,
+      "t_start": 0,
+      "t_end": 94.75
+    },
+    {
+      "csv_file": "baseline_all__storage_power.csv",
+      "source_mat": "baseline_all.mat",
+      "scenario": "baseline_all",
+      "signal": "storage_power",
+      "rows": 10835,
+      "channels": 2,
+      "t_start": 0,
+      "t_end": 94.75
+    },
+    {
+      "csv_file": "heavy_battery_selected__vehicle_speed.csv",
+      "source_mat": "heavy_battery_selected.mat",
+      "scenario": "heavy_battery_selected",
+      "signal": "vehicle_speed",
+      "rows": 11828,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 95.04
+    },
+    {
+      "csv_file": "heavy_battery_selected__traction.csv",
+      "source_mat": "heavy_battery_selected.mat",
+      "scenario": "heavy_battery_selected",
+      "signal": "traction",
+      "rows": 11828,
+      "channels": 3,
+      "t_start": 0,
+      "t_end": 95.04
+    },
+    {
+      "csv_file": "heavy_battery_selected__storage_voltage.csv",
+      "source_mat": "heavy_battery_selected.mat",
+      "scenario": "heavy_battery_selected",
+      "signal": "storage_voltage",
+      "rows": 11828,
+      "channels": 3,
+      "t_start": 0,
+      "t_end": 95.04
+    },
+    {
+      "csv_file": "heavy_battery_selected__storage_current.csv",
+      "source_mat": "heavy_battery_selected.mat",
+      "scenario": "heavy_battery_selected",
+      "signal": "storage_current",
+      "rows": 11828,
+      "channels": 2,
+      "t_start": 0,
+      "t_end": 95.04
+    },
+    {
+      "csv_file": "heavy_battery_selected__storage_power.csv",
+      "source_mat": "heavy_battery_selected.mat",
+      "scenario": "heavy_battery_selected",
+      "signal": "storage_power",
+      "rows": 11828,
+      "channels": 2,
+      "t_start": 0,
+      "t_end": 95.04
+    },
+    {
+      "csv_file": "heavy_ultracap_all__vehicle_speed.csv",
+      "source_mat": "heavy_ultracap_all.mat",
+      "scenario": "heavy_ultracap_all",
+      "signal": "vehicle_speed",
+      "rows": 10956,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 94.64
+    },
+    {
+      "csv_file": "heavy_ultracap_all__traction.csv",
+      "source_mat": "heavy_ultracap_all.mat",
+      "scenario": "heavy_ultracap_all",
+      "signal": "traction",
+      "rows": 10956,
+      "channels": 3,
+      "t_start": 0,
+      "t_end": 94.64
+    },
+    {
+      "csv_file": "heavy_ultracap_all__storage_voltage.csv",
+      "source_mat": "heavy_ultracap_all.mat",
+      "scenario": "heavy_ultracap_all",
+      "signal": "storage_voltage",
+      "rows": 10956,
+      "channels": 3,
+      "t_start": 0,
+      "t_end": 94.64
+    },
+    {
+      "csv_file": "heavy_ultracap_all__storage_current.csv",
+      "source_mat": "heavy_ultracap_all.mat",
+      "scenario": "heavy_ultracap_all",
+      "signal": "storage_current",
+      "rows": 10956,
+      "channels": 2,
+      "t_start": 0,
+      "t_end": 94.64
+    },
+    {
+      "csv_file": "heavy_ultracap_all__storage_power.csv",
+      "source_mat": "heavy_ultracap_all.mat",
+      "scenario": "heavy_ultracap_all",
+      "signal": "storage_power",
+      "rows": 10956,
+      "channels": 2,
+      "t_start": 0,
+      "t_end": 94.64
+    },
+    {
+      "csv_file": "light_battery_selected__vehicle_speed.csv",
+      "source_mat": "light_battery_selected.mat",
+      "scenario": "light_battery_selected",
+      "signal": "vehicle_speed",
+      "rows": 11092,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 94.94
+    },
+    {
+      "csv_file": "light_battery_selected__traction.csv",
+      "source_mat": "light_battery_selected.mat",
+      "scenario": "light_battery_selected",
+      "signal": "traction",
+      "rows": 11092,
+      "channels": 3,
+      "t_start": 0,
+      "t_end": 94.94
+    },
+    {
+      "csv_file": "light_battery_selected__storage_voltage.csv",
+      "source_mat": "light_battery_selected.mat",
+      "scenario": "light_battery_selected",
+      "signal": "storage_voltage",
+      "rows": 11092,
+      "channels": 3,
+      "t_start": 0,
+      "t_end": 94.94
+    },
+    {
+      "csv_file": "light_battery_selected__storage_current.csv",
+      "source_mat": "light_battery_selected.mat",
+      "scenario": "light_battery_selected",
+      "signal": "storage_current",
+      "rows": 11092,
+      "channels": 2,
+      "t_start": 0,
+      "t_end": 94.94
+    },
+    {
+      "csv_file": "light_battery_selected__storage_power.csv",
+      "source_mat": "light_battery_selected.mat",
+      "scenario": "light_battery_selected",
+      "signal": "storage_power",
+      "rows": 11092,
+      "channels": 2,
+      "t_start": 0,
+      "t_end": 94.94
+    },
+    {
+      "csv_file": "light_ultracap_all__vehicle_speed.csv",
+      "source_mat": "light_ultracap_all.mat",
+      "scenario": "light_ultracap_all",
+      "signal": "vehicle_speed",
+      "rows": 10693,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 95.02
+    },
+    {
+      "csv_file": "light_ultracap_all__traction.csv",
+      "source_mat": "light_ultracap_all.mat",
+      "scenario": "light_ultracap_all",
+      "signal": "traction",
+      "rows": 10693,
+      "channels": 3,
+      "t_start": 0,
+      "t_end": 95.02
+    },
+    {
+      "csv_file": "light_ultracap_all__storage_voltage.csv",
+      "source_mat": "light_ultracap_all.mat",
+      "scenario": "light_ultracap_all",
+      "signal": "storage_voltage",
+      "rows": 10693,
+      "channels": 3,
+      "t_start": 0,
+      "t_end": 95.02
+    },
+    {
+      "csv_file": "light_ultracap_all__storage_current.csv",
+      "source_mat": "light_ultracap_all.mat",
+      "scenario": "light_ultracap_all",
+      "signal": "storage_current",
+      "rows": 10693,
+      "channels": 2,
+      "t_start": 0,
+      "t_end": 95.02
+    },
+    {
+      "csv_file": "light_ultracap_all__storage_power.csv",
+      "source_mat": "light_ultracap_all.mat",
+      "scenario": "light_ultracap_all",
+      "signal": "storage_power",
+      "rows": 10693,
+      "channels": 2,
+      "t_start": 0,
+      "t_end": 95.02
+    },
+    {
+      "csv_file": "selected_default__vehicle_speed.csv",
+      "source_mat": "selected_default.mat",
+      "scenario": "selected_default",
+      "signal": "vehicle_speed",
+      "rows": 11756,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 94.95
+    },
+    {
+      "csv_file": "selected_default__traction.csv",
+      "source_mat": "selected_default.mat",
+      "scenario": "selected_default",
+      "signal": "traction",
+      "rows": 11756,
+      "channels": 3,
+      "t_start": 0,
+      "t_end": 94.95
+    },
+    {
+      "csv_file": "selected_default__storage_voltage.csv",
+      "source_mat": "selected_default.mat",
+      "scenario": "selected_default",
+      "signal": "storage_voltage",
+      "rows": 11756,
+      "channels": 3,
+      "t_start": 0,
+      "t_end": 94.95
+    },
+    {
+      "csv_file": "selected_default__storage_current.csv",
+      "source_mat": "selected_default.mat",
+      "scenario": "selected_default",
+      "signal": "storage_current",
+      "rows": 11756,
+      "channels": 2,
+      "t_start": 0,
+      "t_end": 94.95
+    },
+    {
+      "csv_file": "selected_default__storage_power.csv",
+      "source_mat": "selected_default.mat",
+      "scenario": "selected_default",
+      "signal": "storage_power",
+      "rows": 11756,
+      "channels": 2,
+      "t_start": 0,
+      "t_end": 94.95
+    }
+  ],
+  "portable_files": {
+    "evaluation_result": "evaluation_result.json",
+    "evidence": "evidence.json",
+    "official_scenarios": "official_scenarios.json",
+    "public_spec": "public_spec.json",
+    "waveforms_dir": "waveforms"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schema": "simuverity.reference-replay-baseline.v1",
+  "task_id": "XAERO-03",
+  "collection": "XAERO",
+  "materialization": "bundled",
+  "reference_model": "XAERO03_reference.slx",
+  "exported_at": "2026-12-25T04:13:42.096364Z",
+  "elapsed_seconds": 133.81,
+  "status": "SCORED",
+  "reference_G": true,
+  "reference_total": 90.1877765233406,
+  "reference_groups": {
+    "A": 0.9619963431858365,
+    "Q": 0.8599999999999999,
+    "M": 0.8873335882137879,
+    "R": 0.7741277865217647,
+    "D": 1.0
+  },
+  "failure_reasons": [
+    "ACTUATOR_SATURATION_SUSTAINED"
+  ],
+  "waveform_csv_count": 0,
+  "waveforms": [],
+  "portable_files": {
+    "evaluation_result": "evaluation_result.json",
+    "evidence": "evidence.json",
+    "official_scenarios": "official_scenarios.json",
+    "public_spec": "public_spec.json",
+    "waveforms_dir": ""
+  }
+}

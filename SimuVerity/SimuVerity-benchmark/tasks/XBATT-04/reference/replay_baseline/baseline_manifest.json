@@ -1,0 +1,25 @@
+{
+  "schema": "simuverity.reference-replay-baseline.v1",
+  "task_id": "XBATT-04",
+  "collection": "XBATT",
+  "materialization": "bundled",
+  "reference_model": "Simscape-Battery-Library/Examples/viaMatlabCode/TSPMeA_Cycling.slx",
+  "exported_at": "2026-12-25T05:24:52.790783Z",
+  "elapsed_seconds": 979.84,
+  "status": "CANDIDATE_TIMEOUT",
+  "reference_G": null,
+  "reference_total": null,
+  "reference_groups": {},
+  "failure_reasons": [
+    "NOMINAL_SIMULATION_EXCEEDED_TIMEOUT"
+  ],
+  "waveform_csv_count": 0,
+  "waveforms": [],
+  "portable_files": {
+    "evaluation_result": "evaluation_result.json",
+    "evidence": "",
+    "official_scenarios": "official_scenarios.json",
+    "public_spec": "public_spec.json",
+    "waveforms_dir": ""
+  }
+}

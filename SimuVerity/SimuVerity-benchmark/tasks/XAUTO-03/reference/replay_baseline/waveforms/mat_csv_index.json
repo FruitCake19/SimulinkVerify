@@ -1,0 +1,122 @@
+[
+  {
+    "csv_file": "scenario_accessory_profile_2_signals__payload_f90_xauto_v_alt.csv",
+    "source_mat": "scenario_accessory_profile_2_signals.mat",
+    "scenario": "scenario_accessory_profile_2_signals",
+    "signal": "payload_f90_xauto_v_alt",
+    "rows": 1705,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 90
+  },
+  {
+    "csv_file": "scenario_accessory_profile_2_signals__payload_f90_xauto_v_batt.csv",
+    "source_mat": "scenario_accessory_profile_2_signals.mat",
+    "scenario": "scenario_accessory_profile_2_signals",
+    "signal": "payload_f90_xauto_v_batt",
+    "rows": 1705,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 90
+  },
+  {
+    "csv_file": "scenario_accessory_profile_2_signals__payload_f90_xauto_v_loads.csv",
+    "source_mat": "scenario_accessory_profile_2_signals.mat",
+    "scenario": "scenario_accessory_profile_2_signals",
+    "signal": "payload_f90_xauto_v_loads",
+    "rows": 1705,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 90
+  },
+  {
+    "csv_file": "scenario_accessory_profile_2_signals__payload_f90_xauto_i_loads.csv",
+    "source_mat": "scenario_accessory_profile_2_signals.mat",
+    "scenario": "scenario_accessory_profile_2_signals",
+    "signal": "payload_f90_xauto_i_loads",
+    "rows": 1705,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 90
+  },
+  {
+    "csv_file": "scenario_accessory_profile_3_signals__payload_f90_xauto_v_alt.csv",
+    "source_mat": "scenario_accessory_profile_3_signals.mat",
+    "scenario": "scenario_accessory_profile_3_signals",
+    "signal": "payload_f90_xauto_v_alt",
+    "rows": 1827,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 90
+  },
+  {
+    "csv_file": "scenario_accessory_profile_3_signals__payload_f90_xauto_v_batt.csv",
+    "source_mat": "scenario_accessory_profile_3_signals.mat",
+    "scenario": "scenario_accessory_profile_3_signals",
+    "signal": "payload_f90_xauto_v_batt",
+    "rows": 1827,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 90
+  },
+  {
+    "csv_file": "scenario_accessory_profile_3_signals__payload_f90_xauto_v_loads.csv",
+    "source_mat": "scenario_accessory_profile_3_signals.mat",
+    "scenario": "scenario_accessory_profile_3_signals",
+    "signal": "payload_f90_xauto_v_loads",
+    "rows": 1827,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 90
+  },
+  {
+    "csv_file": "scenario_accessory_profile_3_signals__payload_f90_xauto_i_loads.csv",
+    "source_mat": "scenario_accessory_profile_3_signals.mat",
+    "scenario": "scenario_accessory_profile_3_signals",
+    "signal": "payload_f90_xauto_i_loads",
+    "rows": 1827,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 90
+  },
+  {
+    "csv_file": "scenario_nominal_dynamic_load_signals__payload_f90_xauto_v_alt.csv",
+    "source_mat": "scenario_nominal_dynamic_load_signals.mat",
+    "scenario": "scenario_nominal_dynamic_load_signals",
+    "signal": "payload_f90_xauto_v_alt",
+    "rows": 1972,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 90
+  },
+  {
+    "csv_file": "scenario_nominal_dynamic_load_signals__payload_f90_xauto_v_batt.csv",
+    "source_mat": "scenario_nominal_dynamic_load_signals.mat",
+    "scenario": "scenario_nominal_dynamic_load_signals",
+    "signal": "payload_f90_xauto_v_batt",
+    "rows": 1972,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 90
+  },
+  {
+    "csv_file": "scenario_nominal_dynamic_load_signals__payload_f90_xauto_v_loads.csv",
+    "source_mat": "scenario_nominal_dynamic_load_signals.mat",
+    "scenario": "scenario_nominal_dynamic_load_signals",
+    "signal": "payload_f90_xauto_v_loads",
+    "rows": 1972,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 90
+  },
+  {
+    "csv_file": "scenario_nominal_dynamic_load_signals__payload_f90_xauto_i_loads.csv",
+    "source_mat": "scenario_nominal_dynamic_load_signals.mat",
+    "scenario": "scenario_nominal_dynamic_load_signals",
+    "signal": "payload_f90_xauto_i_loads",
+    "rows": 1972,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 90
+  }
+]

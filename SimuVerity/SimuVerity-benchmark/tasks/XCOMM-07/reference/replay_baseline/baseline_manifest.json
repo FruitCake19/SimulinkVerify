@@ -1,0 +1,25 @@
+{
+  "schema": "simuverity.reference-replay-baseline.v1",
+  "task_id": "XCOMM-07",
+  "collection": "XCOMM",
+  "materialization": "local_importer",
+  "reference_model": "wlanhdlReceiver.slx",
+  "exported_at": "2026-12-25T07:05:38.002932Z",
+  "elapsed_seconds": 47.52,
+  "status": "EVALUATION_INFRA_ERROR",
+  "reference_G": null,
+  "reference_total": null,
+  "reference_groups": {},
+  "failure_reasons": [
+    "REFERENCE_SETUP_FAILED:SimuVerity:ReferenceSetup:ExecutionFailed"
+  ],
+  "waveform_csv_count": 0,
+  "waveforms": [],
+  "portable_files": {
+    "evaluation_result": "evaluation_result.json",
+    "evidence": "",
+    "official_scenarios": "official_scenarios.json",
+    "public_spec": "public_spec.json",
+    "waveforms_dir": ""
+  }
+}

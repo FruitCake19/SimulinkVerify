@@ -1,0 +1,29 @@
+{
+  "schema": "simuverity.reference-replay-baseline.v1",
+  "task_id": "XCOMM-02",
+  "collection": "XCOMM",
+  "materialization": "bundled",
+  "reference_model": "mvdr_4x4/mvdr_4x4_partial_systolic.slx",
+  "exported_at": "2026-12-25T06:12:29.363168Z",
+  "elapsed_seconds": 1795.55,
+  "status": "SCORED",
+  "reference_G": true,
+  "reference_total": 97.41184091588103,
+  "reference_groups": {
+    "A": 1.0,
+    "Q": 0.9670964684689458,
+    "M": 0.9623961587475511,
+    "R": 0.9526329189002041,
+    "D": 1.0
+  },
+  "failure_reasons": [],
+  "waveform_csv_count": 0,
+  "waveforms": [],
+  "portable_files": {
+    "evaluation_result": "evaluation_result.json",
+    "evidence": "evidence.json",
+    "official_scenarios": "official_scenarios.json",
+    "public_spec": "public_spec.json",
+    "waveforms_dir": ""
+  }
+}

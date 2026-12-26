@@ -1,0 +1,162 @@
+[
+  {
+    "csv_file": "candidate_measurement_pack_1__voltage_command_dq_V.csv",
+    "source_mat": "candidate_measurement_pack.mat",
+    "scenario": "candidate_measurement_pack_1",
+    "signal": "voltage_command_dq_V",
+    "rows": 1201,
+    "channels": 2,
+    "t_start": 0,
+    "t_end": 3
+  },
+  {
+    "csv_file": "candidate_measurement_pack_1__measured_electrical_state.csv",
+    "source_mat": "candidate_measurement_pack.mat",
+    "scenario": "candidate_measurement_pack_1",
+    "signal": "measured_electrical_state",
+    "rows": 1201,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 3
+  },
+  {
+    "csv_file": "candidate_measurement_pack_2__voltage_command_dq_V.csv",
+    "source_mat": "candidate_measurement_pack.mat",
+    "scenario": "candidate_measurement_pack_2",
+    "signal": "voltage_command_dq_V",
+    "rows": 1201,
+    "channels": 2,
+    "t_start": 0,
+    "t_end": 3
+  },
+  {
+    "csv_file": "candidate_measurement_pack_2__measured_electrical_state.csv",
+    "source_mat": "candidate_measurement_pack.mat",
+    "scenario": "candidate_measurement_pack_2",
+    "signal": "measured_electrical_state",
+    "rows": 1201,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 3
+  },
+  {
+    "csv_file": "candidate_measurement_pack_3__voltage_command_dq_V.csv",
+    "source_mat": "candidate_measurement_pack.mat",
+    "scenario": "candidate_measurement_pack_3",
+    "signal": "voltage_command_dq_V",
+    "rows": 1201,
+    "channels": 2,
+    "t_start": 0,
+    "t_end": 3
+  },
+  {
+    "csv_file": "candidate_measurement_pack_3__measured_electrical_state.csv",
+    "source_mat": "candidate_measurement_pack.mat",
+    "scenario": "candidate_measurement_pack_3",
+    "signal": "measured_electrical_state",
+    "rows": 1201,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 3
+  },
+  {
+    "csv_file": "candidate_measurement_pack_4__voltage_command_dq_V.csv",
+    "source_mat": "candidate_measurement_pack.mat",
+    "scenario": "candidate_measurement_pack_4",
+    "signal": "voltage_command_dq_V",
+    "rows": 1201,
+    "channels": 2,
+    "t_start": 0,
+    "t_end": 3
+  },
+  {
+    "csv_file": "candidate_measurement_pack_4__measured_electrical_state.csv",
+    "source_mat": "candidate_measurement_pack.mat",
+    "scenario": "candidate_measurement_pack_4",
+    "signal": "measured_electrical_state",
+    "rows": 1201,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 3
+  },
+  {
+    "csv_file": "pmsm_measurement_experiments_1__voltage_command_dq_V.csv",
+    "source_mat": "pmsm_measurement_experiments.mat",
+    "scenario": "pmsm_measurement_experiments_1",
+    "signal": "voltage_command_dq_V",
+    "rows": 1201,
+    "channels": 2,
+    "t_start": 0,
+    "t_end": 3
+  },
+  {
+    "csv_file": "pmsm_measurement_experiments_1__measured_electrical_state.csv",
+    "source_mat": "pmsm_measurement_experiments.mat",
+    "scenario": "pmsm_measurement_experiments_1",
+    "signal": "measured_electrical_state",
+    "rows": 1201,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 3
+  },
+  {
+    "csv_file": "pmsm_measurement_experiments_2__voltage_command_dq_V.csv",
+    "source_mat": "pmsm_measurement_experiments.mat",
+    "scenario": "pmsm_measurement_experiments_2",
+    "signal": "voltage_command_dq_V",
+    "rows": 1201,
+    "channels": 2,
+    "t_start": 0,
+    "t_end": 3
+  },
+  {
+    "csv_file": "pmsm_measurement_experiments_2__measured_electrical_state.csv",
+    "source_mat": "pmsm_measurement_experiments.mat",
+    "scenario": "pmsm_measurement_experiments_2",
+    "signal": "measured_electrical_state",
+    "rows": 1201,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 3
+  },
+  {
+    "csv_file": "pmsm_measurement_experiments_3__voltage_command_dq_V.csv",
+    "source_mat": "pmsm_measurement_experiments.mat",
+    "scenario": "pmsm_measurement_experiments_3",
+    "signal": "voltage_command_dq_V",
+    "rows": 1201,
+    "channels": 2,
+    "t_start": 0,
+    "t_end": 3
+  },
+  {
+    "csv_file": "pmsm_measurement_experiments_3__measured_electrical_state.csv",
+    "source_mat": "pmsm_measurement_experiments.mat",
+    "scenario": "pmsm_measurement_experiments_3",
+    "signal": "measured_electrical_state",
+    "rows": 1201,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 3
+  },
+  {
+    "csv_file": "pmsm_measurement_experiments_4__voltage_command_dq_V.csv",
+    "source_mat": "pmsm_measurement_experiments.mat",
+    "scenario": "pmsm_measurement_experiments_4",
+    "signal": "voltage_command_dq_V",
+    "rows": 1201,
+    "channels": 2,
+    "t_start": 0,
+    "t_end": 3
+  },
+  {
+    "csv_file": "pmsm_measurement_experiments_4__measured_electrical_state.csv",
+    "source_mat": "pmsm_measurement_experiments.mat",
+    "scenario": "pmsm_measurement_experiments_4",
+    "signal": "measured_electrical_state",
+    "rows": 1201,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 3
+  }
+]

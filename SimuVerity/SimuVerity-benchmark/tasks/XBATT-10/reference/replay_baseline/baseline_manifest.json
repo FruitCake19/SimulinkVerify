@@ -1,0 +1,271 @@
+{
+  "schema": "simuverity.reference-replay-baseline.v1",
+  "task_id": "XBATT-10",
+  "collection": "XBATT",
+  "materialization": "bundled",
+  "reference_model": "Simulink Vehicle Model/EV_Truck_Model.slx",
+  "exported_at": "2026-12-25T06:06:59.430919Z",
+  "elapsed_seconds": 2583.58,
+  "status": "SCORED",
+  "reference_G": true,
+  "reference_total": 100.0,
+  "reference_groups": {
+    "A": 1.0,
+    "C": 1.0,
+    "D": 1.0,
+    "M": 1.0,
+    "Q": 1.0,
+    "R": 1.0
+  },
+  "failure_reasons": [],
+  "waveform_csv_count": 24,
+  "waveforms": [
+    {
+      "csv_file": "baseline__vehicle.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "baseline",
+      "signal": "vehicle",
+      "rows": 121,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 12.0
+    },
+    {
+      "csv_file": "baseline__motor.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "baseline",
+      "signal": "motor",
+      "rows": 121,
+      "channels": 3,
+      "t_start": 0.0,
+      "t_end": 12.0
+    },
+    {
+      "csv_file": "baseline__battery.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "baseline",
+      "signal": "battery",
+      "rows": 121,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 12.0
+    },
+    {
+      "csv_file": "baseline__controls.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "baseline",
+      "signal": "controls",
+      "rows": 121,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 12.0
+    },
+    {
+      "csv_file": "heavy_mass__vehicle.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "heavy_mass",
+      "signal": "vehicle",
+      "rows": 121,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 12.0
+    },
+    {
+      "csv_file": "heavy_mass__motor.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "heavy_mass",
+      "signal": "motor",
+      "rows": 121,
+      "channels": 3,
+      "t_start": 0.0,
+      "t_end": 12.0
+    },
+    {
+      "csv_file": "heavy_mass__battery.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "heavy_mass",
+      "signal": "battery",
+      "rows": 121,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 12.0
+    },
+    {
+      "csv_file": "heavy_mass__controls.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "heavy_mass",
+      "signal": "controls",
+      "rows": 121,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 12.0
+    },
+    {
+      "csv_file": "low_soc__vehicle.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "low_soc",
+      "signal": "vehicle",
+      "rows": 121,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 12.0
+    },
+    {
+      "csv_file": "low_soc__motor.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "low_soc",
+      "signal": "motor",
+      "rows": 121,
+      "channels": 3,
+      "t_start": 0.0,
+      "t_end": 12.0
+    },
+    {
+      "csv_file": "low_soc__battery.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "low_soc",
+      "signal": "battery",
+      "rows": 121,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 12.0
+    },
+    {
+      "csv_file": "low_soc__controls.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "low_soc",
+      "signal": "controls",
+      "rows": 121,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 12.0
+    },
+    {
+      "csv_file": "low_power_heavy__vehicle.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "low_power_heavy",
+      "signal": "vehicle",
+      "rows": 121,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 12.0
+    },
+    {
+      "csv_file": "low_power_heavy__motor.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "low_power_heavy",
+      "signal": "motor",
+      "rows": 121,
+      "channels": 3,
+      "t_start": 0.0,
+      "t_end": 12.0
+    },
+    {
+      "csv_file": "low_power_heavy__battery.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "low_power_heavy",
+      "signal": "battery",
+      "rows": 121,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 12.0
+    },
+    {
+      "csv_file": "low_power_heavy__controls.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "low_power_heavy",
+      "signal": "controls",
+      "rows": 121,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 12.0
+    },
+    {
+      "csv_file": "high_power_heavy__vehicle.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "high_power_heavy",
+      "signal": "vehicle",
+      "rows": 121,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 12.0
+    },
+    {
+      "csv_file": "high_power_heavy__motor.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "high_power_heavy",
+      "signal": "motor",
+      "rows": 121,
+      "channels": 3,
+      "t_start": 0.0,
+      "t_end": 12.0
+    },
+    {
+      "csv_file": "high_power_heavy__battery.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "high_power_heavy",
+      "signal": "battery",
+      "rows": 121,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 12.0
+    },
+    {
+      "csv_file": "high_power_heavy__controls.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "high_power_heavy",
+      "signal": "controls",
+      "rows": 121,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 12.0
+    },
+    {
+      "csv_file": "regen_off__vehicle.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "regen_off",
+      "signal": "vehicle",
+      "rows": 121,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 12.0
+    },
+    {
+      "csv_file": "regen_off__motor.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "regen_off",
+      "signal": "motor",
+      "rows": 121,
+      "channels": 3,
+      "t_start": 0.0,
+      "t_end": 12.0
+    },
+    {
+      "csv_file": "regen_off__battery.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "regen_off",
+      "signal": "battery",
+      "rows": 121,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 12.0
+    },
+    {
+      "csv_file": "regen_off__controls.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "regen_off",
+      "signal": "controls",
+      "rows": 121,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 12.0
+    }
+  ],
+  "portable_files": {
+    "evaluation_result": "evaluation_result.json",
+    "evidence": "evidence.json",
+    "official_scenarios": "official_scenarios.json",
+    "public_spec": "public_spec.json",
+    "waveforms_dir": "waveforms"
+  }
+}

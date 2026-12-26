@@ -1,0 +1,25 @@
+{
+  "schema": "simuverity.reference-replay-baseline.v1",
+  "task_id": "XCOMM-04",
+  "collection": "XCOMM",
+  "materialization": "local_importer",
+  "reference_model": "HDLDPDwithLMSCoeffExample.slx",
+  "exported_at": "2026-12-25T07:15:13.393875Z",
+  "elapsed_seconds": 1146.11,
+  "status": "CANDIDATE_TIMEOUT",
+  "reference_G": null,
+  "reference_total": null,
+  "reference_groups": {},
+  "failure_reasons": [
+    "NOMINAL_SIMULATION_EXCEEDED_TIMEOUT"
+  ],
+  "waveform_csv_count": 0,
+  "waveforms": [],
+  "portable_files": {
+    "evaluation_result": "evaluation_result.json",
+    "evidence": "",
+    "official_scenarios": "official_scenarios.json",
+    "public_spec": "public_spec.json",
+    "waveforms_dir": ""
+  }
+}

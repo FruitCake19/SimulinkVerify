@@ -1,0 +1,452 @@
+[
+  {
+    "csv_file": "nominal__beat_signal.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "nominal",
+    "signal": "beat_signal",
+    "rows": 16001,
+    "channels": 2,
+    "t_start": 0,
+    "t_end": 0.16
+  },
+  {
+    "csv_file": "nominal__detections.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "nominal",
+    "signal": "detections",
+    "rows": 16001,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 0.16
+  },
+  {
+    "csv_file": "nominal__receiver_status.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "nominal",
+    "signal": "receiver_status",
+    "rows": 16001,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 0.16
+  },
+  {
+    "csv_file": "low_snr_strong_clutter__beat_signal.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "low_snr_strong_clutter",
+    "signal": "beat_signal",
+    "rows": 16001,
+    "channels": 2,
+    "t_start": 0,
+    "t_end": 0.16
+  },
+  {
+    "csv_file": "low_snr_strong_clutter__detections.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "low_snr_strong_clutter",
+    "signal": "detections",
+    "rows": 16001,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 0.16
+  },
+  {
+    "csv_file": "low_snr_strong_clutter__receiver_status.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "low_snr_strong_clutter",
+    "signal": "receiver_status",
+    "rows": 16001,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 0.16
+  },
+  {
+    "csv_file": "close_strong_near_weak_far__beat_signal.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "close_strong_near_weak_far",
+    "signal": "beat_signal",
+    "rows": 16001,
+    "channels": 2,
+    "t_start": 0,
+    "t_end": 0.16
+  },
+  {
+    "csv_file": "close_strong_near_weak_far__detections.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "close_strong_near_weak_far",
+    "signal": "detections",
+    "rows": 16001,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 0.16
+  },
+  {
+    "csv_file": "close_strong_near_weak_far__receiver_status.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "close_strong_near_weak_far",
+    "signal": "receiver_status",
+    "rows": 16001,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 0.16
+  },
+  {
+    "csv_file": "joint_interior__beat_signal.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "joint_interior",
+    "signal": "beat_signal",
+    "rows": 16001,
+    "channels": 2,
+    "t_start": 0,
+    "t_end": 0.16
+  },
+  {
+    "csv_file": "joint_interior__detections.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "joint_interior",
+    "signal": "detections",
+    "rows": 16001,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 0.16
+  },
+  {
+    "csv_file": "joint_interior__receiver_status.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "joint_interior",
+    "signal": "receiver_status",
+    "rows": 16001,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 0.16
+  },
+  {
+    "csv_file": "high_doppler_long_range__beat_signal.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "high_doppler_long_range",
+    "signal": "beat_signal",
+    "rows": 16001,
+    "channels": 2,
+    "t_start": 0,
+    "t_end": 0.16
+  },
+  {
+    "csv_file": "high_doppler_long_range__detections.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "high_doppler_long_range",
+    "signal": "detections",
+    "rows": 16001,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 0.16
+  },
+  {
+    "csv_file": "high_doppler_long_range__receiver_status.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "high_doppler_long_range",
+    "signal": "receiver_status",
+    "rows": 16001,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 0.16
+  },
+  {
+    "csv_file": "snr_probe_low__beat_signal.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "snr_probe_low",
+    "signal": "beat_signal",
+    "rows": 16001,
+    "channels": 2,
+    "t_start": 0,
+    "t_end": 0.16
+  },
+  {
+    "csv_file": "snr_probe_low__detections.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "snr_probe_low",
+    "signal": "detections",
+    "rows": 16001,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 0.16
+  },
+  {
+    "csv_file": "snr_probe_low__receiver_status.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "snr_probe_low",
+    "signal": "receiver_status",
+    "rows": 16001,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 0.16
+  },
+  {
+    "csv_file": "snr_probe_high__beat_signal.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "snr_probe_high",
+    "signal": "beat_signal",
+    "rows": 16001,
+    "channels": 2,
+    "t_start": 0,
+    "t_end": 0.16
+  },
+  {
+    "csv_file": "snr_probe_high__detections.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "snr_probe_high",
+    "signal": "detections",
+    "rows": 16001,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 0.16
+  },
+  {
+    "csv_file": "snr_probe_high__receiver_status.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "snr_probe_high",
+    "signal": "receiver_status",
+    "rows": 16001,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 0.16
+  },
+  {
+    "csv_file": "clutter_probe_low__beat_signal.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "clutter_probe_low",
+    "signal": "beat_signal",
+    "rows": 16001,
+    "channels": 2,
+    "t_start": 0,
+    "t_end": 0.16
+  },
+  {
+    "csv_file": "clutter_probe_low__detections.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "clutter_probe_low",
+    "signal": "detections",
+    "rows": 16001,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 0.16
+  },
+  {
+    "csv_file": "clutter_probe_low__receiver_status.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "clutter_probe_low",
+    "signal": "receiver_status",
+    "rows": 16001,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 0.16
+  },
+  {
+    "csv_file": "clutter_probe_high__beat_signal.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "clutter_probe_high",
+    "signal": "beat_signal",
+    "rows": 16001,
+    "channels": 2,
+    "t_start": 0,
+    "t_end": 0.16
+  },
+  {
+    "csv_file": "clutter_probe_high__detections.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "clutter_probe_high",
+    "signal": "detections",
+    "rows": 16001,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 0.16
+  },
+  {
+    "csv_file": "clutter_probe_high__receiver_status.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "clutter_probe_high",
+    "signal": "receiver_status",
+    "rows": 16001,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 0.16
+  },
+  {
+    "csv_file": "interference_probe_low__beat_signal.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "interference_probe_low",
+    "signal": "beat_signal",
+    "rows": 16001,
+    "channels": 2,
+    "t_start": 0,
+    "t_end": 0.16
+  },
+  {
+    "csv_file": "interference_probe_low__detections.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "interference_probe_low",
+    "signal": "detections",
+    "rows": 16001,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 0.16
+  },
+  {
+    "csv_file": "interference_probe_low__receiver_status.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "interference_probe_low",
+    "signal": "receiver_status",
+    "rows": 16001,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 0.16
+  },
+  {
+    "csv_file": "interference_probe_high__beat_signal.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "interference_probe_high",
+    "signal": "beat_signal",
+    "rows": 16001,
+    "channels": 2,
+    "t_start": 0,
+    "t_end": 0.16
+  },
+  {
+    "csv_file": "interference_probe_high__detections.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "interference_probe_high",
+    "signal": "detections",
+    "rows": 16001,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 0.16
+  },
+  {
+    "csv_file": "interference_probe_high__receiver_status.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "interference_probe_high",
+    "signal": "receiver_status",
+    "rows": 16001,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 0.16
+  },
+  {
+    "csv_file": "rcs_target1_low__beat_signal.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "rcs_target1_low",
+    "signal": "beat_signal",
+    "rows": 16001,
+    "channels": 2,
+    "t_start": 0,
+    "t_end": 0.16
+  },
+  {
+    "csv_file": "rcs_target1_low__detections.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "rcs_target1_low",
+    "signal": "detections",
+    "rows": 16001,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 0.16
+  },
+  {
+    "csv_file": "rcs_target1_low__receiver_status.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "rcs_target1_low",
+    "signal": "receiver_status",
+    "rows": 16001,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 0.16
+  },
+  {
+    "csv_file": "rcs_target1_high__beat_signal.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "rcs_target1_high",
+    "signal": "beat_signal",
+    "rows": 16001,
+    "channels": 2,
+    "t_start": 0,
+    "t_end": 0.16
+  },
+  {
+    "csv_file": "rcs_target1_high__detections.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "rcs_target1_high",
+    "signal": "detections",
+    "rows": 16001,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 0.16
+  },
+  {
+    "csv_file": "rcs_target1_high__receiver_status.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "rcs_target1_high",
+    "signal": "receiver_status",
+    "rows": 16001,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 0.16
+  },
+  {
+    "csv_file": "rcs_target2_low__beat_signal.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "rcs_target2_low",
+    "signal": "beat_signal",
+    "rows": 16001,
+    "channels": 2,
+    "t_start": 0,
+    "t_end": 0.16
+  },
+  {
+    "csv_file": "rcs_target2_low__detections.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "rcs_target2_low",
+    "signal": "detections",
+    "rows": 16001,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 0.16
+  },
+  {
+    "csv_file": "rcs_target2_low__receiver_status.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "rcs_target2_low",
+    "signal": "receiver_status",
+    "rows": 16001,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 0.16
+  },
+  {
+    "csv_file": "rcs_target2_high__beat_signal.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "rcs_target2_high",
+    "signal": "beat_signal",
+    "rows": 16001,
+    "channels": 2,
+    "t_start": 0,
+    "t_end": 0.16
+  },
+  {
+    "csv_file": "rcs_target2_high__detections.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "rcs_target2_high",
+    "signal": "detections",
+    "rows": 16001,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 0.16
+  },
+  {
+    "csv_file": "rcs_target2_high__receiver_status.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "rcs_target2_high",
+    "signal": "receiver_status",
+    "rows": 16001,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 0.16
+  }
+]

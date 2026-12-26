@@ -1,0 +1,362 @@
+[
+  {
+    "csv_file": "nominal__battery_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "nominal",
+    "signal": "battery_state",
+    "rows": 3601,
+    "channels": 18,
+    "t_start": 0,
+    "t_end": 180
+  },
+  {
+    "csv_file": "nominal__thermal_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "nominal",
+    "signal": "thermal_state",
+    "rows": 3601,
+    "channels": 10,
+    "t_start": 0,
+    "t_end": 180
+  },
+  {
+    "csv_file": "nominal__cooling_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "nominal",
+    "signal": "cooling_state",
+    "rows": 3601,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 180
+  },
+  {
+    "csv_file": "nominal__thermal_flux.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "nominal",
+    "signal": "thermal_flux",
+    "rows": 3601,
+    "channels": 16,
+    "t_start": 0,
+    "t_end": 180
+  },
+  {
+    "csv_file": "hot_high_current__battery_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "hot_high_current",
+    "signal": "battery_state",
+    "rows": 3601,
+    "channels": 18,
+    "t_start": 0,
+    "t_end": 180
+  },
+  {
+    "csv_file": "hot_high_current__thermal_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "hot_high_current",
+    "signal": "thermal_state",
+    "rows": 3601,
+    "channels": 10,
+    "t_start": 0,
+    "t_end": 180
+  },
+  {
+    "csv_file": "hot_high_current__cooling_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "hot_high_current",
+    "signal": "cooling_state",
+    "rows": 3601,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 180
+  },
+  {
+    "csv_file": "hot_high_current__thermal_flux.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "hot_high_current",
+    "signal": "thermal_flux",
+    "rows": 3601,
+    "channels": 16,
+    "t_start": 0,
+    "t_end": 180
+  },
+  {
+    "csv_file": "cold_low_soc__battery_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "cold_low_soc",
+    "signal": "battery_state",
+    "rows": 3601,
+    "channels": 18,
+    "t_start": 0,
+    "t_end": 180
+  },
+  {
+    "csv_file": "cold_low_soc__thermal_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "cold_low_soc",
+    "signal": "thermal_state",
+    "rows": 3601,
+    "channels": 10,
+    "t_start": 0,
+    "t_end": 180
+  },
+  {
+    "csv_file": "cold_low_soc__cooling_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "cold_low_soc",
+    "signal": "cooling_state",
+    "rows": 3601,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 180
+  },
+  {
+    "csv_file": "cold_low_soc__thermal_flux.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "cold_low_soc",
+    "signal": "thermal_flux",
+    "rows": 3601,
+    "channels": 16,
+    "t_start": 0,
+    "t_end": 180
+  },
+  {
+    "csv_file": "warm_spread__battery_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "warm_spread",
+    "signal": "battery_state",
+    "rows": 3601,
+    "channels": 18,
+    "t_start": 0,
+    "t_end": 180
+  },
+  {
+    "csv_file": "warm_spread__thermal_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "warm_spread",
+    "signal": "thermal_state",
+    "rows": 3601,
+    "channels": 10,
+    "t_start": 0,
+    "t_end": 180
+  },
+  {
+    "csv_file": "warm_spread__cooling_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "warm_spread",
+    "signal": "cooling_state",
+    "rows": 3601,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 180
+  },
+  {
+    "csv_file": "warm_spread__thermal_flux.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "warm_spread",
+    "signal": "thermal_flux",
+    "rows": 3601,
+    "channels": 16,
+    "t_start": 0,
+    "t_end": 180
+  },
+  {
+    "csv_file": "warm_spread_fault_pair_none__battery_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "warm_spread_fault_pair_none",
+    "signal": "battery_state",
+    "rows": 3601,
+    "channels": 18,
+    "t_start": 0,
+    "t_end": 180
+  },
+  {
+    "csv_file": "warm_spread_fault_pair_none__thermal_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "warm_spread_fault_pair_none",
+    "signal": "thermal_state",
+    "rows": 3601,
+    "channels": 10,
+    "t_start": 0,
+    "t_end": 180
+  },
+  {
+    "csv_file": "warm_spread_fault_pair_none__cooling_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "warm_spread_fault_pair_none",
+    "signal": "cooling_state",
+    "rows": 3601,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 180
+  },
+  {
+    "csv_file": "warm_spread_fault_pair_none__thermal_flux.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "warm_spread_fault_pair_none",
+    "signal": "thermal_flux",
+    "rows": 3601,
+    "channels": 16,
+    "t_start": 0,
+    "t_end": 180
+  },
+  {
+    "csv_file": "joint_interior__battery_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "joint_interior",
+    "signal": "battery_state",
+    "rows": 3601,
+    "channels": 18,
+    "t_start": 0,
+    "t_end": 180
+  },
+  {
+    "csv_file": "joint_interior__thermal_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "joint_interior",
+    "signal": "thermal_state",
+    "rows": 3601,
+    "channels": 10,
+    "t_start": 0,
+    "t_end": 180
+  },
+  {
+    "csv_file": "joint_interior__cooling_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "joint_interior",
+    "signal": "cooling_state",
+    "rows": 3601,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 180
+  },
+  {
+    "csv_file": "joint_interior__thermal_flux.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "joint_interior",
+    "signal": "thermal_flux",
+    "rows": 3601,
+    "channels": 16,
+    "t_start": 0,
+    "t_end": 180
+  },
+  {
+    "csv_file": "joint_high_stress__battery_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "joint_high_stress",
+    "signal": "battery_state",
+    "rows": 3601,
+    "channels": 18,
+    "t_start": 0,
+    "t_end": 180
+  },
+  {
+    "csv_file": "joint_high_stress__thermal_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "joint_high_stress",
+    "signal": "thermal_state",
+    "rows": 3601,
+    "channels": 10,
+    "t_start": 0,
+    "t_end": 180
+  },
+  {
+    "csv_file": "joint_high_stress__cooling_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "joint_high_stress",
+    "signal": "cooling_state",
+    "rows": 3601,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 180
+  },
+  {
+    "csv_file": "joint_high_stress__thermal_flux.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "joint_high_stress",
+    "signal": "thermal_flux",
+    "rows": 3601,
+    "channels": 16,
+    "t_start": 0,
+    "t_end": 180
+  },
+  {
+    "csv_file": "public_joint_endpoint__battery_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "public_joint_endpoint",
+    "signal": "battery_state",
+    "rows": 3601,
+    "channels": 18,
+    "t_start": 0,
+    "t_end": 180
+  },
+  {
+    "csv_file": "public_joint_endpoint__thermal_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "public_joint_endpoint",
+    "signal": "thermal_state",
+    "rows": 3601,
+    "channels": 10,
+    "t_start": 0,
+    "t_end": 180
+  },
+  {
+    "csv_file": "public_joint_endpoint__cooling_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "public_joint_endpoint",
+    "signal": "cooling_state",
+    "rows": 3601,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 180
+  },
+  {
+    "csv_file": "public_joint_endpoint__thermal_flux.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "public_joint_endpoint",
+    "signal": "thermal_flux",
+    "rows": 3601,
+    "channels": 16,
+    "t_start": 0,
+    "t_end": 180
+  },
+  {
+    "csv_file": "fault_pair_none__battery_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "fault_pair_none",
+    "signal": "battery_state",
+    "rows": 3601,
+    "channels": 18,
+    "t_start": 0,
+    "t_end": 180
+  },
+  {
+    "csv_file": "fault_pair_none__thermal_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "fault_pair_none",
+    "signal": "thermal_state",
+    "rows": 3601,
+    "channels": 10,
+    "t_start": 0,
+    "t_end": 180
+  },
+  {
+    "csv_file": "fault_pair_none__cooling_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "fault_pair_none",
+    "signal": "cooling_state",
+    "rows": 3601,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 180
+  },
+  {
+    "csv_file": "fault_pair_none__thermal_flux.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "fault_pair_none",
+    "signal": "thermal_flux",
+    "rows": 3601,
+    "channels": 16,
+    "t_start": 0,
+    "t_end": 180
+  }
+]

@@ -1,0 +1,180 @@
+{
+  "schema": "simuverity.reference-replay-baseline.v1",
+  "task_id": "XAERO-01",
+  "collection": "XAERO",
+  "materialization": "bundled",
+  "reference_model": "XAERO01_reference.slx",
+  "exported_at": "2026-12-25T04:13:34.407476Z",
+  "elapsed_seconds": 126.12,
+  "status": "SCORED",
+  "reference_G": true,
+  "reference_total": 97.29709957716165,
+  "reference_groups": {
+    "A": 1.0,
+    "Q": 1.0,
+    "M": 0.9969770498229538,
+    "R": 0.9654683708195015,
+    "D": 0.907264
+  },
+  "failure_reasons": [],
+  "waveform_csv_count": 15,
+  "waveforms": [
+    {
+      "csv_file": "nominal__flight_state.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "nominal",
+      "signal": "flight_state",
+      "rows": 9001,
+      "channels": 12,
+      "t_start": 0,
+      "t_end": 18
+    },
+    {
+      "csv_file": "nominal__propulsion.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "nominal",
+      "signal": "propulsion",
+      "rows": 9001,
+      "channels": 10,
+      "t_start": 0,
+      "t_end": 18
+    },
+    {
+      "csv_file": "nominal__environment_state.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "nominal",
+      "signal": "environment_state",
+      "rows": 9001,
+      "channels": 4,
+      "t_start": 0,
+      "t_end": 18
+    },
+    {
+      "csv_file": "heavy_strong_crosswind__flight_state.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "heavy_strong_crosswind",
+      "signal": "flight_state",
+      "rows": 9001,
+      "channels": 12,
+      "t_start": 0,
+      "t_end": 18
+    },
+    {
+      "csv_file": "heavy_strong_crosswind__propulsion.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "heavy_strong_crosswind",
+      "signal": "propulsion",
+      "rows": 9001,
+      "channels": 10,
+      "t_start": 0,
+      "t_end": 18
+    },
+    {
+      "csv_file": "heavy_strong_crosswind__environment_state.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "heavy_strong_crosswind",
+      "signal": "environment_state",
+      "rows": 9001,
+      "channels": 4,
+      "t_start": 0,
+      "t_end": 18
+    },
+    {
+      "csv_file": "high_altitude_reverse_wind__flight_state.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "high_altitude_reverse_wind",
+      "signal": "flight_state",
+      "rows": 9001,
+      "channels": 12,
+      "t_start": 0,
+      "t_end": 18
+    },
+    {
+      "csv_file": "high_altitude_reverse_wind__propulsion.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "high_altitude_reverse_wind",
+      "signal": "propulsion",
+      "rows": 9001,
+      "channels": 10,
+      "t_start": 0,
+      "t_end": 18
+    },
+    {
+      "csv_file": "high_altitude_reverse_wind__environment_state.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "high_altitude_reverse_wind",
+      "signal": "environment_state",
+      "rows": 9001,
+      "channels": 4,
+      "t_start": 0,
+      "t_end": 18
+    },
+    {
+      "csv_file": "fast_event_light_payload__flight_state.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "fast_event_light_payload",
+      "signal": "flight_state",
+      "rows": 9001,
+      "channels": 12,
+      "t_start": 0,
+      "t_end": 18
+    },
+    {
+      "csv_file": "fast_event_light_payload__propulsion.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "fast_event_light_payload",
+      "signal": "propulsion",
+      "rows": 9001,
+      "channels": 10,
+      "t_start": 0,
+      "t_end": 18
+    },
+    {
+      "csv_file": "fast_event_light_payload__environment_state.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "fast_event_light_payload",
+      "signal": "environment_state",
+      "rows": 9001,
+      "channels": 4,
+      "t_start": 0,
+      "t_end": 18
+    },
+    {
+      "csv_file": "joint_interior__flight_state.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "joint_interior",
+      "signal": "flight_state",
+      "rows": 9001,
+      "channels": 12,
+      "t_start": 0,
+      "t_end": 18
+    },
+    {
+      "csv_file": "joint_interior__propulsion.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "joint_interior",
+      "signal": "propulsion",
+      "rows": 9001,
+      "channels": 10,
+      "t_start": 0,
+      "t_end": 18
+    },
+    {
+      "csv_file": "joint_interior__environment_state.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "joint_interior",
+      "signal": "environment_state",
+      "rows": 9001,
+      "channels": 4,
+      "t_start": 0,
+      "t_end": 18
+    }
+  ],
+  "portable_files": {
+    "evaluation_result": "evaluation_result.json",
+    "evidence": "evidence.json",
+    "official_scenarios": "official_scenarios.json",
+    "public_spec": "public_spec.json",
+    "waveforms_dir": "waveforms"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "schema": "simuverity.f90-xbatt03-evidence.v1",
+  "task_id": "F90-XBATT-03",
+  "adapter_recovery_authorized": true,
+  "adapter_recovery_pending": false,
+  "generation_run_id": "refexp_1f1c84fcad8247",
+  "model_file": "BEV_Thermal_Management.slx",
+  "reference_subject": true,
+  "reference_substantive_modifications": 0,
+  "extraction_only": true,
+  "contains_score_decisions": false,
+  "load_pass": true,
+  "update_pass": true,
+  "compile_pass": true,
+  "scenarios": [
+    {
+      "id": "summer_city_nominal",
+      "class": "nominal_dynamic",
+      "success": true,
+      "output_file": "scenario_summer_city_nominal.json",
+      "samples": 1531,
+      "time_start_s": 0,
+      "time_end_s": 765,
+      "wall_clock_seconds": 78.560432458333338,
+      "started_at": "2026-12-25T13:58:46+08:00",
+      "finished_at": "2026-12-25T14:00:04+08:00",
+      "error": {}
+    },
+    {
+      "id": "summer_city_high_solar",
+      "class": "paired_thermal_boundary",
+      "success": true,
+      "output_file": "scenario_summer_city_high_solar.json",
+      "samples": 1531,
+      "time_start_s": 0,
+      "time_end_s": 765,
+      "wall_clock_seconds": 97.204504708333332,
+      "started_at": "2026-12-25T14:00:04+08:00",
+      "finished_at": "2026-12-25T14:02:19+08:00",
+      "error": {}
+    },
+    {
+      "id": "winter_highway_nominal",
+      "class": "cold_dynamic",
+      "success": true,
+      "output_file": "scenario_winter_highway_nominal.json",
+      "samples": 1531,
+      "time_start_s": 0,
+      "time_end_s": 765,
+      "wall_clock_seconds": 111.71393516666667,
+      "started_at": "2026-12-25T14:02:20+08:00",
+      "finished_at": "2026-12-25T14:04:11+08:00",
+      "error": {}
+    },
+    {
+      "id": "winter_highway_low_soc",
+      "class": "cold_energy_boundary",
+      "success": true,
+      "output_file": "scenario_winter_highway_low_soc.json",
+      "samples": 1531,
+      "time_start_s": 0,
+      "time_end_s": 765,
+      "wall_clock_seconds": 96.353463041666672,
+      "started_at": "2026-12-25T14:04:11+08:00",
+      "finished_at": "2026-12-25T14:05:48+08:00",
+      "error": {}
+    },
+    {
+      "id": "summer_city_heavy_duty",
+      "class": "joint_boundary_dynamic",
+      "success": true,
+      "output_file": "scenario_summer_city_heavy_duty.json",
+      "samples": 1531,
+      "time_start_s": 0,
+      "time_end_s": 765,
+      "wall_clock_seconds": 150.943340125,
+      "started_at": "2026-12-25T14:05:48+08:00",
+      "finished_at": "2026-12-25T14:08:19+08:00",
+      "error": {}
+    }
+  ],
+  "static_audit": {
+    "block_count": 3380,
+    "physical_conserving_port_count": 1334,
+    "dynamic_block_count": 327,
+    "implementation_dynamics_gate": true,
+    "reference_subject": true,
+    "name_based_agent_gate_used": false
+  },
+  "errors": {},
+  "model_closed_without_save": true,
+  "started_at": "2026-12-25T13:25:32+08:00",
+  "runtime": {
+    "matlab_release": "2025b",
+    "isolated_cache_configured": true,
+    "isolated_codegen_configured": true
+  },
+  "finished_at": "2026-12-25T14:08:20+08:00"
+}

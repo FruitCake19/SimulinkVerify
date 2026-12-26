@@ -1,0 +1,150 @@
+{
+  "schema": "simuverity.reference-replay-baseline.v1",
+  "task_id": "XAUTO-03",
+  "collection": "XAUTO",
+  "materialization": "bundled",
+  "reference_model": "source/automotive-electrical-system/ssc_battery_management_R2019b.slx",
+  "exported_at": "2026-12-25T04:18:40.247191Z",
+  "elapsed_seconds": 153.05,
+  "status": "SCORED",
+  "reference_G": true,
+  "reference_total": 99.21742376469274,
+  "reference_groups": {
+    "A": 1.0,
+    "Q": 1.0,
+    "M": 1.0,
+    "R": 1.0,
+    "D": 0.948971073177369
+  },
+  "failure_reasons": [],
+  "waveform_csv_count": 12,
+  "waveforms": [
+    {
+      "csv_file": "scenario_accessory_profile_2_signals__payload_f90_xauto_v_alt.csv",
+      "source_mat": "scenario_accessory_profile_2_signals.mat",
+      "scenario": "scenario_accessory_profile_2_signals",
+      "signal": "payload_f90_xauto_v_alt",
+      "rows": 1705,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 90
+    },
+    {
+      "csv_file": "scenario_accessory_profile_2_signals__payload_f90_xauto_v_batt.csv",
+      "source_mat": "scenario_accessory_profile_2_signals.mat",
+      "scenario": "scenario_accessory_profile_2_signals",
+      "signal": "payload_f90_xauto_v_batt",
+      "rows": 1705,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 90
+    },
+    {
+      "csv_file": "scenario_accessory_profile_2_signals__payload_f90_xauto_v_loads.csv",
+      "source_mat": "scenario_accessory_profile_2_signals.mat",
+      "scenario": "scenario_accessory_profile_2_signals",
+      "signal": "payload_f90_xauto_v_loads",
+      "rows": 1705,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 90
+    },
+    {
+      "csv_file": "scenario_accessory_profile_2_signals__payload_f90_xauto_i_loads.csv",
+      "source_mat": "scenario_accessory_profile_2_signals.mat",
+      "scenario": "scenario_accessory_profile_2_signals",
+      "signal": "payload_f90_xauto_i_loads",
+      "rows": 1705,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 90
+    },
+    {
+      "csv_file": "scenario_accessory_profile_3_signals__payload_f90_xauto_v_alt.csv",
+      "source_mat": "scenario_accessory_profile_3_signals.mat",
+      "scenario": "scenario_accessory_profile_3_signals",
+      "signal": "payload_f90_xauto_v_alt",
+      "rows": 1827,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 90
+    },
+    {
+      "csv_file": "scenario_accessory_profile_3_signals__payload_f90_xauto_v_batt.csv",
+      "source_mat": "scenario_accessory_profile_3_signals.mat",
+      "scenario": "scenario_accessory_profile_3_signals",
+      "signal": "payload_f90_xauto_v_batt",
+      "rows": 1827,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 90
+    },
+    {
+      "csv_file": "scenario_accessory_profile_3_signals__payload_f90_xauto_v_loads.csv",
+      "source_mat": "scenario_accessory_profile_3_signals.mat",
+      "scenario": "scenario_accessory_profile_3_signals",
+      "signal": "payload_f90_xauto_v_loads",
+      "rows": 1827,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 90
+    },
+    {
+      "csv_file": "scenario_accessory_profile_3_signals__payload_f90_xauto_i_loads.csv",
+      "source_mat": "scenario_accessory_profile_3_signals.mat",
+      "scenario": "scenario_accessory_profile_3_signals",
+      "signal": "payload_f90_xauto_i_loads",
+      "rows": 1827,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 90
+    },
+    {
+      "csv_file": "scenario_nominal_dynamic_load_signals__payload_f90_xauto_v_alt.csv",
+      "source_mat": "scenario_nominal_dynamic_load_signals.mat",
+      "scenario": "scenario_nominal_dynamic_load_signals",
+      "signal": "payload_f90_xauto_v_alt",
+      "rows": 1972,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 90
+    },
+    {
+      "csv_file": "scenario_nominal_dynamic_load_signals__payload_f90_xauto_v_batt.csv",
+      "source_mat": "scenario_nominal_dynamic_load_signals.mat",
+      "scenario": "scenario_nominal_dynamic_load_signals",
+      "signal": "payload_f90_xauto_v_batt",
+      "rows": 1972,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 90
+    },
+    {
+      "csv_file": "scenario_nominal_dynamic_load_signals__payload_f90_xauto_v_loads.csv",
+      "source_mat": "scenario_nominal_dynamic_load_signals.mat",
+      "scenario": "scenario_nominal_dynamic_load_signals",
+      "signal": "payload_f90_xauto_v_loads",
+      "rows": 1972,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 90
+    },
+    {
+      "csv_file": "scenario_nominal_dynamic_load_signals__payload_f90_xauto_i_loads.csv",
+      "source_mat": "scenario_nominal_dynamic_load_signals.mat",
+      "scenario": "scenario_nominal_dynamic_load_signals",
+      "signal": "payload_f90_xauto_i_loads",
+      "rows": 1972,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 90
+    }
+  ],
+  "portable_files": {
+    "evaluation_result": "evaluation_result.json",
+    "evidence": "evidence.json",
+    "official_scenarios": "official_scenarios.json",
+    "public_spec": "public_spec.json",
+    "waveforms_dir": "waveforms"
+  }
+}

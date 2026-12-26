@@ -1,0 +1,122 @@
+[
+  {
+    "csv_file": "light_body__suspension_state.csv",
+    "source_mat": "evidence_complete.mat",
+    "scenario": "light_body",
+    "signal": "suspension_state",
+    "rows": 401,
+    "channels": 5,
+    "t_start": 0,
+    "t_end": 2
+  },
+  {
+    "csv_file": "light_body__active_control_state.csv",
+    "source_mat": "evidence_complete.mat",
+    "scenario": "light_body",
+    "signal": "active_control_state",
+    "rows": 401,
+    "channels": 2,
+    "t_start": 0,
+    "t_end": 2
+  },
+  {
+    "csv_file": "intermediate_body__suspension_state.csv",
+    "source_mat": "evidence_complete.mat",
+    "scenario": "intermediate_body",
+    "signal": "suspension_state",
+    "rows": 401,
+    "channels": 5,
+    "t_start": 0,
+    "t_end": 2
+  },
+  {
+    "csv_file": "intermediate_body__active_control_state.csv",
+    "source_mat": "evidence_complete.mat",
+    "scenario": "intermediate_body",
+    "signal": "active_control_state",
+    "rows": 401,
+    "channels": 2,
+    "t_start": 0,
+    "t_end": 2
+  },
+  {
+    "csv_file": "nominal_body__suspension_state.csv",
+    "source_mat": "evidence_complete.mat",
+    "scenario": "nominal_body",
+    "signal": "suspension_state",
+    "rows": 401,
+    "channels": 5,
+    "t_start": 0,
+    "t_end": 2
+  },
+  {
+    "csv_file": "nominal_body__active_control_state.csv",
+    "source_mat": "evidence_complete.mat",
+    "scenario": "nominal_body",
+    "signal": "active_control_state",
+    "rows": 401,
+    "channels": 2,
+    "t_start": 0,
+    "t_end": 2
+  },
+  {
+    "csv_file": "soft_low_damping__suspension_state.csv",
+    "source_mat": "evidence_complete.mat",
+    "scenario": "soft_low_damping",
+    "signal": "suspension_state",
+    "rows": 401,
+    "channels": 5,
+    "t_start": 0,
+    "t_end": 2
+  },
+  {
+    "csv_file": "soft_low_damping__active_control_state.csv",
+    "source_mat": "evidence_complete.mat",
+    "scenario": "soft_low_damping",
+    "signal": "active_control_state",
+    "rows": 401,
+    "channels": 2,
+    "t_start": 0,
+    "t_end": 2
+  },
+  {
+    "csv_file": "rougher_faster_road__suspension_state.csv",
+    "source_mat": "evidence_complete.mat",
+    "scenario": "rougher_faster_road",
+    "signal": "suspension_state",
+    "rows": 401,
+    "channels": 5,
+    "t_start": 0,
+    "t_end": 2
+  },
+  {
+    "csv_file": "rougher_faster_road__active_control_state.csv",
+    "source_mat": "evidence_complete.mat",
+    "scenario": "rougher_faster_road",
+    "signal": "active_control_state",
+    "rows": 401,
+    "channels": 2,
+    "t_start": 0,
+    "t_end": 2
+  },
+  {
+    "csv_file": "passive_nominal_diagnostic__evidence_passive_nominal_diagnostic_suspension_state.csv",
+    "source_mat": "evidence_complete.mat",
+    "scenario": "passive_nominal_diagnostic",
+    "signal": "evidence_passive_nominal_diagnostic_suspension_state",
+    "rows": 401,
+    "channels": 5,
+    "t_start": 0,
+    "t_end": 2
+  },
+  {
+    "csv_file": "passive_nominal_diagnostic__evidence_passive_nominal_diagnostic_active_control_state.csv",
+    "source_mat": "evidence_complete.mat",
+    "scenario": "passive_nominal_diagnostic",
+    "signal": "evidence_passive_nominal_diagnostic_active_control_state",
+    "rows": 401,
+    "channels": 2,
+    "t_start": 0,
+    "t_end": 2
+  }
+]

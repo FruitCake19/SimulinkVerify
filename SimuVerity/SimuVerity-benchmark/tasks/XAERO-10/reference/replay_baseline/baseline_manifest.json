@@ -1,0 +1,181 @@
+{
+  "schema": "simuverity.reference-replay-baseline.v1",
+  "task_id": "XAERO-10",
+  "collection": "XAERO",
+  "materialization": "bundled",
+  "reference_model": "source/2018_Simulink/comparison_noise_nonoise.slx",
+  "exported_at": "2026-12-25T04:16:18.090866Z",
+  "elapsed_seconds": 163.68,
+  "status": "SCORED",
+  "reference_G": true,
+  "reference_total": 99.999999996,
+  "reference_groups": {
+    "A": 1.0,
+    "Q": 1.0,
+    "M": 1.0,
+    "C": 0.99999999979,
+    "R": 1.0,
+    "D": 1.0
+  },
+  "failure_reasons": [],
+  "waveform_csv_count": 15,
+  "waveforms": [
+    {
+      "csv_file": "nominal_zero_command__noisy_closed_loop_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal_zero_command",
+      "signal": "noisy_closed_loop_state",
+      "rows": 501,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 10.0
+    },
+    {
+      "csv_file": "nominal_zero_command__noise_free_closed_loop_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal_zero_command",
+      "signal": "noise_free_closed_loop_state",
+      "rows": 501,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 10.0
+    },
+    {
+      "csv_file": "nominal_zero_command__command_noise_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "nominal_zero_command",
+      "signal": "command_noise_state",
+      "rows": 501,
+      "channels": 2,
+      "t_start": 0.0,
+      "t_end": 10.0
+    },
+    {
+      "csv_file": "small_command__noisy_closed_loop_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "small_command",
+      "signal": "noisy_closed_loop_state",
+      "rows": 501,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 10.0
+    },
+    {
+      "csv_file": "small_command__noise_free_closed_loop_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "small_command",
+      "signal": "noise_free_closed_loop_state",
+      "rows": 501,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 10.0
+    },
+    {
+      "csv_file": "small_command__command_noise_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "small_command",
+      "signal": "command_noise_state",
+      "rows": 501,
+      "channels": 2,
+      "t_start": 0.0,
+      "t_end": 10.0
+    },
+    {
+      "csv_file": "large_command__noisy_closed_loop_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "large_command",
+      "signal": "noisy_closed_loop_state",
+      "rows": 501,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 10.0
+    },
+    {
+      "csv_file": "large_command__noise_free_closed_loop_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "large_command",
+      "signal": "noise_free_closed_loop_state",
+      "rows": 501,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 10.0
+    },
+    {
+      "csv_file": "large_command__command_noise_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "large_command",
+      "signal": "command_noise_state",
+      "rows": 501,
+      "channels": 2,
+      "t_start": 0.0,
+      "t_end": 10.0
+    },
+    {
+      "csv_file": "high_measurement_noise__noisy_closed_loop_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "high_measurement_noise",
+      "signal": "noisy_closed_loop_state",
+      "rows": 501,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 10.0
+    },
+    {
+      "csv_file": "high_measurement_noise__noise_free_closed_loop_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "high_measurement_noise",
+      "signal": "noise_free_closed_loop_state",
+      "rows": 501,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 10.0
+    },
+    {
+      "csv_file": "high_measurement_noise__command_noise_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "high_measurement_noise",
+      "signal": "command_noise_state",
+      "rows": 501,
+      "channels": 2,
+      "t_start": 0.0,
+      "t_end": 10.0
+    },
+    {
+      "csv_file": "combined_command_noise__noisy_closed_loop_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "combined_command_noise",
+      "signal": "noisy_closed_loop_state",
+      "rows": 501,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 10.0
+    },
+    {
+      "csv_file": "combined_command_noise__noise_free_closed_loop_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "combined_command_noise",
+      "signal": "noise_free_closed_loop_state",
+      "rows": 501,
+      "channels": 4,
+      "t_start": 0.0,
+      "t_end": 10.0
+    },
+    {
+      "csv_file": "combined_command_noise__command_noise_state.csv",
+      "source_mat": "evidence.json (inline)",
+      "scenario": "combined_command_noise",
+      "signal": "command_noise_state",
+      "rows": 501,
+      "channels": 2,
+      "t_start": 0.0,
+      "t_end": 10.0
+    }
+  ],
+  "portable_files": {
+    "evaluation_result": "evaluation_result.json",
+    "evidence": "evidence.json",
+    "official_scenarios": "official_scenarios.json",
+    "public_spec": "public_spec.json",
+    "waveforms_dir": "waveforms"
+  }
+}

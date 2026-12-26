@@ -1,0 +1,25 @@
+{
+  "schema": "simuverity.reference-replay-baseline.v1",
+  "task_id": "XAERO-08",
+  "collection": "XAERO",
+  "materialization": "bundled",
+  "reference_model": "source/simulink_stuff/Rocket.slx",
+  "exported_at": "2026-12-25T05:08:01.430452Z",
+  "elapsed_seconds": 1033.88,
+  "status": "EVALUATION_INFRA_ERROR",
+  "reference_G": null,
+  "reference_total": null,
+  "reference_groups": {},
+  "failure_reasons": [
+    "EXTRACTOR_EXIT_NONZERO:1"
+  ],
+  "waveform_csv_count": 0,
+  "waveforms": [],
+  "portable_files": {
+    "evaluation_result": "evaluation_result.json",
+    "evidence": "",
+    "official_scenarios": "official_scenarios.json",
+    "public_spec": "public_spec.json",
+    "waveforms_dir": ""
+  }
+}

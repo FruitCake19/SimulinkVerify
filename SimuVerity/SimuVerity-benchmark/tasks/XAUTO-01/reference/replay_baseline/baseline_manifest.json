@@ -1,0 +1,310 @@
+{
+  "schema": "simuverity.reference-replay-baseline.v1",
+  "task_id": "XAUTO-01",
+  "collection": "XAUTO",
+  "materialization": "bundled",
+  "reference_model": "XAUTO01_reference.slx",
+  "exported_at": "2026-12-25T04:02:11.158982Z",
+  "elapsed_seconds": 111.85,
+  "status": "SCORED",
+  "reference_G": true,
+  "reference_total": 98.3848917949669,
+  "reference_groups": {
+    "A": 1.0,
+    "Q": 0.9465997069197936,
+    "M": 0.9990850890498122,
+    "R": 0.948757370396005,
+    "D": 1.0
+  },
+  "failure_reasons": [],
+  "waveform_csv_count": 28,
+  "waveforms": [
+    {
+      "csv_file": "nominal__vehicle_state.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "nominal",
+      "signal": "vehicle_state",
+      "rows": 4751,
+      "channels": 5,
+      "t_start": 0,
+      "t_end": 9.5
+    },
+    {
+      "csv_file": "nominal__wheel_state.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "nominal",
+      "signal": "wheel_state",
+      "rows": 4751,
+      "channels": 8,
+      "t_start": 0,
+      "t_end": 9.5
+    },
+    {
+      "csv_file": "nominal__tire_contact.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "nominal",
+      "signal": "tire_contact",
+      "rows": 4751,
+      "channels": 10,
+      "t_start": 0,
+      "t_end": 9.5
+    },
+    {
+      "csv_file": "nominal__brake_actuation.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "nominal",
+      "signal": "brake_actuation",
+      "rows": 4751,
+      "channels": 5,
+      "t_start": 0,
+      "t_end": 9.5
+    },
+    {
+      "csv_file": "heavy_low_grip__vehicle_state.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "heavy_low_grip",
+      "signal": "vehicle_state",
+      "rows": 4751,
+      "channels": 5,
+      "t_start": 0,
+      "t_end": 9.5
+    },
+    {
+      "csv_file": "heavy_low_grip__wheel_state.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "heavy_low_grip",
+      "signal": "wheel_state",
+      "rows": 4751,
+      "channels": 8,
+      "t_start": 0,
+      "t_end": 9.5
+    },
+    {
+      "csv_file": "heavy_low_grip__tire_contact.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "heavy_low_grip",
+      "signal": "tire_contact",
+      "rows": 4751,
+      "channels": 10,
+      "t_start": 0,
+      "t_end": 9.5
+    },
+    {
+      "csv_file": "heavy_low_grip__brake_actuation.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "heavy_low_grip",
+      "signal": "brake_actuation",
+      "rows": 4751,
+      "channels": 5,
+      "t_start": 0,
+      "t_end": 9.5
+    },
+    {
+      "csv_file": "reverse_split__vehicle_state.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "reverse_split",
+      "signal": "vehicle_state",
+      "rows": 4751,
+      "channels": 5,
+      "t_start": 0,
+      "t_end": 9.5
+    },
+    {
+      "csv_file": "reverse_split__wheel_state.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "reverse_split",
+      "signal": "wheel_state",
+      "rows": 4751,
+      "channels": 8,
+      "t_start": 0,
+      "t_end": 9.5
+    },
+    {
+      "csv_file": "reverse_split__tire_contact.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "reverse_split",
+      "signal": "tire_contact",
+      "rows": 4751,
+      "channels": 10,
+      "t_start": 0,
+      "t_end": 9.5
+    },
+    {
+      "csv_file": "reverse_split__brake_actuation.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "reverse_split",
+      "signal": "brake_actuation",
+      "rows": 4751,
+      "channels": 5,
+      "t_start": 0,
+      "t_end": 9.5
+    },
+    {
+      "csv_file": "fast_high_grip__vehicle_state.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "fast_high_grip",
+      "signal": "vehicle_state",
+      "rows": 4751,
+      "channels": 5,
+      "t_start": 0,
+      "t_end": 9.5
+    },
+    {
+      "csv_file": "fast_high_grip__wheel_state.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "fast_high_grip",
+      "signal": "wheel_state",
+      "rows": 4751,
+      "channels": 8,
+      "t_start": 0,
+      "t_end": 9.5
+    },
+    {
+      "csv_file": "fast_high_grip__tire_contact.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "fast_high_grip",
+      "signal": "tire_contact",
+      "rows": 4751,
+      "channels": 10,
+      "t_start": 0,
+      "t_end": 9.5
+    },
+    {
+      "csv_file": "fast_high_grip__brake_actuation.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "fast_high_grip",
+      "signal": "brake_actuation",
+      "rows": 4751,
+      "channels": 5,
+      "t_start": 0,
+      "t_end": 9.5
+    },
+    {
+      "csv_file": "joint_interior__vehicle_state.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "joint_interior",
+      "signal": "vehicle_state",
+      "rows": 4751,
+      "channels": 5,
+      "t_start": 0,
+      "t_end": 9.5
+    },
+    {
+      "csv_file": "joint_interior__wheel_state.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "joint_interior",
+      "signal": "wheel_state",
+      "rows": 4751,
+      "channels": 8,
+      "t_start": 0,
+      "t_end": 9.5
+    },
+    {
+      "csv_file": "joint_interior__tire_contact.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "joint_interior",
+      "signal": "tire_contact",
+      "rows": 4751,
+      "channels": 10,
+      "t_start": 0,
+      "t_end": 9.5
+    },
+    {
+      "csv_file": "joint_interior__brake_actuation.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "joint_interior",
+      "signal": "brake_actuation",
+      "rows": 4751,
+      "channels": 5,
+      "t_start": 0,
+      "t_end": 9.5
+    },
+    {
+      "csv_file": "brake_probe_low__vehicle_state.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "brake_probe_low",
+      "signal": "vehicle_state",
+      "rows": 4751,
+      "channels": 5,
+      "t_start": 0,
+      "t_end": 9.5
+    },
+    {
+      "csv_file": "brake_probe_low__wheel_state.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "brake_probe_low",
+      "signal": "wheel_state",
+      "rows": 4751,
+      "channels": 8,
+      "t_start": 0,
+      "t_end": 9.5
+    },
+    {
+      "csv_file": "brake_probe_low__tire_contact.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "brake_probe_low",
+      "signal": "tire_contact",
+      "rows": 4751,
+      "channels": 10,
+      "t_start": 0,
+      "t_end": 9.5
+    },
+    {
+      "csv_file": "brake_probe_low__brake_actuation.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "brake_probe_low",
+      "signal": "brake_actuation",
+      "rows": 4751,
+      "channels": 5,
+      "t_start": 0,
+      "t_end": 9.5
+    },
+    {
+      "csv_file": "brake_probe_high__vehicle_state.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "brake_probe_high",
+      "signal": "vehicle_state",
+      "rows": 4751,
+      "channels": 5,
+      "t_start": 0,
+      "t_end": 9.5
+    },
+    {
+      "csv_file": "brake_probe_high__wheel_state.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "brake_probe_high",
+      "signal": "wheel_state",
+      "rows": 4751,
+      "channels": 8,
+      "t_start": 0,
+      "t_end": 9.5
+    },
+    {
+      "csv_file": "brake_probe_high__tire_contact.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "brake_probe_high",
+      "signal": "tire_contact",
+      "rows": 4751,
+      "channels": 10,
+      "t_start": 0,
+      "t_end": 9.5
+    },
+    {
+      "csv_file": "brake_probe_high__brake_actuation.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "brake_probe_high",
+      "signal": "brake_actuation",
+      "rows": 4751,
+      "channels": 5,
+      "t_start": 0,
+      "t_end": 9.5
+    }
+  ],
+  "portable_files": {
+    "evaluation_result": "evaluation_result.json",
+    "evidence": "evidence.json",
+    "official_scenarios": "official_scenarios.json",
+    "public_spec": "public_spec.json",
+    "waveforms_dir": "waveforms"
+  }
+}

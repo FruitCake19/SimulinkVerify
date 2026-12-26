@@ -1,0 +1,18 @@
+{
+  "schema": "simuverity.reference-replay-baseline.v1",
+  "task_id": "XAUTO-06",
+  "collection": "XAUTO",
+  "materialization": "bundled",
+  "exported_at": "2026-12-25T05:09:49.671671Z",
+  "elapsed_seconds": 1142.1,
+  "status": "EXPORT_FAILED",
+  "reference_G": null,
+  "reference_total": null,
+  "reference_groups": {},
+  "failure_reasons": [
+    "InfrastructureError: Offline scorer failed with exit code 1"
+  ],
+  "traceback": "Traceback (most recent call last):\n  File \"/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/scripts/export_reference_baselines.py\", line 231, in run_one_task\n    res = evaluate_submission(\n          ^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/src/simuverity/evaluation/pipeline.py\", line 787, in evaluate_submission\n    return _evaluate_submission_in_layout(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/src/simuverity/evaluation/pipeline.py\", line 731, in _evaluate_submission_in_layout\n    score = run_offline_scorer(\n            ^^^^^^^^^^^^^^^^^^^\n  File \"/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/src/simuverity/evaluation/scoring.py\", line 63, in run_offline_scorer\n    raise InfrastructureError(f\"Offline scorer failed with exit code {completed.returncode}\")\nsimuverity.errors.InfrastructureError: Offline scorer failed with exit code 1\n",
+  "waveform_csv_count": 0,
+  "waveforms": []
+}
