@@ -1,0 +1,334 @@
+{
+  "schema": "simuverity.f90-xfluid09-evidence.v1",
+  "task_id": "F90-XFLUID-09",
+  "evidence_complete": true,
+  "extraction_only": true,
+  "contains_score_decisions": false,
+  "reference_substantive_modifications": 0,
+  "load_pass": true,
+  "update_pass": true,
+  "compile_pass": true,
+  "nominal_smoke_pass": true,
+  "preflight": {
+    "static": {
+      "schema": "simuverity.formal90.nonfailfast-preflight.v1",
+      "pass": true,
+      "issues": [],
+      "checks": [
+        {
+          "id": "golden_model",
+          "category": "path",
+          "passed": true,
+          "observed": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XFLUID-09-m1jysxfz/eval_out/refbas_b3a7aed82c7243/s/HydrogenRefuelingStation.slx",
+          "detail": "required pinned file"
+        },
+        {
+          "id": "hydrogen_properties",
+          "category": "dependency",
+          "passed": true,
+          "observed": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XFLUID-09-m1jysxfz/eval_out/refbas_b3a7aed82c7243/s/hydrogen_properties.mat",
+          "detail": "required pinned file"
+        },
+        {
+          "id": "silicone_properties",
+          "category": "dependency",
+          "passed": true,
+          "observed": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XFLUID-09-m1jysxfz/eval_out/refbas_b3a7aed82c7243/s/silicone_fluid_properties.mat",
+          "detail": "required pinned file"
+        },
+        {
+          "id": "task_output_path",
+          "category": "path",
+          "passed": true,
+          "observed": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/tp8085776d_eca7_4785_81d7_770fcf1d8065",
+          "detail": "Windows output path length must remain safe"
+        },
+        {
+          "id": "simulation_api",
+          "category": "api",
+          "passed": true,
+          "observed": "5G Toolbox;AUTOSAR Blockset;Aerospace Blockset;Aerospace Toolbox;Antenna Toolbox;Audio Toolbox;Automated Driving Toolbox;Bioinformatics Toolbox;Bluetooth Toolbox;Communications Toolbox;Computer Vision Toolbox;Control System Toolbox;Curve Fitting Toolbox;DDS Blockset;DSP HDL Toolbox;DSP System Toolbox;Database Toolbox;Datafeed Toolbox;Deep Learning Toolbox;Econometrics Toolbox;Embedded Coder;Financial Instruments Toolbox;Financial Toolbox;Fixed-Point Designer;Fuzzy Logic Toolbox;Global Optimization Toolbox;HDL Coder;Image Acquisition Toolbox;Image Processing Toolbox;Industrial Communication Toolbox;Instrument Control Toolbox;LTE Toolbox;Lidar Toolbox;MATLAB;MATLAB Coder;MATLAB Compiler;MATLAB Compiler SDK;MATLAB Report Generator;MATLAB Test;Mapping Toolbox;Medical Imaging Toolbox;Mixed-Signal Blockset;Model Predictive Control Toolbox;Motor Control Blockset;Navigation Toolbox;Optimization Toolbox;Parallel Computing Toolbox;Partial Differential Equation Toolbox;Phased Array System Toolbox;Powertrain Blockset;Predictive Maintenance Toolbox;RF Blockset;RF PCB Toolbox;RF Toolbox;ROS Toolbox;Radar Toolbox;Reinforcement Learning Toolbox;Requirements Toolbox;Risk Management Toolbox;Robotics System Toolbox;Robust Control Toolbox;Satellite Communications Toolbox;Sensor Fusion and Tracking Toolbox;SerDes Toolbox;Signal Processing Toolbox;SimBiology;SimEvents;Simscape;Simscape Battery;Simscape Driveline;Simscape Electrical;Simscape Fluids;Simscape Multibody;Simulink;Simulink Check;Simulink Coder;Simulink Compiler;Simulink Control Design;Simulink Coverage;Simulink Design Optimization;Simulink Design Verifier;Simulink Fault Analyzer;Simulink PLC Coder;Simulink Report Generator;Simulink Test;Stateflow;Statistics and Machine Learning Toolbox;Symbolic Math Toolbox;System Composer;System Identification Toolbox;Text Analytics Toolbox;UAV Toolbox;Vehicle Dynamics Blockset;WLAN Toolbox;Wavelet Toolbox;Wireless HDL Toolbox;Wireless Testbench",
+          "detail": "required R2025a Simulink/Simscape/Fluids/Stateflow products"
+        },
+        {
+          "id": "workspace_inputs",
+          "category": "workspace",
+          "passed": true,
+          "observed": "H2,T_env,T_fluid,V_vehicle,hose_D,intercooler_L,intercooler_num_tubes,intercooler_shell_D,intercooler_tube_D,num_buffer,p_storage,p_vehicle_init,pipe_D,precooler_L,precooler_num_tubes,precooler_tube_W,silicone_fluid,simuverityExtractorHandle,tube_D",
+          "detail": "all four supported source workspace inputs must be loaded"
+        },
+        {
+          "id": "vehicle_tank_locator",
+          "category": "locator",
+          "passed": true,
+          "observed": "HydrogenRefuelingStation/Vehicle/Vehicle\nTank",
+          "detail": "required real source locator"
+        },
+        {
+          "id": "cascade_buffer_locator",
+          "category": "locator",
+          "passed": true,
+          "observed": "HydrogenRefuelingStation/Cascade\nBuffer",
+          "detail": "required real source locator"
+        },
+        {
+          "id": "reduction_valve_locator",
+          "category": "locator",
+          "passed": true,
+          "observed": "HydrogenRefuelingStation/Reduction\nValve",
+          "detail": "required real source locator"
+        },
+        {
+          "id": "precooler_locator",
+          "category": "locator",
+          "passed": true,
+          "observed": "HydrogenRefuelingStation/Precooler",
+          "detail": "required real source locator"
+        },
+        {
+          "id": "low_storage_locator",
+          "category": "locator",
+          "passed": true,
+          "observed": "HydrogenRefuelingStation/Low-Pressure\nStorage",
+          "detail": "required real source locator"
+        },
+        {
+          "id": "control_logic_locator",
+          "category": "locator",
+          "passed": true,
+          "observed": "HydrogenRefuelingStation/Control Logic",
+          "detail": "required real source locator"
+        },
+        {
+          "id": "compressor_stages",
+          "category": "locator",
+          "passed": true,
+          "observed": "4",
+          "detail": "three compression-stage blocks"
+        },
+        {
+          "id": "valve_command_port",
+          "category": "port",
+          "passed": true,
+          "observed": "HydrogenRefuelingStation/From6",
+          "detail": "one real Simulink output port required"
+        },
+        {
+          "id": "logging_object",
+          "category": "logging",
+          "passed": true,
+          "observed": "f90_xfluid09_valve_command",
+          "detail": "temporary complete Timeseries tap without a sample cap"
+        }
+      ],
+      "checked_at": "2026-12-26T15:08:18+08:00"
+    },
+    "compiled": {
+      "schema": "simuverity.formal90.nonfailfast-preflight.v1",
+      "pass": true,
+      "issues": [],
+      "checks": {
+        "id": "valve_command_dimension_type_bus",
+        "category": "compiled",
+        "passed": true,
+        "observed": "type=double;dims=[1 1]",
+        "detail": "compiled scalar non-bus valve-command output required"
+      },
+      "checked_at": "2026-12-26T15:08:59+08:00"
+    }
+  },
+  "static_audit": {
+    "low_pressure_storage_present": true,
+    "multistage_compression_present": true,
+    "cascade_buffer_present": true,
+    "reduction_valve_present": true,
+    "precooler_present": true,
+    "vehicle_tank_present": true,
+    "feedback_and_supervision_present": true,
+    "core_physical_path_qualified": true,
+    "source_model": "HydrogenRefuelingStation"
+  },
+  "scenarios": [
+    {
+      "id": "nominal",
+      "requested_inputs": {
+        "id": "nominal",
+        "class": "nominal",
+        "p_storage": 200,
+        "p_vehicle_init": 100,
+        "T_env": 25,
+        "T_fluid": -60,
+        "stop_time_s": 3600
+      },
+      "simulation_pass": true,
+      "required_evidence_pass": true,
+      "valid": true,
+      "simulation_wall_clock_s": 14.02626725,
+      "sample_count": 3004,
+      "start_time_s": 0,
+      "end_time_s": 3600,
+      "metrics": {
+        "vehicle_initial_pressure_bar": 100,
+        "vehicle_final_pressure_bar": 750.57103055735138,
+        "vehicle_pressure_rise_bar": 650.57103055735138,
+        "vehicle_peak_temperature_C": 68.677197606446043,
+        "vehicle_final_temperature_C": 68.6057493913408,
+        "delivered_mass_kg": 5.1408059240282808,
+        "max_vehicle_mass_flow_kg_s": 0.041306230714537394,
+        "valve_command_range": 1,
+        "buffer_pressure_excursion_bar": 751.309169602377,
+        "pressure_backtrack_fraction": 0.00022339072547992203,
+        "valve_flow_correlation": -0.39309680909871614,
+        "pressure_flow_correlation": 0.81894612261920907
+      },
+      "error": {}
+    },
+    {
+      "id": "low_initial_vehicle_pressure",
+      "requested_inputs": {
+        "id": "low_initial_vehicle_pressure",
+        "class": "boundary",
+        "p_storage": 200,
+        "p_vehicle_init": 50,
+        "T_env": 25,
+        "T_fluid": -60,
+        "stop_time_s": 3600
+      },
+      "simulation_pass": true,
+      "required_evidence_pass": true,
+      "valid": true,
+      "simulation_wall_clock_s": 20.374780208333334,
+      "sample_count": 3034,
+      "start_time_s": 0,
+      "end_time_s": 3600,
+      "metrics": {
+        "vehicle_initial_pressure_bar": 50,
+        "vehicle_final_pressure_bar": 756.533634292612,
+        "vehicle_pressure_rise_bar": 706.533634292612,
+        "vehicle_peak_temperature_C": 72.37701922247453,
+        "vehicle_final_temperature_C": 72.288473173510226,
+        "delivered_mass_kg": 5.774159048958758,
+        "max_vehicle_mass_flow_kg_s": 0.045886523689482157,
+        "valve_command_range": 1,
+        "buffer_pressure_excursion_bar": 751.31031609521688,
+        "pressure_backtrack_fraction": 0.00024147792196175483,
+        "valve_flow_correlation": -0.32950084103617966,
+        "pressure_flow_correlation": 0.76645789292302458
+      },
+      "error": {}
+    },
+    {
+      "id": "warm_ambient",
+      "requested_inputs": {
+        "id": "warm_ambient",
+        "class": "boundary",
+        "p_storage": 200,
+        "p_vehicle_init": 100,
+        "T_env": 35,
+        "T_fluid": -60,
+        "stop_time_s": 3600
+      },
+      "simulation_pass": true,
+      "required_evidence_pass": true,
+      "valid": true,
+      "simulation_wall_clock_s": 20.439105791666666,
+      "sample_count": 2948,
+      "start_time_s": 0,
+      "end_time_s": 3600,
+      "metrics": {
+        "vehicle_initial_pressure_bar": 100,
+        "vehicle_final_pressure_bar": 717.22258674730358,
+        "vehicle_pressure_rise_bar": 617.22258674730358,
+        "vehicle_peak_temperature_C": 69.838444628019374,
+        "vehicle_final_temperature_C": 69.818800848432829,
+        "delivered_mass_kg": 4.9616121431911751,
+        "max_vehicle_mass_flow_kg_s": 0.029356757132269359,
+        "valve_command_range": 1,
+        "buffer_pressure_excursion_bar": 751.30636269561444,
+        "pressure_backtrack_fraction": 7.2168422770304107E-5,
+        "valve_flow_correlation": -0.48705316510499375,
+        "pressure_flow_correlation": 0.83038085721220178
+      },
+      "error": {}
+    },
+    {
+      "id": "warmer_precoolant",
+      "requested_inputs": {
+        "id": "warmer_precoolant",
+        "class": "boundary",
+        "p_storage": 200,
+        "p_vehicle_init": 100,
+        "T_env": 25,
+        "T_fluid": -45,
+        "stop_time_s": 3600
+      },
+      "simulation_pass": true,
+      "required_evidence_pass": true,
+      "valid": true,
+      "simulation_wall_clock_s": 19.080622458333334,
+      "sample_count": 3002,
+      "start_time_s": 0,
+      "end_time_s": 3600,
+      "metrics": {
+        "vehicle_initial_pressure_bar": 100,
+        "vehicle_final_pressure_bar": 750.34933503135574,
+        "vehicle_pressure_rise_bar": 650.34933503135574,
+        "vehicle_peak_temperature_C": 74.374728600875017,
+        "vehicle_final_temperature_C": 74.275132048748617,
+        "delivered_mass_kg": 5.0647371318459911,
+        "max_vehicle_mass_flow_kg_s": 0.040048398202316052,
+        "valve_command_range": 1,
+        "buffer_pressure_excursion_bar": 751.3102946913375,
+        "pressure_backtrack_fraction": 0.0002917156937735428,
+        "valve_flow_correlation": -0.41132726421278287,
+        "pressure_flow_correlation": 0.83588348883289942
+      },
+      "error": {}
+    },
+    {
+      "id": "reduced_supply_pressure",
+      "requested_inputs": {
+        "id": "reduced_supply_pressure",
+        "class": "boundary",
+        "p_storage": 180,
+        "p_vehicle_init": 100,
+        "T_env": 25,
+        "T_fluid": -60,
+        "stop_time_s": 3600
+      },
+      "simulation_pass": true,
+      "required_evidence_pass": true,
+      "valid": true,
+      "simulation_wall_clock_s": 19.224784416666665,
+      "sample_count": 3061,
+      "start_time_s": 0,
+      "end_time_s": 3600,
+      "metrics": {
+        "vehicle_initial_pressure_bar": 100,
+        "vehicle_final_pressure_bar": 750.64160595238138,
+        "vehicle_pressure_rise_bar": 650.64160595238138,
+        "vehicle_peak_temperature_C": 68.663796279311612,
+        "vehicle_final_temperature_C": 68.60148746548208,
+        "delivered_mass_kg": 5.1410823703578821,
+        "max_vehicle_mass_flow_kg_s": 0.041238968288076071,
+        "valve_command_range": 1,
+        "buffer_pressure_excursion_bar": 771.17557878180526,
+        "pressure_backtrack_fraction": 0.00020443728742913981,
+        "valve_flow_correlation": -0.37220020020892453,
+        "pressure_flow_correlation": 0.8106985845400444
+      },
+      "error": {}
+    }
+  ],
+  "errors": {},
+  "runtime": {
+    "generation_run_id": "refexp_d5441b6432e14f",
+    "matlab_release": "2025b",
+    "mcp_port": "",
+    "started_at": "2026-12-26T15:08:00+08:00",
+    "finished_at": "2026-12-26T15:10:45+08:00"
+  },
+  "model_closed_without_save": true,
+  "reference_model_binding_after": "present",
+  "reference_model_unchanged": true
+}

@@ -29,7 +29,7 @@
       "valid": true,
       "sample_count": 711,
       "end_time_s": 3000,
-      "wall_clock_seconds": 14.420644708333333,
+      "wall_clock_seconds": 11.004938041666666,
       "metrics": {
         "native_profile": "Scenario_1",
         "requested_wing_initial_volume_m3": 10,
@@ -185,7 +185,7 @@
       "valid": true,
       "sample_count": 780,
       "end_time_s": 3000,
-      "wall_clock_seconds": 14.262265541666666,
+      "wall_clock_seconds": 10.100642208333333,
       "metrics": {
         "native_profile": "Scenario_2",
         "requested_wing_initial_volume_m3": 10,
@@ -341,7 +341,7 @@
       "valid": true,
       "sample_count": 551,
       "end_time_s": 3000,
-      "wall_clock_seconds": 14.053807958333334,
+      "wall_clock_seconds": 9.7573253333333341,
       "metrics": {
         "native_profile": "Scenario_3",
         "requested_wing_initial_volume_m3": 10,
@@ -497,7 +497,7 @@
       "valid": true,
       "sample_count": 968,
       "end_time_s": 3000,
-      "wall_clock_seconds": 14.742301875,
+      "wall_clock_seconds": 10.388708541666666,
       "metrics": {
         "native_profile": "Scenario_2",
         "requested_wing_initial_volume_m3": 8,
@@ -653,7 +653,7 @@
       "valid": true,
       "sample_count": 554,
       "end_time_s": 3000,
-      "wall_clock_seconds": 12.554192791666667,
+      "wall_clock_seconds": 10.013214041666666,
       "metrics": {
         "native_profile": "Scenario_3",
         "requested_wing_initial_volume_m3": 11.5,
@@ -824,29 +824,29 @@
     "required_products_available": true
   },
   "errors": {},
-  "started_at": "2026-12-25T15:18:14+08:00",
+  "started_at": "2026-12-26T15:03:24+08:00",
   "runtime": {
-    "generation_run_id": "refexp_0d32921dde854a",
+    "generation_run_id": "refexp_615000dfd4514b",
     "matlab_release": "2025b",
-    "matlab_prefdir": "/Users/ljh/.svr/sv-score-refbas_99e1547de6db42/p",
-    "appdata": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XFLUID-08-jehkef7o/eval_out/refbas_99e1547de6db42/a",
-    "temp": "/Users/ljh/.svr/sv-score-refbas_99e1547de6db42/t",
-    "cache": "/Users/ljh/.svr/sv-score-refbas_99e1547de6db42/x",
-    "codegen": "/Users/ljh/.svr/sv-score-refbas_99e1547de6db42/g",
+    "matlab_prefdir": "/Users/ljh/.svr/sv-score-refbas_2982ace4d4b44b/p",
+    "appdata": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XFLUID-08-buysso4k/eval_out/refbas_2982ace4d4b44b/a",
+    "temp": "/Users/ljh/.svr/sv-score-refbas_2982ace4d4b44b/t",
+    "cache": "/Users/ljh/.svr/sv-score-refbas_2982ace4d4b44b/x",
+    "codegen": "/Users/ljh/.svr/sv-score-refbas_2982ace4d4b44b/g",
     "mcp_port": "",
     "scenario_wall_clock_seconds": [
-      14.420644708333333,
-      14.262265541666666,
-      14.053807958333334,
-      14.742301875,
-      12.554192791666667
+      11.004938041666666,
+      10.100642208333333,
+      9.7573253333333341,
+      10.388708541666666,
+      10.013214041666666
     ],
-    "total_simulation_wall_clock_seconds": 70.033212875
+    "total_simulation_wall_clock_seconds": 51.264828166666668
   },
   "raw_artifact": {
-    "path": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/tp4c5df34e_a326_486a_9f13_b9f9f2f77943/raw_evidence.mat",
+    "path": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/tpb4fd2a70_08c3_411f_98e8_6f0d3b771994/raw_evidence.mat",
     "format": "MAT-v7.3",
     "variable": "artifacts"
   },
-  "finished_at": "2026-12-25T15:20:24+08:00"
+  "finished_at": "2026-12-26T15:04:58+08:00"
 }

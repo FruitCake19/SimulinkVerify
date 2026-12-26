@@ -1,0 +1,754 @@
+{
+  "schema": "simuverity.f90-xfluid10-evidence.v1",
+  "task_id": "F90-XFLUID-10",
+  "generation_run_id": "refexp_cd4eafe3aa6744",
+  "model_path": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XFLUID-10-a17t3ret/eval_out/refbas_68557a429e634d/s/DieselEngineInLineInjectionSystem.slx",
+  "source_file_presence_before": "present",
+  "parameter_file_presence": "present",
+  "custom_component_file_presence": "present",
+  "reference_direct_golden": true,
+  "reference_substantive_modifications": 0,
+  "reference_runtime_changes": "in-memory exposure of the existing speed and fuel-control constants, one flow tap, and native Simscape logging only",
+  "extraction_only": true,
+  "contains_score_decisions": false,
+  "evidence_complete": true,
+  "load_pass": true,
+  "update_pass": true,
+  "compile_pass": true,
+  "nominal_smoke_pass": true,
+  "preflight": {
+    "schema": "simuverity.formal90.nonfailfast-preflight.v1",
+    "pass": true,
+    "issues": [],
+    "checks": [
+      {
+        "id": "source_identity",
+        "category": "path",
+        "passed": true,
+        "observed": "matched=3/3",
+        "detail": ""
+      },
+      {
+        "id": "dependencies",
+        "category": "dependency",
+        "passed": true,
+        "observed": "present=3/3",
+        "detail": ""
+      },
+      {
+        "id": "workspace_contract",
+        "category": "workspace",
+        "passed": true,
+        "observed": "present=2/2;valid_names=2/2",
+        "detail": ""
+      },
+      {
+        "id": "locator_contract",
+        "category": "locator",
+        "passed": true,
+        "observed": "present=18/18",
+        "detail": ""
+      },
+      {
+        "id": "port_contract",
+        "category": "port",
+        "passed": true,
+        "observed": "signal_source_ports_present=true;DieselEngineInLineInjectionSystem/rad//s:out=1 | DieselEngineInLineInjectionSystem/Fuel Control:out=1 | DieselEngineInLineInjectionSystem/Mux:out=1",
+        "detail": ""
+      },
+      {
+        "id": "model_update",
+        "category": "api",
+        "passed": true,
+        "observed": "update_pass=true",
+        "detail": ""
+      },
+      {
+        "id": "model_compile",
+        "category": "api",
+        "passed": true,
+        "observed": "compile_pass=true",
+        "detail": ""
+      },
+      {
+        "id": "compiled_dimensions",
+        "category": "compiled_dimension",
+        "passed": true,
+        "observed": "flow_mux_width=4",
+        "detail": ""
+      },
+      {
+        "id": "compiled_types",
+        "category": "compiled_type",
+        "passed": true,
+        "observed": "flow_mux_type=double",
+        "detail": ""
+      },
+      {
+        "id": "logging_contract",
+        "category": "logging",
+        "passed": true,
+        "observed": "settings=on,off,all,simlog_F90_XFLUID10,off;tap=true",
+        "detail": ""
+      },
+      {
+        "id": "api_contract",
+        "category": "api",
+        "passed": true,
+        "observed": "present=8/8",
+        "detail": ""
+      },
+      {
+        "id": "causal_path_contract",
+        "category": "locator",
+        "passed": true,
+        "observed": "core_path_qualified",
+        "detail": ""
+      }
+    ],
+    "checked_at": "2026-12-26T15:13:58+08:00"
+  },
+  "adapter_repair_count": 0,
+  "static_audit": {
+    "four_injection_pumps": true,
+    "four_injectors": true,
+    "camshaft_has_five_physical_outputs": true,
+    "lift_pump_is_physically_connected": true,
+    "fuel_control_drives_all_pumps": true,
+    "speed_drives_camshaft": true,
+    "each_pump_feeds_its_injector": true,
+    "feed_pipe_present": true,
+    "accumulator_and_relief_present": true,
+    "reservoir_present": true,
+    "core_path_qualified": true,
+    "model": "DieselEngineInLineInjectionSystem"
+  },
+  "profile": {
+    "physical_objects": [
+      "common five-cam shaft",
+      "eccentric lift pump",
+      "four positive-displacement plunger pumps",
+      "four high-pressure delivery paths",
+      "four spring-loaded needle injectors",
+      "reservoir, accumulator and pressure relief"
+    ],
+    "measurement": "four physical injector volume flows plus native plunger, needle and chamber-pressure states",
+    "reference_and_control": "common fuel-metering displacement changes helical spill opening; common shaft speed determines cam timing",
+    "actuation": "five mechanical cam profiles drive the lift-pump piston and four injection plungers",
+    "causal_path": "shaft -> cams -> lift/plunger motion -> pressurized fuel -> delivery valve -> injector needle -> nozzle flow; metering displacement -> spill opening -> delivered volume",
+    "supported_official_range": "shaft speed 80-120 rad/s and fuel-control displacement 0.0015-0.0025 m",
+    "official_firing_order": "1-3-4-2",
+    "source_model_stop_s": 0.25
+  },
+  "output_columns": {
+    "injection_delivery": [
+      "injector_1_volume_flow_m3_s",
+      "injector_2_volume_flow_m3_s",
+      "injector_3_volume_flow_m3_s",
+      "injector_4_volume_flow_m3_s"
+    ],
+    "pump_kinematics": [
+      "plunger_1_position_m",
+      "plunger_2_position_m",
+      "plunger_3_position_m",
+      "plunger_4_position_m",
+      "plunger_1_velocity_m_s",
+      "plunger_2_velocity_m_s",
+      "plunger_3_velocity_m_s",
+      "plunger_4_velocity_m_s"
+    ],
+    "injector_state": [
+      "needle_1_lift_m",
+      "needle_2_lift_m",
+      "needle_3_lift_m",
+      "needle_4_lift_m",
+      "injector_1_chamber_pressure_Pa",
+      "injector_2_chamber_pressure_Pa",
+      "injector_3_chamber_pressure_Pa",
+      "injector_4_chamber_pressure_Pa"
+    ]
+  },
+  "scenarios": [
+    {
+      "id": "nominal",
+      "class": "nominal_four_cylinder_injection",
+      "requested_inputs": {
+        "EngineSpeed_rad_s": 100,
+        "FuelControl_m": 0.002
+      },
+      "simulation_pass": true,
+      "valid": true,
+      "output_contract": {
+        "time_strictly_increasing": true,
+        "time_starts_at_zero": true,
+        "complete_interval": true,
+        "sample_count_sufficient": true,
+        "delivery_width_4": true,
+        "kinematics_width_8": true,
+        "injector_state_width_8": true,
+        "all_finite": true,
+        "all_plungers_active": true,
+        "all_needles_active": true,
+        "all_injectors_deliver": true
+      },
+      "metrics": {
+        "applied_inputs": {
+          "EngineSpeed_rad_s": 100,
+          "FuelControl_m": 0.002
+        },
+        "analysis_start_s": 0.04,
+        "pulse_count_per_injector": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "pulse_volume_per_event_m3": [
+          3.4080777969804539E-7,
+          3.4084088129295555E-7,
+          3.409083862484333E-7,
+          3.4162463756890195E-7
+        ],
+        "mean_pulse_volume_m3": 3.41045421202084E-7,
+        "pulse_volume_balance_cv": 0.0011388720697267382,
+        "per_injector_pulse_volume_cv": [
+          0.0013718724054554066,
+          0.0028585547203684352,
+          0.0014325610168416157,
+          0.012616042017076085
+        ],
+        "maximum_pulse_volume_cv": 0.012616042017076085,
+        "last_pulse_drift_fraction": [
+          9.4049595076767492E-5,
+          9.5152773655145E-5,
+          0.00024748124835501513,
+          0.0022847949917158585
+        ],
+        "maximum_last_pulse_drift_fraction": 0.0022847949917158585,
+        "peak_flow_per_injector_m3_s": [
+          3.6979638446112173E-5,
+          3.69895292674128E-5,
+          3.6980791417514377E-5,
+          3.6997804527809836E-5
+        ],
+        "peak_flow_balance_cv": 0.00022933855313845571,
+        "maximum_zero_lag_flow_correlation": 0.3187477733073994,
+        "firing_order_match_fraction": 1,
+        "combined_event_spacing_cv": 0.0019193430499740583,
+        "combined_event_rate_Hz": 63.657407407407405,
+        "minimum_plunger_amplitude_m": 0.01000015539149496,
+        "plunger_amplitude_balance_cv": 2.4264106941632116E-6,
+        "maximum_plunger_speed_m_s": 2.5139048766670085,
+        "minimum_needle_lift_m": 0.0011176330357520049,
+        "needle_lift_balance_cv": 0.00049393282684331147,
+        "minimum_peak_chamber_pressure_Pa": 8.3513638259827822E+7,
+        "maximum_chamber_pressure_Pa": 8.66756203230186E+7,
+        "pressure_peak_balance_cv": 0.018096053982667917,
+        "service_summary": 4111.7006102070518,
+        "sample_count": 2501
+      },
+      "raw_log_path": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/tp075a2138_bbd8_4f01_af32_dc3c00b1d2af/raw_nominal.mat",
+      "wall_seconds": 15.688994958333334,
+      "error": {}
+    },
+    {
+      "id": "low_speed",
+      "class": "lower_speed_boundary",
+      "requested_inputs": {
+        "EngineSpeed_rad_s": 80,
+        "FuelControl_m": 0.002
+      },
+      "simulation_pass": true,
+      "valid": true,
+      "output_contract": {
+        "time_strictly_increasing": true,
+        "time_starts_at_zero": true,
+        "complete_interval": true,
+        "sample_count_sufficient": true,
+        "delivery_width_4": true,
+        "kinematics_width_8": true,
+        "injector_state_width_8": true,
+        "all_finite": true,
+        "all_plungers_active": true,
+        "all_needles_active": true,
+        "all_injectors_deliver": true
+      },
+      "metrics": {
+        "applied_inputs": {
+          "EngineSpeed_rad_s": 80,
+          "FuelControl_m": 0.002
+        },
+        "analysis_start_s": 0.04,
+        "pulse_count_per_injector": [
+          2,
+          3,
+          2,
+          3
+        ],
+        "pulse_volume_per_event_m3": [
+          3.34064041701859E-7,
+          3.3414216685264975E-7,
+          3.3406552418094777E-7,
+          3.3381023619707159E-7
+        ],
+        "mean_pulse_volume_m3": 3.3402049223313206E-7,
+        "pulse_volume_balance_cv": 0.00043362908527072363,
+        "per_injector_pulse_volume_cv": [
+          0.00038833855607279714,
+          0.001155638959147546,
+          0.0015246508882820684,
+          0.013097530808291319
+        ],
+        "maximum_pulse_volume_cv": 0.013097530808291319,
+        "last_pulse_drift_fraction": [
+          0.0005493445010471196,
+          0.0009501321019392226,
+          0.0021538599071501976,
+          4.8260697234282708E-5
+        ],
+        "maximum_last_pulse_drift_fraction": 0.0021538599071501976,
+        "peak_flow_per_injector_m3_s": [
+          3.5370497186072323E-5,
+          3.5373101261586642E-5,
+          3.5368213171245227E-5,
+          3.5373867769931624E-5
+        ],
+        "peak_flow_balance_cv": 7.29116644835447E-5,
+        "maximum_zero_lag_flow_correlation": 0.25532136456746019,
+        "firing_order_match_fraction": 1,
+        "combined_event_spacing_cv": 0.0025466893039048782,
+        "combined_event_rate_Hz": 50.933786078098464,
+        "minimum_plunger_amplitude_m": 0.0099998887781020691,
+        "plunger_amplitude_balance_cv": 7.3356774264362372E-6,
+        "maximum_plunger_speed_m_s": 2.0163235713062808,
+        "minimum_needle_lift_m": 0.0011052877581777896,
+        "needle_lift_balance_cv": 0.0010771964505270424,
+        "minimum_peak_chamber_pressure_Pa": 7.6623521714043915E+7,
+        "maximum_chamber_pressure_Pa": 7.90236085566077E+7,
+        "pressure_peak_balance_cv": 0.014878265862395912,
+        "service_summary": 2757.2800061020425,
+        "sample_count": 2501
+      },
+      "raw_log_path": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/tp075a2138_bbd8_4f01_af32_dc3c00b1d2af/raw_low_speed.mat",
+      "wall_seconds": 14.119683958333333,
+      "error": {}
+    },
+    {
+      "id": "high_speed",
+      "class": "upper_speed_boundary",
+      "requested_inputs": {
+        "EngineSpeed_rad_s": 120,
+        "FuelControl_m": 0.002
+      },
+      "simulation_pass": true,
+      "valid": true,
+      "output_contract": {
+        "time_strictly_increasing": true,
+        "time_starts_at_zero": true,
+        "complete_interval": true,
+        "sample_count_sufficient": true,
+        "delivery_width_4": true,
+        "kinematics_width_8": true,
+        "injector_state_width_8": true,
+        "all_finite": true,
+        "all_plungers_active": true,
+        "all_needles_active": true,
+        "all_injectors_deliver": true
+      },
+      "metrics": {
+        "applied_inputs": {
+          "EngineSpeed_rad_s": 120,
+          "FuelControl_m": 0.002
+        },
+        "analysis_start_s": 0.04,
+        "pulse_count_per_injector": [
+          4,
+          4,
+          3,
+          3
+        ],
+        "pulse_volume_per_event_m3": [
+          3.4916080489703181E-7,
+          3.4921208327539807E-7,
+          3.4927915650538641E-7,
+          3.49261373970903E-7
+        ],
+        "mean_pulse_volume_m3": 3.4922835466217983E-7,
+        "pulse_volume_balance_cv": 0.00015240859759705461,
+        "per_injector_pulse_volume_cv": [
+          0.00036836134990955613,
+          0.00099659665954822548,
+          0.00053241792634747907,
+          0.00013616143862918553
+        ],
+        "maximum_pulse_volume_cv": 0.00099659665954822548,
+        "last_pulse_drift_fraction": [
+          0.00051965284896780394,
+          0.0002242218993725465,
+          0.00057681506676873773,
+          2.1653016998448626E-5
+        ],
+        "maximum_last_pulse_drift_fraction": 0.00057681506676873773,
+        "peak_flow_per_injector_m3_s": [
+          3.8426331324445345E-5,
+          3.8429523619181157E-5,
+          3.8441975133473433E-5,
+          3.8448155131130322E-5
+        ],
+        "peak_flow_balance_cv": 0.00026781486131657325,
+        "maximum_zero_lag_flow_correlation": 0.3711580574886324,
+        "firing_order_match_fraction": 1,
+        "combined_event_spacing_cv": 0.0021184202558543305,
+        "combined_event_rate_Hz": 76.3807285546416,
+        "minimum_plunger_amplitude_m": 0.0099999244172092622,
+        "plunger_amplitude_balance_cv": 7.2974278539152554E-6,
+        "maximum_plunger_speed_m_s": 3.0090200955696642,
+        "minimum_needle_lift_m": 0.00113128377092928,
+        "needle_lift_balance_cv": 0.0013281679552446122,
+        "minimum_peak_chamber_pressure_Pa": 9.04587671523577E+7,
+        "maximum_chamber_pressure_Pa": 9.3379257633444935E+7,
+        "pressure_peak_balance_cv": 0.015545134255479553,
+        "service_summary": 5607.4311585597179,
+        "sample_count": 2501
+      },
+      "raw_log_path": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/tp075a2138_bbd8_4f01_af32_dc3c00b1d2af/raw_high_speed.mat",
+      "wall_seconds": 17.744218916666668,
+      "error": {}
+    },
+    {
+      "id": "low_fuel",
+      "class": "lower_metering_boundary",
+      "requested_inputs": {
+        "EngineSpeed_rad_s": 100,
+        "FuelControl_m": 0.0015
+      },
+      "simulation_pass": true,
+      "valid": true,
+      "output_contract": {
+        "time_strictly_increasing": true,
+        "time_starts_at_zero": true,
+        "complete_interval": true,
+        "sample_count_sufficient": true,
+        "delivery_width_4": true,
+        "kinematics_width_8": true,
+        "injector_state_width_8": true,
+        "all_finite": true,
+        "all_plungers_active": true,
+        "all_needles_active": true,
+        "all_injectors_deliver": true
+      },
+      "metrics": {
+        "applied_inputs": {
+          "EngineSpeed_rad_s": 100,
+          "FuelControl_m": 0.0015
+        },
+        "analysis_start_s": 0.04,
+        "pulse_count_per_injector": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "pulse_volume_per_event_m3": [
+          3.7758946273410846E-7,
+          3.7766717798513854E-7,
+          3.7769151060590465E-7,
+          3.7847966439723715E-7
+        ],
+        "mean_pulse_volume_m3": 3.7785695393059723E-7,
+        "pulse_volume_balance_cv": 0.0011046909793086472,
+        "per_injector_pulse_volume_cv": [
+          0.0013066116779135424,
+          0.0027938871162602893,
+          0.0013845468602281402,
+          0.013047590183839393
+        ],
+        "maximum_pulse_volume_cv": 0.013047590183839393,
+        "last_pulse_drift_fraction": [
+          5.7243245553745434E-6,
+          0.00018622601956316226,
+          0.00014560060333974079,
+          0.0021849337777974241
+        ],
+        "maximum_last_pulse_drift_fraction": 0.0021849337777974241,
+        "peak_flow_per_injector_m3_s": [
+          3.9483892256614108E-5,
+          3.9484255697017389E-5,
+          3.9489940963405265E-5,
+          3.9485705175881947E-5
+        ],
+        "peak_flow_balance_cv": 7.0264191825879349E-5,
+        "maximum_zero_lag_flow_correlation": 0.32351698255056638,
+        "firing_order_match_fraction": 1,
+        "combined_event_spacing_cv": 0.0019193430499740585,
+        "combined_event_rate_Hz": 63.657407407407405,
+        "minimum_plunger_amplitude_m": 0.010000062917372508,
+        "plunger_amplitude_balance_cv": 4.49390676030126E-6,
+        "maximum_plunger_speed_m_s": 2.5140098656705931,
+        "minimum_needle_lift_m": 0.0011288419453204541,
+        "needle_lift_balance_cv": 0.00053335044626157493,
+        "minimum_peak_chamber_pressure_Pa": 9.5302377407736227E+7,
+        "maximum_chamber_pressure_Pa": 9.799407567202054E+7,
+        "pressure_peak_balance_cv": 0.013444144380861231,
+        "service_summary": 4754.7826709720975,
+        "sample_count": 2501
+      },
+      "raw_log_path": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/tp075a2138_bbd8_4f01_af32_dc3c00b1d2af/raw_low_fuel.mat",
+      "wall_seconds": 14.256514916666667,
+      "error": {}
+    },
+    {
+      "id": "high_fuel",
+      "class": "upper_metering_boundary",
+      "requested_inputs": {
+        "EngineSpeed_rad_s": 100,
+        "FuelControl_m": 0.0025
+      },
+      "simulation_pass": true,
+      "valid": true,
+      "output_contract": {
+        "time_strictly_increasing": true,
+        "time_starts_at_zero": true,
+        "complete_interval": true,
+        "sample_count_sufficient": true,
+        "delivery_width_4": true,
+        "kinematics_width_8": true,
+        "injector_state_width_8": true,
+        "all_finite": true,
+        "all_plungers_active": true,
+        "all_needles_active": true,
+        "all_injectors_deliver": true
+      },
+      "metrics": {
+        "applied_inputs": {
+          "EngineSpeed_rad_s": 100,
+          "FuelControl_m": 0.0025
+        },
+        "analysis_start_s": 0.04,
+        "pulse_count_per_injector": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "pulse_volume_per_event_m3": [
+          3.0547423750872964E-7,
+          3.0616354723849355E-7,
+          3.0558564951665036E-7,
+          3.06313494028661E-7
+        ],
+        "mean_pulse_volume_m3": 3.0588423207313365E-7,
+        "pulse_volume_balance_cv": 0.0013604655377980825,
+        "per_injector_pulse_volume_cv": [
+          0.0015038642345907949,
+          0.0029766257921917073,
+          0.001592141281360299,
+          0.014844791930952292
+        ],
+        "maximum_pulse_volume_cv": 0.014844791930952292,
+        "last_pulse_drift_fraction": [
+          7.4554961222316089E-5,
+          0.0022265611955911402,
+          0.00023786308488802166,
+          0.0025562376948974584
+        ],
+        "maximum_last_pulse_drift_fraction": 0.0025562376948974584,
+        "peak_flow_per_injector_m3_s": [
+          3.4295363060996844E-5,
+          3.4296272430387357E-5,
+          3.4302824216208696E-5,
+          3.4302648730321996E-5
+        ],
+        "peak_flow_balance_cv": 0.00011698157765468365,
+        "maximum_zero_lag_flow_correlation": 0.30252935244268575,
+        "firing_order_match_fraction": 1,
+        "combined_event_spacing_cv": 0.0028484942388533174,
+        "combined_event_rate_Hz": 63.69426751592357,
+        "minimum_plunger_amplitude_m": 0.0099999820792313569,
+        "plunger_amplitude_balance_cv": 2.5671039018915407E-6,
+        "maximum_plunger_speed_m_s": 2.5138859789672319,
+        "minimum_needle_lift_m": 0.0011078716175701793,
+        "needle_lift_balance_cv": 0.00078624034333274776,
+        "minimum_peak_chamber_pressure_Pa": 7.3276479967487186E+7,
+        "maximum_chamber_pressure_Pa": 7.511925746054256E+7,
+        "pressure_peak_balance_cv": 0.011967166624125291,
+        "service_summary": 3485.4607799264872,
+        "sample_count": 2501
+      },
+      "raw_log_path": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/tp075a2138_bbd8_4f01_af32_dc3c00b1d2af/raw_high_fuel.mat",
+      "wall_seconds": 13.871493166666667,
+      "error": {}
+    },
+    {
+      "id": "low_speed_low_fuel",
+      "class": "combined_lower_boundary",
+      "requested_inputs": {
+        "EngineSpeed_rad_s": 80,
+        "FuelControl_m": 0.0015
+      },
+      "simulation_pass": true,
+      "valid": true,
+      "output_contract": {
+        "time_strictly_increasing": true,
+        "time_starts_at_zero": true,
+        "complete_interval": true,
+        "sample_count_sufficient": true,
+        "delivery_width_4": true,
+        "kinematics_width_8": true,
+        "injector_state_width_8": true,
+        "all_finite": true,
+        "all_plungers_active": true,
+        "all_needles_active": true,
+        "all_injectors_deliver": true
+      },
+      "metrics": {
+        "applied_inputs": {
+          "EngineSpeed_rad_s": 80,
+          "FuelControl_m": 0.0015
+        },
+        "analysis_start_s": 0.04,
+        "pulse_count_per_injector": [
+          2,
+          3,
+          2,
+          3
+        ],
+        "pulse_volume_per_event_m3": [
+          3.7233127592749845E-7,
+          3.7209568600894077E-7,
+          3.7233620185498589E-7,
+          3.7207821828003537E-7
+        ],
+        "mean_pulse_volume_m3": 3.7221034551786515E-7,
+        "pulse_volume_balance_cv": 0.00038331796443680721,
+        "per_injector_pulse_volume_cv": [
+          0.00036241166972247771,
+          0.0015619261111793272,
+          0.0013737219768092416,
+          0.012367394984382584
+        ],
+        "maximum_pulse_volume_cv": 0.012367394984382584,
+        "last_pulse_drift_fraction": [
+          0.00051265887436903468,
+          0.00087278436116666226,
+          0.0019408509697656842,
+          3.9067522592580447E-5
+        ],
+        "maximum_last_pulse_drift_fraction": 0.0019408509697656842,
+        "peak_flow_per_injector_m3_s": [
+          3.7761807446922373E-5,
+          3.77601569911703E-5,
+          3.7758119245270938E-5,
+          3.7761726665868056E-5
+        ],
+        "peak_flow_balance_cv": 4.5845945823519012E-5,
+        "maximum_zero_lag_flow_correlation": 0.27226016388673813,
+        "firing_order_match_fraction": 1,
+        "combined_event_spacing_cv": 0.0025466893039054676,
+        "combined_event_rate_Hz": 50.933786078098471,
+        "minimum_plunger_amplitude_m": 0.0099999098954438956,
+        "plunger_amplitude_balance_cv": 3.5998240503025589E-6,
+        "maximum_plunger_speed_m_s": 2.0162816126607654,
+        "minimum_needle_lift_m": 0.0011178696975987521,
+        "needle_lift_balance_cv": 0.0014437411734284076,
+        "minimum_peak_chamber_pressure_Pa": 8.6772822266625553E+7,
+        "maximum_chamber_pressure_Pa": 8.9413224402222186E+7,
+        "pressure_peak_balance_cv": 0.014605752776132151,
+        "service_summary": 3294.6051560913147,
+        "sample_count": 2501
+      },
+      "raw_log_path": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/tp075a2138_bbd8_4f01_af32_dc3c00b1d2af/raw_low_speed_low_fuel.mat",
+      "wall_seconds": 12.729520291666667,
+      "error": {}
+    },
+    {
+      "id": "high_speed_high_fuel",
+      "class": "combined_upper_boundary",
+      "requested_inputs": {
+        "EngineSpeed_rad_s": 120,
+        "FuelControl_m": 0.0025
+      },
+      "simulation_pass": true,
+      "valid": true,
+      "output_contract": {
+        "time_strictly_increasing": true,
+        "time_starts_at_zero": true,
+        "complete_interval": true,
+        "sample_count_sufficient": true,
+        "delivery_width_4": true,
+        "kinematics_width_8": true,
+        "injector_state_width_8": true,
+        "all_finite": true,
+        "all_plungers_active": true,
+        "all_needles_active": true,
+        "all_injectors_deliver": true
+      },
+      "metrics": {
+        "applied_inputs": {
+          "EngineSpeed_rad_s": 120,
+          "FuelControl_m": 0.0025
+        },
+        "analysis_start_s": 0.04,
+        "pulse_count_per_injector": [
+          4,
+          4,
+          3,
+          3
+        ],
+        "pulse_volume_per_event_m3": [
+          3.1506987315649531E-7,
+          3.1513554838442183E-7,
+          3.1520252286492705E-7,
+          3.1520537049107689E-7
+        ],
+        "mean_pulse_volume_m3": 3.1515332872423028E-7,
+        "pulse_volume_balance_cv": 0.00020407628401247494,
+        "per_injector_pulse_volume_cv": [
+          0.001014430839212633,
+          0.0015315859585935908,
+          0.0014151117401753485,
+          0.00070504273542062654
+        ],
+        "maximum_pulse_volume_cv": 0.0015315859585935908,
+        "last_pulse_drift_fraction": [
+          0.00061886867881200255,
+          0.00026849075318080795,
+          0.0020835908823274708,
+          1.9403177766038933E-5
+        ],
+        "maximum_last_pulse_drift_fraction": 0.0020835908823274708,
+        "peak_flow_per_injector_m3_s": [
+          3.5757465717815051E-5,
+          3.5768620498712186E-5,
+          3.5788400840407494E-5,
+          3.5763944799478287E-5
+        ],
+        "peak_flow_balance_cv": 0.0003728675726388893,
+        "maximum_zero_lag_flow_correlation": 0.3482826698968251,
+        "firing_order_match_fraction": 1,
+        "combined_event_spacing_cv": 0.0021184202558543197,
+        "combined_event_rate_Hz": 76.3807285546416,
+        "minimum_plunger_amplitude_m": 0.0099999069814782036,
+        "plunger_amplitude_balance_cv": 1.54179881725952E-5,
+        "maximum_plunger_speed_m_s": 3.0090431644951887,
+        "minimum_needle_lift_m": 0.0011218458627994933,
+        "needle_lift_balance_cv": 0.00054197510846249277,
+        "minimum_peak_chamber_pressure_Pa": 7.89933962301414E+7,
+        "maximum_chamber_pressure_Pa": 8.1622806812359482E+7,
+        "pressure_peak_balance_cv": 0.016156874435898923,
+        "service_summary": 4884.4702471485543,
+        "sample_count": 2501
+      },
+      "raw_log_path": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/tp075a2138_bbd8_4f01_af32_dc3c00b1d2af/raw_high_speed_high_fuel.mat",
+      "wall_seconds": 15.697473583333334,
+      "error": {}
+    }
+  ],
+  "errors": [],
+  "started_at": "2026-12-26T15:13:25+08:00",
+  "evidence_complete_at": "2026-12-26T15:15:51+08:00",
+  "source_file_presence_after": "present",
+  "source_unchanged": true,
+  "finished_at": "2026-12-26T15:15:51+08:00",
+  "evidence_file_presence": "present"
+}

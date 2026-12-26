@@ -1,1 +1,182 @@
-[]
+[
+  {
+    "csv_file": "base_support_bias__reference.csv",
+    "source_mat": "scenarios/base_support_bias/signals.mat",
+    "scenario": "base_support_bias",
+    "signal": "reference",
+    "rows": 4867,
+    "channels": 5,
+    "t_start": 0,
+    "t_end": 60
+  },
+  {
+    "csv_file": "base_support_bias__state.csv",
+    "source_mat": "scenarios/base_support_bias/signals.mat",
+    "scenario": "base_support_bias",
+    "signal": "state",
+    "rows": 4867,
+    "channels": 5,
+    "t_start": 0,
+    "t_end": 60
+  },
+  {
+    "csv_file": "base_support_bias__command.csv",
+    "source_mat": "scenarios/base_support_bias/signals.mat",
+    "scenario": "base_support_bias",
+    "signal": "command",
+    "rows": 4867,
+    "channels": 5,
+    "t_start": 0,
+    "t_end": 60
+  },
+  {
+    "csv_file": "bucket_upper_bias__reference.csv",
+    "source_mat": "scenarios/bucket_upper_bias/signals.mat",
+    "scenario": "bucket_upper_bias",
+    "signal": "reference",
+    "rows": 4945,
+    "channels": 5,
+    "t_start": 0,
+    "t_end": 60
+  },
+  {
+    "csv_file": "bucket_upper_bias__state.csv",
+    "source_mat": "scenarios/bucket_upper_bias/signals.mat",
+    "scenario": "bucket_upper_bias",
+    "signal": "state",
+    "rows": 4945,
+    "channels": 5,
+    "t_start": 0,
+    "t_end": 60
+  },
+  {
+    "csv_file": "bucket_upper_bias__command.csv",
+    "source_mat": "scenarios/bucket_upper_bias/signals.mat",
+    "scenario": "bucket_upper_bias",
+    "signal": "command",
+    "rows": 4945,
+    "channels": 5,
+    "t_start": 0,
+    "t_end": 60
+  },
+  {
+    "csv_file": "coordinated_mixed__reference.csv",
+    "source_mat": "scenarios/coordinated_mixed/signals.mat",
+    "scenario": "coordinated_mixed",
+    "signal": "reference",
+    "rows": 4909,
+    "channels": 5,
+    "t_start": 0,
+    "t_end": 60
+  },
+  {
+    "csv_file": "coordinated_mixed__state.csv",
+    "source_mat": "scenarios/coordinated_mixed/signals.mat",
+    "scenario": "coordinated_mixed",
+    "signal": "state",
+    "rows": 4909,
+    "channels": 5,
+    "t_start": 0,
+    "t_end": 60
+  },
+  {
+    "csv_file": "coordinated_mixed__command.csv",
+    "source_mat": "scenarios/coordinated_mixed/signals.mat",
+    "scenario": "coordinated_mixed",
+    "signal": "command",
+    "rows": 4909,
+    "channels": 5,
+    "t_start": 0,
+    "t_end": 60
+  },
+  {
+    "csv_file": "high_excursion__reference.csv",
+    "source_mat": "scenarios/high_excursion/signals.mat",
+    "scenario": "high_excursion",
+    "signal": "reference",
+    "rows": 5053,
+    "channels": 5,
+    "t_start": 0,
+    "t_end": 60
+  },
+  {
+    "csv_file": "high_excursion__state.csv",
+    "source_mat": "scenarios/high_excursion/signals.mat",
+    "scenario": "high_excursion",
+    "signal": "state",
+    "rows": 5053,
+    "channels": 5,
+    "t_start": 0,
+    "t_end": 60
+  },
+  {
+    "csv_file": "high_excursion__command.csv",
+    "source_mat": "scenarios/high_excursion/signals.mat",
+    "scenario": "high_excursion",
+    "signal": "command",
+    "rows": 5053,
+    "channels": 5,
+    "t_start": 0,
+    "t_end": 60
+  },
+  {
+    "csv_file": "low_excursion__reference.csv",
+    "source_mat": "scenarios/low_excursion/signals.mat",
+    "scenario": "low_excursion",
+    "signal": "reference",
+    "rows": 4954,
+    "channels": 5,
+    "t_start": 0,
+    "t_end": 60
+  },
+  {
+    "csv_file": "low_excursion__state.csv",
+    "source_mat": "scenarios/low_excursion/signals.mat",
+    "scenario": "low_excursion",
+    "signal": "state",
+    "rows": 4954,
+    "channels": 5,
+    "t_start": 0,
+    "t_end": 60
+  },
+  {
+    "csv_file": "low_excursion__command.csv",
+    "source_mat": "scenarios/low_excursion/signals.mat",
+    "scenario": "low_excursion",
+    "signal": "command",
+    "rows": 4954,
+    "channels": 5,
+    "t_start": 0,
+    "t_end": 60
+  },
+  {
+    "csv_file": "nominal__reference.csv",
+    "source_mat": "scenarios/nominal/signals.mat",
+    "scenario": "nominal",
+    "signal": "reference",
+    "rows": 4899,
+    "channels": 5,
+    "t_start": 0,
+    "t_end": 60
+  },
+  {
+    "csv_file": "nominal__state.csv",
+    "source_mat": "scenarios/nominal/signals.mat",
+    "scenario": "nominal",
+    "signal": "state",
+    "rows": 4899,
+    "channels": 5,
+    "t_start": 0,
+    "t_end": 60
+  },
+  {
+    "csv_file": "nominal__command.csv",
+    "source_mat": "scenarios/nominal/signals.mat",
+    "scenario": "nominal",
+    "signal": "command",
+    "rows": 4899,
+    "channels": 5,
+    "t_start": 0,
+    "t_end": 60
+  }
+]

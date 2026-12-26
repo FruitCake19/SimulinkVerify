@@ -1,1 +1,182 @@
-[]
+[
+  {
+    "csv_file": "raw_low_speed__pump_service.csv",
+    "source_mat": "raw_low_speed.mat",
+    "scenario": "raw_low_speed",
+    "signal": "pump_service",
+    "rows": 1501,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 1.5
+  },
+  {
+    "csv_file": "raw_low_speed__control_state.csv",
+    "source_mat": "raw_low_speed.mat",
+    "scenario": "raw_low_speed",
+    "signal": "control_state",
+    "rows": 1501,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 1.5
+  },
+  {
+    "csv_file": "raw_low_speed__piston_kinematics.csv",
+    "source_mat": "raw_low_speed.mat",
+    "scenario": "raw_low_speed",
+    "signal": "piston_kinematics",
+    "rows": 1501,
+    "channels": 10,
+    "t_start": 0,
+    "t_end": 1.5
+  },
+  {
+    "csv_file": "raw_low_speed_rated_demand__pump_service.csv",
+    "source_mat": "raw_low_speed_rated_demand.mat",
+    "scenario": "raw_low_speed_rated_demand",
+    "signal": "pump_service",
+    "rows": 1501,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 1.5
+  },
+  {
+    "csv_file": "raw_low_speed_rated_demand__control_state.csv",
+    "source_mat": "raw_low_speed_rated_demand.mat",
+    "scenario": "raw_low_speed_rated_demand",
+    "signal": "control_state",
+    "rows": 1501,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 1.5
+  },
+  {
+    "csv_file": "raw_low_speed_rated_demand__piston_kinematics.csv",
+    "source_mat": "raw_low_speed_rated_demand.mat",
+    "scenario": "raw_low_speed_rated_demand",
+    "signal": "piston_kinematics",
+    "rows": 1501,
+    "channels": 10,
+    "t_start": 0,
+    "t_end": 1.5
+  },
+  {
+    "csv_file": "raw_nominal_six_loads__pump_service.csv",
+    "source_mat": "raw_nominal_six_loads.mat",
+    "scenario": "raw_nominal_six_loads",
+    "signal": "pump_service",
+    "rows": 1501,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 1.5
+  },
+  {
+    "csv_file": "raw_nominal_six_loads__control_state.csv",
+    "source_mat": "raw_nominal_six_loads.mat",
+    "scenario": "raw_nominal_six_loads",
+    "signal": "control_state",
+    "rows": 1501,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 1.5
+  },
+  {
+    "csv_file": "raw_nominal_six_loads__piston_kinematics.csv",
+    "source_mat": "raw_nominal_six_loads.mat",
+    "scenario": "raw_nominal_six_loads",
+    "signal": "piston_kinematics",
+    "rows": 1501,
+    "channels": 10,
+    "t_start": 0,
+    "t_end": 1.5
+  },
+  {
+    "csv_file": "raw_open_load__pump_service.csv",
+    "source_mat": "raw_open_load.mat",
+    "scenario": "raw_open_load",
+    "signal": "pump_service",
+    "rows": 1501,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 1.5
+  },
+  {
+    "csv_file": "raw_open_load__control_state.csv",
+    "source_mat": "raw_open_load.mat",
+    "scenario": "raw_open_load",
+    "signal": "control_state",
+    "rows": 1501,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 1.5
+  },
+  {
+    "csv_file": "raw_open_load__piston_kinematics.csv",
+    "source_mat": "raw_open_load.mat",
+    "scenario": "raw_open_load",
+    "signal": "piston_kinematics",
+    "rows": 1501,
+    "channels": 10,
+    "t_start": 0,
+    "t_end": 1.5
+  },
+  {
+    "csv_file": "raw_reduced_flow_demand__pump_service.csv",
+    "source_mat": "raw_reduced_flow_demand.mat",
+    "scenario": "raw_reduced_flow_demand",
+    "signal": "pump_service",
+    "rows": 1501,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 1.5
+  },
+  {
+    "csv_file": "raw_reduced_flow_demand__control_state.csv",
+    "source_mat": "raw_reduced_flow_demand.mat",
+    "scenario": "raw_reduced_flow_demand",
+    "signal": "control_state",
+    "rows": 1501,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 1.5
+  },
+  {
+    "csv_file": "raw_reduced_flow_demand__piston_kinematics.csv",
+    "source_mat": "raw_reduced_flow_demand.mat",
+    "scenario": "raw_reduced_flow_demand",
+    "signal": "piston_kinematics",
+    "rows": 1501,
+    "channels": 10,
+    "t_start": 0,
+    "t_end": 1.5
+  },
+  {
+    "csv_file": "raw_restrictive_load__pump_service.csv",
+    "source_mat": "raw_restrictive_load.mat",
+    "scenario": "raw_restrictive_load",
+    "signal": "pump_service",
+    "rows": 1501,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 1.5
+  },
+  {
+    "csv_file": "raw_restrictive_load__control_state.csv",
+    "source_mat": "raw_restrictive_load.mat",
+    "scenario": "raw_restrictive_load",
+    "signal": "control_state",
+    "rows": 1501,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 1.5
+  },
+  {
+    "csv_file": "raw_restrictive_load__piston_kinematics.csv",
+    "source_mat": "raw_restrictive_load.mat",
+    "scenario": "raw_restrictive_load",
+    "signal": "piston_kinematics",
+    "rows": 1501,
+    "channels": 10,
+    "t_start": 0,
+    "t_end": 1.5
+  }
+]

@@ -1,0 +1,252 @@
+[
+  {
+    "csv_file": "native_cold_to_hot_transition__thermal_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "native_cold_to_hot_transition",
+    "signal": "thermal_state",
+    "rows": 2495,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 32400
+  },
+  {
+    "csv_file": "native_cold_to_hot_transition__hvac_control.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "native_cold_to_hot_transition",
+    "signal": "hvac_control",
+    "rows": 2495,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 32400
+  },
+  {
+    "csv_file": "native_cold_to_hot_transition__heat_flow_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "native_cold_to_hot_transition",
+    "signal": "heat_flow_state",
+    "rows": 2495,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 32400
+  },
+  {
+    "csv_file": "native_cold_to_hot_transition__power_cop_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "native_cold_to_hot_transition",
+    "signal": "power_cop_state",
+    "rows": 2495,
+    "channels": 5,
+    "t_start": 0,
+    "t_end": 32400
+  },
+  {
+    "csv_file": "native_cold_to_hot_transition__refrigerant_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "native_cold_to_hot_transition",
+    "signal": "refrigerant_state",
+    "rows": 2495,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 32400
+  },
+  {
+    "csv_file": "cold_heating_boundary__thermal_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "cold_heating_boundary",
+    "signal": "thermal_state",
+    "rows": 2427,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 32400
+  },
+  {
+    "csv_file": "cold_heating_boundary__hvac_control.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "cold_heating_boundary",
+    "signal": "hvac_control",
+    "rows": 2427,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 32400
+  },
+  {
+    "csv_file": "cold_heating_boundary__heat_flow_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "cold_heating_boundary",
+    "signal": "heat_flow_state",
+    "rows": 2427,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 32400
+  },
+  {
+    "csv_file": "cold_heating_boundary__power_cop_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "cold_heating_boundary",
+    "signal": "power_cop_state",
+    "rows": 2427,
+    "channels": 5,
+    "t_start": 0,
+    "t_end": 32400
+  },
+  {
+    "csv_file": "cold_heating_boundary__refrigerant_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "cold_heating_boundary",
+    "signal": "refrigerant_state",
+    "rows": 2427,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 32400
+  },
+  {
+    "csv_file": "hot_cooling_boundary__thermal_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "hot_cooling_boundary",
+    "signal": "thermal_state",
+    "rows": 17427,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 32400
+  },
+  {
+    "csv_file": "hot_cooling_boundary__hvac_control.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "hot_cooling_boundary",
+    "signal": "hvac_control",
+    "rows": 17427,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 32400
+  },
+  {
+    "csv_file": "hot_cooling_boundary__heat_flow_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "hot_cooling_boundary",
+    "signal": "heat_flow_state",
+    "rows": 17427,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 32400
+  },
+  {
+    "csv_file": "hot_cooling_boundary__power_cop_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "hot_cooling_boundary",
+    "signal": "power_cop_state",
+    "rows": 17427,
+    "channels": 5,
+    "t_start": 0,
+    "t_end": 32400
+  },
+  {
+    "csv_file": "hot_cooling_boundary__refrigerant_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "hot_cooling_boundary",
+    "signal": "refrigerant_state",
+    "rows": 17427,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 32400
+  },
+  {
+    "csv_file": "high_internal_heat_gain__thermal_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "high_internal_heat_gain",
+    "signal": "thermal_state",
+    "rows": 3566,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 32400
+  },
+  {
+    "csv_file": "high_internal_heat_gain__hvac_control.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "high_internal_heat_gain",
+    "signal": "hvac_control",
+    "rows": 3566,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 32400
+  },
+  {
+    "csv_file": "high_internal_heat_gain__heat_flow_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "high_internal_heat_gain",
+    "signal": "heat_flow_state",
+    "rows": 3566,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 32400
+  },
+  {
+    "csv_file": "high_internal_heat_gain__power_cop_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "high_internal_heat_gain",
+    "signal": "power_cop_state",
+    "rows": 3566,
+    "channels": 5,
+    "t_start": 0,
+    "t_end": 32400
+  },
+  {
+    "csv_file": "high_internal_heat_gain__refrigerant_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "high_internal_heat_gain",
+    "signal": "refrigerant_state",
+    "rows": 3566,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 32400
+  },
+  {
+    "csv_file": "upper_setpoint_boundary__thermal_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "upper_setpoint_boundary",
+    "signal": "thermal_state",
+    "rows": 3104,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 32400
+  },
+  {
+    "csv_file": "upper_setpoint_boundary__hvac_control.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "upper_setpoint_boundary",
+    "signal": "hvac_control",
+    "rows": 3104,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 32400
+  },
+  {
+    "csv_file": "upper_setpoint_boundary__heat_flow_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "upper_setpoint_boundary",
+    "signal": "heat_flow_state",
+    "rows": 3104,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 32400
+  },
+  {
+    "csv_file": "upper_setpoint_boundary__power_cop_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "upper_setpoint_boundary",
+    "signal": "power_cop_state",
+    "rows": 3104,
+    "channels": 5,
+    "t_start": 0,
+    "t_end": 32400
+  },
+  {
+    "csv_file": "upper_setpoint_boundary__refrigerant_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "upper_setpoint_boundary",
+    "signal": "refrigerant_state",
+    "rows": 3104,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 32400
+  }
+]

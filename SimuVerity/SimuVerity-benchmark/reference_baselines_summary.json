@@ -1,11 +1,11 @@
 {
   "schema": "simuverity.reference-baseline-summary.v1",
-  "generated_at": "2026-12-26T05:53:28.870697Z",
+  "generated_at": "2026-12-26T07:36:02.354728Z",
   "total_tasks": 101,
-  "scored_count": 63,
-  "g_pass_count": 60,
-  "with_waveforms_count": 50,
-  "failed_count": 38,
+  "scored_count": 69,
+  "g_pass_count": 66,
+  "with_waveforms_count": 58,
+  "failed_count": 32,
   "tasks": [
     {
       "task_id": "XAERO-01",
@@ -46,26 +46,26 @@
       "task_id": "XAERO-04",
       "collection": "XAERO",
       "materialization": "local_importer",
-      "status": "EVALUATION_INFRA_ERROR",
+      "status": "EXPORT_FAILED",
       "reference_G": null,
       "reference_total": null,
       "waveform_csv_count": 0,
-      "elapsed_seconds": 383.98,
+      "elapsed_seconds": 240.08,
       "failure_reasons": [
-        "EXTRACTOR_EXIT_NONZERO:1"
+        "TimeoutExpired: Command '['/Applications/MATLAB_R2025b.app/bin/matlab', '-batch', \"addpath('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/src/simuverity/runtime/matlab','-begin');simuverity_prepare_importer('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XAERO-04/reference/importer_recipe.json','/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XAERO-04/reference/transform.m','transform','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XAERO-04-i28x1uub/materialized_files','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XAERO-04-i28x1uub/import_receipt.json');\"]' timed out after 240 seconds"
       ]
     },
     {
       "task_id": "XAERO-06",
       "collection": "XAERO",
       "materialization": "local_importer",
-      "status": "EXPORT_FAILED",
+      "status": "CANDIDATE_CLOSURE_FAILED",
       "reference_G": null,
       "reference_total": null,
       "waveform_csv_count": 0,
-      "elapsed_seconds": 90.13,
+      "elapsed_seconds": 103.51,
       "failure_reasons": [
-        "TimeoutExpired: Command '['/Applications/MATLAB_R2025b.app/bin/matlab', '-batch', \"addpath('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/src/simuverity/runtime/matlab','-begin');simuverity_prepare_importer('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XAERO-06/reference/importer_recipe.json','/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XAERO-06/reference/transform.m','transform','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XAERO-06-y6b8mek2/materialized_files','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XAERO-06-y6b8mek2/import_receipt.json');\"]' timed out after 90 seconds"
+        "CANDIDATE_CLEAN_REPLAY_FAILED:Simulink:Masking:Bad_Init_Commands"
       ]
     },
     {
@@ -344,9 +344,9 @@
       "reference_G": null,
       "reference_total": null,
       "waveform_csv_count": 0,
-      "elapsed_seconds": 90.16,
+      "elapsed_seconds": 99.23,
       "failure_reasons": [
-        "TimeoutExpired: Command '['/Applications/MATLAB_R2025b.app/bin/matlab', '-batch', \"addpath('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/src/simuverity/runtime/matlab','-begin');simuverity_prepare_importer('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XBATT-09/reference/importer_recipe.json','/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XBATT-09/reference/transform.m','transform','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XBATT-09-nlv6v007/materialized_files','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XBATT-09-nlv6v007/import_receipt.json');\"]' timed out after 90 seconds"
+        "RuntimeError: Importer failed (rc=1): 行)\nlocalCanonicalizeGeneratedSsc(destinationDir);\n^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n出错 transform (第 14 行)\nreport = transform_core(sourceDir, destinationDir);\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n出错 simuverity_prepare_importer (第 175 行)\ntransformReport = feval(transformEntrypoint, string(sourceDir), ...\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n}\b"
       ]
     },
     {
@@ -421,13 +421,13 @@
       "task_id": "XCOMM-06",
       "collection": "XCOMM",
       "materialization": "local_importer",
-      "status": "EXPORT_FAILED",
+      "status": "CANDIDATE_CLOSURE_FAILED",
       "reference_G": null,
       "reference_total": null,
       "waveform_csv_count": 0,
-      "elapsed_seconds": 90.1,
+      "elapsed_seconds": 161.74,
       "failure_reasons": [
-        "TimeoutExpired: Command '['/Applications/MATLAB_R2025b.app/bin/matlab', '-batch', \"addpath('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/src/simuverity/runtime/matlab','-begin');simuverity_prepare_importer('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XCOMM-06/reference/importer_recipe.json','/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XCOMM-06/reference/transform.m','transform','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XCOMM-06-jyn8idal/materialized_files','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XCOMM-06-jyn8idal/import_receipt.json');\"]' timed out after 90 seconds"
+        "CANDIDATE_CLEAN_REPLAY_FAILED:MATLAB:MException:MultipleErrors"
       ]
     },
     {
@@ -438,9 +438,9 @@
       "reference_G": null,
       "reference_total": null,
       "waveform_csv_count": 0,
-      "elapsed_seconds": 47.52,
+      "elapsed_seconds": 1485.58,
       "failure_reasons": [
-        "REFERENCE_SETUP_FAILED:SimuVerity:ReferenceSetup:ExecutionFailed"
+        "EXTRACTOR_TIMEOUT:360s"
       ]
     },
     {
@@ -635,8 +635,8 @@
       "status": "SCORED",
       "reference_G": true,
       "reference_total": 92.93092122376993,
-      "waveform_csv_count": 0,
-      "elapsed_seconds": 337.58,
+      "waveform_csv_count": 18,
+      "elapsed_seconds": 285.79,
       "failure_reasons": []
     },
     {
@@ -659,35 +659,31 @@
       "status": "SCORED",
       "reference_G": true,
       "reference_total": 97.46354510293378,
-      "waveform_csv_count": 0,
-      "elapsed_seconds": 323.98,
+      "waveform_csv_count": 25,
+      "elapsed_seconds": 256.18,
       "failure_reasons": []
     },
     {
       "task_id": "XFLUID-09",
       "collection": "XFLUID",
       "materialization": "local_importer",
-      "status": "EXPORT_FAILED",
-      "reference_G": null,
-      "reference_total": null,
-      "waveform_csv_count": 0,
-      "elapsed_seconds": 90.15,
-      "failure_reasons": [
-        "TimeoutExpired: Command '['/Applications/MATLAB_R2025b.app/bin/matlab', '-batch', \"addpath('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/src/simuverity/runtime/matlab','-begin');simuverity_prepare_importer('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XFLUID-09/reference/importer_recipe.json','/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XFLUID-09/reference/transform.m','transform','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XFLUID-09-kexv40ww/materialized_files','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XFLUID-09-kexv40ww/import_receipt.json');\"]' timed out after 90 seconds"
-      ]
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 90.59668176983895,
+      "waveform_csv_count": 40,
+      "elapsed_seconds": 349.03,
+      "failure_reasons": []
     },
     {
       "task_id": "XFLUID-10",
       "collection": "XFLUID",
       "materialization": "local_importer",
-      "status": "EXPORT_FAILED",
-      "reference_G": null,
-      "reference_total": null,
-      "waveform_csv_count": 0,
-      "elapsed_seconds": 90.11,
-      "failure_reasons": [
-        "TimeoutExpired: Command '['/Applications/MATLAB_R2025b.app/bin/matlab', '-batch', \"addpath('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/src/simuverity/runtime/matlab','-begin');simuverity_prepare_importer('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XFLUID-10/reference/importer_recipe.json','/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XFLUID-10/reference/transform.m','transform','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XFLUID-10-7ie0l9_s/materialized_files','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XFLUID-10-7ie0l9_s/import_receipt.json');\"]' timed out after 90 seconds"
-      ]
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 99.99987024078233,
+      "waveform_csv_count": 21,
+      "elapsed_seconds": 305.39,
+      "failure_reasons": []
     },
     {
       "task_id": "XFLUID-11",
@@ -809,8 +805,8 @@
       "status": "SCORED",
       "reference_G": true,
       "reference_total": 94.00952884551232,
-      "waveform_csv_count": 0,
-      "elapsed_seconds": 503.88,
+      "waveform_csv_count": 18,
+      "elapsed_seconds": 358.31,
       "failure_reasons": []
     },
     {
@@ -963,14 +959,12 @@
       "task_id": "XROBO-02",
       "collection": "XROBO",
       "materialization": "bundled",
-      "status": "EXPORT_FAILED",
-      "reference_G": null,
-      "reference_total": null,
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 97.69891051326117,
       "waveform_csv_count": 0,
-      "elapsed_seconds": 766.05,
-      "failure_reasons": [
-        "InfrastructureError: Offline scorer failed with exit code 1"
-      ]
+      "elapsed_seconds": 217.58,
+      "failure_reasons": []
     },
     {
       "task_id": "XROBO-03",
@@ -1022,13 +1016,13 @@
       "task_id": "XROBO-07",
       "collection": "XROBO",
       "materialization": "local_importer",
-      "status": "EXPORT_FAILED",
+      "status": "CANDIDATE_CLOSURE_FAILED",
       "reference_G": null,
       "reference_total": null,
       "waveform_csv_count": 0,
-      "elapsed_seconds": 90.18,
+      "elapsed_seconds": 349.45,
       "failure_reasons": [
-        "TimeoutExpired: Command '['/Applications/MATLAB_R2025b.app/bin/matlab', '-batch', \"addpath('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/src/simuverity/runtime/matlab','-begin');simuverity_prepare_importer('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XROBO-07/reference/importer_recipe.json','/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XROBO-07/reference/transform.m','transform','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XROBO-07-bnrzsr8d/materialized_files','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XROBO-07-bnrzsr8d/import_receipt.json');\"]' timed out after 90 seconds"
+        "CANDIDATE_CLEAN_REPLAY_FAILED:SL_SERVICES:utils:UNDEFINED_ID"
       ]
     },
     {
@@ -1061,9 +1055,9 @@
       "reference_G": null,
       "reference_total": null,
       "waveform_csv_count": 0,
-      "elapsed_seconds": 90.14,
+      "elapsed_seconds": 31.34,
       "failure_reasons": [
-        "TimeoutExpired: Command '['/Applications/MATLAB_R2025b.app/bin/matlab', '-batch', \"addpath('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/src/simuverity/runtime/matlab','-begin');simuverity_prepare_importer('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XROBO-10/reference/importer_recipe.json','/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XROBO-10/reference/transform.m','transform','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XROBO-10-uwxppwxj/materialized_files','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XROBO-10-uwxppwxj/import_receipt.json');\"]' timed out after 90 seconds"
+        "RuntimeError: Importer failed (rc=1): {\b错误使用 transform (第 24 行)\nZIP 文件\n\"/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XROBO-10-orckywmz/materialized_files/smart4i_data.zip\"\n无效。\n\n出错 simuverity_prepare_importer (第 175 行)\ntransformReport = feval(transformEntrypoint, string(sourceDir), ...\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n}\b"
       ]
     },
     {
@@ -1094,14 +1088,12 @@
       "task_id": "XTHERM-04",
       "collection": "XTHERM",
       "materialization": "local_importer",
-      "status": "EXPORT_FAILED",
-      "reference_G": null,
-      "reference_total": null,
-      "waveform_csv_count": 0,
-      "elapsed_seconds": 90.19,
-      "failure_reasons": [
-        "TimeoutExpired: Command '['/Applications/MATLAB_R2025b.app/bin/matlab', '-batch', \"addpath('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/src/simuverity/runtime/matlab','-begin');simuverity_prepare_importer('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XTHERM-04/reference/importer_recipe.json','/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XTHERM-04/reference/transform.m','transform','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XTHERM-04-1xb19xay/materialized_files','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XTHERM-04-1xb19xay/import_receipt.json');\"]' timed out after 90 seconds"
-      ]
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 97.34596463387146,
+      "waveform_csv_count": 25,
+      "elapsed_seconds": 471.27,
+      "failure_reasons": []
     },
     {
       "task_id": "XTHERM-05",
@@ -1131,40 +1123,36 @@
       "task_id": "XTHERM-07",
       "collection": "XTHERM",
       "materialization": "local_importer",
-      "status": "EXPORT_FAILED",
-      "reference_G": null,
-      "reference_total": null,
-      "waveform_csv_count": 0,
-      "elapsed_seconds": 90.24,
-      "failure_reasons": [
-        "TimeoutExpired: Command '['/Applications/MATLAB_R2025b.app/bin/matlab', '-batch', \"addpath('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/src/simuverity/runtime/matlab','-begin');simuverity_prepare_importer('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XTHERM-07/reference/importer_recipe.json','/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XTHERM-07/reference/transform.m','transform','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XTHERM-07-0awruj0e/materialized_files','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XTHERM-07-0awruj0e/import_receipt.json');\"]' timed out after 90 seconds"
-      ]
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 94.9144865584677,
+      "waveform_csv_count": 18,
+      "elapsed_seconds": 201.61,
+      "failure_reasons": []
     },
     {
       "task_id": "XTHERM-08",
       "collection": "XTHERM",
       "materialization": "local_importer",
-      "status": "EXPORT_FAILED",
+      "status": "EVALUATION_INFRA_ERROR",
       "reference_G": null,
       "reference_total": null,
       "waveform_csv_count": 0,
-      "elapsed_seconds": 90.16,
+      "elapsed_seconds": 308.4,
       "failure_reasons": [
-        "TimeoutExpired: Command '['/Applications/MATLAB_R2025b.app/bin/matlab', '-batch', \"addpath('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/src/simuverity/runtime/matlab','-begin');simuverity_prepare_importer('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XTHERM-08/reference/importer_recipe.json','/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XTHERM-08/reference/transform.m','transform','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XTHERM-08-9vhut2z6/materialized_files','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XTHERM-08-9vhut2z6/import_receipt.json');\"]' timed out after 90 seconds"
+        "DECLARED_SIDECAR_CONTRACT_INVALID:structure_audit"
       ]
     },
     {
       "task_id": "XTHERM-09",
       "collection": "XTHERM",
       "materialization": "local_importer",
-      "status": "EXPORT_FAILED",
-      "reference_G": null,
-      "reference_total": null,
-      "waveform_csv_count": 0,
-      "elapsed_seconds": 90.12,
-      "failure_reasons": [
-        "TimeoutExpired: Command '['/Applications/MATLAB_R2025b.app/bin/matlab', '-batch', \"addpath('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/src/simuverity/runtime/matlab','-begin');simuverity_prepare_importer('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XTHERM-09/reference/importer_recipe.json','/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XTHERM-09/reference/transform.m','transform','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XTHERM-09-yvnwzor7/materialized_files','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XTHERM-09-yvnwzor7/import_receipt.json');\"]' timed out after 90 seconds"
-      ]
+      "status": "SCORED",
+      "reference_G": true,
+      "reference_total": 94.57802197459581,
+      "waveform_csv_count": 84,
+      "elapsed_seconds": 338.26,
+      "failure_reasons": []
     },
     {
       "task_id": "XTHERM-11",

@@ -3,16 +3,428 @@
   "task_id": "XFLUID-09",
   "collection": "XFLUID",
   "materialization": "local_importer",
-  "exported_at": "2026-12-25T07:19:07.528019Z",
-  "elapsed_seconds": 90.15,
-  "status": "EXPORT_FAILED",
-  "reference_G": null,
-  "reference_total": null,
-  "reference_groups": {},
-  "failure_reasons": [
-    "TimeoutExpired: Command '['/Applications/MATLAB_R2025b.app/bin/matlab', '-batch', \"addpath('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/src/simuverity/runtime/matlab','-begin');simuverity_prepare_importer('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XFLUID-09/reference/importer_recipe.json','/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XFLUID-09/reference/transform.m','transform','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XFLUID-09-kexv40ww/materialized_files','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XFLUID-09-kexv40ww/import_receipt.json');\"]' timed out after 90 seconds"
+  "reference_model": "HydrogenRefuelingStation.slx",
+  "exported_at": "2026-12-26T07:10:57.705477Z",
+  "elapsed_seconds": 349.03,
+  "status": "SCORED",
+  "reference_G": true,
+  "reference_total": 90.59668176983895,
+  "reference_groups": {
+    "A": 1.0,
+    "Q": 0.8569705823716293,
+    "M": 1.0,
+    "R": 0.8382907175526637,
+    "D": 0.7642870222994815
+  },
+  "failure_reasons": [],
+  "waveform_csv_count": 40,
+  "waveforms": [
+    {
+      "csv_file": "low_initial_vehicle_pressure__vehicle_pressure.csv",
+      "source_mat": "scenario_low_initial_vehicle_pressure.mat",
+      "scenario": "low_initial_vehicle_pressure",
+      "signal": "vehicle_pressure",
+      "rows": 3034,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 3600
+    },
+    {
+      "csv_file": "low_initial_vehicle_pressure__vehicle_temperature.csv",
+      "source_mat": "scenario_low_initial_vehicle_pressure.mat",
+      "scenario": "low_initial_vehicle_pressure",
+      "signal": "vehicle_temperature",
+      "rows": 3034,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 3600
+    },
+    {
+      "csv_file": "low_initial_vehicle_pressure__vehicle_density.csv",
+      "source_mat": "scenario_low_initial_vehicle_pressure.mat",
+      "scenario": "low_initial_vehicle_pressure",
+      "signal": "vehicle_density",
+      "rows": 3034,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 3600
+    },
+    {
+      "csv_file": "low_initial_vehicle_pressure__vehicle_mass_flow.csv",
+      "source_mat": "scenario_low_initial_vehicle_pressure.mat",
+      "scenario": "low_initial_vehicle_pressure",
+      "signal": "vehicle_mass_flow",
+      "rows": 3034,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 3600
+    },
+    {
+      "csv_file": "low_initial_vehicle_pressure__buffer_high_pressure.csv",
+      "source_mat": "scenario_low_initial_vehicle_pressure.mat",
+      "scenario": "low_initial_vehicle_pressure",
+      "signal": "buffer_high_pressure",
+      "rows": 3034,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 3600
+    },
+    {
+      "csv_file": "low_initial_vehicle_pressure__buffer_medium_pressure.csv",
+      "source_mat": "scenario_low_initial_vehicle_pressure.mat",
+      "scenario": "low_initial_vehicle_pressure",
+      "signal": "buffer_medium_pressure",
+      "rows": 3034,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 3600
+    },
+    {
+      "csv_file": "low_initial_vehicle_pressure__buffer_low_pressure.csv",
+      "source_mat": "scenario_low_initial_vehicle_pressure.mat",
+      "scenario": "low_initial_vehicle_pressure",
+      "signal": "buffer_low_pressure",
+      "rows": 3034,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 3600
+    },
+    {
+      "csv_file": "low_initial_vehicle_pressure__valve_command.csv",
+      "source_mat": "scenario_low_initial_vehicle_pressure.mat",
+      "scenario": "low_initial_vehicle_pressure",
+      "signal": "valve_command",
+      "rows": 3034,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 3600
+    },
+    {
+      "csv_file": "nominal__vehicle_pressure.csv",
+      "source_mat": "scenario_nominal.mat",
+      "scenario": "nominal",
+      "signal": "vehicle_pressure",
+      "rows": 3004,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 3600
+    },
+    {
+      "csv_file": "nominal__vehicle_temperature.csv",
+      "source_mat": "scenario_nominal.mat",
+      "scenario": "nominal",
+      "signal": "vehicle_temperature",
+      "rows": 3004,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 3600
+    },
+    {
+      "csv_file": "nominal__vehicle_density.csv",
+      "source_mat": "scenario_nominal.mat",
+      "scenario": "nominal",
+      "signal": "vehicle_density",
+      "rows": 3004,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 3600
+    },
+    {
+      "csv_file": "nominal__vehicle_mass_flow.csv",
+      "source_mat": "scenario_nominal.mat",
+      "scenario": "nominal",
+      "signal": "vehicle_mass_flow",
+      "rows": 3004,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 3600
+    },
+    {
+      "csv_file": "nominal__buffer_high_pressure.csv",
+      "source_mat": "scenario_nominal.mat",
+      "scenario": "nominal",
+      "signal": "buffer_high_pressure",
+      "rows": 3004,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 3600
+    },
+    {
+      "csv_file": "nominal__buffer_medium_pressure.csv",
+      "source_mat": "scenario_nominal.mat",
+      "scenario": "nominal",
+      "signal": "buffer_medium_pressure",
+      "rows": 3004,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 3600
+    },
+    {
+      "csv_file": "nominal__buffer_low_pressure.csv",
+      "source_mat": "scenario_nominal.mat",
+      "scenario": "nominal",
+      "signal": "buffer_low_pressure",
+      "rows": 3004,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 3600
+    },
+    {
+      "csv_file": "nominal__valve_command.csv",
+      "source_mat": "scenario_nominal.mat",
+      "scenario": "nominal",
+      "signal": "valve_command",
+      "rows": 3004,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 3600
+    },
+    {
+      "csv_file": "reduced_supply_pressure__vehicle_pressure.csv",
+      "source_mat": "scenario_reduced_supply_pressure.mat",
+      "scenario": "reduced_supply_pressure",
+      "signal": "vehicle_pressure",
+      "rows": 3061,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 3600
+    },
+    {
+      "csv_file": "reduced_supply_pressure__vehicle_temperature.csv",
+      "source_mat": "scenario_reduced_supply_pressure.mat",
+      "scenario": "reduced_supply_pressure",
+      "signal": "vehicle_temperature",
+      "rows": 3061,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 3600
+    },
+    {
+      "csv_file": "reduced_supply_pressure__vehicle_density.csv",
+      "source_mat": "scenario_reduced_supply_pressure.mat",
+      "scenario": "reduced_supply_pressure",
+      "signal": "vehicle_density",
+      "rows": 3061,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 3600
+    },
+    {
+      "csv_file": "reduced_supply_pressure__vehicle_mass_flow.csv",
+      "source_mat": "scenario_reduced_supply_pressure.mat",
+      "scenario": "reduced_supply_pressure",
+      "signal": "vehicle_mass_flow",
+      "rows": 3061,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 3600
+    },
+    {
+      "csv_file": "reduced_supply_pressure__buffer_high_pressure.csv",
+      "source_mat": "scenario_reduced_supply_pressure.mat",
+      "scenario": "reduced_supply_pressure",
+      "signal": "buffer_high_pressure",
+      "rows": 3061,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 3600
+    },
+    {
+      "csv_file": "reduced_supply_pressure__buffer_medium_pressure.csv",
+      "source_mat": "scenario_reduced_supply_pressure.mat",
+      "scenario": "reduced_supply_pressure",
+      "signal": "buffer_medium_pressure",
+      "rows": 3061,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 3600
+    },
+    {
+      "csv_file": "reduced_supply_pressure__buffer_low_pressure.csv",
+      "source_mat": "scenario_reduced_supply_pressure.mat",
+      "scenario": "reduced_supply_pressure",
+      "signal": "buffer_low_pressure",
+      "rows": 3061,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 3600
+    },
+    {
+      "csv_file": "reduced_supply_pressure__valve_command.csv",
+      "source_mat": "scenario_reduced_supply_pressure.mat",
+      "scenario": "reduced_supply_pressure",
+      "signal": "valve_command",
+      "rows": 3061,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 3600
+    },
+    {
+      "csv_file": "warm_ambient__vehicle_pressure.csv",
+      "source_mat": "scenario_warm_ambient.mat",
+      "scenario": "warm_ambient",
+      "signal": "vehicle_pressure",
+      "rows": 2948,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 3600
+    },
+    {
+      "csv_file": "warm_ambient__vehicle_temperature.csv",
+      "source_mat": "scenario_warm_ambient.mat",
+      "scenario": "warm_ambient",
+      "signal": "vehicle_temperature",
+      "rows": 2948,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 3600
+    },
+    {
+      "csv_file": "warm_ambient__vehicle_density.csv",
+      "source_mat": "scenario_warm_ambient.mat",
+      "scenario": "warm_ambient",
+      "signal": "vehicle_density",
+      "rows": 2948,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 3600
+    },
+    {
+      "csv_file": "warm_ambient__vehicle_mass_flow.csv",
+      "source_mat": "scenario_warm_ambient.mat",
+      "scenario": "warm_ambient",
+      "signal": "vehicle_mass_flow",
+      "rows": 2948,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 3600
+    },
+    {
+      "csv_file": "warm_ambient__buffer_high_pressure.csv",
+      "source_mat": "scenario_warm_ambient.mat",
+      "scenario": "warm_ambient",
+      "signal": "buffer_high_pressure",
+      "rows": 2948,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 3600
+    },
+    {
+      "csv_file": "warm_ambient__buffer_medium_pressure.csv",
+      "source_mat": "scenario_warm_ambient.mat",
+      "scenario": "warm_ambient",
+      "signal": "buffer_medium_pressure",
+      "rows": 2948,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 3600
+    },
+    {
+      "csv_file": "warm_ambient__buffer_low_pressure.csv",
+      "source_mat": "scenario_warm_ambient.mat",
+      "scenario": "warm_ambient",
+      "signal": "buffer_low_pressure",
+      "rows": 2948,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 3600
+    },
+    {
+      "csv_file": "warm_ambient__valve_command.csv",
+      "source_mat": "scenario_warm_ambient.mat",
+      "scenario": "warm_ambient",
+      "signal": "valve_command",
+      "rows": 2948,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 3600
+    },
+    {
+      "csv_file": "warmer_precoolant__vehicle_pressure.csv",
+      "source_mat": "scenario_warmer_precoolant.mat",
+      "scenario": "warmer_precoolant",
+      "signal": "vehicle_pressure",
+      "rows": 3002,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 3600
+    },
+    {
+      "csv_file": "warmer_precoolant__vehicle_temperature.csv",
+      "source_mat": "scenario_warmer_precoolant.mat",
+      "scenario": "warmer_precoolant",
+      "signal": "vehicle_temperature",
+      "rows": 3002,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 3600
+    },
+    {
+      "csv_file": "warmer_precoolant__vehicle_density.csv",
+      "source_mat": "scenario_warmer_precoolant.mat",
+      "scenario": "warmer_precoolant",
+      "signal": "vehicle_density",
+      "rows": 3002,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 3600
+    },
+    {
+      "csv_file": "warmer_precoolant__vehicle_mass_flow.csv",
+      "source_mat": "scenario_warmer_precoolant.mat",
+      "scenario": "warmer_precoolant",
+      "signal": "vehicle_mass_flow",
+      "rows": 3002,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 3600
+    },
+    {
+      "csv_file": "warmer_precoolant__buffer_high_pressure.csv",
+      "source_mat": "scenario_warmer_precoolant.mat",
+      "scenario": "warmer_precoolant",
+      "signal": "buffer_high_pressure",
+      "rows": 3002,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 3600
+    },
+    {
+      "csv_file": "warmer_precoolant__buffer_medium_pressure.csv",
+      "source_mat": "scenario_warmer_precoolant.mat",
+      "scenario": "warmer_precoolant",
+      "signal": "buffer_medium_pressure",
+      "rows": 3002,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 3600
+    },
+    {
+      "csv_file": "warmer_precoolant__buffer_low_pressure.csv",
+      "source_mat": "scenario_warmer_precoolant.mat",
+      "scenario": "warmer_precoolant",
+      "signal": "buffer_low_pressure",
+      "rows": 3002,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 3600
+    },
+    {
+      "csv_file": "warmer_precoolant__valve_command.csv",
+      "source_mat": "scenario_warmer_precoolant.mat",
+      "scenario": "warmer_precoolant",
+      "signal": "valve_command",
+      "rows": 3002,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 3600
+    }
   ],
-  "traceback": "03, in run_one_task\n    imp = subprocess.run(\n          ^^^^^^^^^^^^^^^\n  File \"/opt/anaconda3/envs/simuverity/lib/python3.12/subprocess.py\", line 550, in run\n    stdout, stderr = process.communicate(input, timeout=timeout)\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/anaconda3/envs/simuverity/lib/python3.12/subprocess.py\", line 1209, in communicate\n    stdout, stderr = self._communicate(input, endtime, timeout)\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/anaconda3/envs/simuverity/lib/python3.12/subprocess.py\", line 2116, in _communicate\n    self._check_timeout(endtime, orig_timeout, stdout, stderr)\n  File \"/opt/anaconda3/envs/simuverity/lib/python3.12/subprocess.py\", line 1253, in _check_timeout\n    raise TimeoutExpired(\nsubprocess.TimeoutExpired: Command '['/Applications/MATLAB_R2025b.app/bin/matlab', '-batch', \"addpath('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/src/simuverity/runtime/matlab','-begin');simuverity_prepare_importer('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XFLUID-09/reference/importer_recipe.json','/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XFLUID-09/reference/transform.m','transform','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XFLUID-09-kexv40ww/materialized_files','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XFLUID-09-kexv40ww/import_receipt.json');\"]' timed out after 90 seconds\n",
-  "waveform_csv_count": 0,
-  "waveforms": []
+  "portable_files": {
+    "evaluation_result": "evaluation_result.json",
+    "evidence": "evidence.json",
+    "official_scenarios": "official_scenarios.json",
+    "public_spec": "public_spec.json",
+    "waveforms_dir": "waveforms"
+  }
 }

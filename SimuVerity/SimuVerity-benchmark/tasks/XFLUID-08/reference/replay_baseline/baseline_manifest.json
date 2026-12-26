@@ -4,8 +4,8 @@
   "collection": "XFLUID",
   "materialization": "local_importer",
   "reference_model": "AircraftFuelSupplySystemWithThreeTanks.slx",
-  "exported_at": "2026-12-25T07:20:37.380112Z",
-  "elapsed_seconds": 323.98,
+  "exported_at": "2026-12-26T07:05:08.665149Z",
+  "elapsed_seconds": 256.18,
   "status": "SCORED",
   "reference_G": true,
   "reference_total": 97.46354510293378,
@@ -17,13 +17,264 @@
     "D": 0.8425868843839783
   },
   "failure_reasons": [],
-  "waveform_csv_count": 0,
-  "waveforms": [],
+  "waveform_csv_count": 25,
+  "waveforms": [
+    {
+      "csv_file": "native_profile_1_nominal_inventory__pump_speed_state.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "native_profile_1_nominal_inventory",
+      "signal": "pump_speed_state",
+      "rows": 711,
+      "channels": 8,
+      "t_start": 0,
+      "t_end": 3000
+    },
+    {
+      "csv_file": "native_profile_1_nominal_inventory__tank_fuel_state.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "native_profile_1_nominal_inventory",
+      "signal": "tank_fuel_state",
+      "rows": 711,
+      "channels": 4,
+      "t_start": 0,
+      "t_end": 3000
+    },
+    {
+      "csv_file": "native_profile_1_nominal_inventory__transfer_hydraulics.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "native_profile_1_nominal_inventory",
+      "signal": "transfer_hydraulics",
+      "rows": 711,
+      "channels": 8,
+      "t_start": 0,
+      "t_end": 3000
+    },
+    {
+      "csv_file": "native_profile_1_nominal_inventory__engine_feed_state.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "native_profile_1_nominal_inventory",
+      "signal": "engine_feed_state",
+      "rows": 711,
+      "channels": 2,
+      "t_start": 0,
+      "t_end": 3000
+    },
+    {
+      "csv_file": "native_profile_1_nominal_inventory__pump_power_state.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "native_profile_1_nominal_inventory",
+      "signal": "pump_power_state",
+      "rows": 711,
+      "channels": 8,
+      "t_start": 0,
+      "t_end": 3000
+    },
+    {
+      "csv_file": "native_profile_2_nominal_inventory__pump_speed_state.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "native_profile_2_nominal_inventory",
+      "signal": "pump_speed_state",
+      "rows": 780,
+      "channels": 8,
+      "t_start": 0,
+      "t_end": 3000
+    },
+    {
+      "csv_file": "native_profile_2_nominal_inventory__tank_fuel_state.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "native_profile_2_nominal_inventory",
+      "signal": "tank_fuel_state",
+      "rows": 780,
+      "channels": 4,
+      "t_start": 0,
+      "t_end": 3000
+    },
+    {
+      "csv_file": "native_profile_2_nominal_inventory__transfer_hydraulics.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "native_profile_2_nominal_inventory",
+      "signal": "transfer_hydraulics",
+      "rows": 780,
+      "channels": 8,
+      "t_start": 0,
+      "t_end": 3000
+    },
+    {
+      "csv_file": "native_profile_2_nominal_inventory__engine_feed_state.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "native_profile_2_nominal_inventory",
+      "signal": "engine_feed_state",
+      "rows": 780,
+      "channels": 2,
+      "t_start": 0,
+      "t_end": 3000
+    },
+    {
+      "csv_file": "native_profile_2_nominal_inventory__pump_power_state.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "native_profile_2_nominal_inventory",
+      "signal": "pump_power_state",
+      "rows": 780,
+      "channels": 8,
+      "t_start": 0,
+      "t_end": 3000
+    },
+    {
+      "csv_file": "native_profile_3_nominal_inventory__pump_speed_state.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "native_profile_3_nominal_inventory",
+      "signal": "pump_speed_state",
+      "rows": 551,
+      "channels": 8,
+      "t_start": 0,
+      "t_end": 3000
+    },
+    {
+      "csv_file": "native_profile_3_nominal_inventory__tank_fuel_state.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "native_profile_3_nominal_inventory",
+      "signal": "tank_fuel_state",
+      "rows": 551,
+      "channels": 4,
+      "t_start": 0,
+      "t_end": 3000
+    },
+    {
+      "csv_file": "native_profile_3_nominal_inventory__transfer_hydraulics.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "native_profile_3_nominal_inventory",
+      "signal": "transfer_hydraulics",
+      "rows": 551,
+      "channels": 8,
+      "t_start": 0,
+      "t_end": 3000
+    },
+    {
+      "csv_file": "native_profile_3_nominal_inventory__engine_feed_state.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "native_profile_3_nominal_inventory",
+      "signal": "engine_feed_state",
+      "rows": 551,
+      "channels": 2,
+      "t_start": 0,
+      "t_end": 3000
+    },
+    {
+      "csv_file": "native_profile_3_nominal_inventory__pump_power_state.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "native_profile_3_nominal_inventory",
+      "signal": "pump_power_state",
+      "rows": 551,
+      "channels": 8,
+      "t_start": 0,
+      "t_end": 3000
+    },
+    {
+      "csv_file": "native_profile_2_low_inventory__pump_speed_state.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "native_profile_2_low_inventory",
+      "signal": "pump_speed_state",
+      "rows": 968,
+      "channels": 8,
+      "t_start": 0,
+      "t_end": 3000
+    },
+    {
+      "csv_file": "native_profile_2_low_inventory__tank_fuel_state.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "native_profile_2_low_inventory",
+      "signal": "tank_fuel_state",
+      "rows": 968,
+      "channels": 4,
+      "t_start": 0,
+      "t_end": 3000
+    },
+    {
+      "csv_file": "native_profile_2_low_inventory__transfer_hydraulics.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "native_profile_2_low_inventory",
+      "signal": "transfer_hydraulics",
+      "rows": 968,
+      "channels": 8,
+      "t_start": 0,
+      "t_end": 3000
+    },
+    {
+      "csv_file": "native_profile_2_low_inventory__engine_feed_state.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "native_profile_2_low_inventory",
+      "signal": "engine_feed_state",
+      "rows": 968,
+      "channels": 2,
+      "t_start": 0,
+      "t_end": 3000
+    },
+    {
+      "csv_file": "native_profile_2_low_inventory__pump_power_state.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "native_profile_2_low_inventory",
+      "signal": "pump_power_state",
+      "rows": 968,
+      "channels": 8,
+      "t_start": 0,
+      "t_end": 3000
+    },
+    {
+      "csv_file": "native_profile_3_high_inventory__pump_speed_state.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "native_profile_3_high_inventory",
+      "signal": "pump_speed_state",
+      "rows": 554,
+      "channels": 8,
+      "t_start": 0,
+      "t_end": 3000
+    },
+    {
+      "csv_file": "native_profile_3_high_inventory__tank_fuel_state.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "native_profile_3_high_inventory",
+      "signal": "tank_fuel_state",
+      "rows": 554,
+      "channels": 4,
+      "t_start": 0,
+      "t_end": 3000
+    },
+    {
+      "csv_file": "native_profile_3_high_inventory__transfer_hydraulics.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "native_profile_3_high_inventory",
+      "signal": "transfer_hydraulics",
+      "rows": 554,
+      "channels": 8,
+      "t_start": 0,
+      "t_end": 3000
+    },
+    {
+      "csv_file": "native_profile_3_high_inventory__engine_feed_state.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "native_profile_3_high_inventory",
+      "signal": "engine_feed_state",
+      "rows": 554,
+      "channels": 2,
+      "t_start": 0,
+      "t_end": 3000
+    },
+    {
+      "csv_file": "native_profile_3_high_inventory__pump_power_state.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "native_profile_3_high_inventory",
+      "signal": "pump_power_state",
+      "rows": 554,
+      "channels": 8,
+      "t_start": 0,
+      "t_end": 3000
+    }
+  ],
   "portable_files": {
     "evaluation_result": "evaluation_result.json",
     "evidence": "evidence.json",
     "official_scenarios": "official_scenarios.json",
     "public_spec": "public_spec.json",
-    "waveforms_dir": ""
+    "waveforms_dir": "waveforms"
   }
 }

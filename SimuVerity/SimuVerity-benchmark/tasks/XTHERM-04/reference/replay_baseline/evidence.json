@@ -1,0 +1,258 @@
+{
+  "schema": "simuverity.f90-xtherm04-evidence.v1",
+  "task_id": "F90-XTHERM-04",
+  "source": {
+    "owner": "MathWorks",
+    "release": "R2025a",
+    "example": "Reversible Heat Pump",
+    "model": "ReversibleHeatPump.slx",
+    "file_presence": "present"
+  },
+  "reference_substantive_modifications": 0,
+  "extraction_only": true,
+  "contains_score_decisions": false,
+  "load_pass": true,
+  "update_pass": true,
+  "compile_pass": true,
+  "model_closed_without_save": true,
+  "scenarios": [
+    {
+      "id": "native_cold_to_hot_transition",
+      "requested_inputs": {
+        "T_house_init_degC": 16,
+        "T_set_degC": 21,
+        "T_ambient_cold_degC": -10,
+        "T_ambient_hot_degC": 35,
+        "internal_heat_gain_scale": 1
+      },
+      "simulation_pass": true,
+      "time_coverage_pass": true,
+      "required_evidence_pass": true,
+      "valid": true,
+      "sample_count": 2495,
+      "end_time_s": 32400,
+      "wall_clock_seconds": 30.992424125,
+      "metrics": {
+        "finite_fraction": 1,
+        "requested_T_set_degC": 21,
+        "requested_T_house_init_degC": 16,
+        "requested_T_ambient_cold_degC": -10,
+        "requested_T_ambient_hot_degC": 35,
+        "requested_internal_heat_gain_scale": 1
+      },
+      "locators": {
+        "thermal_state": "thermal_state_native",
+        "heat_flow_state": "heat_flow_state_native",
+        "hvac_control": "hvac_control_native",
+        "compressor_power": "Compressor.mechanical_power",
+        "indoor_fan_power": "House.Fan.mechanical_power",
+        "outdoor_fan_power": "External_Environment.Fan.mechanical_power",
+        "indoor_pressure": "Indoor_Heat_Exchanger.two_phase_fluid_1.p",
+        "outdoor_pressure": "Outdoor_Heat_Exchanger.two_phase_fluid_1.p",
+        "compressor_flow": "Compressor.mdot_A",
+        "expansion_valve_flow": "Electronic_Expansion_Valve.mdot_A"
+      },
+      "error": {}
+    },
+    {
+      "id": "cold_heating_boundary",
+      "requested_inputs": {
+        "T_house_init_degC": 14,
+        "T_set_degC": 21,
+        "T_ambient_cold_degC": -15,
+        "T_ambient_hot_degC": 30,
+        "internal_heat_gain_scale": 1
+      },
+      "simulation_pass": true,
+      "time_coverage_pass": true,
+      "required_evidence_pass": true,
+      "valid": true,
+      "sample_count": 2427,
+      "end_time_s": 32400,
+      "wall_clock_seconds": 31.80745325,
+      "metrics": {
+        "finite_fraction": 1,
+        "requested_T_set_degC": 21,
+        "requested_T_house_init_degC": 14,
+        "requested_T_ambient_cold_degC": -15,
+        "requested_T_ambient_hot_degC": 30,
+        "requested_internal_heat_gain_scale": 1
+      },
+      "locators": {
+        "thermal_state": "thermal_state_native",
+        "heat_flow_state": "heat_flow_state_native",
+        "hvac_control": "hvac_control_native",
+        "compressor_power": "Compressor.mechanical_power",
+        "indoor_fan_power": "House.Fan.mechanical_power",
+        "outdoor_fan_power": "External_Environment.Fan.mechanical_power",
+        "indoor_pressure": "Indoor_Heat_Exchanger.two_phase_fluid_1.p",
+        "outdoor_pressure": "Outdoor_Heat_Exchanger.two_phase_fluid_1.p",
+        "compressor_flow": "Compressor.mdot_A",
+        "expansion_valve_flow": "Electronic_Expansion_Valve.mdot_A"
+      },
+      "error": {}
+    },
+    {
+      "id": "hot_cooling_boundary",
+      "requested_inputs": {
+        "T_house_init_degC": 28,
+        "T_set_degC": 22,
+        "T_ambient_cold_degC": 5,
+        "T_ambient_hot_degC": 40,
+        "internal_heat_gain_scale": 1
+      },
+      "simulation_pass": true,
+      "time_coverage_pass": true,
+      "required_evidence_pass": true,
+      "valid": true,
+      "sample_count": 17427,
+      "end_time_s": 32400,
+      "wall_clock_seconds": 70.391433291666672,
+      "metrics": {
+        "finite_fraction": 1,
+        "requested_T_set_degC": 22,
+        "requested_T_house_init_degC": 28,
+        "requested_T_ambient_cold_degC": 5,
+        "requested_T_ambient_hot_degC": 40,
+        "requested_internal_heat_gain_scale": 1
+      },
+      "locators": {
+        "thermal_state": "thermal_state_native",
+        "heat_flow_state": "heat_flow_state_native",
+        "hvac_control": "hvac_control_native",
+        "compressor_power": "Compressor.mechanical_power",
+        "indoor_fan_power": "House.Fan.mechanical_power",
+        "outdoor_fan_power": "External_Environment.Fan.mechanical_power",
+        "indoor_pressure": "Indoor_Heat_Exchanger.two_phase_fluid_1.p",
+        "outdoor_pressure": "Outdoor_Heat_Exchanger.two_phase_fluid_1.p",
+        "compressor_flow": "Compressor.mdot_A",
+        "expansion_valve_flow": "Electronic_Expansion_Valve.mdot_A"
+      },
+      "error": {}
+    },
+    {
+      "id": "high_internal_heat_gain",
+      "requested_inputs": {
+        "T_house_init_degC": 21,
+        "T_set_degC": 21,
+        "T_ambient_cold_degC": 0,
+        "T_ambient_hot_degC": 35,
+        "internal_heat_gain_scale": 1.5
+      },
+      "simulation_pass": true,
+      "time_coverage_pass": true,
+      "required_evidence_pass": true,
+      "valid": true,
+      "sample_count": 3566,
+      "end_time_s": 32400,
+      "wall_clock_seconds": 40.743628291666667,
+      "metrics": {
+        "finite_fraction": 1,
+        "requested_T_set_degC": 21,
+        "requested_T_house_init_degC": 21,
+        "requested_T_ambient_cold_degC": 0,
+        "requested_T_ambient_hot_degC": 35,
+        "requested_internal_heat_gain_scale": 1.5
+      },
+      "locators": {
+        "thermal_state": "thermal_state_native",
+        "heat_flow_state": "heat_flow_state_native",
+        "hvac_control": "hvac_control_native",
+        "compressor_power": "Compressor.mechanical_power",
+        "indoor_fan_power": "House.Fan.mechanical_power",
+        "outdoor_fan_power": "External_Environment.Fan.mechanical_power",
+        "indoor_pressure": "Indoor_Heat_Exchanger.two_phase_fluid_1.p",
+        "outdoor_pressure": "Outdoor_Heat_Exchanger.two_phase_fluid_1.p",
+        "compressor_flow": "Compressor.mdot_A",
+        "expansion_valve_flow": "Electronic_Expansion_Valve.mdot_A"
+      },
+      "error": {}
+    },
+    {
+      "id": "upper_setpoint_boundary",
+      "requested_inputs": {
+        "T_house_init_degC": 18,
+        "T_set_degC": 23,
+        "T_ambient_cold_degC": -5,
+        "T_ambient_hot_degC": 32,
+        "internal_heat_gain_scale": 0.8
+      },
+      "simulation_pass": true,
+      "time_coverage_pass": true,
+      "required_evidence_pass": true,
+      "valid": true,
+      "sample_count": 3104,
+      "end_time_s": 32400,
+      "wall_clock_seconds": 39.899182333333336,
+      "metrics": {
+        "finite_fraction": 1,
+        "requested_T_set_degC": 23,
+        "requested_T_house_init_degC": 18,
+        "requested_T_ambient_cold_degC": -5,
+        "requested_T_ambient_hot_degC": 32,
+        "requested_internal_heat_gain_scale": 0.8
+      },
+      "locators": {
+        "thermal_state": "thermal_state_native",
+        "heat_flow_state": "heat_flow_state_native",
+        "hvac_control": "hvac_control_native",
+        "compressor_power": "Compressor.mechanical_power",
+        "indoor_fan_power": "House.Fan.mechanical_power",
+        "outdoor_fan_power": "External_Environment.Fan.mechanical_power",
+        "indoor_pressure": "Indoor_Heat_Exchanger.two_phase_fluid_1.p",
+        "outdoor_pressure": "Outdoor_Heat_Exchanger.two_phase_fluid_1.p",
+        "compressor_flow": "Compressor.mdot_A",
+        "expansion_valve_flow": "Electronic_Expansion_Valve.mdot_A"
+      },
+      "error": {}
+    }
+  ],
+  "static_audit": {
+    "block_count": 854,
+    "line_count": 241,
+    "compressor_count": 1,
+    "heat_exchanger_signature": true,
+    "expansion_valve_signature": true,
+    "reversing_valve_signature": true,
+    "accumulator_signature": true,
+    "moist_air_house_signature": true,
+    "temperature_sensor_signature": true,
+    "integrator_count": 1,
+    "feedback_sum_count": 5,
+    "control_signature": true,
+    "thermo_fluid_path_signature": true,
+    "closed_loop_temperature_signature": true,
+    "required_products": [
+      "Simulink",
+      "Simscape",
+      "Simscape Fluids"
+    ],
+    "required_products_available": true
+  },
+  "errors": {},
+  "started_at": "2026-12-26T15:25:41+08:00",
+  "runtime": {
+    "generation_run_id": "refexp_1c64d9dcf02341",
+    "matlab_release": "2025b",
+    "matlab_prefdir": "/Users/ljh/.svr/sv-score-refbas_09ec49fa09b74d/p",
+    "appdata": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XTHERM-04-nyuq6opw/eval_out/refbas_09ec49fa09b74d/a",
+    "temp": "/Users/ljh/.svr/sv-score-refbas_09ec49fa09b74d/t",
+    "cache": "/Users/ljh/.svr/sv-score-refbas_09ec49fa09b74d/x",
+    "codegen": "/Users/ljh/.svr/sv-score-refbas_09ec49fa09b74d/g",
+    "mcp_port": "",
+    "scenario_wall_clock_seconds": [
+      30.992424125,
+      31.80745325,
+      70.391433291666672,
+      40.743628291666667,
+      39.899182333333336
+    ],
+    "total_simulation_wall_clock_seconds": 213.83412129166663
+  },
+  "raw_artifact": {
+    "path": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/tpa07b8772_f859_4895_ae95_10013557befd/raw_evidence.mat",
+    "format": "MAT-v7.3",
+    "variable": "artifacts"
+  },
+  "finished_at": "2026-12-26T15:30:13+08:00"
+}

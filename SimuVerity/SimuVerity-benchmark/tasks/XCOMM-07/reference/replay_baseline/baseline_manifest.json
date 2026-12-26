@@ -4,14 +4,14 @@
   "collection": "XCOMM",
   "materialization": "local_importer",
   "reference_model": "wlanhdlReceiver.slx",
-  "exported_at": "2026-12-25T07:05:38.002932Z",
-  "elapsed_seconds": 47.52,
+  "exported_at": "2026-12-26T07:18:28.542440Z",
+  "elapsed_seconds": 1485.58,
   "status": "EVALUATION_INFRA_ERROR",
   "reference_G": null,
   "reference_total": null,
   "reference_groups": {},
   "failure_reasons": [
-    "REFERENCE_SETUP_FAILED:SimuVerity:ReferenceSetup:ExecutionFailed"
+    "EXTRACTOR_TIMEOUT:360s"
   ],
   "waveform_csv_count": 0,
   "waveforms": [],

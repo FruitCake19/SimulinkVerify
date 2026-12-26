@@ -1,0 +1,212 @@
+[
+  {
+    "csv_file": "raw_high_fuel__injection_delivery.csv",
+    "source_mat": "raw_high_fuel.mat",
+    "scenario": "raw_high_fuel",
+    "signal": "injection_delivery",
+    "rows": 2501,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 0.25
+  },
+  {
+    "csv_file": "raw_high_fuel__pump_kinematics.csv",
+    "source_mat": "raw_high_fuel.mat",
+    "scenario": "raw_high_fuel",
+    "signal": "pump_kinematics",
+    "rows": 2501,
+    "channels": 8,
+    "t_start": 0,
+    "t_end": 0.25
+  },
+  {
+    "csv_file": "raw_high_fuel__injector_state.csv",
+    "source_mat": "raw_high_fuel.mat",
+    "scenario": "raw_high_fuel",
+    "signal": "injector_state",
+    "rows": 2501,
+    "channels": 8,
+    "t_start": 0,
+    "t_end": 0.25
+  },
+  {
+    "csv_file": "raw_high_speed__injection_delivery.csv",
+    "source_mat": "raw_high_speed.mat",
+    "scenario": "raw_high_speed",
+    "signal": "injection_delivery",
+    "rows": 2501,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 0.25
+  },
+  {
+    "csv_file": "raw_high_speed__pump_kinematics.csv",
+    "source_mat": "raw_high_speed.mat",
+    "scenario": "raw_high_speed",
+    "signal": "pump_kinematics",
+    "rows": 2501,
+    "channels": 8,
+    "t_start": 0,
+    "t_end": 0.25
+  },
+  {
+    "csv_file": "raw_high_speed__injector_state.csv",
+    "source_mat": "raw_high_speed.mat",
+    "scenario": "raw_high_speed",
+    "signal": "injector_state",
+    "rows": 2501,
+    "channels": 8,
+    "t_start": 0,
+    "t_end": 0.25
+  },
+  {
+    "csv_file": "raw_high_speed_high_fuel__injection_delivery.csv",
+    "source_mat": "raw_high_speed_high_fuel.mat",
+    "scenario": "raw_high_speed_high_fuel",
+    "signal": "injection_delivery",
+    "rows": 2501,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 0.25
+  },
+  {
+    "csv_file": "raw_high_speed_high_fuel__pump_kinematics.csv",
+    "source_mat": "raw_high_speed_high_fuel.mat",
+    "scenario": "raw_high_speed_high_fuel",
+    "signal": "pump_kinematics",
+    "rows": 2501,
+    "channels": 8,
+    "t_start": 0,
+    "t_end": 0.25
+  },
+  {
+    "csv_file": "raw_high_speed_high_fuel__injector_state.csv",
+    "source_mat": "raw_high_speed_high_fuel.mat",
+    "scenario": "raw_high_speed_high_fuel",
+    "signal": "injector_state",
+    "rows": 2501,
+    "channels": 8,
+    "t_start": 0,
+    "t_end": 0.25
+  },
+  {
+    "csv_file": "raw_low_fuel__injection_delivery.csv",
+    "source_mat": "raw_low_fuel.mat",
+    "scenario": "raw_low_fuel",
+    "signal": "injection_delivery",
+    "rows": 2501,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 0.25
+  },
+  {
+    "csv_file": "raw_low_fuel__pump_kinematics.csv",
+    "source_mat": "raw_low_fuel.mat",
+    "scenario": "raw_low_fuel",
+    "signal": "pump_kinematics",
+    "rows": 2501,
+    "channels": 8,
+    "t_start": 0,
+    "t_end": 0.25
+  },
+  {
+    "csv_file": "raw_low_fuel__injector_state.csv",
+    "source_mat": "raw_low_fuel.mat",
+    "scenario": "raw_low_fuel",
+    "signal": "injector_state",
+    "rows": 2501,
+    "channels": 8,
+    "t_start": 0,
+    "t_end": 0.25
+  },
+  {
+    "csv_file": "raw_low_speed__injection_delivery.csv",
+    "source_mat": "raw_low_speed.mat",
+    "scenario": "raw_low_speed",
+    "signal": "injection_delivery",
+    "rows": 2501,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 0.25
+  },
+  {
+    "csv_file": "raw_low_speed__pump_kinematics.csv",
+    "source_mat": "raw_low_speed.mat",
+    "scenario": "raw_low_speed",
+    "signal": "pump_kinematics",
+    "rows": 2501,
+    "channels": 8,
+    "t_start": 0,
+    "t_end": 0.25
+  },
+  {
+    "csv_file": "raw_low_speed__injector_state.csv",
+    "source_mat": "raw_low_speed.mat",
+    "scenario": "raw_low_speed",
+    "signal": "injector_state",
+    "rows": 2501,
+    "channels": 8,
+    "t_start": 0,
+    "t_end": 0.25
+  },
+  {
+    "csv_file": "raw_low_speed_low_fuel__injection_delivery.csv",
+    "source_mat": "raw_low_speed_low_fuel.mat",
+    "scenario": "raw_low_speed_low_fuel",
+    "signal": "injection_delivery",
+    "rows": 2501,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 0.25
+  },
+  {
+    "csv_file": "raw_low_speed_low_fuel__pump_kinematics.csv",
+    "source_mat": "raw_low_speed_low_fuel.mat",
+    "scenario": "raw_low_speed_low_fuel",
+    "signal": "pump_kinematics",
+    "rows": 2501,
+    "channels": 8,
+    "t_start": 0,
+    "t_end": 0.25
+  },
+  {
+    "csv_file": "raw_low_speed_low_fuel__injector_state.csv",
+    "source_mat": "raw_low_speed_low_fuel.mat",
+    "scenario": "raw_low_speed_low_fuel",
+    "signal": "injector_state",
+    "rows": 2501,
+    "channels": 8,
+    "t_start": 0,
+    "t_end": 0.25
+  },
+  {
+    "csv_file": "raw_nominal__injection_delivery.csv",
+    "source_mat": "raw_nominal.mat",
+    "scenario": "raw_nominal",
+    "signal": "injection_delivery",
+    "rows": 2501,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 0.25
+  },
+  {
+    "csv_file": "raw_nominal__pump_kinematics.csv",
+    "source_mat": "raw_nominal.mat",
+    "scenario": "raw_nominal",
+    "signal": "pump_kinematics",
+    "rows": 2501,
+    "channels": 8,
+    "t_start": 0,
+    "t_end": 0.25
+  },
+  {
+    "csv_file": "raw_nominal__injector_state.csv",
+    "source_mat": "raw_nominal.mat",
+    "scenario": "raw_nominal",
+    "signal": "injector_state",
+    "rows": 2501,
+    "channels": 8,
+    "t_start": 0,
+    "t_end": 0.25
+  }
+]

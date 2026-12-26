@@ -3,16 +3,23 @@
   "task_id": "XROBO-07",
   "collection": "XROBO",
   "materialization": "local_importer",
-  "exported_at": "2026-12-25T07:42:28.712478Z",
-  "elapsed_seconds": 90.18,
-  "status": "EXPORT_FAILED",
+  "reference_model": "PathFollowingTEB_SimuVerityReference.slx",
+  "exported_at": "2026-12-26T07:24:17.994856Z",
+  "elapsed_seconds": 349.45,
+  "status": "CANDIDATE_CLOSURE_FAILED",
   "reference_G": null,
   "reference_total": null,
   "reference_groups": {},
   "failure_reasons": [
-    "TimeoutExpired: Command '['/Applications/MATLAB_R2025b.app/bin/matlab', '-batch', \"addpath('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/src/simuverity/runtime/matlab','-begin');simuverity_prepare_importer('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XROBO-07/reference/importer_recipe.json','/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XROBO-07/reference/transform.m','transform','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XROBO-07-bnrzsr8d/materialized_files','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XROBO-07-bnrzsr8d/import_receipt.json');\"]' timed out after 90 seconds"
+    "CANDIDATE_CLEAN_REPLAY_FAILED:SL_SERVICES:utils:UNDEFINED_ID"
   ],
-  "traceback": "ne 203, in run_one_task\n    imp = subprocess.run(\n          ^^^^^^^^^^^^^^^\n  File \"/opt/anaconda3/envs/simuverity/lib/python3.12/subprocess.py\", line 550, in run\n    stdout, stderr = process.communicate(input, timeout=timeout)\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/anaconda3/envs/simuverity/lib/python3.12/subprocess.py\", line 1209, in communicate\n    stdout, stderr = self._communicate(input, endtime, timeout)\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/anaconda3/envs/simuverity/lib/python3.12/subprocess.py\", line 2116, in _communicate\n    self._check_timeout(endtime, orig_timeout, stdout, stderr)\n  File \"/opt/anaconda3/envs/simuverity/lib/python3.12/subprocess.py\", line 1253, in _check_timeout\n    raise TimeoutExpired(\nsubprocess.TimeoutExpired: Command '['/Applications/MATLAB_R2025b.app/bin/matlab', '-batch', \"addpath('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/src/simuverity/runtime/matlab','-begin');simuverity_prepare_importer('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XROBO-07/reference/importer_recipe.json','/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XROBO-07/reference/transform.m','transform','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XROBO-07-bnrzsr8d/materialized_files','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XROBO-07-bnrzsr8d/import_receipt.json');\"]' timed out after 90 seconds\n",
   "waveform_csv_count": 0,
-  "waveforms": []
+  "waveforms": [],
+  "portable_files": {
+    "evaluation_result": "evaluation_result.json",
+    "evidence": "",
+    "official_scenarios": "official_scenarios.json",
+    "public_spec": "public_spec.json",
+    "waveforms_dir": ""
+  }
 }

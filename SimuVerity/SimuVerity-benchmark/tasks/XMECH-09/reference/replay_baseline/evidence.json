@@ -20,28 +20,28 @@
           "id": "golden_model",
           "category": "path",
           "passed": true,
-          "observed": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XMECH-09-29jckpdx/eval_out/refbas_7ec6960a304043/s/Backhoe.slx",
+          "observed": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XMECH-09-2kujbj6m/eval_out/refbas_5a4a7f4a733f4e/s/Backhoe.slx",
           "detail": "required source asset"
         },
         {
           "id": "support_library",
           "category": "dependency",
           "passed": true,
-          "observed": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XMECH-09-29jckpdx/eval_out/refbas_7ec6960a304043/s/BackhoeLibrary.slx",
+          "observed": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XMECH-09-2kujbj6m/eval_out/refbas_5a4a7f4a733f4e/s/BackhoeLibrary.slx",
           "detail": "required source asset"
         },
         {
           "id": "native_reference_input",
           "category": "workspace",
           "passed": true,
-          "observed": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XMECH-09-29jckpdx/eval_out/refbas_7ec6960a304043/s/BackhoeSupport/Data/BackhoeInput.mat",
+          "observed": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XMECH-09-2kujbj6m/eval_out/refbas_5a4a7f4a733f4e/s/BackhoeSupport/Data/BackhoeInput.mat",
           "detail": "required source asset"
         },
         {
           "id": "output_path",
           "category": "path",
           "passed": true,
-          "observed": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/tpe3e72309_615d_4024_8c00_dbc2c5a75eae",
+          "observed": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/tp7c31c79c_222f_484c_a021_6522c0fafadc",
           "detail": "writable"
         },
         {
@@ -143,7 +143,7 @@
           "detail": "actual top-level causal connection"
         }
       ],
-      "checked_at": "2026-12-25T15:24:38+08:00"
+      "checked_at": "2026-12-26T15:19:02+08:00"
     },
     "compiled": {
       "schema": "simuverity.formal90.nonfailfast-preflight.v1",
@@ -193,7 +193,7 @@
           "detail": "compiled bus or vector output is available"
         }
       ],
-      "checked_at": "2026-12-25T15:25:42+08:00"
+      "checked_at": "2026-12-26T15:19:46+08:00"
     }
   },
   "static_audit": {
@@ -224,7 +224,7 @@
           0
         ]
       },
-      "simulation_wall_clock_s": 27.117349541666666,
+      "simulation_wall_clock_s": 18.765914,
       "valid": true,
       "metrics": {
         "duration_s": 60,
@@ -287,7 +287,7 @@
           0
         ]
       },
-      "simulation_wall_clock_s": 23.8254445,
+      "simulation_wall_clock_s": 16.910101708333332,
       "valid": true,
       "metrics": {
         "duration_s": 60,
@@ -350,7 +350,7 @@
           0
         ]
       },
-      "simulation_wall_clock_s": 25.392173166666666,
+      "simulation_wall_clock_s": 16.911282583333332,
       "valid": true,
       "metrics": {
         "duration_s": 60,
@@ -413,7 +413,7 @@
           0
         ]
       },
-      "simulation_wall_clock_s": 27.5132205,
+      "simulation_wall_clock_s": 16.964497375,
       "valid": true,
       "metrics": {
         "duration_s": 60,
@@ -476,7 +476,7 @@
           -0.1
         ]
       },
-      "simulation_wall_clock_s": 28.102930666666666,
+      "simulation_wall_clock_s": 17.045538041666667,
       "valid": true,
       "metrics": {
         "duration_s": 60,
@@ -539,7 +539,7 @@
           0
         ]
       },
-      "simulation_wall_clock_s": 24.21450525,
+      "simulation_wall_clock_s": 16.8707475,
       "valid": true,
       "metrics": {
         "duration_s": 60,
@@ -590,11 +590,11 @@
   ],
   "errors": {},
   "runtime": {
-    "generation_run_id": "refexp_267e43a66e8a4a",
+    "generation_run_id": "refexp_2b09bdb3ff764b",
     "matlab_release": "2025b",
-    "matlab_pid": 12270,
-    "started_at": "2026-12-25T15:24:17+08:00",
-    "finished_at": "2026-12-25T15:28:47+08:00"
+    "matlab_pid": 17258,
+    "started_at": "2026-12-26T15:18:48+08:00",
+    "finished_at": "2026-12-26T15:21:50+08:00"
   },
   "reference_model_binding_after": "present",
   "reference_model_unchanged": true,

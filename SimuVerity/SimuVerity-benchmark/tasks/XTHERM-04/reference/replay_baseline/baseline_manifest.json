@@ -3,16 +3,278 @@
   "task_id": "XTHERM-04",
   "collection": "XTHERM",
   "materialization": "local_importer",
-  "exported_at": "2026-12-25T07:45:29.060152Z",
-  "elapsed_seconds": 90.19,
-  "status": "EXPORT_FAILED",
-  "reference_G": null,
-  "reference_total": null,
-  "reference_groups": {},
-  "failure_reasons": [
-    "TimeoutExpired: Command '['/Applications/MATLAB_R2025b.app/bin/matlab', '-batch', \"addpath('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/src/simuverity/runtime/matlab','-begin');simuverity_prepare_importer('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XTHERM-04/reference/importer_recipe.json','/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XTHERM-04/reference/transform.m','transform','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XTHERM-04-1xb19xay/materialized_files','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XTHERM-04-1xb19xay/import_receipt.json');\"]' timed out after 90 seconds"
+  "reference_model": "ReversibleHeatPump.slx",
+  "exported_at": "2026-12-26T07:30:24.053693Z",
+  "elapsed_seconds": 471.27,
+  "status": "SCORED",
+  "reference_G": true,
+  "reference_total": 97.34596463387146,
+  "reference_groups": {
+    "A": 1.0,
+    "Q": 1.0,
+    "M": 1.0,
+    "R": 1.0,
+    "D": 0.8358333333333333
+  },
+  "failure_reasons": [],
+  "waveform_csv_count": 25,
+  "waveforms": [
+    {
+      "csv_file": "native_cold_to_hot_transition__thermal_state.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "native_cold_to_hot_transition",
+      "signal": "thermal_state",
+      "rows": 2495,
+      "channels": 3,
+      "t_start": 0,
+      "t_end": 32400
+    },
+    {
+      "csv_file": "native_cold_to_hot_transition__hvac_control.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "native_cold_to_hot_transition",
+      "signal": "hvac_control",
+      "rows": 2495,
+      "channels": 4,
+      "t_start": 0,
+      "t_end": 32400
+    },
+    {
+      "csv_file": "native_cold_to_hot_transition__heat_flow_state.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "native_cold_to_hot_transition",
+      "signal": "heat_flow_state",
+      "rows": 2495,
+      "channels": 3,
+      "t_start": 0,
+      "t_end": 32400
+    },
+    {
+      "csv_file": "native_cold_to_hot_transition__power_cop_state.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "native_cold_to_hot_transition",
+      "signal": "power_cop_state",
+      "rows": 2495,
+      "channels": 5,
+      "t_start": 0,
+      "t_end": 32400
+    },
+    {
+      "csv_file": "native_cold_to_hot_transition__refrigerant_state.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "native_cold_to_hot_transition",
+      "signal": "refrigerant_state",
+      "rows": 2495,
+      "channels": 6,
+      "t_start": 0,
+      "t_end": 32400
+    },
+    {
+      "csv_file": "cold_heating_boundary__thermal_state.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "cold_heating_boundary",
+      "signal": "thermal_state",
+      "rows": 2427,
+      "channels": 3,
+      "t_start": 0,
+      "t_end": 32400
+    },
+    {
+      "csv_file": "cold_heating_boundary__hvac_control.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "cold_heating_boundary",
+      "signal": "hvac_control",
+      "rows": 2427,
+      "channels": 4,
+      "t_start": 0,
+      "t_end": 32400
+    },
+    {
+      "csv_file": "cold_heating_boundary__heat_flow_state.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "cold_heating_boundary",
+      "signal": "heat_flow_state",
+      "rows": 2427,
+      "channels": 3,
+      "t_start": 0,
+      "t_end": 32400
+    },
+    {
+      "csv_file": "cold_heating_boundary__power_cop_state.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "cold_heating_boundary",
+      "signal": "power_cop_state",
+      "rows": 2427,
+      "channels": 5,
+      "t_start": 0,
+      "t_end": 32400
+    },
+    {
+      "csv_file": "cold_heating_boundary__refrigerant_state.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "cold_heating_boundary",
+      "signal": "refrigerant_state",
+      "rows": 2427,
+      "channels": 6,
+      "t_start": 0,
+      "t_end": 32400
+    },
+    {
+      "csv_file": "hot_cooling_boundary__thermal_state.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "hot_cooling_boundary",
+      "signal": "thermal_state",
+      "rows": 17427,
+      "channels": 3,
+      "t_start": 0,
+      "t_end": 32400
+    },
+    {
+      "csv_file": "hot_cooling_boundary__hvac_control.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "hot_cooling_boundary",
+      "signal": "hvac_control",
+      "rows": 17427,
+      "channels": 4,
+      "t_start": 0,
+      "t_end": 32400
+    },
+    {
+      "csv_file": "hot_cooling_boundary__heat_flow_state.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "hot_cooling_boundary",
+      "signal": "heat_flow_state",
+      "rows": 17427,
+      "channels": 3,
+      "t_start": 0,
+      "t_end": 32400
+    },
+    {
+      "csv_file": "hot_cooling_boundary__power_cop_state.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "hot_cooling_boundary",
+      "signal": "power_cop_state",
+      "rows": 17427,
+      "channels": 5,
+      "t_start": 0,
+      "t_end": 32400
+    },
+    {
+      "csv_file": "hot_cooling_boundary__refrigerant_state.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "hot_cooling_boundary",
+      "signal": "refrigerant_state",
+      "rows": 17427,
+      "channels": 6,
+      "t_start": 0,
+      "t_end": 32400
+    },
+    {
+      "csv_file": "high_internal_heat_gain__thermal_state.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "high_internal_heat_gain",
+      "signal": "thermal_state",
+      "rows": 3566,
+      "channels": 3,
+      "t_start": 0,
+      "t_end": 32400
+    },
+    {
+      "csv_file": "high_internal_heat_gain__hvac_control.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "high_internal_heat_gain",
+      "signal": "hvac_control",
+      "rows": 3566,
+      "channels": 4,
+      "t_start": 0,
+      "t_end": 32400
+    },
+    {
+      "csv_file": "high_internal_heat_gain__heat_flow_state.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "high_internal_heat_gain",
+      "signal": "heat_flow_state",
+      "rows": 3566,
+      "channels": 3,
+      "t_start": 0,
+      "t_end": 32400
+    },
+    {
+      "csv_file": "high_internal_heat_gain__power_cop_state.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "high_internal_heat_gain",
+      "signal": "power_cop_state",
+      "rows": 3566,
+      "channels": 5,
+      "t_start": 0,
+      "t_end": 32400
+    },
+    {
+      "csv_file": "high_internal_heat_gain__refrigerant_state.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "high_internal_heat_gain",
+      "signal": "refrigerant_state",
+      "rows": 3566,
+      "channels": 6,
+      "t_start": 0,
+      "t_end": 32400
+    },
+    {
+      "csv_file": "upper_setpoint_boundary__thermal_state.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "upper_setpoint_boundary",
+      "signal": "thermal_state",
+      "rows": 3104,
+      "channels": 3,
+      "t_start": 0,
+      "t_end": 32400
+    },
+    {
+      "csv_file": "upper_setpoint_boundary__hvac_control.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "upper_setpoint_boundary",
+      "signal": "hvac_control",
+      "rows": 3104,
+      "channels": 4,
+      "t_start": 0,
+      "t_end": 32400
+    },
+    {
+      "csv_file": "upper_setpoint_boundary__heat_flow_state.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "upper_setpoint_boundary",
+      "signal": "heat_flow_state",
+      "rows": 3104,
+      "channels": 3,
+      "t_start": 0,
+      "t_end": 32400
+    },
+    {
+      "csv_file": "upper_setpoint_boundary__power_cop_state.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "upper_setpoint_boundary",
+      "signal": "power_cop_state",
+      "rows": 3104,
+      "channels": 5,
+      "t_start": 0,
+      "t_end": 32400
+    },
+    {
+      "csv_file": "upper_setpoint_boundary__refrigerant_state.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "upper_setpoint_boundary",
+      "signal": "refrigerant_state",
+      "rows": 3104,
+      "channels": 6,
+      "t_start": 0,
+      "t_end": 32400
+    }
   ],
-  "traceback": "03, in run_one_task\n    imp = subprocess.run(\n          ^^^^^^^^^^^^^^^\n  File \"/opt/anaconda3/envs/simuverity/lib/python3.12/subprocess.py\", line 550, in run\n    stdout, stderr = process.communicate(input, timeout=timeout)\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/anaconda3/envs/simuverity/lib/python3.12/subprocess.py\", line 1209, in communicate\n    stdout, stderr = self._communicate(input, endtime, timeout)\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/anaconda3/envs/simuverity/lib/python3.12/subprocess.py\", line 2116, in _communicate\n    self._check_timeout(endtime, orig_timeout, stdout, stderr)\n  File \"/opt/anaconda3/envs/simuverity/lib/python3.12/subprocess.py\", line 1253, in _check_timeout\n    raise TimeoutExpired(\nsubprocess.TimeoutExpired: Command '['/Applications/MATLAB_R2025b.app/bin/matlab', '-batch', \"addpath('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/src/simuverity/runtime/matlab','-begin');simuverity_prepare_importer('/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XTHERM-04/reference/importer_recipe.json','/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XTHERM-04/reference/transform.m','transform','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XTHERM-04-1xb19xay/materialized_files','/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XTHERM-04-1xb19xay/import_receipt.json');\"]' timed out after 90 seconds\n",
-  "waveform_csv_count": 0,
-  "waveforms": []
+  "portable_files": {
+    "evaluation_result": "evaluation_result.json",
+    "evidence": "evidence.json",
+    "official_scenarios": "official_scenarios.json",
+    "public_spec": "public_spec.json",
+    "waveforms_dir": "waveforms"
+  }
 }
