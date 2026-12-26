@@ -1,0 +1,29 @@
+{
+  "schema": "simuverity.reference-replay-baseline.v1",
+  "task_id": "XMED-07",
+  "collection": "XMED",
+  "materialization": "bundled",
+  "reference_model": "src/Models/InfusionPumpModelV7.slx",
+  "exported_at": "2026-12-25T06:35:13.475915Z",
+  "elapsed_seconds": 773.42,
+  "status": "SCORED",
+  "reference_G": true,
+  "reference_total": 98.00282581742584,
+  "reference_groups": {
+    "A": 0.9484986783479974,
+    "Q": 1.0,
+    "M": 1.0,
+    "R": 0.9555184243790219,
+    "D": 0.9975098573147312
+  },
+  "failure_reasons": [],
+  "waveform_csv_count": 0,
+  "waveforms": [],
+  "portable_files": {
+    "evaluation_result": "evaluation_result.json",
+    "evidence": "evidence.json",
+    "official_scenarios": "official_scenarios.json",
+    "public_spec": "public_spec.json",
+    "waveforms_dir": ""
+  }
+}

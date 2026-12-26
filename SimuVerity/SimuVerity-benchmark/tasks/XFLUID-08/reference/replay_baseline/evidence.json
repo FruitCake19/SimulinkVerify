@@ -1,0 +1,852 @@
+{
+  "schema": "simuverity.f90-xfluid08-evidence.v1",
+  "task_id": "F90-XFLUID-08",
+  "source": {
+    "owner": "MathWorks",
+    "release": "R2025a",
+    "example": "Aircraft Fuel Supply System with Three Tanks",
+    "model": "AircraftFuelSupplySystemWithThreeTanks.slx",
+    "file_presence": "present"
+  },
+  "reference_substantive_modifications": 0,
+  "extraction_only": true,
+  "contains_score_decisions": false,
+  "load_pass": true,
+  "update_pass": true,
+  "compile_pass": true,
+  "model_closed_without_save": true,
+  "scenarios": [
+    {
+      "id": "native_profile_1_nominal_inventory",
+      "requested_inputs": {
+        "native_profile": "Scenario_1",
+        "wing_initial_volume_m3": 10,
+        "center_initial_volume_m3": 5
+      },
+      "simulation_pass": true,
+      "time_coverage_pass": true,
+      "required_evidence_pass": true,
+      "valid": true,
+      "sample_count": 711,
+      "end_time_s": 3000,
+      "wall_clock_seconds": 14.420644708333333,
+      "metrics": {
+        "native_profile": "Scenario_1",
+        "requested_wing_initial_volume_m3": 10,
+        "requested_center_initial_volume_m3": 5,
+        "command_min_rpm": [
+          7200,
+          7200,
+          7200,
+          7200
+        ],
+        "command_max_rpm": [
+          7200,
+          7200,
+          7200,
+          7200
+        ],
+        "command_transition_count": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "pump_tracking_nrmse": [
+          0.74828512733372832,
+          0.74828512733372787,
+          0.74770614604339525,
+          0.74770614604340868
+        ],
+        "pump_command_speed_abs_correlation": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "pump_measured_speed_range_rpm": [
+          7561.1575381552857,
+          7561.1575380883714,
+          7560.895998063791,
+          7560.8959979960937
+        ],
+        "pump_reverse_flow_fraction": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "pump_pressure_rise_mpa_late": [
+          2.1545350125916345E-6,
+          2.1545350125916345E-6,
+          2.1545527103855553E-6,
+          2.1545527103855553E-6
+        ],
+        "pump_mass_flow_kg_s_late": [
+          5.8755309475055333E-8,
+          5.8755309475055326E-8,
+          1.3302614934756052E-7,
+          1.3302614934756052E-7
+        ],
+        "pump_shaft_power_w_late": [
+          6.485334174292256E-36,
+          6.4853341743701283E-36,
+          6.8420629293894277E-36,
+          6.8420629293841691E-36
+        ],
+        "pump_hydraulic_power_w_late": [
+          1.630413645285529E-10,
+          1.6304136452855287E-10,
+          3.6913758014626989E-10,
+          3.6913758014626989E-10
+        ],
+        "pump_efficiency_late": [
+          0.81910268361152461,
+          0.81910268361152472,
+          0.85536039359062277,
+          0.85536039359054106
+        ],
+        "left_volume_start_m3": 10,
+        "right_volume_start_m3": 10,
+        "center_volume_start_m3": 5,
+        "left_volume_end_m3": 0.0944596543887474,
+        "right_volume_end_m3": 0.094460130508233583,
+        "center_volume_end_m3": 22.217501403415667,
+        "minimum_tank_volume_m3": 0.094459570699384141,
+        "maximum_center_volume_m3": 22.796320199636597,
+        "maximum_absolute_cg_offset_percent": 0.612696137448213,
+        "engine_feed_mass_flow_kg_s_late": 0.6717041571310981,
+        "engine_feed_pressure_rise_mpa_late": 0.046136846063172775,
+        "engine_feed_availability_fraction": 0.64416315049226447,
+        "engine_feed_dropout_fraction": 0.35583684950773553,
+        "total_fuel_volume_loss_m3": 2.593578811687351,
+        "integrated_engine_delivery_m3": 2.1888940534013241,
+        "inventory_balance_relative_residual": 0.18488092544140589,
+        "maximum_pump_restore_time_s": -1,
+        "maximum_pump_shutdown_time_s": -1,
+        "restore_event_count": 0,
+        "shutdown_event_count": 0,
+        "late_tank_volume_relative_drift": 0.010645032182044066,
+        "finite_fraction": 1
+      },
+      "locators": {
+        "pump": [
+          {
+            "speed": "Tank_System_Left_Wing.Pump_1.R.w",
+            "flow": "Tank_System_Left_Wing.Pump_1.mdot_A",
+            "pressure_rise": "Tank_System_Left_Wing.Pump_1.p_diff",
+            "mechanical_power": "Tank_System_Left_Wing.Pump_1.mechanical_power",
+            "hydraulic_power": "Tank_System_Left_Wing.Pump_1.hydraulic_power"
+          },
+          {
+            "speed": "Tank_System_Left_Wing.Pump_2.R.w",
+            "flow": "Tank_System_Left_Wing.Pump_2.mdot_A",
+            "pressure_rise": "Tank_System_Left_Wing.Pump_2.p_diff",
+            "mechanical_power": "Tank_System_Left_Wing.Pump_2.mechanical_power",
+            "hydraulic_power": "Tank_System_Left_Wing.Pump_2.hydraulic_power"
+          },
+          {
+            "speed": "Tank_System_Right_Wing.Pump_1.R.w",
+            "flow": "Tank_System_Right_Wing.Pump_1.mdot_A",
+            "pressure_rise": "Tank_System_Right_Wing.Pump_1.p_diff",
+            "mechanical_power": "Tank_System_Right_Wing.Pump_1.mechanical_power",
+            "hydraulic_power": "Tank_System_Right_Wing.Pump_1.hydraulic_power"
+          },
+          {
+            "speed": "Tank_System_Right_Wing.Pump_2.R.w",
+            "flow": "Tank_System_Right_Wing.Pump_2.mdot_A",
+            "pressure_rise": "Tank_System_Right_Wing.Pump_2.p_diff",
+            "mechanical_power": "Tank_System_Right_Wing.Pump_2.mechanical_power",
+            "hydraulic_power": "Tank_System_Right_Wing.Pump_2.hydraulic_power"
+          }
+        ],
+        "tank_volumes": [
+          "Tank_System_Left_Wing.Fuel_Tank.V_out",
+          "Tank_System_Right_Wing.Fuel_Tank.V_out",
+          "Tank_System_Center.Central_Tank.V_out"
+        ],
+        "engine_feed": {
+          "flow": "Engine.Engine_Pump.mdot_A",
+          "pressure_rise": "Engine.Engine_Pump.p_diff"
+        }
+      },
+      "error": {}
+    },
+    {
+      "id": "native_profile_2_nominal_inventory",
+      "requested_inputs": {
+        "native_profile": "Scenario_2",
+        "wing_initial_volume_m3": 10,
+        "center_initial_volume_m3": 5
+      },
+      "simulation_pass": true,
+      "time_coverage_pass": true,
+      "required_evidence_pass": true,
+      "valid": true,
+      "sample_count": 780,
+      "end_time_s": 3000,
+      "wall_clock_seconds": 14.262265541666666,
+      "metrics": {
+        "native_profile": "Scenario_2",
+        "requested_wing_initial_volume_m3": 10,
+        "requested_center_initial_volume_m3": 5,
+        "command_min_rpm": [
+          3000,
+          3000,
+          7200,
+          7200
+        ],
+        "command_max_rpm": [
+          7200,
+          7200,
+          7200,
+          7200
+        ],
+        "command_transition_count": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "pump_tracking_nrmse": [
+          0.79925564524412773,
+          0.71418691256765388,
+          0.71387423149402374,
+          0.7138742314940254
+        ],
+        "pump_command_speed_abs_correlation": [
+          0.39167207980305341,
+          0.0535207351101739,
+          0,
+          0
+        ],
+        "pump_measured_speed_range_rpm": [
+          7258.8864383731534,
+          7258.8864383035334,
+          7560.76889285674,
+          7560.768892788099
+        ],
+        "pump_reverse_flow_fraction": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "pump_pressure_rise_mpa_late": [
+          0.013146917995465239,
+          0.013146917995464819,
+          2.1545525899156303E-6,
+          2.1545525899156303E-6
+        ],
+        "pump_mass_flow_kg_s_late": [
+          0.571821420332238,
+          0.57182142033199612,
+          1.3302377664879576E-7,
+          1.3302377664879579E-7
+        ],
+        "pump_shaft_power_w_late": [
+          11.542293487296947,
+          11.542293487291785,
+          2.0136801218866967E-34,
+          2.0136801218726957E-34
+        ],
+        "pump_hydraulic_power_w_late": [
+          9.6823604183039986,
+          9.6823604182995933,
+          3.6913099607002619E-10,
+          3.691309960700263E-10
+        ],
+        "pump_efficiency_late": [
+          0.78894643022441624,
+          0.84054191684924551,
+          0.85540082417684937,
+          0.85540082417684893
+        ],
+        "left_volume_start_m3": 10,
+        "right_volume_start_m3": 10,
+        "center_volume_start_m3": 5,
+        "left_volume_end_m3": 0.79864560934427231,
+        "right_volume_end_m3": 0.094458455783544656,
+        "center_volume_end_m3": 21.513313736268518,
+        "minimum_tank_volume_m3": 0.094458259980459244,
+        "maximum_center_volume_m3": 21.513313736268518,
+        "maximum_absolute_cg_offset_percent": 6.9081537080190047,
+        "engine_feed_mass_flow_kg_s_late": 0.67169846453423543,
+        "engine_feed_pressure_rise_mpa_late": 0.046137392634229293,
+        "engine_feed_availability_fraction": 0.67564102564102568,
+        "engine_feed_dropout_fraction": 0.32435897435897432,
+        "total_fuel_volume_loss_m3": 2.5935821986036665,
+        "integrated_engine_delivery_m3": 2.1888830636144787,
+        "inventory_balance_relative_residual": 0.18488842173273179,
+        "maximum_pump_restore_time_s": -1,
+        "maximum_pump_shutdown_time_s": 10.014150573779034,
+        "restore_event_count": 0,
+        "shutdown_event_count": 2,
+        "late_tank_volume_relative_drift": 0.010653676089430408,
+        "finite_fraction": 1
+      },
+      "locators": {
+        "pump": [
+          {
+            "speed": "Tank_System_Left_Wing.Pump_1.R.w",
+            "flow": "Tank_System_Left_Wing.Pump_1.mdot_A",
+            "pressure_rise": "Tank_System_Left_Wing.Pump_1.p_diff",
+            "mechanical_power": "Tank_System_Left_Wing.Pump_1.mechanical_power",
+            "hydraulic_power": "Tank_System_Left_Wing.Pump_1.hydraulic_power"
+          },
+          {
+            "speed": "Tank_System_Left_Wing.Pump_2.R.w",
+            "flow": "Tank_System_Left_Wing.Pump_2.mdot_A",
+            "pressure_rise": "Tank_System_Left_Wing.Pump_2.p_diff",
+            "mechanical_power": "Tank_System_Left_Wing.Pump_2.mechanical_power",
+            "hydraulic_power": "Tank_System_Left_Wing.Pump_2.hydraulic_power"
+          },
+          {
+            "speed": "Tank_System_Right_Wing.Pump_1.R.w",
+            "flow": "Tank_System_Right_Wing.Pump_1.mdot_A",
+            "pressure_rise": "Tank_System_Right_Wing.Pump_1.p_diff",
+            "mechanical_power": "Tank_System_Right_Wing.Pump_1.mechanical_power",
+            "hydraulic_power": "Tank_System_Right_Wing.Pump_1.hydraulic_power"
+          },
+          {
+            "speed": "Tank_System_Right_Wing.Pump_2.R.w",
+            "flow": "Tank_System_Right_Wing.Pump_2.mdot_A",
+            "pressure_rise": "Tank_System_Right_Wing.Pump_2.p_diff",
+            "mechanical_power": "Tank_System_Right_Wing.Pump_2.mechanical_power",
+            "hydraulic_power": "Tank_System_Right_Wing.Pump_2.hydraulic_power"
+          }
+        ],
+        "tank_volumes": [
+          "Tank_System_Left_Wing.Fuel_Tank.V_out",
+          "Tank_System_Right_Wing.Fuel_Tank.V_out",
+          "Tank_System_Center.Central_Tank.V_out"
+        ],
+        "engine_feed": {
+          "flow": "Engine.Engine_Pump.mdot_A",
+          "pressure_rise": "Engine.Engine_Pump.p_diff"
+        }
+      },
+      "error": {}
+    },
+    {
+      "id": "native_profile_3_nominal_inventory",
+      "requested_inputs": {
+        "native_profile": "Scenario_3",
+        "wing_initial_volume_m3": 10,
+        "center_initial_volume_m3": 5
+      },
+      "simulation_pass": true,
+      "time_coverage_pass": true,
+      "required_evidence_pass": true,
+      "valid": true,
+      "sample_count": 551,
+      "end_time_s": 3000,
+      "wall_clock_seconds": 14.053807958333334,
+      "metrics": {
+        "native_profile": "Scenario_3",
+        "requested_wing_initial_volume_m3": 10,
+        "requested_center_initial_volume_m3": 5,
+        "command_min_rpm": [
+          3000,
+          3000,
+          3000,
+          3000
+        ],
+        "command_max_rpm": [
+          7200,
+          7200,
+          7200,
+          7200
+        ],
+        "command_transition_count": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "pump_tracking_nrmse": [
+          0.83187411559466351,
+          0.83187411559476354,
+          0.83181679602437164,
+          0.83181679602428527
+        ],
+        "pump_command_speed_abs_correlation": [
+          0.33758294119959642,
+          0.33758294119977483,
+          0.33735807913596622,
+          0.3373580791368061
+        ],
+        "pump_measured_speed_range_rpm": [
+          7258.8864383731534,
+          7258.8864383035334,
+          7258.8864390962008,
+          7258.8864390274894
+        ],
+        "pump_reverse_flow_fraction": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "pump_pressure_rise_mpa_late": [
+          0.013210606030057657,
+          0.013210606030057657,
+          0.014485701944234566,
+          0.01448570194423416
+        ],
+        "pump_mass_flow_kg_s_late": [
+          0.56089399373378046,
+          0.56089399373378046,
+          0.15478855671505995,
+          0.15478855671499994
+        ],
+        "pump_shaft_power_w_late": [
+          11.410631653067913,
+          11.410631653067909,
+          4.7707134335730066,
+          4.7707134335717516
+        ],
+        "pump_hydraulic_power_w_late": [
+          9.5433316887750479,
+          9.5433316887750479,
+          2.8878423235840245,
+          2.8878423235828241
+        ],
+        "pump_efficiency_late": [
+          0.83116869333470933,
+          0.83116869333470955,
+          0.81576093526173932,
+          0.81576093524963356
+        ],
+        "left_volume_start_m3": 10,
+        "right_volume_start_m3": 10,
+        "center_volume_start_m3": 5,
+        "left_volume_end_m3": 3.6522585555218017,
+        "right_volume_end_m3": 3.8203372213695603,
+        "center_volume_end_m3": 14.933845463692515,
+        "minimum_tank_volume_m3": 3.6522585555218017,
+        "maximum_center_volume_m3": 14.933845463692515,
+        "maximum_absolute_cg_offset_percent": 1.3195242067781887,
+        "engine_feed_mass_flow_kg_s_late": 0.67165353352206925,
+        "engine_feed_pressure_rise_mpa_late": 0.046141394669702379,
+        "engine_feed_availability_fraction": 0.54083484573502727,
+        "engine_feed_dropout_fraction": 0.45916515426497273,
+        "total_fuel_volume_loss_m3": 2.5935587594161227,
+        "integrated_engine_delivery_m3": 2.1888165300540177,
+        "inventory_balance_relative_residual": 0.18491373023033431,
+        "maximum_pump_restore_time_s": -1,
+        "maximum_pump_shutdown_time_s": 7.603407257263143,
+        "restore_event_count": 0,
+        "shutdown_event_count": 4,
+        "late_tank_volume_relative_drift": 0.011344017299865936,
+        "finite_fraction": 1
+      },
+      "locators": {
+        "pump": [
+          {
+            "speed": "Tank_System_Left_Wing.Pump_1.R.w",
+            "flow": "Tank_System_Left_Wing.Pump_1.mdot_A",
+            "pressure_rise": "Tank_System_Left_Wing.Pump_1.p_diff",
+            "mechanical_power": "Tank_System_Left_Wing.Pump_1.mechanical_power",
+            "hydraulic_power": "Tank_System_Left_Wing.Pump_1.hydraulic_power"
+          },
+          {
+            "speed": "Tank_System_Left_Wing.Pump_2.R.w",
+            "flow": "Tank_System_Left_Wing.Pump_2.mdot_A",
+            "pressure_rise": "Tank_System_Left_Wing.Pump_2.p_diff",
+            "mechanical_power": "Tank_System_Left_Wing.Pump_2.mechanical_power",
+            "hydraulic_power": "Tank_System_Left_Wing.Pump_2.hydraulic_power"
+          },
+          {
+            "speed": "Tank_System_Right_Wing.Pump_1.R.w",
+            "flow": "Tank_System_Right_Wing.Pump_1.mdot_A",
+            "pressure_rise": "Tank_System_Right_Wing.Pump_1.p_diff",
+            "mechanical_power": "Tank_System_Right_Wing.Pump_1.mechanical_power",
+            "hydraulic_power": "Tank_System_Right_Wing.Pump_1.hydraulic_power"
+          },
+          {
+            "speed": "Tank_System_Right_Wing.Pump_2.R.w",
+            "flow": "Tank_System_Right_Wing.Pump_2.mdot_A",
+            "pressure_rise": "Tank_System_Right_Wing.Pump_2.p_diff",
+            "mechanical_power": "Tank_System_Right_Wing.Pump_2.mechanical_power",
+            "hydraulic_power": "Tank_System_Right_Wing.Pump_2.hydraulic_power"
+          }
+        ],
+        "tank_volumes": [
+          "Tank_System_Left_Wing.Fuel_Tank.V_out",
+          "Tank_System_Right_Wing.Fuel_Tank.V_out",
+          "Tank_System_Center.Central_Tank.V_out"
+        ],
+        "engine_feed": {
+          "flow": "Engine.Engine_Pump.mdot_A",
+          "pressure_rise": "Engine.Engine_Pump.p_diff"
+        }
+      },
+      "error": {}
+    },
+    {
+      "id": "native_profile_2_low_inventory",
+      "requested_inputs": {
+        "native_profile": "Scenario_2",
+        "wing_initial_volume_m3": 8,
+        "center_initial_volume_m3": 4
+      },
+      "simulation_pass": true,
+      "time_coverage_pass": true,
+      "required_evidence_pass": true,
+      "valid": true,
+      "sample_count": 968,
+      "end_time_s": 3000,
+      "wall_clock_seconds": 14.742301875,
+      "metrics": {
+        "native_profile": "Scenario_2",
+        "requested_wing_initial_volume_m3": 8,
+        "requested_center_initial_volume_m3": 4,
+        "command_min_rpm": [
+          3000,
+          3000,
+          7200,
+          7200
+        ],
+        "command_max_rpm": [
+          7200,
+          7200,
+          7200,
+          7200
+        ],
+        "command_transition_count": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "pump_tracking_nrmse": [
+          0.8322955354456959,
+          0.64461626859728249,
+          0.84231509022971007,
+          0.84231509023037
+        ],
+        "pump_command_speed_abs_correlation": [
+          0.070711545766423092,
+          0.49953425817990538,
+          0,
+          0
+        ],
+        "pump_measured_speed_range_rpm": [
+          7661.1332571504772,
+          7377.7832535408261,
+          7544.6358772712274,
+          7544.63587642
+        ],
+        "pump_reverse_flow_fraction": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "pump_pressure_rise_mpa_late": [
+          2.1545369872954005E-6,
+          2.1545369872954005E-6,
+          2.1545525857856683E-6,
+          2.1545525857856683E-6
+        ],
+        "pump_mass_flow_kg_s_late": [
+          4.9126077029464154E-8,
+          4.9126077029464154E-8,
+          1.3297072586163089E-7,
+          1.3297072586163089E-7
+        ],
+        "pump_shaft_power_w_late": [
+          8.9081815057166759E-44,
+          6.018471650670537E-44,
+          3.1687301650043327E-58,
+          3.1687301654715357E-58
+        ],
+        "pump_hydraulic_power_w_late": [
+          1.3632097883210056E-10,
+          1.3632097883210056E-10,
+          3.6898378377893129E-10,
+          3.6898378377893129E-10
+        ],
+        "pump_efficiency_late": [
+          4.9231366522361654E-6,
+          0.89939853616121013,
+          0.85540134793821543,
+          0.85540134793821565
+        ],
+        "left_volume_start_m3": 8,
+        "right_volume_start_m3": 8,
+        "center_volume_start_m3": 4,
+        "left_volume_end_m3": 0.094484502439984255,
+        "right_volume_end_m3": 0.094451470062681411,
+        "center_volume_end_m3": 17.217511749203592,
+        "minimum_tank_volume_m3": 0.094451166162016209,
+        "maximum_center_volume_m3": 18.095964444536005,
+        "maximum_absolute_cg_offset_percent": 2.32638389239122,
+        "engine_feed_mass_flow_kg_s_late": 0.67166617465211409,
+        "engine_feed_pressure_rise_mpa_late": 0.046140129776399787,
+        "engine_feed_availability_fraction": 0.74070247933884292,
+        "engine_feed_dropout_fraction": 0.25929752066115708,
+        "total_fuel_volume_loss_m3": 2.5935522782937426,
+        "integrated_engine_delivery_m3": 2.1888412109715638,
+        "inventory_balance_relative_residual": 0.1848974084065875,
+        "maximum_pump_restore_time_s": -1,
+        "maximum_pump_shutdown_time_s": 8.4961604883250175,
+        "restore_event_count": 0,
+        "shutdown_event_count": 1,
+        "late_tank_volume_relative_drift": 0.01439465210361252,
+        "finite_fraction": 1
+      },
+      "locators": {
+        "pump": [
+          {
+            "speed": "Tank_System_Left_Wing.Pump_1.R.w",
+            "flow": "Tank_System_Left_Wing.Pump_1.mdot_A",
+            "pressure_rise": "Tank_System_Left_Wing.Pump_1.p_diff",
+            "mechanical_power": "Tank_System_Left_Wing.Pump_1.mechanical_power",
+            "hydraulic_power": "Tank_System_Left_Wing.Pump_1.hydraulic_power"
+          },
+          {
+            "speed": "Tank_System_Left_Wing.Pump_2.R.w",
+            "flow": "Tank_System_Left_Wing.Pump_2.mdot_A",
+            "pressure_rise": "Tank_System_Left_Wing.Pump_2.p_diff",
+            "mechanical_power": "Tank_System_Left_Wing.Pump_2.mechanical_power",
+            "hydraulic_power": "Tank_System_Left_Wing.Pump_2.hydraulic_power"
+          },
+          {
+            "speed": "Tank_System_Right_Wing.Pump_1.R.w",
+            "flow": "Tank_System_Right_Wing.Pump_1.mdot_A",
+            "pressure_rise": "Tank_System_Right_Wing.Pump_1.p_diff",
+            "mechanical_power": "Tank_System_Right_Wing.Pump_1.mechanical_power",
+            "hydraulic_power": "Tank_System_Right_Wing.Pump_1.hydraulic_power"
+          },
+          {
+            "speed": "Tank_System_Right_Wing.Pump_2.R.w",
+            "flow": "Tank_System_Right_Wing.Pump_2.mdot_A",
+            "pressure_rise": "Tank_System_Right_Wing.Pump_2.p_diff",
+            "mechanical_power": "Tank_System_Right_Wing.Pump_2.mechanical_power",
+            "hydraulic_power": "Tank_System_Right_Wing.Pump_2.hydraulic_power"
+          }
+        ],
+        "tank_volumes": [
+          "Tank_System_Left_Wing.Fuel_Tank.V_out",
+          "Tank_System_Right_Wing.Fuel_Tank.V_out",
+          "Tank_System_Center.Central_Tank.V_out"
+        ],
+        "engine_feed": {
+          "flow": "Engine.Engine_Pump.mdot_A",
+          "pressure_rise": "Engine.Engine_Pump.p_diff"
+        }
+      },
+      "error": {}
+    },
+    {
+      "id": "native_profile_3_high_inventory",
+      "requested_inputs": {
+        "native_profile": "Scenario_3",
+        "wing_initial_volume_m3": 11.5,
+        "center_initial_volume_m3": 8
+      },
+      "simulation_pass": true,
+      "time_coverage_pass": true,
+      "required_evidence_pass": true,
+      "valid": true,
+      "sample_count": 554,
+      "end_time_s": 3000,
+      "wall_clock_seconds": 12.554192791666667,
+      "metrics": {
+        "native_profile": "Scenario_3",
+        "requested_wing_initial_volume_m3": 11.5,
+        "requested_center_initial_volume_m3": 8,
+        "command_min_rpm": [
+          3000,
+          3000,
+          3000,
+          3000
+        ],
+        "command_max_rpm": [
+          7200,
+          7200,
+          7200,
+          7200
+        ],
+        "command_transition_count": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "pump_tracking_nrmse": [
+          0.83423975783819859,
+          0.83423975783513793,
+          0.83418304681399136,
+          0.83418304681112743
+        ],
+        "pump_command_speed_abs_correlation": [
+          0.3472829854773502,
+          0.34728298545858283,
+          0.347071556381754,
+          0.34707155636401316
+        ],
+        "pump_measured_speed_range_rpm": [
+          7258.8692320815553,
+          7258.8692318049825,
+          7258.8692318157264,
+          7258.869232091989
+        ],
+        "pump_reverse_flow_fraction": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "pump_pressure_rise_mpa_late": [
+          0.013203611023119568,
+          0.013203611023119068,
+          0.014474396183061254,
+          0.014474396183061265
+        ],
+        "pump_mass_flow_kg_s_late": [
+          0.56285643076221947,
+          0.56285643076208436,
+          0.15842632690126868,
+          0.15842632690126879
+        ],
+        "pump_shaft_power_w_late": [
+          11.4384379250844,
+          11.438437925081566,
+          4.832612973938712,
+          4.8326129739387156
+        ],
+        "pump_hydraulic_power_w_late": [
+          9.571649553301528,
+          9.571649553298867,
+          2.953403861594075,
+          2.953403861594079
+        ],
+        "pump_efficiency_late": [
+          0.82995855555939113,
+          0.82995855556019271,
+          0.81486465515614437,
+          0.81486465515566309
+        ],
+        "left_volume_start_m3": 11.5,
+        "right_volume_start_m3": 11.5,
+        "center_volume_start_m3": 8,
+        "left_volume_end_m3": 5.1362512593079543,
+        "right_volume_end_m3": 5.3043223637229779,
+        "center_volume_end_m3": 17.965804229885769,
+        "minimum_tank_volume_m3": 5.1362512593079543,
+        "maximum_center_volume_m3": 17.965804229885769,
+        "maximum_absolute_cg_offset_percent": 1.0389851019219207,
+        "engine_feed_mass_flow_kg_s_late": 0.671672195326184,
+        "engine_feed_pressure_rise_mpa_late": 0.046139845654817283,
+        "engine_feed_availability_fraction": 0.53610108303249093,
+        "engine_feed_dropout_fraction": 0.46389891696750907,
+        "total_fuel_volume_loss_m3": 2.5936221470832983,
+        "integrated_engine_delivery_m3": 2.1888727170567135,
+        "inventory_balance_relative_residual": 0.18491227327774207,
+        "maximum_pump_restore_time_s": -1,
+        "maximum_pump_shutdown_time_s": 7.6058968595339138,
+        "restore_event_count": 0,
+        "shutdown_event_count": 4,
+        "late_tank_volume_relative_drift": 0.00901971409994739,
+        "finite_fraction": 1
+      },
+      "locators": {
+        "pump": [
+          {
+            "speed": "Tank_System_Left_Wing.Pump_1.R.w",
+            "flow": "Tank_System_Left_Wing.Pump_1.mdot_A",
+            "pressure_rise": "Tank_System_Left_Wing.Pump_1.p_diff",
+            "mechanical_power": "Tank_System_Left_Wing.Pump_1.mechanical_power",
+            "hydraulic_power": "Tank_System_Left_Wing.Pump_1.hydraulic_power"
+          },
+          {
+            "speed": "Tank_System_Left_Wing.Pump_2.R.w",
+            "flow": "Tank_System_Left_Wing.Pump_2.mdot_A",
+            "pressure_rise": "Tank_System_Left_Wing.Pump_2.p_diff",
+            "mechanical_power": "Tank_System_Left_Wing.Pump_2.mechanical_power",
+            "hydraulic_power": "Tank_System_Left_Wing.Pump_2.hydraulic_power"
+          },
+          {
+            "speed": "Tank_System_Right_Wing.Pump_1.R.w",
+            "flow": "Tank_System_Right_Wing.Pump_1.mdot_A",
+            "pressure_rise": "Tank_System_Right_Wing.Pump_1.p_diff",
+            "mechanical_power": "Tank_System_Right_Wing.Pump_1.mechanical_power",
+            "hydraulic_power": "Tank_System_Right_Wing.Pump_1.hydraulic_power"
+          },
+          {
+            "speed": "Tank_System_Right_Wing.Pump_2.R.w",
+            "flow": "Tank_System_Right_Wing.Pump_2.mdot_A",
+            "pressure_rise": "Tank_System_Right_Wing.Pump_2.p_diff",
+            "mechanical_power": "Tank_System_Right_Wing.Pump_2.mechanical_power",
+            "hydraulic_power": "Tank_System_Right_Wing.Pump_2.hydraulic_power"
+          }
+        ],
+        "tank_volumes": [
+          "Tank_System_Left_Wing.Fuel_Tank.V_out",
+          "Tank_System_Right_Wing.Fuel_Tank.V_out",
+          "Tank_System_Center.Central_Tank.V_out"
+        ],
+        "engine_feed": {
+          "flow": "Engine.Engine_Pump.mdot_A",
+          "pressure_rise": "Engine.Engine_Pump.p_diff"
+        }
+      },
+      "error": {}
+    }
+  ],
+  "static_audit": {
+    "block_count": 536,
+    "line_count": 267,
+    "centrifugal_pump_count": 5,
+    "tank_count": 3,
+    "check_valve_count": 4,
+    "directional_valve_count": 5,
+    "motion_sensor_count": 0,
+    "torque_source_count": 4,
+    "integrator_count": 4,
+    "feedback_sum_count": 12,
+    "signal_editor_count": 4,
+    "left_wing_signature": true,
+    "right_wing_signature": true,
+    "center_tank_signature": true,
+    "engine_signature": true,
+    "redundant_transfer_signature": true,
+    "closed_loop_pump_speed_signature": true,
+    "causal_fuel_path_signature": true,
+    "required_products": [
+      "Simulink",
+      "Simscape",
+      "Simscape Fluids"
+    ],
+    "required_products_available": true
+  },
+  "errors": {},
+  "started_at": "2026-12-25T15:18:14+08:00",
+  "runtime": {
+    "generation_run_id": "refexp_0d32921dde854a",
+    "matlab_release": "2025b",
+    "matlab_prefdir": "/Users/ljh/.svr/sv-score-refbas_99e1547de6db42/p",
+    "appdata": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XFLUID-08-jehkef7o/eval_out/refbas_99e1547de6db42/a",
+    "temp": "/Users/ljh/.svr/sv-score-refbas_99e1547de6db42/t",
+    "cache": "/Users/ljh/.svr/sv-score-refbas_99e1547de6db42/x",
+    "codegen": "/Users/ljh/.svr/sv-score-refbas_99e1547de6db42/g",
+    "mcp_port": "",
+    "scenario_wall_clock_seconds": [
+      14.420644708333333,
+      14.262265541666666,
+      14.053807958333334,
+      14.742301875,
+      12.554192791666667
+    ],
+    "total_simulation_wall_clock_seconds": 70.033212875
+  },
+  "raw_artifact": {
+    "path": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/tp4c5df34e_a326_486a_9f13_b9f9f2f77943/raw_evidence.mat",
+    "format": "MAT-v7.3",
+    "variable": "artifacts"
+  },
+  "finished_at": "2026-12-25T15:20:24+08:00"
+}

@@ -1,0 +1,351 @@
+{
+  "schema": "simuverity.reference-replay-baseline.v1",
+  "task_id": "XMECH-01",
+  "collection": "XMECH",
+  "materialization": "bundled",
+  "reference_model": "XMECH01_reference.slx",
+  "exported_at": "2026-12-25T06:09:37.097499Z",
+  "elapsed_seconds": 148.08,
+  "status": "SCORED",
+  "reference_G": true,
+  "reference_total": 99.49394800904588,
+  "reference_groups": {
+    "A": 1.0,
+    "Q": 1.0,
+    "M": 1.0,
+    "C": 0.9851075165570349,
+    "R": 0.9738049251827915,
+    "D": 0.9908571428571429
+  },
+  "failure_reasons": [],
+  "waveform_csv_count": 32,
+  "waveforms": [
+    {
+      "csv_file": "nominal__vehicle_motion.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "nominal",
+      "signal": "vehicle_motion",
+      "rows": 2401,
+      "channels": 5,
+      "t_start": 0,
+      "t_end": 12
+    },
+    {
+      "csv_file": "nominal__track_state.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "nominal",
+      "signal": "track_state",
+      "rows": 2401,
+      "channels": 4,
+      "t_start": 0,
+      "t_end": 12
+    },
+    {
+      "csv_file": "nominal__terrain_contact.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "nominal",
+      "signal": "terrain_contact",
+      "rows": 2401,
+      "channels": 4,
+      "t_start": 0,
+      "t_end": 12
+    },
+    {
+      "csv_file": "nominal__drive_actuation.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "nominal",
+      "signal": "drive_actuation",
+      "rows": 2401,
+      "channels": 2,
+      "t_start": 0,
+      "t_end": 12
+    },
+    {
+      "csv_file": "paired_no_loss__vehicle_motion.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "paired_no_loss",
+      "signal": "vehicle_motion",
+      "rows": 2401,
+      "channels": 5,
+      "t_start": 0,
+      "t_end": 12
+    },
+    {
+      "csv_file": "paired_no_loss__track_state.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "paired_no_loss",
+      "signal": "track_state",
+      "rows": 2401,
+      "channels": 4,
+      "t_start": 0,
+      "t_end": 12
+    },
+    {
+      "csv_file": "paired_no_loss__terrain_contact.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "paired_no_loss",
+      "signal": "terrain_contact",
+      "rows": 2401,
+      "channels": 4,
+      "t_start": 0,
+      "t_end": 12
+    },
+    {
+      "csv_file": "paired_no_loss__drive_actuation.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "paired_no_loss",
+      "signal": "drive_actuation",
+      "rows": 2401,
+      "channels": 2,
+      "t_start": 0,
+      "t_end": 12
+    },
+    {
+      "csv_file": "traction_binding_probe__vehicle_motion.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "traction_binding_probe",
+      "signal": "vehicle_motion",
+      "rows": 2401,
+      "channels": 5,
+      "t_start": 0,
+      "t_end": 12
+    },
+    {
+      "csv_file": "traction_binding_probe__track_state.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "traction_binding_probe",
+      "signal": "track_state",
+      "rows": 2401,
+      "channels": 4,
+      "t_start": 0,
+      "t_end": 12
+    },
+    {
+      "csv_file": "traction_binding_probe__terrain_contact.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "traction_binding_probe",
+      "signal": "terrain_contact",
+      "rows": 2401,
+      "channels": 4,
+      "t_start": 0,
+      "t_end": 12
+    },
+    {
+      "csv_file": "traction_binding_probe__drive_actuation.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "traction_binding_probe",
+      "signal": "drive_actuation",
+      "rows": 2401,
+      "channels": 2,
+      "t_start": 0,
+      "t_end": 12
+    },
+    {
+      "csv_file": "traction_binding_probe_no_loss__vehicle_motion.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "traction_binding_probe_no_loss",
+      "signal": "vehicle_motion",
+      "rows": 2401,
+      "channels": 5,
+      "t_start": 0,
+      "t_end": 12
+    },
+    {
+      "csv_file": "traction_binding_probe_no_loss__track_state.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "traction_binding_probe_no_loss",
+      "signal": "track_state",
+      "rows": 2401,
+      "channels": 4,
+      "t_start": 0,
+      "t_end": 12
+    },
+    {
+      "csv_file": "traction_binding_probe_no_loss__terrain_contact.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "traction_binding_probe_no_loss",
+      "signal": "terrain_contact",
+      "rows": 2401,
+      "channels": 4,
+      "t_start": 0,
+      "t_end": 12
+    },
+    {
+      "csv_file": "traction_binding_probe_no_loss__drive_actuation.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "traction_binding_probe_no_loss",
+      "signal": "drive_actuation",
+      "rows": 2401,
+      "channels": 2,
+      "t_start": 0,
+      "t_end": 12
+    },
+    {
+      "csv_file": "turn_heavy_low_mu__vehicle_motion.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "turn_heavy_low_mu",
+      "signal": "vehicle_motion",
+      "rows": 2401,
+      "channels": 5,
+      "t_start": 0,
+      "t_end": 12
+    },
+    {
+      "csv_file": "turn_heavy_low_mu__track_state.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "turn_heavy_low_mu",
+      "signal": "track_state",
+      "rows": 2401,
+      "channels": 4,
+      "t_start": 0,
+      "t_end": 12
+    },
+    {
+      "csv_file": "turn_heavy_low_mu__terrain_contact.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "turn_heavy_low_mu",
+      "signal": "terrain_contact",
+      "rows": 2401,
+      "channels": 4,
+      "t_start": 0,
+      "t_end": 12
+    },
+    {
+      "csv_file": "turn_heavy_low_mu__drive_actuation.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "turn_heavy_low_mu",
+      "signal": "drive_actuation",
+      "rows": 2401,
+      "channels": 2,
+      "t_start": 0,
+      "t_end": 12
+    },
+    {
+      "csv_file": "downhill_reverse_turn__vehicle_motion.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "downhill_reverse_turn",
+      "signal": "vehicle_motion",
+      "rows": 2401,
+      "channels": 5,
+      "t_start": 0,
+      "t_end": 12
+    },
+    {
+      "csv_file": "downhill_reverse_turn__track_state.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "downhill_reverse_turn",
+      "signal": "track_state",
+      "rows": 2401,
+      "channels": 4,
+      "t_start": 0,
+      "t_end": 12
+    },
+    {
+      "csv_file": "downhill_reverse_turn__terrain_contact.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "downhill_reverse_turn",
+      "signal": "terrain_contact",
+      "rows": 2401,
+      "channels": 4,
+      "t_start": 0,
+      "t_end": 12
+    },
+    {
+      "csv_file": "downhill_reverse_turn__drive_actuation.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "downhill_reverse_turn",
+      "signal": "drive_actuation",
+      "rows": 2401,
+      "channels": 2,
+      "t_start": 0,
+      "t_end": 12
+    },
+    {
+      "csv_file": "fast_loaded_grip__vehicle_motion.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "fast_loaded_grip",
+      "signal": "vehicle_motion",
+      "rows": 2401,
+      "channels": 5,
+      "t_start": 0,
+      "t_end": 12
+    },
+    {
+      "csv_file": "fast_loaded_grip__track_state.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "fast_loaded_grip",
+      "signal": "track_state",
+      "rows": 2401,
+      "channels": 4,
+      "t_start": 0,
+      "t_end": 12
+    },
+    {
+      "csv_file": "fast_loaded_grip__terrain_contact.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "fast_loaded_grip",
+      "signal": "terrain_contact",
+      "rows": 2401,
+      "channels": 4,
+      "t_start": 0,
+      "t_end": 12
+    },
+    {
+      "csv_file": "fast_loaded_grip__drive_actuation.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "fast_loaded_grip",
+      "signal": "drive_actuation",
+      "rows": 2401,
+      "channels": 2,
+      "t_start": 0,
+      "t_end": 12
+    },
+    {
+      "csv_file": "interior_asymmetric__vehicle_motion.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "interior_asymmetric",
+      "signal": "vehicle_motion",
+      "rows": 2401,
+      "channels": 5,
+      "t_start": 0,
+      "t_end": 12
+    },
+    {
+      "csv_file": "interior_asymmetric__track_state.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "interior_asymmetric",
+      "signal": "track_state",
+      "rows": 2401,
+      "channels": 4,
+      "t_start": 0,
+      "t_end": 12
+    },
+    {
+      "csv_file": "interior_asymmetric__terrain_contact.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "interior_asymmetric",
+      "signal": "terrain_contact",
+      "rows": 2401,
+      "channels": 4,
+      "t_start": 0,
+      "t_end": 12
+    },
+    {
+      "csv_file": "interior_asymmetric__drive_actuation.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "interior_asymmetric",
+      "signal": "drive_actuation",
+      "rows": 2401,
+      "channels": 2,
+      "t_start": 0,
+      "t_end": 12
+    }
+  ],
+  "portable_files": {
+    "evaluation_result": "evaluation_result.json",
+    "evidence": "evidence.json",
+    "official_scenarios": "official_scenarios.json",
+    "public_spec": "public_spec.json",
+    "waveforms_dir": "waveforms"
+  }
+}

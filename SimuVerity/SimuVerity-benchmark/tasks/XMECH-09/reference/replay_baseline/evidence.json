@@ -1,0 +1,602 @@
+{
+  "schema": "simuverity.f90-xmech09-evidence.v1",
+  "task_id": "F90-XMECH-09",
+  "EVIDENCE_COMPLETE": true,
+  "extraction_only": true,
+  "contains_score_decisions": false,
+  "reference_substantive_modifications": 0,
+  "reference_binding_before": "present",
+  "load_pass": true,
+  "update_pass": true,
+  "compile_pass": true,
+  "nominal_smoke_pass": true,
+  "preflight": {
+    "static": {
+      "schema": "simuverity.formal90.nonfailfast-preflight.v1",
+      "pass": true,
+      "issues": [],
+      "checks": [
+        {
+          "id": "golden_model",
+          "category": "path",
+          "passed": true,
+          "observed": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XMECH-09-29jckpdx/eval_out/refbas_7ec6960a304043/s/Backhoe.slx",
+          "detail": "required source asset"
+        },
+        {
+          "id": "support_library",
+          "category": "dependency",
+          "passed": true,
+          "observed": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XMECH-09-29jckpdx/eval_out/refbas_7ec6960a304043/s/BackhoeLibrary.slx",
+          "detail": "required source asset"
+        },
+        {
+          "id": "native_reference_input",
+          "category": "workspace",
+          "passed": true,
+          "observed": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XMECH-09-29jckpdx/eval_out/refbas_7ec6960a304043/s/BackhoeSupport/Data/BackhoeInput.mat",
+          "detail": "required source asset"
+        },
+        {
+          "id": "output_path",
+          "category": "path",
+          "passed": true,
+          "observed": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/tpe3e72309_615d_4024_8c00_dbc2c5a75eae",
+          "detail": "writable"
+        },
+        {
+          "id": "simulation_api",
+          "category": "api",
+          "passed": true,
+          "observed": "2025b",
+          "detail": "Simulink simulation and tap APIs"
+        },
+        {
+          "id": "signal_builder_locator",
+          "category": "locator",
+          "passed": true,
+          "observed": "Backhoe/Signal Builder",
+          "detail": "required top-level block"
+        },
+        {
+          "id": "controller_locator",
+          "category": "locator",
+          "passed": true,
+          "observed": "Backhoe/Controller",
+          "detail": "required top-level block"
+        },
+        {
+          "id": "plant_locator",
+          "category": "locator",
+          "passed": true,
+          "observed": "Backhoe/Plant",
+          "detail": "required top-level block"
+        },
+        {
+          "id": "joint_angle_locator",
+          "category": "locator",
+          "passed": true,
+          "observed": "Backhoe/Joint \nAngles",
+          "detail": "required top-level block"
+        },
+        {
+          "id": "reference_concat_locator",
+          "category": "locator",
+          "passed": true,
+          "observed": "Backhoe/Vector\n Concatenate",
+          "detail": "required top-level block"
+        },
+        {
+          "id": "signal_builder_ports",
+          "category": "port",
+          "passed": true,
+          "observed": "in=0,out=5",
+          "detail": "expected in=0,out=5"
+        },
+        {
+          "id": "joint_angle_ports",
+          "category": "port",
+          "passed": true,
+          "observed": "in=0,out=5",
+          "detail": "expected in=0,out=5"
+        },
+        {
+          "id": "controller_ports",
+          "category": "port",
+          "passed": true,
+          "observed": "in=2,out=1",
+          "detail": "expected in=2,out=1"
+        },
+        {
+          "id": "plant_ports",
+          "category": "port",
+          "passed": true,
+          "observed": "in=1,out=1",
+          "detail": "expected in=1,out=1"
+        },
+        {
+          "id": "reference_dataset",
+          "category": "workspace",
+          "passed": true,
+          "observed": "Bucket Angle | Upper Angle | Lower Angle | Base Angle | Support Angle",
+          "detail": "five native Signal Editor reference channels"
+        },
+        {
+          "id": "root_feedback_connection",
+          "category": "locator",
+          "passed": true,
+          "observed": "Backhoe/Plant -> Backhoe/Controller",
+          "detail": "actual top-level causal connection"
+        },
+        {
+          "id": "root_control_connection",
+          "category": "locator",
+          "passed": true,
+          "observed": "Backhoe/Controller -> Backhoe/Plant",
+          "detail": "actual top-level causal connection"
+        },
+        {
+          "id": "root_reference_connection",
+          "category": "locator",
+          "passed": true,
+          "observed": "Backhoe/Vector\n Concatenate -> Backhoe/Controller",
+          "detail": "actual top-level causal connection"
+        }
+      ],
+      "checked_at": "2026-12-25T15:24:38+08:00"
+    },
+    "compiled": {
+      "schema": "simuverity.formal90.nonfailfast-preflight.v1",
+      "pass": true,
+      "issues": [],
+      "checks": [
+        {
+          "id": "reference_compiled_dimensions_types",
+          "category": "compiled",
+          "passed": true,
+          "observed": "     1     1     1     1     1     1     1     1     1     1\n\n",
+          "detail": "    {'double'}    {'double'}    {'double'}    {'double'}    {'double'}\n\n"
+        },
+        {
+          "id": "joint_compiled_dimensions_types",
+          "category": "compiled",
+          "passed": true,
+          "observed": "     1     2     1     2     1     2     1     2     1     2\n\n",
+          "detail": "    {'double'}    {'double'}    {'double'}    {'double'}    {'double'}\n\n"
+        },
+        {
+          "id": "controller_compiled_dimensions_types",
+          "category": "compiled",
+          "passed": true,
+          "observed": "     1     5\n\n",
+          "detail": "    {'double'}\n\n"
+        },
+        {
+          "id": "plant_compiled_dimensions_types",
+          "category": "compiled",
+          "passed": true,
+          "observed": "     1    10\n\n",
+          "detail": "    {'double'}\n\n"
+        },
+        {
+          "id": "controller_output_bus_contract",
+          "category": "bus",
+          "passed": true,
+          "observed": "    {'double'}\n\n",
+          "detail": "compiled bus or vector output is available"
+        },
+        {
+          "id": "plant_feedback_bus_contract",
+          "category": "bus",
+          "passed": true,
+          "observed": "    {'double'}\n\n",
+          "detail": "compiled bus or vector output is available"
+        }
+      ],
+      "checked_at": "2026-12-25T15:25:42+08:00"
+    }
+  },
+  "static_audit": {
+    "reference_to_controller": true,
+    "feedback_to_controller": true,
+    "controller_to_plant": true,
+    "five_reference_channels": true,
+    "five_measurement_channels": true,
+    "hydraulic_actuator_count": 14,
+    "pid_controller_count": 5,
+    "mechanical_joint_count": 36,
+    "physical_hydraulic_path": true,
+    "closed_loop_causal_path": true
+  },
+  "scenarios": [
+    {
+      "id": "nominal",
+      "class": "nominal",
+      "requested_inputs": {
+        "id": "nominal",
+        "class": "nominal",
+        "trajectory_scale": 1,
+        "bias_deg": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "simulation_wall_clock_s": 27.117349541666666,
+      "valid": true,
+      "metrics": {
+        "duration_s": 60,
+        "sample_count": 4899,
+        "tracking_rmse_deg": [
+          0.26849863374250094,
+          0.30282505130649856,
+          0.24789088662464395,
+          0.22138812764659541,
+          0.25237701015067132
+        ],
+        "tracking_nrmse": [
+          0.0025571298451666758,
+          0.0040376673507533144,
+          0.0055086863694365322,
+          0.0036898021274432567,
+          0.0056083780033482512
+        ],
+        "worst_tracking_nrmse": 0.0056083780033482512,
+        "tail_tracking_nrmse": 0.0029876098957610548,
+        "reference_excursion_deg": [
+          105,
+          75,
+          45,
+          60,
+          45
+        ],
+        "state_excursion_deg": [
+          105.81708901253484,
+          75.810252372440956,
+          45.535024202731854,
+          61.788987998980204,
+          45.883575563876562
+        ],
+        "hydraulic_command_std": [
+          25.245986990265649,
+          50.014422764092856,
+          118.23723326777282,
+          23.7441202773551,
+          3.8641038088877027
+        ],
+        "all_finite": true
+      },
+      "signal_artifact": "",
+      "signal_file_presence": "",
+      "error": {}
+    },
+    {
+      "id": "low_excursion",
+      "class": "trajectory_boundary",
+      "requested_inputs": {
+        "id": "low_excursion",
+        "class": "trajectory_boundary",
+        "trajectory_scale": 0.98,
+        "bias_deg": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "simulation_wall_clock_s": 23.8254445,
+      "valid": true,
+      "metrics": {
+        "duration_s": 60,
+        "sample_count": 4954,
+        "tracking_rmse_deg": [
+          0.26618746721305142,
+          0.30345053426023993,
+          0.24750802520557294,
+          0.21456249704811267,
+          0.25416591341242
+        ],
+        "tracking_nrmse": [
+          0.0025868558524106068,
+          0.0041285786974182307,
+          0.0056124268754098169,
+          0.0036490220586413722,
+          0.0057633993971070293
+        ],
+        "worst_tracking_nrmse": 0.0057633993971070293,
+        "tail_tracking_nrmse": 0.0030119762635433481,
+        "reference_excursion_deg": [
+          102.89999999999999,
+          73.5,
+          44.1,
+          58.8,
+          44.1
+        ],
+        "state_excursion_deg": [
+          103.68094590304634,
+          74.2986803395436,
+          44.61533961208206,
+          60.54353447928186,
+          44.984692723012742
+        ],
+        "hydraulic_command_std": [
+          25.422301549015753,
+          49.283482651123542,
+          119.27871519581828,
+          24.235358838055216,
+          3.6446288460407219
+        ],
+        "all_finite": true
+      },
+      "signal_artifact": "",
+      "signal_file_presence": "",
+      "error": {}
+    },
+    {
+      "id": "high_excursion",
+      "class": "trajectory_boundary",
+      "requested_inputs": {
+        "id": "high_excursion",
+        "class": "trajectory_boundary",
+        "trajectory_scale": 1.02,
+        "bias_deg": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "simulation_wall_clock_s": 25.392173166666666,
+      "valid": true,
+      "metrics": {
+        "duration_s": 60,
+        "sample_count": 5053,
+        "tracking_rmse_deg": [
+          0.2691189355230692,
+          0.59178199561108991,
+          0.25019145693993367,
+          0.2193003547372947,
+          0.25270361826372378
+        ],
+        "tracking_nrmse": [
+          0.0025127818442863604,
+          0.00773571236092928,
+          0.0054507942688438709,
+          0.0035833391296943577,
+          0.00550552545236871
+        ],
+        "worst_tracking_nrmse": 0.00773571236092928,
+        "tail_tracking_nrmse": 0.0029503763205509744,
+        "reference_excursion_deg": [
+          107.10000000000001,
+          76.5,
+          45.9,
+          61.2,
+          45.9
+        ],
+        "state_excursion_deg": [
+          107.97857433440814,
+          76.250933835473489,
+          46.448101718323358,
+          63.015556775660635,
+          46.788025353558709
+        ],
+        "hydraulic_command_std": [
+          26.051383260435784,
+          50.438016379901129,
+          122.53206304464656,
+          24.836811538339564,
+          3.9555674915035088
+        ],
+        "all_finite": true
+      },
+      "signal_artifact": "",
+      "signal_file_presence": "",
+      "error": {}
+    },
+    {
+      "id": "bucket_upper_bias",
+      "class": "joint_bias",
+      "requested_inputs": {
+        "id": "bucket_upper_bias",
+        "class": "joint_bias",
+        "trajectory_scale": 1,
+        "bias_deg": [
+          0.1,
+          -0.1,
+          0,
+          0,
+          0
+        ]
+      },
+      "simulation_wall_clock_s": 27.5132205,
+      "valid": true,
+      "metrics": {
+        "duration_s": 60,
+        "sample_count": 4945,
+        "tracking_rmse_deg": [
+          0.27268153905168935,
+          0.31142023056869905,
+          0.24554988102002956,
+          0.22036850153486273,
+          0.25684839757270145
+        ],
+        "tracking_nrmse": [
+          0.0025969670385875177,
+          0.0041522697409159875,
+          0.0054566640226673237,
+          0.0036728083589143787,
+          0.0057077421682822545
+        ],
+        "worst_tracking_nrmse": 0.0057077421682822545,
+        "tail_tracking_nrmse": 0.0030292739999185254,
+        "reference_excursion_deg": [
+          105,
+          75,
+          45,
+          60,
+          45
+        ],
+        "state_excursion_deg": [
+          106.03195988497329,
+          75.773200257757139,
+          45.532615339945522,
+          61.773270195393664,
+          45.876935738559979
+        ],
+        "hydraulic_command_std": [
+          23.444483736703749,
+          47.943238375055664,
+          120.54732109590933,
+          24.749658108788992,
+          3.82426251638795
+        ],
+        "all_finite": true
+      },
+      "signal_artifact": "",
+      "signal_file_presence": "",
+      "error": {}
+    },
+    {
+      "id": "base_support_bias",
+      "class": "joint_bias",
+      "requested_inputs": {
+        "id": "base_support_bias",
+        "class": "joint_bias",
+        "trajectory_scale": 1,
+        "bias_deg": [
+          0,
+          0,
+          0,
+          0.1,
+          -0.1
+        ]
+      },
+      "simulation_wall_clock_s": 28.102930666666666,
+      "valid": true,
+      "metrics": {
+        "duration_s": 60,
+        "sample_count": 4867,
+        "tracking_rmse_deg": [
+          0.26800836439516962,
+          0.30117311423805276,
+          0.24002065954481491,
+          0.22290958864291152,
+          0.25038634877854649
+        ],
+        "tracking_nrmse": [
+          0.0025524606132873297,
+          0.0040156415231740366,
+          0.0053337924343292206,
+          0.003715159810715192,
+          0.0055641410839677007
+        ],
+        "worst_tracking_nrmse": 0.0055641410839677007,
+        "tail_tracking_nrmse": 0.0030342471751834835,
+        "reference_excursion_deg": [
+          105,
+          75,
+          45,
+          60,
+          44.999999999999993
+        ],
+        "state_excursion_deg": [
+          105.91579019692681,
+          75.811991463408,
+          45.532956786022027,
+          61.774970882871358,
+          45.874506452067159
+        ],
+        "hydraulic_command_std": [
+          25.461766605714239,
+          50.39979128185422,
+          121.27789844977687,
+          24.213786641448209,
+          3.6957955859653424
+        ],
+        "all_finite": true
+      },
+      "signal_artifact": "",
+      "signal_file_presence": "",
+      "error": {}
+    },
+    {
+      "id": "coordinated_mixed",
+      "class": "coordinated_dynamic",
+      "requested_inputs": {
+        "id": "coordinated_mixed",
+        "class": "coordinated_dynamic",
+        "trajectory_scale": 1.01,
+        "bias_deg": [
+          0.05,
+          -0.05,
+          0.05,
+          -0.05,
+          0
+        ]
+      },
+      "simulation_wall_clock_s": 24.21450525,
+      "valid": true,
+      "metrics": {
+        "duration_s": 60,
+        "sample_count": 4909,
+        "tracking_rmse_deg": [
+          0.2710075905122154,
+          0.40472333226543716,
+          0.24734929116334062,
+          0.22341404552381255,
+          0.25391877900126381
+        ],
+        "tracking_nrmse": [
+          0.002555469971826642,
+          0.0053428822741311841,
+          0.0054422286284563385,
+          0.0036867004211850254,
+          0.0055867718152093244
+        ],
+        "worst_tracking_nrmse": 0.0055867718152093244,
+        "tail_tracking_nrmse": 0.0030274852791380806,
+        "reference_excursion_deg": [
+          106.05,
+          75.75,
+          45.45,
+          60.6,
+          45.45
+        ],
+        "state_excursion_deg": [
+          107.00487430876012,
+          76.11360324721619,
+          45.989671116644494,
+          62.406408717109954,
+          46.390613086441377
+        ],
+        "hydraulic_command_std": [
+          24.5848875518291,
+          49.021697445404115,
+          120.77839710647193,
+          24.501562393698396,
+          3.7592690649069862
+        ],
+        "all_finite": true
+      },
+      "signal_artifact": "",
+      "signal_file_presence": "",
+      "error": {}
+    }
+  ],
+  "errors": {},
+  "runtime": {
+    "generation_run_id": "refexp_267e43a66e8a4a",
+    "matlab_release": "2025b",
+    "matlab_pid": 12270,
+    "started_at": "2026-12-25T15:24:17+08:00",
+    "finished_at": "2026-12-25T15:28:47+08:00"
+  },
+  "reference_model_binding_after": "present",
+  "reference_model_unchanged": true,
+  "evidence_complete": true
+}

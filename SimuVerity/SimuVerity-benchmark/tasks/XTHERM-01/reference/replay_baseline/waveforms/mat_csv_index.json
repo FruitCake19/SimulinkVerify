@@ -1,0 +1,282 @@
+[
+  {
+    "csv_file": "nominal__thermal_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "nominal",
+    "signal": "thermal_state",
+    "rows": 3601,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 3600
+  },
+  {
+    "csv_file": "nominal__thermal_flow.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "nominal",
+    "signal": "thermal_flow",
+    "rows": 3601,
+    "channels": 11,
+    "t_start": 0,
+    "t_end": 3600
+  },
+  {
+    "csv_file": "nominal__actuator_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "nominal",
+    "signal": "actuator_state",
+    "rows": 3601,
+    "channels": 12,
+    "t_start": 0,
+    "t_end": 3600
+  },
+  {
+    "csv_file": "nominal__energy_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "nominal",
+    "signal": "energy_state",
+    "rows": 3601,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 3600
+  },
+  {
+    "csv_file": "paired_no_derating__thermal_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "paired_no_derating",
+    "signal": "thermal_state",
+    "rows": 3601,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 3600
+  },
+  {
+    "csv_file": "paired_no_derating__thermal_flow.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "paired_no_derating",
+    "signal": "thermal_flow",
+    "rows": 3601,
+    "channels": 11,
+    "t_start": 0,
+    "t_end": 3600
+  },
+  {
+    "csv_file": "paired_no_derating__actuator_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "paired_no_derating",
+    "signal": "actuator_state",
+    "rows": 3601,
+    "channels": 12,
+    "t_start": 0,
+    "t_end": 3600
+  },
+  {
+    "csv_file": "paired_no_derating__energy_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "paired_no_derating",
+    "signal": "energy_state",
+    "rows": 3601,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 3600
+  },
+  {
+    "csv_file": "hot_solar_cabin__thermal_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "hot_solar_cabin",
+    "signal": "thermal_state",
+    "rows": 3601,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 3600
+  },
+  {
+    "csv_file": "hot_solar_cabin__thermal_flow.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "hot_solar_cabin",
+    "signal": "thermal_flow",
+    "rows": 3601,
+    "channels": 11,
+    "t_start": 0,
+    "t_end": 3600
+  },
+  {
+    "csv_file": "hot_solar_cabin__actuator_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "hot_solar_cabin",
+    "signal": "actuator_state",
+    "rows": 3601,
+    "channels": 12,
+    "t_start": 0,
+    "t_end": 3600
+  },
+  {
+    "csv_file": "hot_solar_cabin__energy_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "hot_solar_cabin",
+    "signal": "energy_state",
+    "rows": 3601,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 3600
+  },
+  {
+    "csv_file": "component_priority__thermal_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "component_priority",
+    "signal": "thermal_state",
+    "rows": 3601,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 3600
+  },
+  {
+    "csv_file": "component_priority__thermal_flow.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "component_priority",
+    "signal": "thermal_flow",
+    "rows": 3601,
+    "channels": 11,
+    "t_start": 0,
+    "t_end": 3600
+  },
+  {
+    "csv_file": "component_priority__actuator_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "component_priority",
+    "signal": "actuator_state",
+    "rows": 3601,
+    "channels": 12,
+    "t_start": 0,
+    "t_end": 3600
+  },
+  {
+    "csv_file": "component_priority__energy_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "component_priority",
+    "signal": "energy_state",
+    "rows": 3601,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 3600
+  },
+  {
+    "csv_file": "cold_start__thermal_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "cold_start",
+    "signal": "thermal_state",
+    "rows": 3601,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 3600
+  },
+  {
+    "csv_file": "cold_start__thermal_flow.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "cold_start",
+    "signal": "thermal_flow",
+    "rows": 3601,
+    "channels": 11,
+    "t_start": 0,
+    "t_end": 3600
+  },
+  {
+    "csv_file": "cold_start__actuator_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "cold_start",
+    "signal": "actuator_state",
+    "rows": 3601,
+    "channels": 12,
+    "t_start": 0,
+    "t_end": 3600
+  },
+  {
+    "csv_file": "cold_start__energy_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "cold_start",
+    "signal": "energy_state",
+    "rows": 3601,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 3600
+  },
+  {
+    "csv_file": "overlapping_joint__thermal_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "overlapping_joint",
+    "signal": "thermal_state",
+    "rows": 3601,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 3600
+  },
+  {
+    "csv_file": "overlapping_joint__thermal_flow.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "overlapping_joint",
+    "signal": "thermal_flow",
+    "rows": 3601,
+    "channels": 11,
+    "t_start": 0,
+    "t_end": 3600
+  },
+  {
+    "csv_file": "overlapping_joint__actuator_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "overlapping_joint",
+    "signal": "actuator_state",
+    "rows": 3601,
+    "channels": 12,
+    "t_start": 0,
+    "t_end": 3600
+  },
+  {
+    "csv_file": "overlapping_joint__energy_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "overlapping_joint",
+    "signal": "energy_state",
+    "rows": 3601,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 3600
+  },
+  {
+    "csv_file": "interior_mixed__thermal_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "interior_mixed",
+    "signal": "thermal_state",
+    "rows": 3601,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 3600
+  },
+  {
+    "csv_file": "interior_mixed__thermal_flow.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "interior_mixed",
+    "signal": "thermal_flow",
+    "rows": 3601,
+    "channels": 11,
+    "t_start": 0,
+    "t_end": 3600
+  },
+  {
+    "csv_file": "interior_mixed__actuator_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "interior_mixed",
+    "signal": "actuator_state",
+    "rows": 3601,
+    "channels": 12,
+    "t_start": 0,
+    "t_end": 3600
+  },
+  {
+    "csv_file": "interior_mixed__energy_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "interior_mixed",
+    "signal": "energy_state",
+    "rows": 3601,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 3600
+  }
+]

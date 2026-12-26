@@ -1,0 +1,362 @@
+[
+  {
+    "csv_file": "nominal__body_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "nominal",
+    "signal": "body_state",
+    "rows": 8400,
+    "channels": 12,
+    "t_start": 0,
+    "t_end": 10
+  },
+  {
+    "csv_file": "nominal__joint_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "nominal",
+    "signal": "joint_state",
+    "rows": 8400,
+    "channels": 16,
+    "t_start": 0,
+    "t_end": 10
+  },
+  {
+    "csv_file": "nominal__contact_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "nominal",
+    "signal": "contact_state",
+    "rows": 8400,
+    "channels": 8,
+    "t_start": 0,
+    "t_end": 10
+  },
+  {
+    "csv_file": "nominal__control_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "nominal",
+    "signal": "control_state",
+    "rows": 401,
+    "channels": 16,
+    "t_start": 0,
+    "t_end": 10
+  },
+  {
+    "csv_file": "nominal__done.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "nominal",
+    "signal": "done",
+    "rows": 401,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 10
+  },
+  {
+    "csv_file": "nominal__reward.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "nominal",
+    "signal": "reward",
+    "rows": 401,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 10
+  },
+  {
+    "csv_file": "low_friction_heavy__body_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "low_friction_heavy",
+    "signal": "body_state",
+    "rows": 9555,
+    "channels": 12,
+    "t_start": 0,
+    "t_end": 10
+  },
+  {
+    "csv_file": "low_friction_heavy__joint_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "low_friction_heavy",
+    "signal": "joint_state",
+    "rows": 9555,
+    "channels": 16,
+    "t_start": 0,
+    "t_end": 10
+  },
+  {
+    "csv_file": "low_friction_heavy__contact_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "low_friction_heavy",
+    "signal": "contact_state",
+    "rows": 9555,
+    "channels": 8,
+    "t_start": 0,
+    "t_end": 10
+  },
+  {
+    "csv_file": "low_friction_heavy__control_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "low_friction_heavy",
+    "signal": "control_state",
+    "rows": 401,
+    "channels": 16,
+    "t_start": 0,
+    "t_end": 10
+  },
+  {
+    "csv_file": "low_friction_heavy__done.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "low_friction_heavy",
+    "signal": "done",
+    "rows": 401,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 10
+  },
+  {
+    "csv_file": "low_friction_heavy__reward.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "low_friction_heavy",
+    "signal": "reward",
+    "rows": 401,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 10
+  },
+  {
+    "csv_file": "compliant_downward_recovery__body_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "compliant_downward_recovery",
+    "signal": "body_state",
+    "rows": 9115,
+    "channels": 12,
+    "t_start": 0,
+    "t_end": 10
+  },
+  {
+    "csv_file": "compliant_downward_recovery__joint_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "compliant_downward_recovery",
+    "signal": "joint_state",
+    "rows": 9115,
+    "channels": 16,
+    "t_start": 0,
+    "t_end": 10
+  },
+  {
+    "csv_file": "compliant_downward_recovery__contact_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "compliant_downward_recovery",
+    "signal": "contact_state",
+    "rows": 9115,
+    "channels": 8,
+    "t_start": 0,
+    "t_end": 10
+  },
+  {
+    "csv_file": "compliant_downward_recovery__control_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "compliant_downward_recovery",
+    "signal": "control_state",
+    "rows": 401,
+    "channels": 16,
+    "t_start": 0,
+    "t_end": 10
+  },
+  {
+    "csv_file": "compliant_downward_recovery__done.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "compliant_downward_recovery",
+    "signal": "done",
+    "rows": 401,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 10
+  },
+  {
+    "csv_file": "compliant_downward_recovery__reward.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "compliant_downward_recovery",
+    "signal": "reward",
+    "rows": 401,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 10
+  },
+  {
+    "csv_file": "stiff_forward_start__body_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "stiff_forward_start",
+    "signal": "body_state",
+    "rows": 9589,
+    "channels": 12,
+    "t_start": 0,
+    "t_end": 10
+  },
+  {
+    "csv_file": "stiff_forward_start__joint_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "stiff_forward_start",
+    "signal": "joint_state",
+    "rows": 9589,
+    "channels": 16,
+    "t_start": 0,
+    "t_end": 10
+  },
+  {
+    "csv_file": "stiff_forward_start__contact_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "stiff_forward_start",
+    "signal": "contact_state",
+    "rows": 9589,
+    "channels": 8,
+    "t_start": 0,
+    "t_end": 10
+  },
+  {
+    "csv_file": "stiff_forward_start__control_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "stiff_forward_start",
+    "signal": "control_state",
+    "rows": 401,
+    "channels": 16,
+    "t_start": 0,
+    "t_end": 10
+  },
+  {
+    "csv_file": "stiff_forward_start__done.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "stiff_forward_start",
+    "signal": "done",
+    "rows": 401,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 10
+  },
+  {
+    "csv_file": "stiff_forward_start__reward.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "stiff_forward_start",
+    "signal": "reward",
+    "rows": 401,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 10
+  },
+  {
+    "csv_file": "friction_derated_pair__body_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "friction_derated_pair",
+    "signal": "body_state",
+    "rows": 9729,
+    "channels": 12,
+    "t_start": 0,
+    "t_end": 10
+  },
+  {
+    "csv_file": "friction_derated_pair__joint_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "friction_derated_pair",
+    "signal": "joint_state",
+    "rows": 9729,
+    "channels": 16,
+    "t_start": 0,
+    "t_end": 10
+  },
+  {
+    "csv_file": "friction_derated_pair__contact_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "friction_derated_pair",
+    "signal": "contact_state",
+    "rows": 9729,
+    "channels": 8,
+    "t_start": 0,
+    "t_end": 10
+  },
+  {
+    "csv_file": "friction_derated_pair__control_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "friction_derated_pair",
+    "signal": "control_state",
+    "rows": 401,
+    "channels": 16,
+    "t_start": 0,
+    "t_end": 10
+  },
+  {
+    "csv_file": "friction_derated_pair__done.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "friction_derated_pair",
+    "signal": "done",
+    "rows": 401,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 10
+  },
+  {
+    "csv_file": "friction_derated_pair__reward.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "friction_derated_pair",
+    "signal": "reward",
+    "rows": 401,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 10
+  },
+  {
+    "csv_file": "payload_heavy_pair__body_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "payload_heavy_pair",
+    "signal": "body_state",
+    "rows": 9910,
+    "channels": 12,
+    "t_start": 0,
+    "t_end": 10
+  },
+  {
+    "csv_file": "payload_heavy_pair__joint_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "payload_heavy_pair",
+    "signal": "joint_state",
+    "rows": 9910,
+    "channels": 16,
+    "t_start": 0,
+    "t_end": 10
+  },
+  {
+    "csv_file": "payload_heavy_pair__contact_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "payload_heavy_pair",
+    "signal": "contact_state",
+    "rows": 9910,
+    "channels": 8,
+    "t_start": 0,
+    "t_end": 10
+  },
+  {
+    "csv_file": "payload_heavy_pair__control_state.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "payload_heavy_pair",
+    "signal": "control_state",
+    "rows": 401,
+    "channels": 16,
+    "t_start": 0,
+    "t_end": 10
+  },
+  {
+    "csv_file": "payload_heavy_pair__done.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "payload_heavy_pair",
+    "signal": "done",
+    "rows": 401,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 10
+  },
+  {
+    "csv_file": "payload_heavy_pair__reward.csv",
+    "source_mat": "raw_evidence.mat",
+    "scenario": "payload_heavy_pair",
+    "signal": "reward",
+    "rows": 401,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 10
+  }
+]

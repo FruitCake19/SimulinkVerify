@@ -1,0 +1,310 @@
+{
+  "schema": "simuverity.reference-replay-baseline.v1",
+  "task_id": "XFLUID-01",
+  "collection": "XFLUID",
+  "materialization": "bundled",
+  "reference_model": "XFLUID01_reference.slx",
+  "exported_at": "2026-12-25T06:03:01.073587Z",
+  "elapsed_seconds": 205.62,
+  "status": "SCORED",
+  "reference_G": true,
+  "reference_total": 98.16606148304197,
+  "reference_groups": {
+    "A": 1.0,
+    "Q": 0.9963055137483976,
+    "M": 0.9596686319839626,
+    "R": 0.9794124423758894,
+    "D": 0.9918888355141017
+  },
+  "failure_reasons": [],
+  "waveform_csv_count": 28,
+  "waveforms": [
+    {
+      "csv_file": "nominal__joint_state.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "nominal",
+      "signal": "joint_state",
+      "rows": 8001,
+      "channels": 6,
+      "t_start": 0,
+      "t_end": 16
+    },
+    {
+      "csv_file": "nominal__hydraulic_pressure.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "nominal",
+      "signal": "hydraulic_pressure",
+      "rows": 8001,
+      "channels": 4,
+      "t_start": 0,
+      "t_end": 16
+    },
+    {
+      "csv_file": "nominal__hydraulic_flow.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "nominal",
+      "signal": "hydraulic_flow",
+      "rows": 8001,
+      "channels": 10,
+      "t_start": 0,
+      "t_end": 16
+    },
+    {
+      "csv_file": "nominal__actuation.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "nominal",
+      "signal": "actuation",
+      "rows": 8001,
+      "channels": 6,
+      "t_start": 0,
+      "t_end": 16
+    },
+    {
+      "csv_file": "deadband_probe_low__joint_state.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "deadband_probe_low",
+      "signal": "joint_state",
+      "rows": 8001,
+      "channels": 6,
+      "t_start": 0,
+      "t_end": 16
+    },
+    {
+      "csv_file": "deadband_probe_low__hydraulic_pressure.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "deadband_probe_low",
+      "signal": "hydraulic_pressure",
+      "rows": 8001,
+      "channels": 4,
+      "t_start": 0,
+      "t_end": 16
+    },
+    {
+      "csv_file": "deadband_probe_low__hydraulic_flow.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "deadband_probe_low",
+      "signal": "hydraulic_flow",
+      "rows": 8001,
+      "channels": 10,
+      "t_start": 0,
+      "t_end": 16
+    },
+    {
+      "csv_file": "deadband_probe_low__actuation.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "deadband_probe_low",
+      "signal": "actuation",
+      "rows": 8001,
+      "channels": 6,
+      "t_start": 0,
+      "t_end": 16
+    },
+    {
+      "csv_file": "deadband_probe_high__joint_state.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "deadband_probe_high",
+      "signal": "joint_state",
+      "rows": 8001,
+      "channels": 6,
+      "t_start": 0,
+      "t_end": 16
+    },
+    {
+      "csv_file": "deadband_probe_high__hydraulic_pressure.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "deadband_probe_high",
+      "signal": "hydraulic_pressure",
+      "rows": 8001,
+      "channels": 4,
+      "t_start": 0,
+      "t_end": 16
+    },
+    {
+      "csv_file": "deadband_probe_high__hydraulic_flow.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "deadband_probe_high",
+      "signal": "hydraulic_flow",
+      "rows": 8001,
+      "channels": 10,
+      "t_start": 0,
+      "t_end": 16
+    },
+    {
+      "csv_file": "deadband_probe_high__actuation.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "deadband_probe_high",
+      "signal": "actuation",
+      "rows": 8001,
+      "channels": 6,
+      "t_start": 0,
+      "t_end": 16
+    },
+    {
+      "csv_file": "heavy_low_pressure__joint_state.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "heavy_low_pressure",
+      "signal": "joint_state",
+      "rows": 8001,
+      "channels": 6,
+      "t_start": 0,
+      "t_end": 16
+    },
+    {
+      "csv_file": "heavy_low_pressure__hydraulic_pressure.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "heavy_low_pressure",
+      "signal": "hydraulic_pressure",
+      "rows": 8001,
+      "channels": 4,
+      "t_start": 0,
+      "t_end": 16
+    },
+    {
+      "csv_file": "heavy_low_pressure__hydraulic_flow.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "heavy_low_pressure",
+      "signal": "hydraulic_flow",
+      "rows": 8001,
+      "channels": 10,
+      "t_start": 0,
+      "t_end": 16
+    },
+    {
+      "csv_file": "heavy_low_pressure__actuation.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "heavy_low_pressure",
+      "signal": "actuation",
+      "rows": 8001,
+      "channels": 6,
+      "t_start": 0,
+      "t_end": 16
+    },
+    {
+      "csv_file": "fast_high_pressure__joint_state.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "fast_high_pressure",
+      "signal": "joint_state",
+      "rows": 8001,
+      "channels": 6,
+      "t_start": 0,
+      "t_end": 16
+    },
+    {
+      "csv_file": "fast_high_pressure__hydraulic_pressure.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "fast_high_pressure",
+      "signal": "hydraulic_pressure",
+      "rows": 8001,
+      "channels": 4,
+      "t_start": 0,
+      "t_end": 16
+    },
+    {
+      "csv_file": "fast_high_pressure__hydraulic_flow.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "fast_high_pressure",
+      "signal": "hydraulic_flow",
+      "rows": 8001,
+      "channels": 10,
+      "t_start": 0,
+      "t_end": 16
+    },
+    {
+      "csv_file": "fast_high_pressure__actuation.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "fast_high_pressure",
+      "signal": "actuation",
+      "rows": 8001,
+      "channels": 6,
+      "t_start": 0,
+      "t_end": 16
+    },
+    {
+      "csv_file": "joint_extreme__joint_state.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "joint_extreme",
+      "signal": "joint_state",
+      "rows": 8001,
+      "channels": 6,
+      "t_start": 0,
+      "t_end": 16
+    },
+    {
+      "csv_file": "joint_extreme__hydraulic_pressure.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "joint_extreme",
+      "signal": "hydraulic_pressure",
+      "rows": 8001,
+      "channels": 4,
+      "t_start": 0,
+      "t_end": 16
+    },
+    {
+      "csv_file": "joint_extreme__hydraulic_flow.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "joint_extreme",
+      "signal": "hydraulic_flow",
+      "rows": 8001,
+      "channels": 10,
+      "t_start": 0,
+      "t_end": 16
+    },
+    {
+      "csv_file": "joint_extreme__actuation.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "joint_extreme",
+      "signal": "actuation",
+      "rows": 8001,
+      "channels": 6,
+      "t_start": 0,
+      "t_end": 16
+    },
+    {
+      "csv_file": "interior_coupled__joint_state.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "interior_coupled",
+      "signal": "joint_state",
+      "rows": 8001,
+      "channels": 6,
+      "t_start": 0,
+      "t_end": 16
+    },
+    {
+      "csv_file": "interior_coupled__hydraulic_pressure.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "interior_coupled",
+      "signal": "hydraulic_pressure",
+      "rows": 8001,
+      "channels": 4,
+      "t_start": 0,
+      "t_end": 16
+    },
+    {
+      "csv_file": "interior_coupled__hydraulic_flow.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "interior_coupled",
+      "signal": "hydraulic_flow",
+      "rows": 8001,
+      "channels": 10,
+      "t_start": 0,
+      "t_end": 16
+    },
+    {
+      "csv_file": "interior_coupled__actuation.csv",
+      "source_mat": "waveforms.mat",
+      "scenario": "interior_coupled",
+      "signal": "actuation",
+      "rows": 8001,
+      "channels": 6,
+      "t_start": 0,
+      "t_end": 16
+    }
+  ],
+  "portable_files": {
+    "evaluation_result": "evaluation_result.json",
+    "evidence": "evidence.json",
+    "official_scenarios": "official_scenarios.json",
+    "public_spec": "public_spec.json",
+    "waveforms_dir": "waveforms"
+  }
+}

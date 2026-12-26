@@ -1,0 +1,25 @@
+{
+  "schema": "simuverity.reference-replay-baseline.v1",
+  "task_id": "XTHERM-05",
+  "collection": "XTHERM",
+  "materialization": "bundled",
+  "reference_model": "XTHERM05_reference.slx",
+  "exported_at": "2026-12-25T07:41:01.371278Z",
+  "elapsed_seconds": 4096.46,
+  "status": "CANDIDATE_CLOSURE_FAILED",
+  "reference_G": null,
+  "reference_total": null,
+  "reference_groups": {},
+  "failure_reasons": [
+    "CANDIDATE_CLEAN_REPLAY_FAILED:"
+  ],
+  "waveform_csv_count": 0,
+  "waveforms": [],
+  "portable_files": {
+    "evaluation_result": "evaluation_result.json",
+    "evidence": "",
+    "official_scenarios": "official_scenarios.json",
+    "public_spec": "public_spec.json",
+    "waveforms_dir": ""
+  }
+}

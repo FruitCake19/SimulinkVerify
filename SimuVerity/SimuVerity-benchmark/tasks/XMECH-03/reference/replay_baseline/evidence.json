@@ -1,0 +1,156 @@
+{
+  "schema": "simuverity.f90-xmech03-evidence.v1",
+  "task_id": "F90-XMECH-03",
+  "generation_run_id": "refexp_f8af8b9afb564d",
+  "model_path": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XMECH-03-nh1f54zl/eval_out/refbas_4bb23dd758ff4a/s/Dual_Clutch_Trans.slx",
+  "model_file_presence": "present",
+  "adapter": "reference_native_semantic_taps",
+  "reference_subject": true,
+  "reference_substantive_modifications": 0,
+  "extraction_only": true,
+  "contains_score_decisions": false,
+  "load_pass": true,
+  "update_pass": true,
+  "compile_pass": true,
+  "scenarios": [
+    {
+      "id": "urban_short_nominal",
+      "class": "nominal_mixed_cycle",
+      "requested_inputs": {
+        "duration_s": 174,
+        "vehicle_mass_kg": 1600,
+        "clutch_capacity_scale": 1
+      },
+      "success": true,
+      "output_file": "scenario_urban_short_nominal.json",
+      "output_file_presence": "present",
+      "samples": 3481,
+      "time_start_s": 0,
+      "time_end_s": 174,
+      "wall_clock_seconds": 19.747492791666666,
+      "started_at": "2026-12-25T14:10:42+08:00",
+      "finished_at": "2026-12-25T14:11:02+08:00",
+      "error": {}
+    },
+    {
+      "id": "eudc_nominal",
+      "class": "high_speed_and_shift_coverage",
+      "requested_inputs": {
+        "duration_s": 180,
+        "vehicle_mass_kg": 1600,
+        "clutch_capacity_scale": 1
+      },
+      "success": true,
+      "output_file": "scenario_eudc_nominal.json",
+      "output_file_presence": "present",
+      "samples": 3601,
+      "time_start_s": 0,
+      "time_end_s": 180,
+      "wall_clock_seconds": 21.507233208333332,
+      "started_at": "2026-12-25T14:11:02+08:00",
+      "finished_at": "2026-12-25T14:11:23+08:00",
+      "error": {}
+    },
+    {
+      "id": "ftp_transient_nominal",
+      "class": "acceleration_deceleration_and_downshift",
+      "requested_inputs": {
+        "duration_s": 180,
+        "vehicle_mass_kg": 1600,
+        "clutch_capacity_scale": 1
+      },
+      "success": true,
+      "output_file": "scenario_ftp_transient_nominal.json",
+      "output_file_presence": "present",
+      "samples": 3601,
+      "time_start_s": 0,
+      "time_end_s": 180,
+      "wall_clock_seconds": 28.908837208333335,
+      "started_at": "2026-12-25T14:11:23+08:00",
+      "finished_at": "2026-12-25T14:11:52+08:00",
+      "error": {}
+    },
+    {
+      "id": "urban_short_heavy",
+      "class": "vehicle_mass_upper_boundary",
+      "requested_inputs": {
+        "duration_s": 174,
+        "vehicle_mass_kg": 1840,
+        "clutch_capacity_scale": 1
+      },
+      "success": true,
+      "output_file": "scenario_urban_short_heavy.json",
+      "output_file_presence": "present",
+      "samples": 3481,
+      "time_start_s": 0,
+      "time_end_s": 174,
+      "wall_clock_seconds": 23.328542125,
+      "started_at": "2026-12-25T14:11:52+08:00",
+      "finished_at": "2026-12-25T14:12:16+08:00",
+      "error": {}
+    },
+    {
+      "id": "urban_short_clutch_derated",
+      "class": "clutch_capacity_lower_boundary",
+      "requested_inputs": {
+        "duration_s": 174,
+        "vehicle_mass_kg": 1600,
+        "clutch_capacity_scale": 0.85
+      },
+      "success": true,
+      "output_file": "scenario_urban_short_clutch_derated.json",
+      "output_file_presence": "present",
+      "samples": 3481,
+      "time_start_s": 0,
+      "time_end_s": 174,
+      "wall_clock_seconds": 20.415412041666666,
+      "started_at": "2026-12-25T14:12:16+08:00",
+      "finished_at": "2026-12-25T14:12:36+08:00",
+      "error": {}
+    }
+  ],
+  "static_audit": {
+    "semantic_locator_basis": true,
+    "fixed_sid_used": false,
+    "generic_connectivity_audit": {
+      "physical_block_count": 230,
+      "largest_connected_physical_component_blocks": 37,
+      "parallel_or_branching_physical_nodes": 6,
+      "physical_terminal_nodes": 28,
+      "measurement_bridge_nodes": 8,
+      "controlled_physical_bridge_nodes": 5,
+      "measurement_to_control_signal_paths": 18,
+      "connected_dual_path_gate": true,
+      "feedback_connectivity_gate": true,
+      "basis": "conserving-port graph plus directed signal graph across hierarchy"
+    },
+    "connected_dual_path_gate": true,
+    "feedback_connectivity_gate": true,
+    "reference_subject": true,
+    "reference_friction_clutch_count": 2,
+    "reference_dog_clutch_count": 7,
+    "reference_gear_component_count": 8,
+    "active_transmission": "Detailed",
+    "active_engine": "Generic",
+    "active_vehicle": "Simple",
+    "controller_input_ports_connected": true,
+    "controller_output_ports_connected": true,
+    "reference_configuration_gate": true,
+    "implementation_gate": true
+  },
+  "errors": {},
+  "model_closed_without_save": true,
+  "reference_binding_preserved": true,
+  "started_at": "2026-12-25T14:09:45+08:00",
+  "runtime": {
+    "matlab_release": "2025b",
+    "matlab_version": "25.2.0.2998904 (R2025b)",
+    "matlab_prefdir": "/Users/ljh/.svr/sv-score-refbas_4bb23dd758ff4a/p",
+    "appdata": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XMECH-03-nh1f54zl/eval_out/refbas_4bb23dd758ff4a/a",
+    "temp": "/Users/ljh/.svr/sv-score-refbas_4bb23dd758ff4a/t",
+    "cache": "/Users/ljh/.svr/sv-score-refbas_4bb23dd758ff4a/x",
+    "codegen": "/Users/ljh/.svr/sv-score-refbas_4bb23dd758ff4a/g",
+    "mcp_port": ""
+  },
+  "finished_at": "2026-12-25T14:12:37+08:00"
+}

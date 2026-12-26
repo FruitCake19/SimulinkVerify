@@ -1,0 +1,182 @@
+[
+  {
+    "csv_file": "nominal__joint_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "nominal",
+    "signal": "joint_state",
+    "rows": 3068,
+    "channels": 12,
+    "t_start": 0,
+    "t_end": 6
+  },
+  {
+    "csv_file": "nominal__end_effector_pose.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "nominal",
+    "signal": "end_effector_pose",
+    "rows": 3068,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 6
+  },
+  {
+    "csv_file": "nominal__joint_torque.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "nominal",
+    "signal": "joint_torque",
+    "rows": 3068,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 6
+  },
+  {
+    "csv_file": "heavy_corner__joint_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "heavy_corner",
+    "signal": "joint_state",
+    "rows": 3179,
+    "channels": 12,
+    "t_start": 0,
+    "t_end": 6
+  },
+  {
+    "csv_file": "heavy_corner__end_effector_pose.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "heavy_corner",
+    "signal": "end_effector_pose",
+    "rows": 3179,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 6
+  },
+  {
+    "csv_file": "heavy_corner__joint_torque.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "heavy_corner",
+    "signal": "joint_torque",
+    "rows": 3179,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 6
+  },
+  {
+    "csv_file": "heavy_corner_no_disturbance__joint_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "heavy_corner_no_disturbance",
+    "signal": "joint_state",
+    "rows": 3072,
+    "channels": 12,
+    "t_start": 0,
+    "t_end": 6
+  },
+  {
+    "csv_file": "heavy_corner_no_disturbance__end_effector_pose.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "heavy_corner_no_disturbance",
+    "signal": "end_effector_pose",
+    "rows": 3072,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 6
+  },
+  {
+    "csv_file": "heavy_corner_no_disturbance__joint_torque.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "heavy_corner_no_disturbance",
+    "signal": "joint_torque",
+    "rows": 3072,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 6
+  },
+  {
+    "csv_file": "opposite_reach__joint_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "opposite_reach",
+    "signal": "joint_state",
+    "rows": 3193,
+    "channels": 12,
+    "t_start": 0,
+    "t_end": 6
+  },
+  {
+    "csv_file": "opposite_reach__end_effector_pose.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "opposite_reach",
+    "signal": "end_effector_pose",
+    "rows": 3193,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 6
+  },
+  {
+    "csv_file": "opposite_reach__joint_torque.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "opposite_reach",
+    "signal": "joint_torque",
+    "rows": 3193,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 6
+  },
+  {
+    "csv_file": "long_reach_fast__joint_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "long_reach_fast",
+    "signal": "joint_state",
+    "rows": 3229,
+    "channels": 12,
+    "t_start": 0,
+    "t_end": 6
+  },
+  {
+    "csv_file": "long_reach_fast__end_effector_pose.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "long_reach_fast",
+    "signal": "end_effector_pose",
+    "rows": 3229,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 6
+  },
+  {
+    "csv_file": "long_reach_fast__joint_torque.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "long_reach_fast",
+    "signal": "joint_torque",
+    "rows": 3229,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 6
+  },
+  {
+    "csv_file": "interior_loaded__joint_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "interior_loaded",
+    "signal": "joint_state",
+    "rows": 3213,
+    "channels": 12,
+    "t_start": 0,
+    "t_end": 6
+  },
+  {
+    "csv_file": "interior_loaded__end_effector_pose.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "interior_loaded",
+    "signal": "end_effector_pose",
+    "rows": 3213,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 6
+  },
+  {
+    "csv_file": "interior_loaded__joint_torque.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "interior_loaded",
+    "signal": "joint_torque",
+    "rows": 3213,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 6
+  }
+]

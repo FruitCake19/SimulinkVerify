@@ -1,0 +1,11 @@
+2026-12-25 14:31:10.176 MATLAB_maca64[4150:3004808] error messaging the mach port for IMKCFRunLoopWakeUpReliable
+{错误使用 assert
+The official XROBO-02 scenario order differs from the current definition.
+
+出错 f90_xrobo02_extract_reference_evidence (第 64 行)
+assert(string(scenarioDocument.task_id) == "F90-XROBO-02" && ...
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+出错 run (第 60 行)
+    evidence = feval('f90_xrobo02_extract_reference_evidence', ...
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+} 

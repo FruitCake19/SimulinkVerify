@@ -1,0 +1,211 @@
+{
+  "schema": "simuverity.reference-replay-baseline.v1",
+  "task_id": "XTHERM-11",
+  "collection": "XTHERM",
+  "materialization": "bundled",
+  "reference_model": "source/cstr_cascade.slx",
+  "exported_at": "2026-12-25T06:41:12.412168Z",
+  "elapsed_seconds": 406.53,
+  "status": "SCORED",
+  "reference_G": true,
+  "reference_total": 96.05390748496752,
+  "reference_groups": {
+    "A": 0.9007589194811356,
+    "Q": 1.0,
+    "M": 1.0,
+    "C": 0.9761821406754725,
+    "R": 0.9354932976627381,
+    "D": 0.9702276758443407
+  },
+  "failure_reasons": [],
+  "waveform_csv_count": 18,
+  "waveforms": [
+    {
+      "csv_file": "elevated_targets_and_feed__reactor_state.csv",
+      "source_mat": "scenarios/signals_elevated_targets_and_feed.mat",
+      "scenario": "elevated_targets_and_feed",
+      "signal": "reactor_state",
+      "rows": 20000,
+      "channels": 4,
+      "t_start": 0,
+      "t_end": 1199
+    },
+    {
+      "csv_file": "elevated_targets_and_feed__flow_state.csv",
+      "source_mat": "scenarios/signals_elevated_targets_and_feed.mat",
+      "scenario": "elevated_targets_and_feed",
+      "signal": "flow_state",
+      "rows": 20000,
+      "channels": 6,
+      "t_start": 0,
+      "t_end": 1199
+    },
+    {
+      "csv_file": "elevated_targets_and_feed__control_state.csv",
+      "source_mat": "scenarios/signals_elevated_targets_and_feed.mat",
+      "scenario": "elevated_targets_and_feed",
+      "signal": "control_state",
+      "rows": 20000,
+      "channels": 6,
+      "t_start": 0,
+      "t_end": 1199
+    },
+    {
+      "csv_file": "feed_concentration_depletion__reactor_state.csv",
+      "source_mat": "scenarios/signals_feed_concentration_depletion.mat",
+      "scenario": "feed_concentration_depletion",
+      "signal": "reactor_state",
+      "rows": 20000,
+      "channels": 4,
+      "t_start": 0,
+      "t_end": 1199
+    },
+    {
+      "csv_file": "feed_concentration_depletion__flow_state.csv",
+      "source_mat": "scenarios/signals_feed_concentration_depletion.mat",
+      "scenario": "feed_concentration_depletion",
+      "signal": "flow_state",
+      "rows": 20000,
+      "channels": 6,
+      "t_start": 0,
+      "t_end": 1199
+    },
+    {
+      "csv_file": "feed_concentration_depletion__control_state.csv",
+      "source_mat": "scenarios/signals_feed_concentration_depletion.mat",
+      "scenario": "feed_concentration_depletion",
+      "signal": "control_state",
+      "rows": 20000,
+      "channels": 6,
+      "t_start": 0,
+      "t_end": 1199
+    },
+    {
+      "csv_file": "hot_feed_ramp__reactor_state.csv",
+      "source_mat": "scenarios/signals_hot_feed_ramp.mat",
+      "scenario": "hot_feed_ramp",
+      "signal": "reactor_state",
+      "rows": 20000,
+      "channels": 4,
+      "t_start": 0,
+      "t_end": 1199
+    },
+    {
+      "csv_file": "hot_feed_ramp__flow_state.csv",
+      "source_mat": "scenarios/signals_hot_feed_ramp.mat",
+      "scenario": "hot_feed_ramp",
+      "signal": "flow_state",
+      "rows": 20000,
+      "channels": 6,
+      "t_start": 0,
+      "t_end": 1199
+    },
+    {
+      "csv_file": "hot_feed_ramp__control_state.csv",
+      "source_mat": "scenarios/signals_hot_feed_ramp.mat",
+      "scenario": "hot_feed_ramp",
+      "signal": "control_state",
+      "rows": 20000,
+      "channels": 6,
+      "t_start": 0,
+      "t_end": 1199
+    },
+    {
+      "csv_file": "mild_catalyst_and_fouling__reactor_state.csv",
+      "source_mat": "scenarios/signals_mild_catalyst_and_fouling.mat",
+      "scenario": "mild_catalyst_and_fouling",
+      "signal": "reactor_state",
+      "rows": 20000,
+      "channels": 4,
+      "t_start": 0,
+      "t_end": 1199
+    },
+    {
+      "csv_file": "mild_catalyst_and_fouling__flow_state.csv",
+      "source_mat": "scenarios/signals_mild_catalyst_and_fouling.mat",
+      "scenario": "mild_catalyst_and_fouling",
+      "signal": "flow_state",
+      "rows": 20000,
+      "channels": 6,
+      "t_start": 0,
+      "t_end": 1199
+    },
+    {
+      "csv_file": "mild_catalyst_and_fouling__control_state.csv",
+      "source_mat": "scenarios/signals_mild_catalyst_and_fouling.mat",
+      "scenario": "mild_catalyst_and_fouling",
+      "signal": "control_state",
+      "rows": 20000,
+      "channels": 6,
+      "t_start": 0,
+      "t_end": 1199
+    },
+    {
+      "csv_file": "nominal__reactor_state.csv",
+      "source_mat": "scenarios/signals_nominal.mat",
+      "scenario": "nominal",
+      "signal": "reactor_state",
+      "rows": 20000,
+      "channels": 4,
+      "t_start": 0,
+      "t_end": 1199
+    },
+    {
+      "csv_file": "nominal__flow_state.csv",
+      "source_mat": "scenarios/signals_nominal.mat",
+      "scenario": "nominal",
+      "signal": "flow_state",
+      "rows": 20000,
+      "channels": 6,
+      "t_start": 0,
+      "t_end": 1199
+    },
+    {
+      "csv_file": "nominal__control_state.csv",
+      "source_mat": "scenarios/signals_nominal.mat",
+      "scenario": "nominal",
+      "signal": "control_state",
+      "rows": 20000,
+      "channels": 6,
+      "t_start": 0,
+      "t_end": 1199
+    },
+    {
+      "csv_file": "warm_coolant_ramp__reactor_state.csv",
+      "source_mat": "scenarios/signals_warm_coolant_ramp.mat",
+      "scenario": "warm_coolant_ramp",
+      "signal": "reactor_state",
+      "rows": 20000,
+      "channels": 4,
+      "t_start": 0,
+      "t_end": 1199
+    },
+    {
+      "csv_file": "warm_coolant_ramp__flow_state.csv",
+      "source_mat": "scenarios/signals_warm_coolant_ramp.mat",
+      "scenario": "warm_coolant_ramp",
+      "signal": "flow_state",
+      "rows": 20000,
+      "channels": 6,
+      "t_start": 0,
+      "t_end": 1199
+    },
+    {
+      "csv_file": "warm_coolant_ramp__control_state.csv",
+      "source_mat": "scenarios/signals_warm_coolant_ramp.mat",
+      "scenario": "warm_coolant_ramp",
+      "signal": "control_state",
+      "rows": 20000,
+      "channels": 6,
+      "t_start": 0,
+      "t_end": 1199
+    }
+  ],
+  "portable_files": {
+    "evaluation_result": "evaluation_result.json",
+    "evidence": "evidence.json",
+    "official_scenarios": "official_scenarios.json",
+    "public_spec": "public_spec.json",
+    "waveforms_dir": "waveforms"
+  }
+}

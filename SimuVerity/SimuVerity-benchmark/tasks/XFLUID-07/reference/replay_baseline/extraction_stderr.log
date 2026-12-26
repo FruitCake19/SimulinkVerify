@@ -1,0 +1,10 @@
+{错误使用 assert
+The official XFLUID-07 scenario contract is missing or changed.
+
+出错 f90_xfluid07_extract_reference_evidence (第 19 行)
+assert(string(official.task_id) == "F90-XFLUID-07" && ...
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+出错 run (第 51 行)
+    evidence = f90_xfluid07_extract_reference_evidence(referenceModel, temporaryOutput);
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+} 

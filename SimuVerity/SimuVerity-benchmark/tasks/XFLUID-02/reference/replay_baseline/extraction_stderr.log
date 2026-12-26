@@ -1,0 +1,44 @@
+错误使用 cd
+无法将当前文件夹更改为 '' (名称不存在或不是文件夹)。
+
+出错 shutdown_sm_pump_triplex (第 5 行)
+cd(fileparts(which('sm_pump_triplex_DOEdata_tocsv.m')));
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+出错 matlab.project.Project/close
+
+出错 run>localCloseReference (第 115 行)
+    if ~isempty(project), close(project); end
+                          ^^^^^^^^^^^^^^
+出错 run>@()localCloseReference() (第 46 行)
+    referenceCleanup = onCleanup(@() localCloseReference()); %#ok<NASGU>
+                                     ^^^^^^^^^^^^^^^^^^^^^
+出错 onCleanup/delete (第 29 行)
+            obj.task();
+            ^^^^^^^^^^
+出错 run (第 65 行)
+end
+   ^
+
+
+关闭工程时遇到问题: Triplex_Pump
+/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XFLUID-02-1mjol5wj/eval_out/refbas_a0080a6a04c849/s/Simscape-Triplex-Pump/Scripts_Data/shutdown_sm_pump_triplex.m
+错误使用 cd
+无法将当前文件夹更改为 '' (名称不存在或不是文件夹)。
+
+出错 shutdown_sm_pump_triplex (第 5 行)
+cd(fileparts(which('sm_pump_triplex_DOEdata_tocsv.m')));
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+出错 matlab.project.Project/close
+
+出错 run>localCloseReference (第 115 行)
+    if ~isempty(project), close(project); end
+                          ^^^^^^^^^^^^^^
+出错 run>@()localCloseReference() (第 46 行)
+    referenceCleanup = onCleanup(@() localCloseReference()); %#ok<NASGU>
+                                     ^^^^^^^^^^^^^^^^^^^^^
+出错 onCleanup/delete (第 29 行)
+            obj.task();
+            ^^^^^^^^^^
+出错 run (第 65 行)
+end
+   ^

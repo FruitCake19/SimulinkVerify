@@ -1,0 +1,14 @@
+{错误使用 assert
+Required file is missing:
+/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XMED-05-s_vrlstm/eval_out/refbas_752a6a1a3d0143/s/PACER.2.0/Lib/Libs.slx
+
+出错 f90_xmed05_extract_evidence_foundation>localFilePresence (第 606 行)
+assert(isfile(pathValue), "SimuVerity:FileMissing", "Required file is missing: %s", pathValue);
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+出错 f90_xmed05_extract_evidence_foundation (第 45 行)
+if isReference, libraryBindingBefore = localFilePresence(def.reference_library); end
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+出错 run (第 47 行)
+    evidence = feval('f90_xmed05_extract_evidence_foundation', referenceModel, temporaryOutput);
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+} 

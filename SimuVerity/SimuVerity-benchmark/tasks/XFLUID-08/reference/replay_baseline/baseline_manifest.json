@@ -1,0 +1,29 @@
+{
+  "schema": "simuverity.reference-replay-baseline.v1",
+  "task_id": "XFLUID-08",
+  "collection": "XFLUID",
+  "materialization": "local_importer",
+  "reference_model": "AircraftFuelSupplySystemWithThreeTanks.slx",
+  "exported_at": "2026-12-25T07:20:37.380112Z",
+  "elapsed_seconds": 323.98,
+  "status": "SCORED",
+  "reference_G": true,
+  "reference_total": 97.46354510293378,
+  "reference_groups": {
+    "A": 1.0,
+    "Q": 1.0,
+    "M": 1.0,
+    "R": 1.0,
+    "D": 0.8425868843839783
+  },
+  "failure_reasons": [],
+  "waveform_csv_count": 0,
+  "waveforms": [],
+  "portable_files": {
+    "evaluation_result": "evaluation_result.json",
+    "evidence": "evidence.json",
+    "official_scenarios": "official_scenarios.json",
+    "public_spec": "public_spec.json",
+    "waveforms_dir": ""
+  }
+}

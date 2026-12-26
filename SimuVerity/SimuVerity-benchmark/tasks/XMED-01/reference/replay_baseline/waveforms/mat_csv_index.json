@@ -1,0 +1,242 @@
+[
+  {
+    "csv_file": "nominal__airway.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "nominal",
+    "signal": "airway",
+    "rows": 6001,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 12
+  },
+  {
+    "csv_file": "nominal__lung_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "nominal",
+    "signal": "lung_state",
+    "rows": 6001,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 12
+  },
+  {
+    "csv_file": "nominal__circuit_flow.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "nominal",
+    "signal": "circuit_flow",
+    "rows": 6001,
+    "channels": 2,
+    "t_start": 0,
+    "t_end": 12
+  },
+  {
+    "csv_file": "nominal__actuator.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "nominal",
+    "signal": "actuator",
+    "rows": 6001,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 12
+  },
+  {
+    "csv_file": "leak_probe__airway.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "leak_probe",
+    "signal": "airway",
+    "rows": 6001,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 12
+  },
+  {
+    "csv_file": "leak_probe__lung_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "leak_probe",
+    "signal": "lung_state",
+    "rows": 6001,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 12
+  },
+  {
+    "csv_file": "leak_probe__circuit_flow.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "leak_probe",
+    "signal": "circuit_flow",
+    "rows": 6001,
+    "channels": 2,
+    "t_start": 0,
+    "t_end": 12
+  },
+  {
+    "csv_file": "leak_probe__actuator.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "leak_probe",
+    "signal": "actuator",
+    "rows": 6001,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 12
+  },
+  {
+    "csv_file": "stiff_obstructed__airway.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "stiff_obstructed",
+    "signal": "airway",
+    "rows": 6001,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 12
+  },
+  {
+    "csv_file": "stiff_obstructed__lung_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "stiff_obstructed",
+    "signal": "lung_state",
+    "rows": 6001,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 12
+  },
+  {
+    "csv_file": "stiff_obstructed__circuit_flow.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "stiff_obstructed",
+    "signal": "circuit_flow",
+    "rows": 6001,
+    "channels": 2,
+    "t_start": 0,
+    "t_end": 12
+  },
+  {
+    "csv_file": "stiff_obstructed__actuator.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "stiff_obstructed",
+    "signal": "actuator",
+    "rows": 6001,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 12
+  },
+  {
+    "csv_file": "compliant_leaky__airway.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "compliant_leaky",
+    "signal": "airway",
+    "rows": 6001,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 12
+  },
+  {
+    "csv_file": "compliant_leaky__lung_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "compliant_leaky",
+    "signal": "lung_state",
+    "rows": 6001,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 12
+  },
+  {
+    "csv_file": "compliant_leaky__circuit_flow.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "compliant_leaky",
+    "signal": "circuit_flow",
+    "rows": 6001,
+    "channels": 2,
+    "t_start": 0,
+    "t_end": 12
+  },
+  {
+    "csv_file": "compliant_leaky__actuator.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "compliant_leaky",
+    "signal": "actuator",
+    "rows": 6001,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 12
+  },
+  {
+    "csv_file": "joint_interior__airway.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "joint_interior",
+    "signal": "airway",
+    "rows": 6001,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 12
+  },
+  {
+    "csv_file": "joint_interior__lung_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "joint_interior",
+    "signal": "lung_state",
+    "rows": 6001,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 12
+  },
+  {
+    "csv_file": "joint_interior__circuit_flow.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "joint_interior",
+    "signal": "circuit_flow",
+    "rows": 6001,
+    "channels": 2,
+    "t_start": 0,
+    "t_end": 12
+  },
+  {
+    "csv_file": "joint_interior__actuator.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "joint_interior",
+    "signal": "actuator",
+    "rows": 6001,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 12
+  },
+  {
+    "csv_file": "low_compliance_high_leak__airway.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "low_compliance_high_leak",
+    "signal": "airway",
+    "rows": 6001,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 12
+  },
+  {
+    "csv_file": "low_compliance_high_leak__lung_state.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "low_compliance_high_leak",
+    "signal": "lung_state",
+    "rows": 6001,
+    "channels": 1,
+    "t_start": 0,
+    "t_end": 12
+  },
+  {
+    "csv_file": "low_compliance_high_leak__circuit_flow.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "low_compliance_high_leak",
+    "signal": "circuit_flow",
+    "rows": 6001,
+    "channels": 2,
+    "t_start": 0,
+    "t_end": 12
+  },
+  {
+    "csv_file": "low_compliance_high_leak__actuator.csv",
+    "source_mat": "waveforms.mat",
+    "scenario": "low_compliance_high_leak",
+    "signal": "actuator",
+    "rows": 6001,
+    "channels": 3,
+    "t_start": 0,
+    "t_end": 12
+  }
+]

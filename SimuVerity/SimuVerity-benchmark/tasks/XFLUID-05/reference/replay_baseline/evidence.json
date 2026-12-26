@@ -1,0 +1,898 @@
+{
+  "schema": "simuverity.f90-xfluid05-evidence.v1",
+  "task_id": "F90-XFLUID-05",
+  "generation_run_id": "refexp_b8499b57e0f746",
+  "model_path": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XFLUID-05-oda_cgck/eval_out/refbas_37b7523a421649/s/PistonPumpWithLoadSensingAndPressureLimitingControl.slx",
+  "source_file_presence_before": "present",
+  "reference_direct_golden": true,
+  "reference_substantive_modifications": 0,
+  "reference_runtime_changes": "in-memory exposure of three existing parameters, three signal taps and native Simscape logging only",
+  "extraction_only": true,
+  "contains_score_decisions": false,
+  "evidence_complete": true,
+  "load_pass": true,
+  "update_pass": true,
+  "compile_pass": true,
+  "nominal_smoke_pass": true,
+  "preflight": {
+    "schema": "simuverity.formal90.nonfailfast-preflight.v1",
+    "pass": true,
+    "issues": [],
+    "checks": [
+      {
+        "id": "source_identity",
+        "category": "path",
+        "passed": true,
+        "observed": "present",
+        "detail": ""
+      },
+      {
+        "id": "dependencies",
+        "category": "dependency",
+        "passed": true,
+        "observed": "present=3/3",
+        "detail": ""
+      },
+      {
+        "id": "workspace_contract",
+        "category": "workspace",
+        "passed": true,
+        "observed": "present=3/3;valid_names=3/3",
+        "detail": ""
+      },
+      {
+        "id": "locator_contract",
+        "category": "locator",
+        "passed": true,
+        "observed": "present=35/35",
+        "detail": ""
+      },
+      {
+        "id": "port_contract",
+        "category": "port",
+        "passed": true,
+        "observed": "signal_outputs=3/3;pump_conserving=4;control_conserving=4",
+        "detail": ""
+      },
+      {
+        "id": "model_update",
+        "category": "api",
+        "passed": true,
+        "observed": "update_pass=true",
+        "detail": ""
+      },
+      {
+        "id": "model_compile",
+        "category": "api",
+        "passed": true,
+        "observed": "compile_pass=true",
+        "detail": ""
+      },
+      {
+        "id": "compiled_dimensions",
+        "category": "compiled_dimension",
+        "passed": true,
+        "observed": "[1 1];[1 1];[1 1]",
+        "detail": ""
+      },
+      {
+        "id": "compiled_types",
+        "category": "compiled_type",
+        "passed": true,
+        "observed": "double,double,double",
+        "detail": ""
+      },
+      {
+        "id": "bus_contract",
+        "category": "bus",
+        "passed": true,
+        "observed": "double,double,double",
+        "detail": ""
+      },
+      {
+        "id": "logging_contract",
+        "category": "logging",
+        "passed": true,
+        "observed": "bound=3/3",
+        "detail": ""
+      },
+      {
+        "id": "runtime_path_contract",
+        "category": "path",
+        "passed": true,
+        "observed": "lengths=110,48,48,48",
+        "detail": ""
+      },
+      {
+        "id": "api_contract",
+        "category": "api",
+        "passed": true,
+        "observed": "formal90_nonfailfast_preflight,sim,jsonencode,timeseries,interp1,Simulink.fileGenControl",
+        "detail": ""
+      },
+      {
+        "id": "causal_path_contract",
+        "category": "locator",
+        "passed": true,
+        "observed": "core_path_qualified",
+        "detail": ""
+      }
+    ],
+    "checked_at": "2026-12-25T15:15:14+08:00"
+  },
+  "adapter_repair_count": 0,
+  "static_audit": {
+    "five_physical_pistons": true,
+    "booster_to_pump": true,
+    "pump_to_pipe": true,
+    "pipe_to_control": true,
+    "control_to_flow_sensor": true,
+    "flow_sensor_to_load": true,
+    "load_profile_drives_real_orifice": true,
+    "shaft_speed_drives_pump": true,
+    "flow_control_orifice_present": true,
+    "pilot_actuator_present": true,
+    "directional_valve_present": true,
+    "servo_yoke_actuator_present": true,
+    "pressure_limit_valve_present": true,
+    "pressure_limit_setting_25MPa": true,
+    "six_level_load_profile": true,
+    "core_path_qualified": true
+  },
+  "profile": {
+    "plant": "five evenly phased single-acting Isothermal Liquid piston cylinders connected through valve-plate orifices to a driven swash-plate pump",
+    "control": "pump outlet pressure differential mechanically pilots a three-way valve and servo cylinder that moves the swash-plate yoke; a relief branch limits pressure",
+    "causal_path": "0.5 MPa booster -> five-piston pump -> pipe -> pressure/flow control -> flow sensor -> six-stage load orifice -> reservoir",
+    "native_stop_time_s": 1.5,
+    "nominal_rated_flow_m3_s": 0.0011,
+    "nominal_maximum_pressure_Pa": 2.7E+7,
+    "official_coverage": [
+      "nominal six loads",
+      "lower shaft speed",
+      "capacity boundary",
+      "reduced flow demand",
+      "open load",
+      "restrictive pressure-limited load"
+    ]
+  },
+  "output_columns": {
+    "pump_service": [
+      "load_orifice_opening_m",
+      "delivered_flow_m3_s",
+      "pump_outlet_pressure_Pa"
+    ],
+    "control_state": [
+      "yoke_position_m",
+      "flow_control_differential_pressure_Pa",
+      "pilot_valve_spool_position_m"
+    ],
+    "piston_kinematics": [
+      "piston_1_displacement_m",
+      "piston_2_displacement_m",
+      "piston_3_displacement_m",
+      "piston_4_displacement_m",
+      "piston_5_displacement_m",
+      "piston_1_velocity_m_s",
+      "piston_2_velocity_m_s",
+      "piston_3_velocity_m_s",
+      "piston_4_velocity_m_s",
+      "piston_5_velocity_m_s"
+    ]
+  },
+  "scenarios": [
+    {
+      "id": "nominal_six_loads",
+      "class": "nominal_load_sensing_and_pressure_limit",
+      "requested_inputs": {
+        "PumpSpeed_rpm": 2500,
+        "FlowDemandScale": 1,
+        "LoadOpeningScale": 1
+      },
+      "simulation_pass": true,
+      "output_contract": {
+        "time_strictly_increasing": true,
+        "time_starts_at_zero": true,
+        "complete_interval": true,
+        "sample_count_sufficient": true,
+        "service_width_3": true,
+        "control_width_3": true,
+        "piston_width_10": true,
+        "all_finite": true
+      },
+      "metrics": {
+        "simulation_end_s": 1.5,
+        "steady_window_flow_m3_s": [
+          0.0010902803948928648,
+          0.0011071349993691268,
+          0.0011115023311590664,
+          0.00043636597921786248,
+          0.0010732800915654222
+        ],
+        "steady_window_flow_ripple_fraction": [
+          0.019232807651841374,
+          0.0022101324767445875,
+          0.020932092398858456,
+          0.002628910334775907,
+          0.045172578118053676
+        ],
+        "steady_window_pressure_Pa": [
+          8.3578557588997E+6,
+          5.4322435679615E+6,
+          2.0633783427577853E+7,
+          2.7233780770409476E+7,
+          1.1593475718464753E+7
+        ],
+        "steady_window_flow_control_delta_pressure_Pa": [
+          2.0105469504980769E+6,
+          2.0673570443454953E+6,
+          2.1102067629294926E+6,
+          447945.16778906045,
+          1.9568766256308064E+6
+        ],
+        "steady_window_yoke_position_m": [
+          0.016368336216191472,
+          0.016355551547740904,
+          0.017180141841765795,
+          0.0064344089112868819,
+          0.016458174518531474
+        ],
+        "maximum_outlet_pressure_Pa": 2.9202155409352392E+7,
+        "minimum_outlet_pressure_Pa": 101325,
+        "maximum_abs_flow_m3_s": 0.0012693714658971907,
+        "maximum_flow_ripple_fraction": 0.045172578118053676,
+        "mean_load_sensing_delta_pressure_Pa": 2.0362468458509678E+6,
+        "pressure_limited_flow_m3_s": 0.00043636597921786248,
+        "nonlimited_mean_flow_m3_s": 0.00109554945424662,
+        "pressure_limit_flow_reduction_fraction": 0.60169212122154758,
+        "yoke_position_range_m": 0.019653421088998653,
+        "pilot_spool_range_m": 0.005,
+        "minimum_piston_amplitude_m": 0.017692997214690746,
+        "maximum_piston_amplitude_m": 0.017798555595060633,
+        "piston_phase_gap_rmse_deg": 0.72486535890635972,
+        "maximum_piston_speed_m_s": 4.6207976255442853,
+        "maximum_load_transition_settling_s": 0.064000000000000057,
+        "mean_load_transition_settling_s": 0.023400000000000011,
+        "load_opening_summary": 5.9223354670896977E+7,
+        "service_summary": 1.0668126781790872E+15,
+        "control_summary": 1.2348466215214769E+14,
+        "piston_summary": 7.1018403244885191E+7,
+        "native_paths": {
+          "pressure_A": "Pressure_Flow_Control_Unit.Flow_Control_Orifice.A.p",
+          "pressure_B": "Pressure_Flow_Control_Unit.Flow_Control_Orifice.B.p",
+          "pilot_spool": "Pressure_Flow_Control_Unit.x3_Way_Directional_Valve.S",
+          "pistons": [
+            "Axial_Piston_Pump.Piston_1.Piston_Cylinder.hard_stop.x",
+            "Axial_Piston_Pump.Piston_2.Piston_Cylinder.hard_stop.x",
+            "Axial_Piston_Pump.Piston_3.Piston_Cylinder.hard_stop.x",
+            "Axial_Piston_Pump.Piston_4.Piston_Cylinder.hard_stop.x",
+            "Axial_Piston_Pump.Piston_5.Piston_Cylinder.hard_stop.x"
+          ]
+        },
+        "requested_scenario_id": "nominal_six_loads",
+        "applied_inputs": {
+          "PumpSpeed_rpm": 2500,
+          "FlowDemandScale": 1,
+          "LoadOpeningScale": 1,
+          "flow_control_orifice_opening_m": 0.00265,
+          "load_opening_profile_m": [
+            0.002,
+            0.002,
+            0.005,
+            0.005,
+            0.007,
+            0.007,
+            0.003,
+            0.003,
+            0.001,
+            0.001,
+            0.004,
+            0.004,
+            0.002
+          ]
+        }
+      },
+      "raw_log_path": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/tp497eeee0_c943_4e97_b74b_e7e5de6131df/raw_nominal_six_loads.mat",
+      "valid": true,
+      "wall_seconds": 17.479993833333332,
+      "error": {}
+    },
+    {
+      "id": "low_speed",
+      "class": "lower_speed_boundary",
+      "requested_inputs": {
+        "PumpSpeed_rpm": 2200,
+        "FlowDemandScale": 0.9,
+        "LoadOpeningScale": 1
+      },
+      "simulation_pass": true,
+      "output_contract": {
+        "time_strictly_increasing": true,
+        "time_starts_at_zero": true,
+        "complete_interval": true,
+        "sample_count_sufficient": true,
+        "service_width_3": true,
+        "control_width_3": true,
+        "piston_width_10": true,
+        "all_finite": true
+      },
+      "metrics": {
+        "simulation_end_s": 1.5,
+        "steady_window_flow_m3_s": [
+          0.00098286008410429135,
+          0.000995498889269297,
+          0.0010010513521064093,
+          0.00043557144091417675,
+          0.00095082663730438493
+        ],
+        "steady_window_flow_ripple_fraction": [
+          0.014854643306228706,
+          0.0022689784527905122,
+          0.018358436925232108,
+          0.0028254802458702872,
+          0.056280905597033394
+        ],
+        "steady_window_pressure_Pa": [
+          7.1883453561505852E+6,
+          4.8047076724732723E+6,
+          1.7090572897770204E+7,
+          2.7233067700750336E+7,
+          9.4739806523990631E+6
+        ],
+        "steady_window_flow_control_delta_pressure_Pa": [
+          2.0191784287280759E+6,
+          2.0668279791799707E+6,
+          2.1113979555769265E+6,
+          547473.1263343048,
+          1.8991244160220961E+6
+        ],
+        "steady_window_yoke_position_m": [
+          0.01683851317098629,
+          0.016822568113071003,
+          0.01762921761478272,
+          0.00784827989273511,
+          0.016585451605841503
+        ],
+        "maximum_outlet_pressure_Pa": 2.9930155505657677E+7,
+        "minimum_outlet_pressure_Pa": 101325,
+        "maximum_abs_flow_m3_s": 0.0010457015826500209,
+        "maximum_flow_ripple_fraction": 0.056280905597033394,
+        "mean_load_sensing_delta_pressure_Pa": 2.0241321948767672E+6,
+        "pressure_limited_flow_m3_s": 0.00043557144091417675,
+        "nonlimited_mean_flow_m3_s": 0.00098255924069609569,
+        "pressure_limit_flow_reduction_fraction": 0.55669701848654385,
+        "yoke_position_range_m": 0.021119380006060853,
+        "pilot_spool_range_m": 0.005,
+        "minimum_piston_amplitude_m": 0.017761877368659404,
+        "maximum_piston_amplitude_m": 0.017821835258695157,
+        "piston_phase_gap_rmse_deg": 0.81802563420310093,
+        "maximum_piston_speed_m_s": 4.3126091100577248,
+        "maximum_load_transition_settling_s": 0.074000000000000066,
+        "mean_load_transition_settling_s": 0.023200000000000009,
+        "load_opening_summary": 5.92233546609069E+7,
+        "service_summary": 9.31874882667278E+14,
+        "control_summary": 1.2344420222532673E+14,
+        "piston_summary": 7.0593822227248162E+7,
+        "native_paths": {
+          "pressure_A": "Pressure_Flow_Control_Unit.Flow_Control_Orifice.A.p",
+          "pressure_B": "Pressure_Flow_Control_Unit.Flow_Control_Orifice.B.p",
+          "pilot_spool": "Pressure_Flow_Control_Unit.x3_Way_Directional_Valve.S",
+          "pistons": [
+            "Axial_Piston_Pump.Piston_1.Piston_Cylinder.hard_stop.x",
+            "Axial_Piston_Pump.Piston_2.Piston_Cylinder.hard_stop.x",
+            "Axial_Piston_Pump.Piston_3.Piston_Cylinder.hard_stop.x",
+            "Axial_Piston_Pump.Piston_4.Piston_Cylinder.hard_stop.x",
+            "Axial_Piston_Pump.Piston_5.Piston_Cylinder.hard_stop.x"
+          ]
+        },
+        "requested_scenario_id": "low_speed",
+        "applied_inputs": {
+          "PumpSpeed_rpm": 2200,
+          "FlowDemandScale": 0.9,
+          "LoadOpeningScale": 1,
+          "flow_control_orifice_opening_m": 0.002385,
+          "load_opening_profile_m": [
+            0.002,
+            0.002,
+            0.005,
+            0.005,
+            0.007,
+            0.007,
+            0.003,
+            0.003,
+            0.001,
+            0.001,
+            0.004,
+            0.004,
+            0.002
+          ]
+        }
+      },
+      "raw_log_path": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/tp497eeee0_c943_4e97_b74b_e7e5de6131df/raw_low_speed.mat",
+      "valid": true,
+      "wall_seconds": 19.811227666666667,
+      "error": {}
+    },
+    {
+      "id": "low_speed_rated_demand",
+      "class": "capacity_boundary",
+      "requested_inputs": {
+        "PumpSpeed_rpm": 2200,
+        "FlowDemandScale": 1,
+        "LoadOpeningScale": 1
+      },
+      "simulation_pass": true,
+      "output_contract": {
+        "time_strictly_increasing": true,
+        "time_starts_at_zero": true,
+        "complete_interval": true,
+        "sample_count_sufficient": true,
+        "service_width_3": true,
+        "control_width_3": true,
+        "piston_width_10": true,
+        "all_finite": true
+      },
+      "metrics": {
+        "simulation_end_s": 1.5,
+        "steady_window_flow_m3_s": [
+          0.0010897934278815483,
+          0.0011066677759668621,
+          0.0011139915807057447,
+          0.00043630699692505278,
+          0.0010534394732279032
+        ],
+        "steady_window_flow_ripple_fraction": [
+          0.017276929549228603,
+          0.0023641781999043537,
+          0.020670313477318621,
+          0.0029518013263547609,
+          0.058877466645421865
+        ],
+        "steady_window_pressure_Pa": [
+          8.3498284818540821E+6,
+          5.4277345871028947E+6,
+          2.0727611721674237E+7,
+          2.7225966486217391E+7,
+          1.1184522893631447E+7
+        ],
+        "steady_window_flow_control_delta_pressure_Pa": [
+          2.0085984791662036E+6,
+          2.0656107266948505E+6,
+          2.1197797435441264E+6,
+          447526.0731382072,
+          1.8874607091760037E+6
+        ],
+        "steady_window_yoke_position_m": [
+          0.019233607281211616,
+          0.019242177835522029,
+          0.020210761161399027,
+          0.0079195274300998021,
+          0.018968973181071352
+        ],
+        "maximum_outlet_pressure_Pa": 2.934479751295625E+7,
+        "minimum_outlet_pressure_Pa": 101325,
+        "maximum_abs_flow_m3_s": 0.0011632488732469229,
+        "maximum_flow_ripple_fraction": 0.058877466645421865,
+        "mean_load_sensing_delta_pressure_Pa": 2.0203624146452961E+6,
+        "pressure_limited_flow_m3_s": 0.00043630699692505278,
+        "nonlimited_mean_flow_m3_s": 0.0010909730644455148,
+        "pressure_limit_flow_reduction_fraction": 0.60007537202872641,
+        "yoke_position_range_m": 0.022697271846134209,
+        "pilot_spool_range_m": 0.005,
+        "minimum_piston_amplitude_m": 0.019901219649040403,
+        "maximum_piston_amplitude_m": 0.019962345988110183,
+        "piston_phase_gap_rmse_deg": 0.8165091294463378,
+        "maximum_piston_speed_m_s": 4.5766908062709017,
+        "maximum_load_transition_settling_s": 0.075999999999999845,
+        "mean_load_transition_settling_s": 0.024999999999999967,
+        "load_opening_summary": 5.9223354678634673E+7,
+        "service_summary": 1.0189688330421628E+15,
+        "control_summary": 1.1950622729906623E+14,
+        "piston_summary": 7.0595363460850924E+7,
+        "native_paths": {
+          "pressure_A": "Pressure_Flow_Control_Unit.Flow_Control_Orifice.A.p",
+          "pressure_B": "Pressure_Flow_Control_Unit.Flow_Control_Orifice.B.p",
+          "pilot_spool": "Pressure_Flow_Control_Unit.x3_Way_Directional_Valve.S",
+          "pistons": [
+            "Axial_Piston_Pump.Piston_1.Piston_Cylinder.hard_stop.x",
+            "Axial_Piston_Pump.Piston_2.Piston_Cylinder.hard_stop.x",
+            "Axial_Piston_Pump.Piston_3.Piston_Cylinder.hard_stop.x",
+            "Axial_Piston_Pump.Piston_4.Piston_Cylinder.hard_stop.x",
+            "Axial_Piston_Pump.Piston_5.Piston_Cylinder.hard_stop.x"
+          ]
+        },
+        "requested_scenario_id": "low_speed_rated_demand",
+        "applied_inputs": {
+          "PumpSpeed_rpm": 2200,
+          "FlowDemandScale": 1,
+          "LoadOpeningScale": 1,
+          "flow_control_orifice_opening_m": 0.00265,
+          "load_opening_profile_m": [
+            0.002,
+            0.002,
+            0.005,
+            0.005,
+            0.007,
+            0.007,
+            0.003,
+            0.003,
+            0.001,
+            0.001,
+            0.004,
+            0.004,
+            0.002
+          ]
+        }
+      },
+      "raw_log_path": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/tp497eeee0_c943_4e97_b74b_e7e5de6131df/raw_low_speed_rated_demand.mat",
+      "valid": true,
+      "wall_seconds": 20.200667791666667,
+      "error": {}
+    },
+    {
+      "id": "reduced_flow_demand",
+      "class": "flow_setpoint_boundary",
+      "requested_inputs": {
+        "PumpSpeed_rpm": 2500,
+        "FlowDemandScale": 0.9,
+        "LoadOpeningScale": 1
+      },
+      "simulation_pass": true,
+      "output_contract": {
+        "time_strictly_increasing": true,
+        "time_starts_at_zero": true,
+        "complete_interval": true,
+        "sample_count_sufficient": true,
+        "service_width_3": true,
+        "control_width_3": true,
+        "piston_width_10": true,
+        "all_finite": true
+      },
+      "metrics": {
+        "simulation_end_s": 1.5,
+        "steady_window_flow_m3_s": [
+          0.0009809680446040104,
+          0.00099589475831958051,
+          0.000999034295254768,
+          0.00043557473568583114,
+          0.000964375214594832
+        ],
+        "steady_window_flow_ripple_fraction": [
+          0.019246710437053536,
+          0.0021072671661559327,
+          0.018229565809245937,
+          0.0021288253479612726,
+          0.046704671535968051
+        ],
+        "steady_window_pressure_Pa": [
+          7.1620166521517243E+6,
+          4.8084548995039286E+6,
+          1.7020912513577215E+7,
+          2.7233458548992928E+7,
+          9.73551939001935E+6
+        ],
+        "steady_window_flow_control_delta_pressure_Pa": [
+          2.0116899128814489E+6,
+          2.0684728919787856E+6,
+          2.1027919374369145E+6,
+          547554.9355238846,
+          1.9519760944590212E+6
+        ],
+        "steady_window_yoke_position_m": [
+          0.014220368166474829,
+          0.014223047764280301,
+          0.014912733222376592,
+          0.006357418857875859,
+          0.014254703781696389
+        ],
+        "maximum_outlet_pressure_Pa": 2.9744295825907782E+7,
+        "minimum_outlet_pressure_Pa": 101325,
+        "maximum_abs_flow_m3_s": 0.0012117001820659149,
+        "maximum_flow_ripple_fraction": 0.046704671535968051,
+        "mean_load_sensing_delta_pressure_Pa": 2.0337327091890424E+6,
+        "pressure_limited_flow_m3_s": 0.00043557473568583114,
+        "nonlimited_mean_flow_m3_s": 0.00098506807819329772,
+        "pressure_limit_flow_reduction_fraction": 0.55782270755873653,
+        "yoke_position_range_m": 0.018331429542262311,
+        "pilot_spool_range_m": 0.005,
+        "minimum_piston_amplitude_m": 0.015775413643038923,
+        "maximum_piston_amplitude_m": 0.015881763773711678,
+        "piston_phase_gap_rmse_deg": 0.72663084210395379,
+        "maximum_piston_speed_m_s": 4.3660598481837214,
+        "maximum_load_transition_settling_s": 0.064000000000000057,
+        "mean_load_transition_settling_s": 0.02360000000000001,
+        "load_opening_summary": 5.9223354678155705E+7,
+        "service_summary": 9.7541404869100525E+14,
+        "control_summary": 1.2725095925310491E+14,
+        "piston_summary": 7.097980534343195E+7,
+        "native_paths": {
+          "pressure_A": "Pressure_Flow_Control_Unit.Flow_Control_Orifice.A.p",
+          "pressure_B": "Pressure_Flow_Control_Unit.Flow_Control_Orifice.B.p",
+          "pilot_spool": "Pressure_Flow_Control_Unit.x3_Way_Directional_Valve.S",
+          "pistons": [
+            "Axial_Piston_Pump.Piston_1.Piston_Cylinder.hard_stop.x",
+            "Axial_Piston_Pump.Piston_2.Piston_Cylinder.hard_stop.x",
+            "Axial_Piston_Pump.Piston_3.Piston_Cylinder.hard_stop.x",
+            "Axial_Piston_Pump.Piston_4.Piston_Cylinder.hard_stop.x",
+            "Axial_Piston_Pump.Piston_5.Piston_Cylinder.hard_stop.x"
+          ]
+        },
+        "requested_scenario_id": "reduced_flow_demand",
+        "applied_inputs": {
+          "PumpSpeed_rpm": 2500,
+          "FlowDemandScale": 0.9,
+          "LoadOpeningScale": 1,
+          "flow_control_orifice_opening_m": 0.002385,
+          "load_opening_profile_m": [
+            0.002,
+            0.002,
+            0.005,
+            0.005,
+            0.007,
+            0.007,
+            0.003,
+            0.003,
+            0.001,
+            0.001,
+            0.004,
+            0.004,
+            0.002
+          ]
+        }
+      },
+      "raw_log_path": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/tp497eeee0_c943_4e97_b74b_e7e5de6131df/raw_reduced_flow_demand.mat",
+      "valid": true,
+      "wall_seconds": 21.163108791666666,
+      "error": {}
+    },
+    {
+      "id": "open_load",
+      "class": "lower_pressure_load_boundary",
+      "requested_inputs": {
+        "PumpSpeed_rpm": 2500,
+        "FlowDemandScale": 1,
+        "LoadOpeningScale": 1.15
+      },
+      "simulation_pass": true,
+      "output_contract": {
+        "time_strictly_increasing": true,
+        "time_starts_at_zero": true,
+        "complete_interval": true,
+        "sample_count_sufficient": true,
+        "service_width_3": true,
+        "control_width_3": true,
+        "piston_width_10": true,
+        "all_finite": true
+      },
+      "metrics": {
+        "simulation_end_s": 1.5,
+        "steady_window_flow_m3_s": [
+          0.0010949633782562675,
+          0.0011075836742311732,
+          0.0011112256681538131,
+          0.00050245624174443792,
+          0.0010664075829637909
+        ],
+        "steady_window_flow_ripple_fraction": [
+          0.012745218134502526,
+          0.0021834767103198634,
+          0.013964919524869964,
+          0.0027776509692579035,
+          0.046899520292239039
+        ],
+        "steady_window_pressure_Pa": [
+          6.8739564885463621E+6,
+          4.6339679412850356E+6,
+          1.6014436489304028E+7,
+          2.7238320184196271E+7,
+          9.11616386484855E+6
+        ],
+        "steady_window_flow_control_delta_pressure_Pa": [
+          2.0249604031728373E+6,
+          2.0676569882946147E+6,
+          2.1008411411214722E+6,
+          566271.02953627415,
+          1.9283959709071128E+6
+        ],
+        "steady_window_yoke_position_m": [
+          0.016298240280059509,
+          0.016295590267954411,
+          0.01700508093895128,
+          0.0076322425218950472,
+          0.016114387066795868
+        ],
+        "maximum_outlet_pressure_Pa": 2.9954211504713364E+7,
+        "minimum_outlet_pressure_Pa": 101325,
+        "maximum_abs_flow_m3_s": 0.0011572000927621063,
+        "maximum_flow_ripple_fraction": 0.046899520292239039,
+        "mean_load_sensing_delta_pressure_Pa": 2.0304636258740092E+6,
+        "pressure_limited_flow_m3_s": 0.00050245624174443792,
+        "nonlimited_mean_flow_m3_s": 0.0010950450759012612,
+        "pressure_limit_flow_reduction_fraction": 0.54115474074809344,
+        "yoke_position_range_m": 0.020390684801819089,
+        "pilot_spool_range_m": 0.005,
+        "minimum_piston_amplitude_m": 0.017043884046913524,
+        "maximum_piston_amplitude_m": 0.017155051181366295,
+        "piston_phase_gap_rmse_deg": 0.72832819084730371,
+        "maximum_piston_speed_m_s": 4.7220440256858431,
+        "maximum_load_transition_settling_s": 0.066999999999999948,
+        "mean_load_transition_settling_s": 0.020199999999999996,
+        "load_opening_summary": 5.92682687629488E+7,
+        "service_summary": 9.0919667372573175E+14,
+        "control_summary": 1.247468650029733E+14,
+        "piston_summary": 7.09756927436215E+7,
+        "native_paths": {
+          "pressure_A": "Pressure_Flow_Control_Unit.Flow_Control_Orifice.A.p",
+          "pressure_B": "Pressure_Flow_Control_Unit.Flow_Control_Orifice.B.p",
+          "pilot_spool": "Pressure_Flow_Control_Unit.x3_Way_Directional_Valve.S",
+          "pistons": [
+            "Axial_Piston_Pump.Piston_1.Piston_Cylinder.hard_stop.x",
+            "Axial_Piston_Pump.Piston_2.Piston_Cylinder.hard_stop.x",
+            "Axial_Piston_Pump.Piston_3.Piston_Cylinder.hard_stop.x",
+            "Axial_Piston_Pump.Piston_4.Piston_Cylinder.hard_stop.x",
+            "Axial_Piston_Pump.Piston_5.Piston_Cylinder.hard_stop.x"
+          ]
+        },
+        "requested_scenario_id": "open_load",
+        "applied_inputs": {
+          "PumpSpeed_rpm": 2500,
+          "FlowDemandScale": 1,
+          "LoadOpeningScale": 1.15,
+          "flow_control_orifice_opening_m": 0.00265,
+          "load_opening_profile_m": [
+            0.0023,
+            0.0023,
+            0.00575,
+            0.00575,
+            0.00805,
+            0.00805,
+            0.00345,
+            0.00345,
+            0.00115,
+            0.00115,
+            0.0046,
+            0.0046,
+            0.0023
+          ]
+        }
+      },
+      "raw_log_path": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/tp497eeee0_c943_4e97_b74b_e7e5de6131df/raw_open_load.mat",
+      "valid": true,
+      "wall_seconds": 20.802806875,
+      "error": {}
+    },
+    {
+      "id": "restrictive_load",
+      "class": "pressure_limiting_boundary",
+      "requested_inputs": {
+        "PumpSpeed_rpm": 2500,
+        "FlowDemandScale": 1,
+        "LoadOpeningScale": 0.85
+      },
+      "simulation_pass": true,
+      "output_contract": {
+        "time_strictly_increasing": true,
+        "time_starts_at_zero": true,
+        "complete_interval": true,
+        "sample_count_sufficient": true,
+        "service_width_3": true,
+        "control_width_3": true,
+        "piston_width_10": true,
+        "all_finite": true
+      },
+      "metrics": {
+        "simulation_end_s": 1.5,
+        "steady_window_flow_m3_s": [
+          0.0010903447288987808,
+          0.0011064794704081047,
+          0.0010902143074929115,
+          0.00036996067484533138,
+          0.0010775134666124156
+        ],
+        "steady_window_flow_ripple_fraction": [
+          0.022831658060527473,
+          0.0023597609871709715,
+          0.0048644343838711137,
+          0.0024646416764710446,
+          0.046754882357801938
+        ],
+        "steady_window_pressure_Pa": [
+          1.0804591910836078E+7,
+          6.6927143210050222E+6,
+          2.6929816316405021E+7,
+          2.7236928539081685E+7,
+          1.5476015162390597E+7
+        ],
+        "steady_window_flow_control_delta_pressure_Pa": [
+          2.0150558254991062E+6,
+          2.0670426614620639E+6,
+          2.048289393913398E+6,
+          342657.6476768608,
+          1.9787914849587476E+6
+        ],
+        "steady_window_yoke_position_m": [
+          0.016591994625315319,
+          0.016445371900701614,
+          0.017378988884696994,
+          0.0052110245359487488,
+          0.016872703581983176
+        ],
+        "maximum_outlet_pressure_Pa": 2.851979491454833E+7,
+        "minimum_outlet_pressure_Pa": 101325,
+        "maximum_abs_flow_m3_s": 0.0011421934515838583,
+        "maximum_flow_ripple_fraction": 0.046754882357801938,
+        "mean_load_sensing_delta_pressure_Pa": 2.027294841458329E+6,
+        "pressure_limited_flow_m3_s": 0.00036996067484533138,
+        "nonlimited_mean_flow_m3_s": 0.0010911379933530531,
+        "pressure_limit_flow_reduction_fraction": 0.66094052530565173,
+        "yoke_position_range_m": 0.0209990976062302,
+        "pilot_spool_range_m": 0.0041654589179909154,
+        "minimum_piston_amplitude_m": 0.018366536120893871,
+        "maximum_piston_amplitude_m": 0.018608595554354311,
+        "piston_phase_gap_rmse_deg": 0.72555074654576057,
+        "maximum_piston_speed_m_s": 4.8678385193682345,
+        "maximum_load_transition_settling_s": 0.062999999999999945,
+        "mean_load_transition_settling_s": 0.025399999999999989,
+        "load_opening_summary": 5.9178440556827962E+7,
+        "service_summary": 1.271488216155718E+15,
+        "control_summary": 1.1952909485642411E+14,
+        "piston_summary": 7.10591435983147E+7,
+        "native_paths": {
+          "pressure_A": "Pressure_Flow_Control_Unit.Flow_Control_Orifice.A.p",
+          "pressure_B": "Pressure_Flow_Control_Unit.Flow_Control_Orifice.B.p",
+          "pilot_spool": "Pressure_Flow_Control_Unit.x3_Way_Directional_Valve.S",
+          "pistons": [
+            "Axial_Piston_Pump.Piston_1.Piston_Cylinder.hard_stop.x",
+            "Axial_Piston_Pump.Piston_2.Piston_Cylinder.hard_stop.x",
+            "Axial_Piston_Pump.Piston_3.Piston_Cylinder.hard_stop.x",
+            "Axial_Piston_Pump.Piston_4.Piston_Cylinder.hard_stop.x",
+            "Axial_Piston_Pump.Piston_5.Piston_Cylinder.hard_stop.x"
+          ]
+        },
+        "requested_scenario_id": "restrictive_load",
+        "applied_inputs": {
+          "PumpSpeed_rpm": 2500,
+          "FlowDemandScale": 1,
+          "LoadOpeningScale": 0.85,
+          "flow_control_orifice_opening_m": 0.00265,
+          "load_opening_profile_m": [
+            0.0017,
+            0.0017,
+            0.00425,
+            0.00425,
+            0.00595,
+            0.00595,
+            0.0025499999999999997,
+            0.0025499999999999997,
+            0.00085,
+            0.00085,
+            0.0034,
+            0.0034,
+            0.0017
+          ]
+        }
+      },
+      "raw_log_path": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/tp497eeee0_c943_4e97_b74b_e7e5de6131df/raw_restrictive_load.mat",
+      "valid": true,
+      "wall_seconds": 19.4922675,
+      "error": {}
+    }
+  ],
+  "errors": [],
+  "started_at": "2026-12-25T15:14:40+08:00",
+  "evidence_complete_at": "2026-12-25T15:17:19+08:00",
+  "source_file_presence_after": "present",
+  "reference_binding_preserved": true,
+  "model_closed_without_save": true,
+  "finished_at": "2026-12-25T15:17:19+08:00",
+  "runtime": {
+    "matlab_release": "2025b",
+    "generation_run_id": "refexp_b8499b57e0f746",
+    "matlab_prefdir": "/Users/ljh/.svr/sv-score-refbas_37b7523a421649/p",
+    "appdata": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XFLUID-05-oda_cgck/eval_out/refbas_37b7523a421649/a",
+    "temp": "/Users/ljh/.svr/sv-score-refbas_37b7523a421649/t",
+    "cache": "/Users/ljh/.svr/sv-score-refbas_37b7523a421649/x",
+    "codegen": "/Users/ljh/.svr/sv-score-refbas_37b7523a421649/g",
+    "mcp_port": "",
+    "adapter_execution_rule": "nonfailfast_preflight_then_smoke_then_atomic_scenarios"
+  }
+}

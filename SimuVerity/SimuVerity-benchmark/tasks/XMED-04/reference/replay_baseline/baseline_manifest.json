@@ -1,0 +1,31 @@
+{
+  "schema": "simuverity.reference-replay-baseline.v1",
+  "task_id": "XMED-04",
+  "collection": "XMED",
+  "materialization": "bundled",
+  "reference_model": "artificialPancreasWithFISTreeControl.slx",
+  "exported_at": "2026-12-25T06:22:20.047549Z",
+  "elapsed_seconds": 252.86,
+  "status": "SCORED",
+  "reference_G": false,
+  "reference_total": 0.0,
+  "reference_groups": {
+    "A": 0.0,
+    "Q": 0.0,
+    "M": 0.0,
+    "R": 0.0,
+    "D": 0.0
+  },
+  "failure_reasons": [
+    "connected physiological feedback path not qualified"
+  ],
+  "waveform_csv_count": 0,
+  "waveforms": [],
+  "portable_files": {
+    "evaluation_result": "evaluation_result.json",
+    "evidence": "evidence.json",
+    "official_scenarios": "official_scenarios.json",
+    "public_spec": "public_spec.json",
+    "waveforms_dir": ""
+  }
+}

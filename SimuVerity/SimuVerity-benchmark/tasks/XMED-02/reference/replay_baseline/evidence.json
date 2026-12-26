@@ -1,0 +1,793 @@
+{
+  "schema": "simuverity.formal90-evidence-input.v1",
+  "formal_task_id": "F90-XMED-02",
+  "model_file": "F90_XMED_02.slx",
+  "extractor_file": "f90_xmed02_extract_reference_evidence.m",
+  "measurement_dependency_file": "f90_xmed02_measurement.m",
+  "generated_at": "2026-12-25T06:19:31Z",
+  "matlab_release": "2025b",
+  "platform_valid": true,
+  "group_weights": {
+    "A": 0.15,
+    "Q": 0.1,
+    "M": 0.3,
+    "R": 0.2,
+    "D": 0.25
+  },
+  "facts": {
+    "platform_valid": true,
+    "score_inputs_valid": true,
+    "diagnostics_valid": true,
+    "gate_reasons": [],
+    "structure_policy_id": "formal90-xmed02-connected-circulation",
+    "static_audit": {
+      "schema": "simuverity.formal90-xmed02-static-audit.v1",
+      "task_id": "F90-XMED-02",
+      "model": "F90_XMED_02",
+      "valid": true,
+      "counts": {
+        "resistive": 14,
+        "compliance": 6,
+        "inertance": 4,
+        "valve": 5,
+        "pressure_sensor": 8,
+        "flow_sensor": 9,
+        "controlled_flow_actuator": 3
+      },
+      "source_count_structure_ok": true,
+      "components": {
+        "circulation_structure": 1,
+        "physical_measurements": 1,
+        "real_pump_actuator": 1,
+        "pressure_feedback_to_pump": 1,
+        "public_interface": 1,
+        "pressure_output_provenance": 1,
+        "flow_output_provenance": 1,
+        "command_feedback_provenance": 1
+      },
+      "score": 1,
+      "core_mechanism_ok": true,
+      "circulation_graph": {
+        "schema": "simuverity.f90-xmed02-circulation-graph.v1",
+        "graph_valid": true,
+        "identity_valid": true,
+        "conserving_port_graph_valid": true,
+        "transport_edges": [
+          {
+            "id": "e1",
+            "owner": "F90_XMED_02/F90_PulmonaryArterialFlowSensor",
+            "net_a": "net_169",
+            "net_b": "net_168",
+            "roles": [
+              "flow_sensor"
+            ]
+          },
+          {
+            "id": "e2",
+            "owner": "F90_XMED_02/F90_SystemicArterialFlowSensor",
+            "net_a": "net_171",
+            "net_b": "net_170",
+            "roles": [
+              "flow_sensor"
+            ]
+          },
+          {
+            "id": "e3",
+            "owner": "F90_XMED_02/I1",
+            "net_a": "net_170",
+            "net_b": "net_204",
+            "roles": [
+              "inertance"
+            ]
+          },
+          {
+            "id": "e4",
+            "owner": "F90_XMED_02/L2",
+            "net_a": "net_248",
+            "net_b": "net_192",
+            "roles": [
+              "inertance"
+            ]
+          },
+          {
+            "id": "e5",
+            "owner": "F90_XMED_02/L3",
+            "net_a": "net_168",
+            "net_b": "net_243",
+            "roles": [
+              "inertance"
+            ]
+          },
+          {
+            "id": "e6",
+            "owner": "F90_XMED_02/L4",
+            "net_a": "net_235",
+            "net_b": "net_238",
+            "roles": [
+              "inertance"
+            ]
+          },
+          {
+            "id": "e7",
+            "owner": "F90_XMED_02/Oxygenator",
+            "net_a": "net_198",
+            "net_b": "net_187",
+            "roles": [
+              "resistive"
+            ]
+          },
+          {
+            "id": "e8",
+            "owner": "F90_XMED_02/Pump",
+            "net_a": "net_185",
+            "net_b": "net_198",
+            "roles": [
+              "resistive",
+              "flow_sensor",
+              "actuator"
+            ]
+          },
+          {
+            "id": "e9",
+            "owner": "F90_XMED_02/R1",
+            "net_a": "net_237",
+            "net_b": "net_182",
+            "roles": [
+              "resistive"
+            ]
+          },
+          {
+            "id": "e10",
+            "owner": "F90_XMED_02/R2",
+            "net_a": "net_182",
+            "net_b": "net_171",
+            "roles": [
+              "resistive"
+            ]
+          },
+          {
+            "id": "e11",
+            "owner": "F90_XMED_02/R4",
+            "net_a": "net_192",
+            "net_b": "net_241",
+            "roles": [
+              "resistive"
+            ]
+          },
+          {
+            "id": "e12",
+            "owner": "F90_XMED_02/R5",
+            "net_a": "net_236",
+            "net_b": "net_253",
+            "roles": [
+              "resistive"
+            ]
+          },
+          {
+            "id": "e13",
+            "owner": "F90_XMED_02/R6",
+            "net_a": "net_249",
+            "net_b": "net_169",
+            "roles": [
+              "resistive"
+            ]
+          },
+          {
+            "id": "e14",
+            "owner": "F90_XMED_02/R7",
+            "net_a": "net_243",
+            "net_b": "net_235",
+            "roles": [
+              "resistive"
+            ]
+          },
+          {
+            "id": "e15",
+            "owner": "F90_XMED_02/R8",
+            "net_a": "net_238",
+            "net_b": "net_234",
+            "roles": [
+              "resistive"
+            ]
+          },
+          {
+            "id": "e16",
+            "owner": "F90_XMED_02/RL",
+            "net_a": "net_227",
+            "net_b": "net_247",
+            "roles": [
+              "resistive"
+            ]
+          },
+          {
+            "id": "e17",
+            "owner": "F90_XMED_02/RR",
+            "net_a": "net_233",
+            "net_b": "net_223",
+            "roles": [
+              "resistive"
+            ]
+          },
+          {
+            "id": "e18",
+            "owner": "F90_XMED_02/Resistor",
+            "net_a": "net_187",
+            "net_b": "net_189",
+            "roles": [
+              "resistive"
+            ]
+          },
+          {
+            "id": "e19",
+            "owner": "F90_XMED_02/Subsystem",
+            "net_a": "net_234",
+            "net_b": "net_252",
+            "roles": [
+              "flow_sensor"
+            ]
+          },
+          {
+            "id": "e20",
+            "owner": "F90_XMED_02/Subsystem1",
+            "net_a": "net_233",
+            "net_b": "net_213",
+            "roles": [
+              "flow_sensor",
+              "actuator"
+            ]
+          },
+          {
+            "id": "e21",
+            "owner": "F90_XMED_02/Subsystem12",
+            "net_a": "net_204",
+            "net_b": "net_248",
+            "roles": [
+              "resistive"
+            ]
+          },
+          {
+            "id": "e22",
+            "owner": "F90_XMED_02/Subsystem2",
+            "net_a": "net_227",
+            "net_b": "net_213",
+            "roles": [
+              "flow_sensor",
+              "actuator"
+            ]
+          },
+          {
+            "id": "e23",
+            "owner": "F90_XMED_02/Subsystem5",
+            "net_a": "net_247",
+            "net_b": "net_255",
+            "roles": [
+              "flow_sensor"
+            ]
+          },
+          {
+            "id": "e24",
+            "owner": "F90_XMED_02/Subsystem6",
+            "net_a": "net_241",
+            "net_b": "net_254",
+            "roles": [
+              "flow_sensor"
+            ]
+          },
+          {
+            "id": "e25",
+            "owner": "F90_XMED_02/Subsystem7",
+            "net_a": "net_253",
+            "net_b": "net_249",
+            "roles": [
+              "flow_sensor"
+            ]
+          },
+          {
+            "id": "e26",
+            "owner": "F90_XMED_02/TubeResistance",
+            "net_a": "net_192",
+            "net_b": "net_185",
+            "roles": [
+              "resistive"
+            ]
+          },
+          {
+            "id": "e27",
+            "owner": "F90_XMED_02/s1",
+            "net_a": "net_255",
+            "net_b": "net_237",
+            "roles": [
+              "valve"
+            ]
+          },
+          {
+            "id": "e28",
+            "owner": "F90_XMED_02/s2",
+            "net_a": "net_254",
+            "net_b": "net_233",
+            "roles": [
+              "valve"
+            ]
+          },
+          {
+            "id": "e29",
+            "owner": "F90_XMED_02/s3",
+            "net_a": "net_223",
+            "net_b": "net_236",
+            "roles": [
+              "valve"
+            ]
+          },
+          {
+            "id": "e30",
+            "owner": "F90_XMED_02/s4",
+            "net_a": "net_252",
+            "net_b": "net_227",
+            "roles": [
+              "valve"
+            ]
+          },
+          {
+            "id": "e31",
+            "owner": "F90_XMED_02/s5",
+            "net_a": "net_189",
+            "net_b": "net_182",
+            "roles": [
+              "valve"
+            ]
+          }
+        ],
+        "compliance_nets": [
+          "net_182",
+          "net_192",
+          "net_204",
+          "net_238",
+          "net_243",
+          "net_249"
+        ],
+        "pressure_sensor_nets": [
+          "net_182",
+          "net_187",
+          "net_192",
+          "net_198",
+          "net_227",
+          "net_233",
+          "net_243"
+        ],
+        "reference_nets": [
+          "net_213"
+        ],
+        "feedback_actuator_edge_id": "e8",
+        "feedback_path_has_dynamic_control": true,
+        "invalid_transport_owners": [],
+        "role_identity_source": "BlockType|MaskType|ReferenceBlock|SourceBlock",
+        "physical_net_source": "simuverity_physical_line_networks:LineParent+LineChildren+exact_PortConnectivity",
+        "physical_net_dependency_file_presence": "present",
+        "physical_net_stats": {
+          "total_line_count": 255,
+          "physical_line_count": 165,
+          "native_branch_unions": 80,
+          "port_connectivity_unions": 0,
+          "unresolved_physical_ports": 0,
+          "signal_contaminated_components": 0
+        },
+        "source_count_structure_ok": true
+      },
+      "circulation_topology": {
+        "policy_id": "formal90-xmed02-connected-circulation",
+        "pass": true,
+        "reasons": [],
+        "main_circulation": {
+          "pass": true,
+          "edge_ids": [
+            "e1",
+            "e13",
+            "e25",
+            "e12",
+            "e29",
+            "e17",
+            "e28",
+            "e24",
+            "e11",
+            "e4",
+            "e21",
+            "e3",
+            "e2",
+            "e10",
+            "e9",
+            "e27",
+            "e23",
+            "e16",
+            "e30",
+            "e19",
+            "e15",
+            "e6",
+            "e14",
+            "e5"
+          ],
+          "net_ids": [
+            "net_168",
+            "net_169",
+            "net_170",
+            "net_171",
+            "net_182",
+            "net_192",
+            "net_204",
+            "net_223",
+            "net_227",
+            "net_233",
+            "net_234",
+            "net_235",
+            "net_236",
+            "net_237",
+            "net_238",
+            "net_241",
+            "net_243",
+            "net_247",
+            "net_248",
+            "net_249",
+            "net_252",
+            "net_253",
+            "net_254",
+            "net_255"
+          ],
+          "role_counts": {
+            "resistive": 10,
+            "inertance": 4,
+            "valve": 4,
+            "flow_sensor": 6,
+            "actuator": 0
+          },
+          "compliance_net_count": 6,
+          "search_exhausted": false
+        },
+        "ecmo_feedback_branch": {
+          "pass": true,
+          "edge_ids": [
+            "e8",
+            "e26",
+            "e4",
+            "e21",
+            "e3",
+            "e2",
+            "e10",
+            "e31",
+            "e18",
+            "e7"
+          ],
+          "net_ids": [
+            "net_170",
+            "net_171",
+            "net_182",
+            "net_185",
+            "net_187",
+            "net_189",
+            "net_192",
+            "net_198",
+            "net_204",
+            "net_248"
+          ],
+          "role_counts": {
+            "resistive": 6,
+            "inertance": 2,
+            "valve": 1,
+            "flow_sensor": 2,
+            "actuator": 1
+          },
+          "compliance_net_count": 3,
+          "search_exhausted": false
+        },
+        "pressure_measurements": {
+          "pass": true,
+          "anchored_net_count": 3,
+          "net_ids": [
+            "net_182",
+            "net_192",
+            "net_243"
+          ]
+        }
+      },
+      "feedback_path": [
+        "F90_XMED_02/Subsystem11",
+        "F90_XMED_02/F90_MAP_Filter",
+        "F90_XMED_02/F90_MAP_Error",
+        "F90_XMED_02/F90_MAP_Kp",
+        "F90_XMED_02/F90_MAP_CommandSum",
+        "F90_XMED_02/F90_PumpCommandLimit",
+        "F90_XMED_02/Pump"
+      ],
+      "feedback_path_has_dynamic_control": true,
+      "pressure_owners": [
+        "F90_XMED_02/Pressure2",
+        "F90_XMED_02/Pressure3",
+        "F90_XMED_02/Subsystem10",
+        "F90_XMED_02/Subsystem11",
+        "F90_XMED_02/Subsystem3",
+        "F90_XMED_02/Subsystem4",
+        "F90_XMED_02/Subsystem8",
+        "F90_XMED_02/Subsystem9"
+      ],
+      "flow_owners": [
+        "F90_XMED_02/F90_PulmonaryArterialFlowSensor",
+        "F90_XMED_02/F90_SystemicArterialFlowSensor",
+        "F90_XMED_02/Pump",
+        "F90_XMED_02/Subsystem",
+        "F90_XMED_02/Subsystem1",
+        "F90_XMED_02/Subsystem2",
+        "F90_XMED_02/Subsystem5",
+        "F90_XMED_02/Subsystem6",
+        "F90_XMED_02/Subsystem7"
+      ],
+      "actuator_owners": [
+        "F90_XMED_02/Pump",
+        "F90_XMED_02/Subsystem1",
+        "F90_XMED_02/Subsystem2"
+      ],
+      "output_sinks": {
+        "pressure_state": "F90_XMED_02/F90_PressureState",
+        "flow_state": "F90_XMED_02/F90_FlowState",
+        "pump_command": "F90_XMED_02/F90_PumpCommand"
+      },
+      "provenance_counts": {
+        "pressure_state": 3,
+        "flow_state": 3,
+        "pump_command_uses_pressure": true
+      }
+    },
+    "scenario_rows": [
+      {
+        "id": "nominal_step",
+        "inputs": {
+          "id": "nominal_step",
+          "target_map_initial_mmHg": 115,
+          "target_map_final_mmHg": 120,
+          "target_step_time_s": 2.5,
+          "systemic_resistance_scale": 1,
+          "heart_rate_bpm": 75,
+          "pump_speed_limit_rpm": 4500
+        },
+        "valid": true,
+        "interface_valid": true,
+        "interface_reasons": [],
+        "metrics": {
+          "map_initial_mmHg": 115.90502490920873,
+          "map_final_mmHg": 120.53824930717026,
+          "initial_error_mmHg": 0.90502490920873413,
+          "final_error_mmHg": 0.5382493071702612,
+          "pulse_pressure_mmHg": 34.458719954187728,
+          "cvp_mean_mmHg": 2.2258121025825184,
+          "pap_mean_mmHg": 17.883553240266291,
+          "ecmo_flow_mean_cm3_s": 55.166382743282718,
+          "systemic_flow_mean_cm3_s": 111.87498820588121,
+          "pulmonary_flow_mean_cm3_s": 54.776798717258146,
+          "flow_balance_fraction": 0.017417930625299671,
+          "heart_rate_estimate_bpm": 74.961043769438717,
+          "heart_rate_error_bpm": 0.038956230561282723,
+          "command_initial_mean_rpm": 2071.866782182125,
+          "command_final_mean_rpm": 2755.5176700472066,
+          "command_within_limit": true,
+          "negative_ecmo_fraction": 0,
+          "pump_saturation_fraction": 0.12229256914361879,
+          "settling_time_s": 0.37599999999999989,
+          "settling_unrecovered": false,
+          "overshoot_mmHg": 1.4971256507329258,
+          "initial_settling_time_s": 1.026,
+          "initial_settling_unrecovered": false
+        },
+        "error_id": "",
+        "error_message": ""
+      },
+      {
+        "id": "low_resistance_up_step",
+        "inputs": {
+          "id": "low_resistance_up_step",
+          "target_map_initial_mmHg": 112,
+          "target_map_final_mmHg": 122,
+          "target_step_time_s": 2.1,
+          "systemic_resistance_scale": 0.75,
+          "heart_rate_bpm": 90,
+          "pump_speed_limit_rpm": 5000
+        },
+        "valid": true,
+        "interface_valid": true,
+        "interface_reasons": [],
+        "metrics": {
+          "map_initial_mmHg": 113.37594298317302,
+          "map_final_mmHg": 121.98972331202975,
+          "initial_error_mmHg": 1.3759429831730188,
+          "final_error_mmHg": 0.010276687970247167,
+          "pulse_pressure_mmHg": 34.851610363950783,
+          "cvp_mean_mmHg": 2.1854837766180273,
+          "pap_mean_mmHg": 17.122980235553538,
+          "ecmo_flow_mean_cm3_s": 86.36929535258345,
+          "systemic_flow_mean_cm3_s": 128.38846978480862,
+          "pulmonary_flow_mean_cm3_s": 40.2816504661519,
+          "flow_balance_fraction": 0.013625532837435851,
+          "heart_rate_estimate_bpm": 89.976073079093965,
+          "heart_rate_error_bpm": 0.023926920906035321,
+          "command_initial_mean_rpm": 3180.3278887025704,
+          "command_final_mean_rpm": 4322.0588014776295,
+          "command_within_limit": true,
+          "negative_ecmo_fraction": 0,
+          "pump_saturation_fraction": 0.35321559480173276,
+          "settling_time_s": 0.6160000000000001,
+          "settling_unrecovered": false,
+          "overshoot_mmHg": 0.742547256928475,
+          "initial_settling_time_s": 0.91,
+          "initial_settling_unrecovered": false
+        },
+        "error_id": "",
+        "error_message": ""
+      },
+      {
+        "id": "high_resistance_down_step",
+        "inputs": {
+          "id": "high_resistance_down_step",
+          "target_map_initial_mmHg": 120,
+          "target_map_final_mmHg": 112,
+          "target_step_time_s": 2.8,
+          "systemic_resistance_scale": 1.3,
+          "heart_rate_bpm": 70,
+          "pump_speed_limit_rpm": 4000
+        },
+        "valid": true,
+        "interface_valid": true,
+        "interface_reasons": [],
+        "metrics": {
+          "map_initial_mmHg": 119.82165474259286,
+          "map_final_mmHg": 111.11657172944371,
+          "initial_error_mmHg": 0.17834525740714469,
+          "final_error_mmHg": 0.88342827055629414,
+          "pulse_pressure_mmHg": 36.971071355826268,
+          "cvp_mean_mmHg": 2.4229547376716409,
+          "pap_mean_mmHg": 16.57903479238211,
+          "ecmo_flow_mean_cm3_s": 25.779363463340118,
+          "systemic_flow_mean_cm3_s": 73.853356930015721,
+          "pulmonary_flow_mean_cm3_s": 47.816108723128032,
+          "flow_balance_fraction": 0.0034979558005692013,
+          "heart_rate_estimate_bpm": 70.0704722478074,
+          "heart_rate_error_bpm": 0.0704722478074018,
+          "command_initial_mean_rpm": 1882.2032566896835,
+          "command_final_mean_rpm": 1291.2434044580511,
+          "command_within_limit": true,
+          "negative_ecmo_fraction": 0,
+          "pump_saturation_fraction": 0.1562812395868044,
+          "settling_time_s": 0.714,
+          "settling_unrecovered": false,
+          "overshoot_mmHg": 1.8606791417230255,
+          "initial_settling_time_s": 1.194,
+          "initial_settling_unrecovered": false
+        },
+        "error_id": "",
+        "error_message": ""
+      },
+      {
+        "id": "tachycardia_mid_step",
+        "inputs": {
+          "id": "tachycardia_mid_step",
+          "target_map_initial_mmHg": 114,
+          "target_map_final_mmHg": 122,
+          "target_step_time_s": 2,
+          "systemic_resistance_scale": 1.15,
+          "heart_rate_bpm": 100,
+          "pump_speed_limit_rpm": 4500
+        },
+        "valid": true,
+        "interface_valid": true,
+        "interface_reasons": [],
+        "metrics": {
+          "map_initial_mmHg": 116.51213773008007,
+          "map_final_mmHg": 123.24269895388004,
+          "initial_error_mmHg": 2.5121377300800702,
+          "final_error_mmHg": 1.242698953880037,
+          "pulse_pressure_mmHg": 33.771989094466335,
+          "cvp_mean_mmHg": 2.2234707614729943,
+          "pap_mean_mmHg": 17.984399780125816,
+          "ecmo_flow_mean_cm3_s": 34.322289529217748,
+          "systemic_flow_mean_cm3_s": 79.034537873761977,
+          "pulmonary_flow_mean_cm3_s": 43.088458149071876,
+          "flow_balance_fraction": 0.020758569869874337,
+          "heart_rate_estimate_bpm": 100.00871030358587,
+          "heart_rate_error_bpm": 0.00871030358587177,
+          "command_initial_mean_rpm": 960.97230070939077,
+          "command_final_mean_rpm": 1718.7830385622785,
+          "command_within_limit": true,
+          "negative_ecmo_fraction": 0,
+          "pump_saturation_fraction": 0,
+          "settling_time_s": 0.32399999999999984,
+          "settling_unrecovered": false,
+          "overshoot_mmHg": 2.6827895928791747,
+          "initial_settling_time_s": 1.44,
+          "initial_settling_unrecovered": false
+        },
+        "error_id": "",
+        "error_message": ""
+      },
+      {
+        "id": "bradycardia_hold",
+        "inputs": {
+          "id": "bradycardia_hold",
+          "target_map_initial_mmHg": 118,
+          "target_map_final_mmHg": 118,
+          "target_step_time_s": 3,
+          "systemic_resistance_scale": 0.9,
+          "heart_rate_bpm": 60,
+          "pump_speed_limit_rpm": 4300
+        },
+        "valid": true,
+        "interface_valid": true,
+        "interface_reasons": [],
+        "metrics": {
+          "map_initial_mmHg": 118.27249458730184,
+          "map_final_mmHg": 117.25369518250814,
+          "initial_error_mmHg": 0.27249458730183562,
+          "final_error_mmHg": 0.74630481749186117,
+          "pulse_pressure_mmHg": 35.911369011546739,
+          "cvp_mean_mmHg": 2.2120391749386652,
+          "pap_mean_mmHg": 16.269061672038529,
+          "ecmo_flow_mean_cm3_s": 72.6422488822518,
+          "systemic_flow_mean_cm3_s": 118.89833905427417,
+          "pulmonary_flow_mean_cm3_s": 46.33945741971425,
+          "flow_balance_fraction": 0.0007009183773025974,
+          "heart_rate_estimate_bpm": 59.999210446462158,
+          "heart_rate_error_bpm": 0.00078955353784238014,
+          "command_initial_mean_rpm": 3187.1443433038894,
+          "command_final_mean_rpm": 3632.097858063175,
+          "command_within_limit": true,
+          "negative_ecmo_fraction": 0,
+          "pump_saturation_fraction": 0.51116294568477172,
+          "settling_time_s": 0,
+          "settling_unrecovered": false,
+          "overshoot_mmHg": 0.86991717906730059,
+          "initial_settling_time_s": 1.808,
+          "initial_settling_unrecovered": false
+        },
+        "error_id": "",
+        "error_message": ""
+      },
+      {
+        "id": "joint_high_corner",
+        "inputs": {
+          "id": "joint_high_corner",
+          "target_map_initial_mmHg": 118,
+          "target_map_final_mmHg": 114,
+          "target_step_time_s": 2.4,
+          "systemic_resistance_scale": 1.25,
+          "heart_rate_bpm": 95,
+          "pump_speed_limit_rpm": 3800
+        },
+        "valid": true,
+        "interface_valid": true,
+        "interface_reasons": [],
+        "metrics": {
+          "map_initial_mmHg": 119.54791535745512,
+          "map_final_mmHg": 114.77285551526901,
+          "initial_error_mmHg": 1.5479153574551248,
+          "final_error_mmHg": 0.77285551526901486,
+          "pulse_pressure_mmHg": 36.186949013831224,
+          "cvp_mean_mmHg": 2.5492600654139359,
+          "pap_mean_mmHg": 18.291687602627277,
+          "ecmo_flow_mean_cm3_s": 19.984774387476779,
+          "systemic_flow_mean_cm3_s": 102.18996513297725,
+          "pulmonary_flow_mean_cm3_s": 83.982226283927091,
+          "flow_balance_fraction": 0.017239636133496643,
+          "heart_rate_estimate_bpm": 95.0397212507332,
+          "heart_rate_error_bpm": 0.039721250733194324,
+          "command_initial_mean_rpm": 1136.287819204272,
+          "command_final_mean_rpm": 996.11846610244515,
+          "command_within_limit": true,
+          "negative_ecmo_fraction": 0,
+          "pump_saturation_fraction": 0.11196267910696435,
+          "settling_time_s": 0.3660000000000001,
+          "settling_unrecovered": false,
+          "overshoot_mmHg": 0,
+          "initial_settling_time_s": 0.934,
+          "initial_settling_unrecovered": false
+        },
+        "error_id": "",
+        "error_message": ""
+      }
+    ]
+  },
+  "score_fields_present": false
+}

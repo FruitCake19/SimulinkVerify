@@ -1,0 +1,29 @@
+{
+  "schema": "simuverity.reference-replay-baseline.v1",
+  "task_id": "XROBO-09",
+  "collection": "XROBO",
+  "materialization": "local_importer",
+  "reference_model": "MarineVessel/Model/ASVDemo.slx",
+  "exported_at": "2026-12-25T07:48:04.015729Z",
+  "elapsed_seconds": 370.24,
+  "status": "SCORED",
+  "reference_G": true,
+  "reference_total": 97.54882469341823,
+  "reference_groups": {
+    "A": 1.0,
+    "Q": 0.8970704772136882,
+    "M": 0.9877541866028708,
+    "R": 1.0,
+    "D": 0.9500000000000001
+  },
+  "failure_reasons": [],
+  "waveform_csv_count": 0,
+  "waveforms": [],
+  "portable_files": {
+    "evaluation_result": "evaluation_result.json",
+    "evidence": "evidence.json",
+    "official_scenarios": "official_scenarios.json",
+    "public_spec": "public_spec.json",
+    "waveforms_dir": ""
+  }
+}

@@ -1,0 +1,182 @@
+[
+  {
+    "csv_file": "elevated_targets_and_feed__reactor_state.csv",
+    "source_mat": "scenarios/signals_elevated_targets_and_feed.mat",
+    "scenario": "elevated_targets_and_feed",
+    "signal": "reactor_state",
+    "rows": 20000,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 1199
+  },
+  {
+    "csv_file": "elevated_targets_and_feed__flow_state.csv",
+    "source_mat": "scenarios/signals_elevated_targets_and_feed.mat",
+    "scenario": "elevated_targets_and_feed",
+    "signal": "flow_state",
+    "rows": 20000,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 1199
+  },
+  {
+    "csv_file": "elevated_targets_and_feed__control_state.csv",
+    "source_mat": "scenarios/signals_elevated_targets_and_feed.mat",
+    "scenario": "elevated_targets_and_feed",
+    "signal": "control_state",
+    "rows": 20000,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 1199
+  },
+  {
+    "csv_file": "feed_concentration_depletion__reactor_state.csv",
+    "source_mat": "scenarios/signals_feed_concentration_depletion.mat",
+    "scenario": "feed_concentration_depletion",
+    "signal": "reactor_state",
+    "rows": 20000,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 1199
+  },
+  {
+    "csv_file": "feed_concentration_depletion__flow_state.csv",
+    "source_mat": "scenarios/signals_feed_concentration_depletion.mat",
+    "scenario": "feed_concentration_depletion",
+    "signal": "flow_state",
+    "rows": 20000,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 1199
+  },
+  {
+    "csv_file": "feed_concentration_depletion__control_state.csv",
+    "source_mat": "scenarios/signals_feed_concentration_depletion.mat",
+    "scenario": "feed_concentration_depletion",
+    "signal": "control_state",
+    "rows": 20000,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 1199
+  },
+  {
+    "csv_file": "hot_feed_ramp__reactor_state.csv",
+    "source_mat": "scenarios/signals_hot_feed_ramp.mat",
+    "scenario": "hot_feed_ramp",
+    "signal": "reactor_state",
+    "rows": 20000,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 1199
+  },
+  {
+    "csv_file": "hot_feed_ramp__flow_state.csv",
+    "source_mat": "scenarios/signals_hot_feed_ramp.mat",
+    "scenario": "hot_feed_ramp",
+    "signal": "flow_state",
+    "rows": 20000,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 1199
+  },
+  {
+    "csv_file": "hot_feed_ramp__control_state.csv",
+    "source_mat": "scenarios/signals_hot_feed_ramp.mat",
+    "scenario": "hot_feed_ramp",
+    "signal": "control_state",
+    "rows": 20000,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 1199
+  },
+  {
+    "csv_file": "mild_catalyst_and_fouling__reactor_state.csv",
+    "source_mat": "scenarios/signals_mild_catalyst_and_fouling.mat",
+    "scenario": "mild_catalyst_and_fouling",
+    "signal": "reactor_state",
+    "rows": 20000,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 1199
+  },
+  {
+    "csv_file": "mild_catalyst_and_fouling__flow_state.csv",
+    "source_mat": "scenarios/signals_mild_catalyst_and_fouling.mat",
+    "scenario": "mild_catalyst_and_fouling",
+    "signal": "flow_state",
+    "rows": 20000,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 1199
+  },
+  {
+    "csv_file": "mild_catalyst_and_fouling__control_state.csv",
+    "source_mat": "scenarios/signals_mild_catalyst_and_fouling.mat",
+    "scenario": "mild_catalyst_and_fouling",
+    "signal": "control_state",
+    "rows": 20000,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 1199
+  },
+  {
+    "csv_file": "nominal__reactor_state.csv",
+    "source_mat": "scenarios/signals_nominal.mat",
+    "scenario": "nominal",
+    "signal": "reactor_state",
+    "rows": 20000,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 1199
+  },
+  {
+    "csv_file": "nominal__flow_state.csv",
+    "source_mat": "scenarios/signals_nominal.mat",
+    "scenario": "nominal",
+    "signal": "flow_state",
+    "rows": 20000,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 1199
+  },
+  {
+    "csv_file": "nominal__control_state.csv",
+    "source_mat": "scenarios/signals_nominal.mat",
+    "scenario": "nominal",
+    "signal": "control_state",
+    "rows": 20000,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 1199
+  },
+  {
+    "csv_file": "warm_coolant_ramp__reactor_state.csv",
+    "source_mat": "scenarios/signals_warm_coolant_ramp.mat",
+    "scenario": "warm_coolant_ramp",
+    "signal": "reactor_state",
+    "rows": 20000,
+    "channels": 4,
+    "t_start": 0,
+    "t_end": 1199
+  },
+  {
+    "csv_file": "warm_coolant_ramp__flow_state.csv",
+    "source_mat": "scenarios/signals_warm_coolant_ramp.mat",
+    "scenario": "warm_coolant_ramp",
+    "signal": "flow_state",
+    "rows": 20000,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 1199
+  },
+  {
+    "csv_file": "warm_coolant_ramp__control_state.csv",
+    "source_mat": "scenarios/signals_warm_coolant_ramp.mat",
+    "scenario": "warm_coolant_ramp",
+    "signal": "control_state",
+    "rows": 20000,
+    "channels": 6,
+    "t_start": 0,
+    "t_end": 1199
+  }
+]

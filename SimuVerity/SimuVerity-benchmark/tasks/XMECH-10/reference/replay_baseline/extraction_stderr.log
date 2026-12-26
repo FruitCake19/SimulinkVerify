@@ -1,0 +1,81 @@
+2026-12-25 14:20:04.784 MATLAB_maca64[2312:2937804] error messaging the mach port for IMKCFRunLoopWakeUpReliable
+
+--------------------------------------------------------------------------------
+          Segmentation violation detected at 2026-12-25 14:30:02 +0800
+--------------------------------------------------------------------------------
+
+Configuration:
+  Crash Decoding           : Disabled - No sandbox or build area path
+  Crash Mode               : continue (default)
+  Default Encoding         : UTF-8
+  Deployed                 : false
+  Graphics Driver          : Uninitialized hardware 
+  Java Version             : Java 1.8.0_422-b05 with Amazon.com Inc. OpenJDK 64-Bit Server VM mixed mode
+  MATLAB Architecture      : maca64
+  MATLAB Entitlement ID    : 12509936
+  MATLAB Root              : /Applications/MATLAB_R2025b.app
+  MATLAB Version           : 25.2.0.2998904 (R2025b)
+  OpenGL                   : hardware
+  Operating System         : Mac OS 版本27.2.1（版号26B131）
+  Process ID               : 2312
+  Processor ID             : ABI64 ARM ARM64E
+  Session Key              : 19tpo9mz2vjkok7fkztcczm6r
+  Window System            : Quartz
+
+Fault Count: 1
+
+
+Abnormal termination:
+Segmentation violation
+
+Current Thread: '' id 0x70b676b000
+
+Register State (from fault):
+   X0 = 0000000000000000   X1 = 0000000000000000
+   X2 = 00000070b676ab10   X3 = 00000070b676aaf8
+   X4 = 000000758b9854a0   X5 = 000000758b985498
+   X6 = 000000758b9854a0   X7 = 000000758b985498
+   X8 = 0000000000000000   X9 = 00000000ffffffff
+  X10 = 0000000000000000  X11 = 00000076066d5870
+  X12 = ffffffffffffffff  X13 = 010d100000401b90
+  X14 = 0000000000002000  X15 = 0000000000000053
+  X16 = 0000007186d2d0a4  X17 = 0000100000000000
+  X18 = 0000000000000000  X19 = 00000075957f4b40
+  X20 = 0000000000000000  X21 = 000000758b9854a0
+  X22 = 00000070b676ab28  X23 = 00000070b676ab10
+  X24 = 00000070b676aaf8  X25 = 000000758e701810
+  X26 = 00000070b676abb0  X27 = 00000075a44f8730
+  X28 = 000000758b985500
+
+   FP = 00000070b676aa20   LR = 0000007186d2d0f4
+   SP = 00000070b676a9d0   PC = 0000007186d567a8
+
+ CPSR = 60001000
+
+
+Stack Trace (from fault):
+[  0] 0x00000001002e2820 /Applications/MATLAB_R2025b.app/bin/maca64/libmwfl.dylib+00010272 _ZN10foundation4core4diag15stacktrace_base7captureERKNS1_14thread_contextEm+00000064
+[  1] 0x00000001002e58bc /Applications/MATLAB_R2025b.app/bin/maca64/libmwfl.dylib+00022716 _ZN10foundation4core4test17terminate_handledERKNSt3__112basic_stringIcNS2_11char_traitsIcEENS2_9allocatorIcEEEE+00002208
+[  2] 0x00000001002e4d14 /Applications/MATLAB_R2025b.app/bin/maca64/libmwfl.dylib+00019732 _ZN10foundation4core4diag13terminate_logEPKcPK17__darwin_ucontext+00000140
+[  3] 0x000000010d235188 /Applications/MATLAB_R2025b.app/bin/maca64/libmwmcr.dylib+00479624 _Z19mnPrintErrorMessageRKNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE+00011664
+[  4] 0x000000010d2330e0 /Applications/MATLAB_R2025b.app/bin/maca64/libmwmcr.dylib+00471264 _Z19mnPrintErrorMessageRKNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE+00003304
+[  5] 0x000000010d230a90 /Applications/MATLAB_R2025b.app/bin/maca64/libmwmcr.dylib+00461456 mnFatalSignalHandler+00000136
+[  6] 0x0000000191062144           /usr/lib/system/libsystem_platform.dylib+00016708 _sigtramp+00000056
+[  7] 0x0000007186d2d0f4 /Applications/MATLAB_R2025b.app/bin/maca64/libmwphysmod_sm_core_math.dylib+00200948 _ZNK5mech24math19InterpolatingSplineIN7pm_math10comp_trace7NumericEN6math3d9Vector3_TEE5pointEd+00000080
+[  8] 0x00000071a364667c /Applications/MATLAB_R2025b.app/bin/maca64/libmwphysmod_sm_gui_app_gfx.dylib+00288380 _ZNK5mech23gui11KeyframeSetIN6math3d9Vector3_TIN7pm_math10comp_trace7NumericEEEE18interpolatedValue_Ed+00000104
+[  9] 0x00000071a3639e6c /Applications/MATLAB_R2025b.app/bin/maca64/libmwphysmod_sm_gui_app_gfx.dylib+00237164 _ZNK5mech23gui13VirtualCamera16keyframesStatus_EdRN6math3d9Vector3_TIN7pm_math10comp_trace7NumericEEES8_S8_RdS9_+00000092
+[ 10] 0x00000071a36398a0 /Applications/MATLAB_R2025b.app/bin/maca64/libmwphysmod_sm_gui_app_gfx.dylib+00235680 _ZNK5mech23gui13VirtualCamera13getParametersENSt3__110shared_ptrIN2sm3gui4core11ModelHandleEEENS3_INS6_24ScenegraphRepresentationEEEdRN6math3d9Vector3_TIN7pm_math10comp_trace7NumericEEESH_SH_RdSI_+00000140
+[ 11] 0x00000071a363a788 /Applications/MATLAB_R2025b.app/bin/maca64/libmwphysmod_sm_gui_app_gfx.dylib+00239496 _ZNK5mech23gui13VirtualCamera18getAnimationRecordENSt3__110shared_ptrIN2sm3gui4core11ModelHandleEEENS3_INS6_24ScenegraphRepresentationEEEdRNS6_12CameraRecordE+00000192
+[ 12] 0x00000071a1c4dda8 /Applications/MATLAB_R2025b.app/bin/maca64/libmwphysmod_sm_gui_app_playback.dylib+00089512 _ZNK2sm3gui3app23ModelPlaybackDataSource25getAvailablePlaybackFrameERdyRNS0_4core14PlaybackBufferE+00000428
+[ 13] 0x00000071a1c78e74 /Applications/MATLAB_R2025b.app/bin/maca64/libmwphysmod_sm_gui_app_playback.dylib+00265844 _ZN2sm3gui3app15MDOMWeb3DViewer36sendPlaybackDataForSampletimeBinary_Edyj+00000736
+[ 14] 0x00000071a05b9f24 /Applications/MATLAB_R2025b.app/bin/maca64/libmwphysmod_sm_gui_core_util.dylib+00024356 _ZN2sm3gui4core20SingleThreadExecutor22taskExecutionFunction_Ev+00005052
+[ 15] 0x00000071a05b8db8 /Applications/MATLAB_R2025b.app/bin/maca64/libmwphysmod_sm_gui_core_util.dylib+00019896 _ZN2sm3gui4core20SingleThreadExecutor22taskExecutionFunction_Ev+00000592
+[ 16] 0x00000071a05b9050 /Applications/MATLAB_R2025b.app/bin/maca64/libmwphysmod_sm_gui_core_util.dylib+00020560 _ZN2sm3gui4core20SingleThreadExecutor22taskExecutionFunction_Ev+00001256
+[ 17] 0x000000018c098ce4            /usr/lib/system/libsystem_pthread.dylib+00027876 _pthread_start+00000136
+[ 18] 0x000000018c093cd0            /usr/lib/system/libsystem_pthread.dylib+00007376 thread_start+00000008
+
+** This crash report has been saved to disk as /Users/ljh/matlab_crash_dump.2312-1 **
+
+
+
+MATLAB is exiting because of fatal error

@@ -1,0 +1,25 @@
+{
+  "schema": "simuverity.reference-replay-baseline.v1",
+  "task_id": "XROBO-04",
+  "collection": "XROBO",
+  "materialization": "bundled",
+  "reference_model": "Models/mars_rover_terrain.slx",
+  "exported_at": "2026-12-25T07:57:15.668111Z",
+  "elapsed_seconds": 5333.59,
+  "status": "EVALUATION_INFRA_ERROR",
+  "reference_G": null,
+  "reference_total": null,
+  "reference_groups": {},
+  "failure_reasons": [
+    "EXTRACTOR_EXIT_NONZERO:-9"
+  ],
+  "waveform_csv_count": 0,
+  "waveforms": [],
+  "portable_files": {
+    "evaluation_result": "evaluation_result.json",
+    "evidence": "",
+    "official_scenarios": "official_scenarios.json",
+    "public_spec": "public_spec.json",
+    "waveforms_dir": ""
+  }
+}

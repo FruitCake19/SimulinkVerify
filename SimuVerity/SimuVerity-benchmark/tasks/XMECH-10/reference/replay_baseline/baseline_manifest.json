@@ -1,0 +1,25 @@
+{
+  "schema": "simuverity.reference-replay-baseline.v1",
+  "task_id": "XMECH-10",
+  "collection": "XMECH",
+  "materialization": "bundled",
+  "reference_model": "src/youBot_Arm.slx",
+  "exported_at": "2026-12-25T06:30:03.883245Z",
+  "elapsed_seconds": 1047.12,
+  "status": "EVALUATION_INFRA_ERROR",
+  "reference_G": null,
+  "reference_total": null,
+  "reference_groups": {},
+  "failure_reasons": [
+    "EXTRACTOR_EXIT_NONZERO:-9"
+  ],
+  "waveform_csv_count": 0,
+  "waveforms": [],
+  "portable_files": {
+    "evaluation_result": "evaluation_result.json",
+    "evidence": "",
+    "official_scenarios": "official_scenarios.json",
+    "public_spec": "public_spec.json",
+    "waveforms_dir": ""
+  }
+}

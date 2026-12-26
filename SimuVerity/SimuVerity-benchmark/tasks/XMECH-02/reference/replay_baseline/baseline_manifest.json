@@ -1,0 +1,330 @@
+{
+  "schema": "simuverity.reference-replay-baseline.v1",
+  "task_id": "XMECH-02",
+  "collection": "XMECH",
+  "materialization": "bundled",
+  "reference_model": "Simscape-Wind-Turbine/Wind_Turbine.slx",
+  "exported_at": "2026-12-25T06:32:44.342524Z",
+  "elapsed_seconds": 1534.42,
+  "status": "SCORED",
+  "reference_G": true,
+  "reference_total": 95.0444179855445,
+  "reference_groups": {
+    "A": 1.0,
+    "Q": 1.0,
+    "M": 0.9666666666666668,
+    "R": 0.827995886744198,
+    "D": 0.9808133724398869
+  },
+  "failure_reasons": [],
+  "waveform_csv_count": 30,
+  "waveforms": [
+    {
+      "csv_file": "nominal_start__wind_response.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "nominal_start",
+      "signal": "wind_response",
+      "rows": 20000,
+      "channels": 3,
+      "t_start": 0,
+      "t_end": 70
+    },
+    {
+      "csv_file": "nominal_start__pitch_response.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "nominal_start",
+      "signal": "pitch_response",
+      "rows": 20000,
+      "channels": 2,
+      "t_start": 0,
+      "t_end": 70
+    },
+    {
+      "csv_file": "nominal_start__hydraulic_effort.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "nominal_start",
+      "signal": "hydraulic_effort",
+      "rows": 20000,
+      "channels": 3,
+      "t_start": 0,
+      "t_end": 70
+    },
+    {
+      "csv_file": "nominal_start__yaw_response.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "nominal_start",
+      "signal": "yaw_response",
+      "rows": 20000,
+      "channels": 6,
+      "t_start": 0,
+      "t_end": 70
+    },
+    {
+      "csv_file": "nominal_start__drivetrain_response.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "nominal_start",
+      "signal": "drivetrain_response",
+      "rows": 20000,
+      "channels": 3,
+      "t_start": 0,
+      "t_end": 70
+    },
+    {
+      "csv_file": "nominal_start__generation_response.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "nominal_start",
+      "signal": "generation_response",
+      "rows": 20000,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 70
+    },
+    {
+      "csv_file": "high_wind_regulation__wind_response.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "high_wind_regulation",
+      "signal": "wind_response",
+      "rows": 20000,
+      "channels": 3,
+      "t_start": 0,
+      "t_end": 70
+    },
+    {
+      "csv_file": "high_wind_regulation__pitch_response.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "high_wind_regulation",
+      "signal": "pitch_response",
+      "rows": 20000,
+      "channels": 2,
+      "t_start": 0,
+      "t_end": 70
+    },
+    {
+      "csv_file": "high_wind_regulation__hydraulic_effort.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "high_wind_regulation",
+      "signal": "hydraulic_effort",
+      "rows": 20000,
+      "channels": 3,
+      "t_start": 0,
+      "t_end": 70
+    },
+    {
+      "csv_file": "high_wind_regulation__yaw_response.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "high_wind_regulation",
+      "signal": "yaw_response",
+      "rows": 20000,
+      "channels": 6,
+      "t_start": 0,
+      "t_end": 70
+    },
+    {
+      "csv_file": "high_wind_regulation__drivetrain_response.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "high_wind_regulation",
+      "signal": "drivetrain_response",
+      "rows": 20000,
+      "channels": 3,
+      "t_start": 0,
+      "t_end": 70
+    },
+    {
+      "csv_file": "high_wind_regulation__generation_response.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "high_wind_regulation",
+      "signal": "generation_response",
+      "rows": 20000,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 70
+    },
+    {
+      "csv_file": "positive_direction_change__wind_response.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "positive_direction_change",
+      "signal": "wind_response",
+      "rows": 20000,
+      "channels": 3,
+      "t_start": 0,
+      "t_end": 70
+    },
+    {
+      "csv_file": "positive_direction_change__pitch_response.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "positive_direction_change",
+      "signal": "pitch_response",
+      "rows": 20000,
+      "channels": 2,
+      "t_start": 0,
+      "t_end": 70
+    },
+    {
+      "csv_file": "positive_direction_change__hydraulic_effort.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "positive_direction_change",
+      "signal": "hydraulic_effort",
+      "rows": 20000,
+      "channels": 3,
+      "t_start": 0,
+      "t_end": 70
+    },
+    {
+      "csv_file": "positive_direction_change__yaw_response.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "positive_direction_change",
+      "signal": "yaw_response",
+      "rows": 20000,
+      "channels": 6,
+      "t_start": 0,
+      "t_end": 70
+    },
+    {
+      "csv_file": "positive_direction_change__drivetrain_response.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "positive_direction_change",
+      "signal": "drivetrain_response",
+      "rows": 20000,
+      "channels": 3,
+      "t_start": 0,
+      "t_end": 70
+    },
+    {
+      "csv_file": "positive_direction_change__generation_response.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "positive_direction_change",
+      "signal": "generation_response",
+      "rows": 20000,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 70
+    },
+    {
+      "csv_file": "negative_direction_change__wind_response.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "negative_direction_change",
+      "signal": "wind_response",
+      "rows": 20000,
+      "channels": 3,
+      "t_start": 0,
+      "t_end": 70
+    },
+    {
+      "csv_file": "negative_direction_change__pitch_response.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "negative_direction_change",
+      "signal": "pitch_response",
+      "rows": 20000,
+      "channels": 2,
+      "t_start": 0,
+      "t_end": 70
+    },
+    {
+      "csv_file": "negative_direction_change__hydraulic_effort.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "negative_direction_change",
+      "signal": "hydraulic_effort",
+      "rows": 20000,
+      "channels": 3,
+      "t_start": 0,
+      "t_end": 70
+    },
+    {
+      "csv_file": "negative_direction_change__yaw_response.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "negative_direction_change",
+      "signal": "yaw_response",
+      "rows": 20000,
+      "channels": 6,
+      "t_start": 0,
+      "t_end": 70
+    },
+    {
+      "csv_file": "negative_direction_change__drivetrain_response.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "negative_direction_change",
+      "signal": "drivetrain_response",
+      "rows": 20000,
+      "channels": 3,
+      "t_start": 0,
+      "t_end": 70
+    },
+    {
+      "csv_file": "negative_direction_change__generation_response.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "negative_direction_change",
+      "signal": "generation_response",
+      "rows": 20000,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 70
+    },
+    {
+      "csv_file": "joint_wind_event__wind_response.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "joint_wind_event",
+      "signal": "wind_response",
+      "rows": 20000,
+      "channels": 3,
+      "t_start": 0,
+      "t_end": 70
+    },
+    {
+      "csv_file": "joint_wind_event__pitch_response.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "joint_wind_event",
+      "signal": "pitch_response",
+      "rows": 20000,
+      "channels": 2,
+      "t_start": 0,
+      "t_end": 70
+    },
+    {
+      "csv_file": "joint_wind_event__hydraulic_effort.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "joint_wind_event",
+      "signal": "hydraulic_effort",
+      "rows": 20000,
+      "channels": 3,
+      "t_start": 0,
+      "t_end": 70
+    },
+    {
+      "csv_file": "joint_wind_event__yaw_response.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "joint_wind_event",
+      "signal": "yaw_response",
+      "rows": 20000,
+      "channels": 6,
+      "t_start": 0,
+      "t_end": 70
+    },
+    {
+      "csv_file": "joint_wind_event__drivetrain_response.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "joint_wind_event",
+      "signal": "drivetrain_response",
+      "rows": 20000,
+      "channels": 3,
+      "t_start": 0,
+      "t_end": 70
+    },
+    {
+      "csv_file": "joint_wind_event__generation_response.csv",
+      "source_mat": "raw_evidence.mat",
+      "scenario": "joint_wind_event",
+      "signal": "generation_response",
+      "rows": 20000,
+      "channels": 1,
+      "t_start": 0,
+      "t_end": 70
+    }
+  ],
+  "portable_files": {
+    "evaluation_result": "evaluation_result.json",
+    "evidence": "evidence.json",
+    "official_scenarios": "official_scenarios.json",
+    "public_spec": "public_spec.json",
+    "waveforms_dir": "waveforms"
+  }
+}

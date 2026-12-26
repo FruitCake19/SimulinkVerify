@@ -1,0 +1,29 @@
+{
+  "schema": "simuverity.reference-replay-baseline.v1",
+  "task_id": "XROBO-08",
+  "collection": "XROBO",
+  "materialization": "local_importer",
+  "reference_model": "main/rlKinovaBallBalance.slx",
+  "exported_at": "2026-12-25T07:46:46.148093Z",
+  "elapsed_seconds": 344.67,
+  "status": "SCORED",
+  "reference_G": true,
+  "reference_total": 92.22500528180456,
+  "reference_groups": {
+    "A": 1.0,
+    "Q": 0.8676759860407668,
+    "M": 0.8005278336750716,
+    "R": 1.0,
+    "D": 1.0
+  },
+  "failure_reasons": [],
+  "waveform_csv_count": 0,
+  "waveforms": [],
+  "portable_files": {
+    "evaluation_result": "evaluation_result.json",
+    "evidence": "evidence.json",
+    "official_scenarios": "official_scenarios.json",
+    "public_spec": "public_spec.json",
+    "waveforms_dir": ""
+  }
+}

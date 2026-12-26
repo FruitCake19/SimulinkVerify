@@ -1,0 +1,1209 @@
+{
+  "schema": "simuverity.formal90-evidence-input.v1",
+  "formal_task_id": "F90-XFLUID-01",
+  "source_task_id": "XFLUID-01",
+  "model_path": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/sv-refexp-XFLUID-01-ogo3wg6a/eval_out/refbas_57a3ea0e69e141/s/XFLUID01_reference.slx",
+  "model_file_presence": "present",
+  "spec_path": "/private/var/folders/55/d1h7hxz13ps3t5kv0tv67j600000gn/T/tp6575541a_984f_484f_be94_a49ab4da3b94.json",
+  "spec_file_presence": "present",
+  "builder_path": "/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XFLUID-01/vendor/scripts/formal90/tasks/f90_xfluid01/f90_xfluid01_build_evidence.m",
+  "builder_file_presence": "present",
+  "extractor_path": "/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XFLUID-01/vendor/scripts/formal90/formal90_extract_xp9_evidence.m",
+  "extractor_file_presence": "present",
+  "output_compat_policy": {
+    "policy_id": "simuverity-101-v1:p9-xfluid01:scoring",
+    "lossless_only": true,
+    "padding_truncation_interpolation_forbidden": true,
+    "helper_path": "/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XFLUID-01/vendor/scripts/unified/public_output/simuverity_public_output_compatibility.m",
+    "helper_file_presence": "present"
+  },
+  "generated_at": "2026-12-25T14:02:43+08:00",
+  "matlab_release": "2025b",
+  "platform_valid": true,
+  "group_weights": {
+    "A": 0.2,
+    "Q": 0.1,
+    "M": 0.3,
+    "R": 0.2,
+    "D": 0.2
+  },
+  "runs": [
+    {
+      "scenario": "nominal",
+      "stage": "simulated",
+      "error": "",
+      "failure_attribution": "",
+      "inputs": {
+        "lift_reference": 30,
+        "reach_reference": 46,
+        "bucket_reference": -18,
+        "supply_pressure": 1.8E+7,
+        "pump_flow_capacity": 0.0105,
+        "payload_mass": 620,
+        "fluid_bulk_modulus": 1.1E+9,
+        "valve_deadband": 0.04,
+        "leakage_multiplier": 2,
+        "leak_event_time": 6
+      },
+      "solver": {
+        "type_at_load": "Fixed-step",
+        "name_at_load": "FixedStepDiscrete",
+        "fixed_step": 0.002,
+        "max_step": 0.002,
+        "type_after_sim": "Fixed-step",
+        "name_after_sim": "FixedStepDiscrete"
+      },
+      "output_adapters": {
+        "joint_state": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-101-v1:p9-xfluid01:scoring",
+          "output_name": "joint_state",
+          "allowed_widths": 6,
+          "accepted": true,
+          "applied": true,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 6,
+          "target_channels": 6,
+          "actions": "move_unique_time_dimension_first",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        },
+        "hydraulic_pressure": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-101-v1:p9-xfluid01:scoring",
+          "output_name": "hydraulic_pressure",
+          "allowed_widths": 4,
+          "accepted": true,
+          "applied": true,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 4,
+          "target_channels": 4,
+          "actions": "move_unique_time_dimension_first",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        },
+        "hydraulic_flow": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-101-v1:p9-xfluid01:scoring",
+          "output_name": "hydraulic_flow",
+          "allowed_widths": 10,
+          "accepted": true,
+          "applied": true,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 10,
+          "target_channels": 10,
+          "actions": "move_unique_time_dimension_first",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        },
+        "actuation": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-101-v1:p9-xfluid01:scoring",
+          "output_name": "actuation",
+          "allowed_widths": 6,
+          "accepted": true,
+          "applied": true,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 6,
+          "target_channels": 6,
+          "actions": "move_unique_time_dimension_first",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        }
+      }
+    },
+    {
+      "scenario": "deadband_probe_low",
+      "stage": "simulated",
+      "error": "",
+      "failure_attribution": "",
+      "inputs": {
+        "lift_reference": 30,
+        "reach_reference": 46,
+        "bucket_reference": -18,
+        "supply_pressure": 1.8E+7,
+        "pump_flow_capacity": 0.0105,
+        "payload_mass": 620,
+        "fluid_bulk_modulus": 1.1E+9,
+        "valve_deadband": 0.015,
+        "leakage_multiplier": 2,
+        "leak_event_time": 6
+      },
+      "solver": {
+        "type_at_load": "Fixed-step",
+        "name_at_load": "FixedStepDiscrete",
+        "fixed_step": 0.002,
+        "max_step": 0.002,
+        "type_after_sim": "Fixed-step",
+        "name_after_sim": "FixedStepDiscrete"
+      },
+      "output_adapters": {
+        "joint_state": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-101-v1:p9-xfluid01:scoring",
+          "output_name": "joint_state",
+          "allowed_widths": 6,
+          "accepted": true,
+          "applied": true,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 6,
+          "target_channels": 6,
+          "actions": "move_unique_time_dimension_first",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        },
+        "hydraulic_pressure": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-101-v1:p9-xfluid01:scoring",
+          "output_name": "hydraulic_pressure",
+          "allowed_widths": 4,
+          "accepted": true,
+          "applied": true,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 4,
+          "target_channels": 4,
+          "actions": "move_unique_time_dimension_first",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        },
+        "hydraulic_flow": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-101-v1:p9-xfluid01:scoring",
+          "output_name": "hydraulic_flow",
+          "allowed_widths": 10,
+          "accepted": true,
+          "applied": true,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 10,
+          "target_channels": 10,
+          "actions": "move_unique_time_dimension_first",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        },
+        "actuation": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-101-v1:p9-xfluid01:scoring",
+          "output_name": "actuation",
+          "allowed_widths": 6,
+          "accepted": true,
+          "applied": true,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 6,
+          "target_channels": 6,
+          "actions": "move_unique_time_dimension_first",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        }
+      }
+    },
+    {
+      "scenario": "deadband_probe_high",
+      "stage": "simulated",
+      "error": "",
+      "failure_attribution": "",
+      "inputs": {
+        "lift_reference": 30,
+        "reach_reference": 46,
+        "bucket_reference": -18,
+        "supply_pressure": 1.8E+7,
+        "pump_flow_capacity": 0.0105,
+        "payload_mass": 620,
+        "fluid_bulk_modulus": 1.1E+9,
+        "valve_deadband": 0.08,
+        "leakage_multiplier": 2,
+        "leak_event_time": 6
+      },
+      "solver": {
+        "type_at_load": "Fixed-step",
+        "name_at_load": "FixedStepDiscrete",
+        "fixed_step": 0.002,
+        "max_step": 0.002,
+        "type_after_sim": "Fixed-step",
+        "name_after_sim": "FixedStepDiscrete"
+      },
+      "output_adapters": {
+        "joint_state": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-101-v1:p9-xfluid01:scoring",
+          "output_name": "joint_state",
+          "allowed_widths": 6,
+          "accepted": true,
+          "applied": true,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 6,
+          "target_channels": 6,
+          "actions": "move_unique_time_dimension_first",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        },
+        "hydraulic_pressure": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-101-v1:p9-xfluid01:scoring",
+          "output_name": "hydraulic_pressure",
+          "allowed_widths": 4,
+          "accepted": true,
+          "applied": true,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 4,
+          "target_channels": 4,
+          "actions": "move_unique_time_dimension_first",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        },
+        "hydraulic_flow": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-101-v1:p9-xfluid01:scoring",
+          "output_name": "hydraulic_flow",
+          "allowed_widths": 10,
+          "accepted": true,
+          "applied": true,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 10,
+          "target_channels": 10,
+          "actions": "move_unique_time_dimension_first",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        },
+        "actuation": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-101-v1:p9-xfluid01:scoring",
+          "output_name": "actuation",
+          "allowed_widths": 6,
+          "accepted": true,
+          "applied": true,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 6,
+          "target_channels": 6,
+          "actions": "move_unique_time_dimension_first",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        }
+      }
+    },
+    {
+      "scenario": "heavy_low_pressure",
+      "stage": "simulated",
+      "error": "",
+      "failure_attribution": "",
+      "inputs": {
+        "lift_reference": 39,
+        "reach_reference": 61,
+        "bucket_reference": -29,
+        "supply_pressure": 1.58E+7,
+        "pump_flow_capacity": 0.009,
+        "payload_mass": 1080,
+        "fluid_bulk_modulus": 8.6E+8,
+        "valve_deadband": 0.071,
+        "leakage_multiplier": 2.7,
+        "leak_event_time": 5
+      },
+      "solver": {
+        "type_at_load": "Fixed-step",
+        "name_at_load": "FixedStepDiscrete",
+        "fixed_step": 0.002,
+        "max_step": 0.002,
+        "type_after_sim": "Fixed-step",
+        "name_after_sim": "FixedStepDiscrete"
+      },
+      "output_adapters": {
+        "joint_state": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-101-v1:p9-xfluid01:scoring",
+          "output_name": "joint_state",
+          "allowed_widths": 6,
+          "accepted": true,
+          "applied": true,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 6,
+          "target_channels": 6,
+          "actions": "move_unique_time_dimension_first",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        },
+        "hydraulic_pressure": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-101-v1:p9-xfluid01:scoring",
+          "output_name": "hydraulic_pressure",
+          "allowed_widths": 4,
+          "accepted": true,
+          "applied": true,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 4,
+          "target_channels": 4,
+          "actions": "move_unique_time_dimension_first",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        },
+        "hydraulic_flow": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-101-v1:p9-xfluid01:scoring",
+          "output_name": "hydraulic_flow",
+          "allowed_widths": 10,
+          "accepted": true,
+          "applied": true,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 10,
+          "target_channels": 10,
+          "actions": "move_unique_time_dimension_first",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        },
+        "actuation": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-101-v1:p9-xfluid01:scoring",
+          "output_name": "actuation",
+          "allowed_widths": 6,
+          "accepted": true,
+          "applied": true,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 6,
+          "target_channels": 6,
+          "actions": "move_unique_time_dimension_first",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        }
+      }
+    },
+    {
+      "scenario": "fast_high_pressure",
+      "stage": "simulated",
+      "error": "",
+      "failure_attribution": "",
+      "inputs": {
+        "lift_reference": 21,
+        "reach_reference": 33,
+        "bucket_reference": -7,
+        "supply_pressure": 2.12E+7,
+        "pump_flow_capacity": 0.012,
+        "payload_mass": 285,
+        "fluid_bulk_modulus": 1.36E+9,
+        "valve_deadband": 0.023,
+        "leakage_multiplier": 1.55,
+        "leak_event_time": 7.1
+      },
+      "solver": {
+        "type_at_load": "Fixed-step",
+        "name_at_load": "FixedStepDiscrete",
+        "fixed_step": 0.002,
+        "max_step": 0.002,
+        "type_after_sim": "Fixed-step",
+        "name_after_sim": "FixedStepDiscrete"
+      },
+      "output_adapters": {
+        "joint_state": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-101-v1:p9-xfluid01:scoring",
+          "output_name": "joint_state",
+          "allowed_widths": 6,
+          "accepted": true,
+          "applied": true,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 6,
+          "target_channels": 6,
+          "actions": "move_unique_time_dimension_first",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        },
+        "hydraulic_pressure": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-101-v1:p9-xfluid01:scoring",
+          "output_name": "hydraulic_pressure",
+          "allowed_widths": 4,
+          "accepted": true,
+          "applied": true,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 4,
+          "target_channels": 4,
+          "actions": "move_unique_time_dimension_first",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        },
+        "hydraulic_flow": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-101-v1:p9-xfluid01:scoring",
+          "output_name": "hydraulic_flow",
+          "allowed_widths": 10,
+          "accepted": true,
+          "applied": true,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 10,
+          "target_channels": 10,
+          "actions": "move_unique_time_dimension_first",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        },
+        "actuation": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-101-v1:p9-xfluid01:scoring",
+          "output_name": "actuation",
+          "allowed_widths": 6,
+          "accepted": true,
+          "applied": true,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 6,
+          "target_channels": 6,
+          "actions": "move_unique_time_dimension_first",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        }
+      }
+    },
+    {
+      "scenario": "joint_extreme",
+      "stage": "simulated",
+      "error": "",
+      "failure_attribution": "",
+      "inputs": {
+        "lift_reference": 41,
+        "reach_reference": 64,
+        "bucket_reference": -31,
+        "supply_pressure": 1.7E+7,
+        "pump_flow_capacity": 0.0095,
+        "payload_mass": 920,
+        "fluid_bulk_modulus": 1.25E+9,
+        "valve_deadband": 0.058,
+        "leakage_multiplier": 2.45,
+        "leak_event_time": 6.6
+      },
+      "solver": {
+        "type_at_load": "Fixed-step",
+        "name_at_load": "FixedStepDiscrete",
+        "fixed_step": 0.002,
+        "max_step": 0.002,
+        "type_after_sim": "Fixed-step",
+        "name_after_sim": "FixedStepDiscrete"
+      },
+      "output_adapters": {
+        "joint_state": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-101-v1:p9-xfluid01:scoring",
+          "output_name": "joint_state",
+          "allowed_widths": 6,
+          "accepted": true,
+          "applied": true,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 6,
+          "target_channels": 6,
+          "actions": "move_unique_time_dimension_first",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        },
+        "hydraulic_pressure": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-101-v1:p9-xfluid01:scoring",
+          "output_name": "hydraulic_pressure",
+          "allowed_widths": 4,
+          "accepted": true,
+          "applied": true,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 4,
+          "target_channels": 4,
+          "actions": "move_unique_time_dimension_first",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        },
+        "hydraulic_flow": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-101-v1:p9-xfluid01:scoring",
+          "output_name": "hydraulic_flow",
+          "allowed_widths": 10,
+          "accepted": true,
+          "applied": true,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 10,
+          "target_channels": 10,
+          "actions": "move_unique_time_dimension_first",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        },
+        "actuation": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-101-v1:p9-xfluid01:scoring",
+          "output_name": "actuation",
+          "allowed_widths": 6,
+          "accepted": true,
+          "applied": true,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 6,
+          "target_channels": 6,
+          "actions": "move_unique_time_dimension_first",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        }
+      }
+    },
+    {
+      "scenario": "interior_coupled",
+      "stage": "simulated",
+      "error": "",
+      "failure_attribution": "",
+      "inputs": {
+        "lift_reference": 26.5,
+        "reach_reference": 54.5,
+        "bucket_reference": -23.5,
+        "supply_pressure": 1.94E+7,
+        "pump_flow_capacity": 0.011,
+        "payload_mass": 735,
+        "fluid_bulk_modulus": 9.7E+8,
+        "valve_deadband": 0.047,
+        "leakage_multiplier": 1.85,
+        "leak_event_time": 4.7
+      },
+      "solver": {
+        "type_at_load": "Fixed-step",
+        "name_at_load": "FixedStepDiscrete",
+        "fixed_step": 0.002,
+        "max_step": 0.002,
+        "type_after_sim": "Fixed-step",
+        "name_after_sim": "FixedStepDiscrete"
+      },
+      "output_adapters": {
+        "joint_state": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-101-v1:p9-xfluid01:scoring",
+          "output_name": "joint_state",
+          "allowed_widths": 6,
+          "accepted": true,
+          "applied": true,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 6,
+          "target_channels": 6,
+          "actions": "move_unique_time_dimension_first",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        },
+        "hydraulic_pressure": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-101-v1:p9-xfluid01:scoring",
+          "output_name": "hydraulic_pressure",
+          "allowed_widths": 4,
+          "accepted": true,
+          "applied": true,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 4,
+          "target_channels": 4,
+          "actions": "move_unique_time_dimension_first",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        },
+        "hydraulic_flow": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-101-v1:p9-xfluid01:scoring",
+          "output_name": "hydraulic_flow",
+          "allowed_widths": 10,
+          "accepted": true,
+          "applied": true,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 10,
+          "target_channels": 10,
+          "actions": "move_unique_time_dimension_first",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        },
+        "actuation": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-101-v1:p9-xfluid01:scoring",
+          "output_name": "actuation",
+          "allowed_widths": 6,
+          "accepted": true,
+          "applied": true,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 6,
+          "target_channels": 6,
+          "actions": "move_unique_time_dimension_first",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        }
+      }
+    }
+  ],
+  "facts": {
+    "score_inputs_valid": true,
+    "diagnostics_valid": true,
+    "gate_reasons": [],
+    "scenario_rows": [
+      {
+        "scenario": "nominal",
+        "valid": true,
+        "max_angle_error": 0.012035079214332,
+        "angle_error_by_axis": [
+          0.012035079214332,
+          0.005632357882909389,
+          0.0053887666333345408
+        ],
+        "tail_velocity": 0.00740155643877546,
+        "tail_velocity_by_axis": [
+          0.00740155643877546,
+          0.0011267574653070535,
+          0.0031616401018823713
+        ],
+        "pump_ripple": 3.9497632815943254E-8,
+        "valve_ripple": 3.2167340088689857E-6,
+        "valve_ripple_by_axis": [
+          2.9990079243875662E-6,
+          3.2167340088689857E-6,
+          4.1612960234386472E-7
+        ],
+        "flow_utilization": 0.69618107814502972,
+        "min_pressure_ratio": 0.91800467848882072,
+        "pump_flow_residual": 0,
+        "hydraulic_activity": 690.59017787884318,
+        "supply_pressure_upper_violation": 0,
+        "negative_supply_pressure_violation": 0,
+        "branch_pressure_envelope_violation": 0,
+        "negative_branch_flow_violation": 0,
+        "negative_pump_flow_violation": 0,
+        "pump_capacity_exceedance": 0,
+        "valve_bound_violation": 0,
+        "state_rate_residual": 2.5589016529324108E-13,
+        "zero_valve_flow_ratio": 4.5231477128471043E-6,
+        "leak_conductance_gain": 1.9999519554917247,
+        "event_leak_flow_change": 6.9553073122237733E-5,
+        "leak_passivity_violation": 0,
+        "event_compensation": 0.027306469395366389,
+        "event_motion_response": 0.43047263561264942,
+        "recovery_time": 0
+      },
+      {
+        "scenario": "deadband_probe_low",
+        "valid": true,
+        "max_angle_error": 0.012664892420893636,
+        "angle_error_by_axis": [
+          0.012664892420893636,
+          0.0058965851005581271,
+          0.0059231124785341649
+        ],
+        "tail_velocity": 0.007879572148020696,
+        "tail_velocity_by_axis": [
+          0.007879572148020696,
+          0.0011254364135447595,
+          0.0035824041534084257
+        ],
+        "pump_ripple": 4.5268796755170538E-8,
+        "valve_ripple": 3.2755693065493537E-6,
+        "valve_ripple_by_axis": [
+          3.2755693065493537E-6,
+          3.2134189936185977E-6,
+          5.16541936514428E-7
+        ],
+        "flow_utilization": 0.70007362180671406,
+        "min_pressure_ratio": 0.91793834409584441,
+        "pump_flow_residual": 0,
+        "hydraulic_activity": 688.62071750139512,
+        "supply_pressure_upper_violation": 0,
+        "negative_supply_pressure_violation": 0,
+        "branch_pressure_envelope_violation": 0,
+        "negative_branch_flow_violation": 0,
+        "negative_pump_flow_violation": 0,
+        "pump_capacity_exceedance": 0,
+        "valve_bound_violation": 0,
+        "state_rate_residual": 2.5560023148561039E-13,
+        "zero_valve_flow_ratio": 3.4835932114830909E-6,
+        "leak_conductance_gain": 1.9999505581729802,
+        "event_leak_flow_change": 6.9550225535524755E-5,
+        "leak_passivity_violation": 0,
+        "event_compensation": 0.02735560633501876,
+        "event_motion_response": 0.44203716855641917,
+        "recovery_time": 0
+      },
+      {
+        "scenario": "deadband_probe_high",
+        "valid": true,
+        "max_angle_error": 0.011058682838996248,
+        "angle_error_by_axis": [
+          0.011058682838996248,
+          0.00523417597387521,
+          0.0045546859287100006
+        ],
+        "tail_velocity": 0.0066646057685713755,
+        "tail_velocity_by_axis": [
+          0.0066646057685713755,
+          0.0011441701870165924,
+          0.00250809151292799
+        ],
+        "pump_ripple": 4.4624907153034519E-8,
+        "valve_ripple": 3.21466782691237E-6,
+        "valve_ripple_by_axis": [
+          2.5737295641952238E-6,
+          3.21466782691237E-6,
+          2.6130611505522336E-7
+        ],
+        "flow_utilization": 0.68951298161153551,
+        "min_pressure_ratio": 0.91811658266595975,
+        "pump_flow_residual": 0,
+        "hydraulic_activity": 693.63377581792736,
+        "supply_pressure_upper_violation": 0,
+        "negative_supply_pressure_violation": 0,
+        "branch_pressure_envelope_violation": 0,
+        "negative_branch_flow_violation": 0,
+        "negative_pump_flow_violation": 0,
+        "pump_capacity_exceedance": 0,
+        "valve_bound_violation": 0,
+        "state_rate_residual": 2.6365848124854041E-13,
+        "zero_valve_flow_ratio": 4.8518081094473E-6,
+        "leak_conductance_gain": 1.9999542219362125,
+        "event_leak_flow_change": 6.95637304061978E-5,
+        "leak_passivity_violation": 0,
+        "event_compensation": 0.0272245237188589,
+        "event_motion_response": 0.41204811731261659,
+        "recovery_time": 0
+      },
+      {
+        "scenario": "heavy_low_pressure",
+        "valid": true,
+        "max_angle_error": 0.014176759028451613,
+        "angle_error_by_axis": [
+          0.014176759028451613,
+          0.0076716878358880081,
+          0.007457402388993728
+        ],
+        "tail_velocity": 0.0085355356805962568,
+        "tail_velocity_by_axis": [
+          0.0085355356805962568,
+          0.00412063784714753,
+          0.0043244178642331725
+        ],
+        "pump_ripple": 2.7997080945045472E-7,
+        "valve_ripple": 1.027462296742722E-5,
+        "valve_ripple_by_axis": [
+          3.1596018281149331E-6,
+          1.027462296742722E-5,
+          4.2154059583818075E-7
+        ],
+        "flow_utilization": 0.91881976457839176,
+        "min_pressure_ratio": 0.91255611830194561,
+        "pump_flow_residual": 0,
+        "hydraulic_activity": 2658.7987652373454,
+        "supply_pressure_upper_violation": 0,
+        "negative_supply_pressure_violation": 0,
+        "branch_pressure_envelope_violation": 0,
+        "negative_branch_flow_violation": 0,
+        "negative_pump_flow_violation": 0,
+        "pump_capacity_exceedance": 0,
+        "valve_bound_violation": 0,
+        "state_rate_residual": 2.5157135825982577E-13,
+        "zero_valve_flow_ratio": 4.9214580316742129E-7,
+        "leak_conductance_gain": 2.6999316881822342,
+        "event_leak_flow_change": 0.00021564245776099832,
+        "leak_passivity_violation": 0,
+        "event_compensation": 0.10647868086926712,
+        "event_motion_response": 0.82921776117187274,
+        "recovery_time": 0
+      },
+      {
+        "scenario": "fast_high_pressure",
+        "valid": true,
+        "max_angle_error": 0.0094978361652522381,
+        "angle_error_by_axis": [
+          0.0094978361652522381,
+          0.00567339081827356,
+          0.0021817771359895488
+        ],
+        "tail_velocity": 0.00586575954116004,
+        "tail_velocity_by_axis": [
+          0.00586575954116004,
+          0.0024252065563623421,
+          0.0012212553834878804
+        ],
+        "pump_ripple": 1.1029787896877525E-7,
+        "valve_ripple": 2.3695043448901711E-6,
+        "valve_ripple_by_axis": [
+          2.3695043448901711E-6,
+          1.9487454795031067E-7,
+          1.5887940760635986E-7
+        ],
+        "flow_utilization": 0.47709578264556152,
+        "min_pressure_ratio": 0.92008143721726021,
+        "pump_flow_residual": 0,
+        "hydraulic_activity": 133.72318122155804,
+        "supply_pressure_upper_violation": 0,
+        "negative_supply_pressure_violation": 0,
+        "branch_pressure_envelope_violation": 0,
+        "negative_branch_flow_violation": 0,
+        "negative_pump_flow_violation": 0,
+        "pump_capacity_exceedance": 0,
+        "valve_bound_violation": 0,
+        "state_rate_residual": 2.8170107056408232E-13,
+        "zero_valve_flow_ratio": 0,
+        "leak_conductance_gain": 1.5499623046739204,
+        "event_leak_flow_change": 1.8791043040799078E-5,
+        "leak_passivity_violation": 0,
+        "event_compensation": 0.0067969751542146239,
+        "event_motion_response": 0.19000548639857584,
+        "recovery_time": 1.7763568394002505E-15
+      },
+      {
+        "scenario": "joint_extreme",
+        "valid": true,
+        "max_angle_error": 0.017074806029455658,
+        "angle_error_by_axis": [
+          0.015366038460129516,
+          0.017074806029455658,
+          0.0085118065030975743
+        ],
+        "tail_velocity": 0.019626467377082558,
+        "tail_velocity_by_axis": [
+          0.00932376865819003,
+          0.019626467377082558,
+          0.0049842923659291589
+        ],
+        "pump_ripple": 5.3249780580337916E-7,
+        "valve_ripple": 1.6039325231050709E-5,
+        "valve_ripple_by_axis": [
+          3.2246744057416265E-6,
+          1.6039325231050709E-5,
+          5.6412583452600072E-7
+        ],
+        "flow_utilization": 0.89102324233956631,
+        "min_pressure_ratio": 0.91476589596277458,
+        "pump_flow_residual": 0,
+        "hydraulic_activity": 2243.3788019888621,
+        "supply_pressure_upper_violation": 0,
+        "negative_supply_pressure_violation": 0,
+        "branch_pressure_envelope_violation": 0,
+        "negative_branch_flow_violation": 0,
+        "negative_pump_flow_violation": 0,
+        "pump_capacity_exceedance": 0,
+        "valve_bound_violation": 0,
+        "state_rate_residual": 2.7606519083925957E-13,
+        "zero_valve_flow_ratio": 0,
+        "leak_conductance_gain": 2.4499059884869121,
+        "event_leak_flow_change": 0.00016411415014265393,
+        "leak_passivity_violation": 0,
+        "event_compensation": 0.073571338260503924,
+        "event_motion_response": 0.53302286005745714,
+        "recovery_time": 0
+      },
+      {
+        "scenario": "interior_coupled",
+        "valid": true,
+        "max_angle_error": 0.015457666638596379,
+        "angle_error_by_axis": [
+          0.010403116144360069,
+          0.015457666638596379,
+          0.0069783521410720084
+        ],
+        "tail_velocity": 0.0065300356545152007,
+        "tail_velocity_by_axis": [
+          0.006343275334605155,
+          0.0065300356545152007,
+          0.0040876722777750847
+        ],
+        "pump_ripple": 1.1371326689396197E-7,
+        "valve_ripple": 2.3865882654478465E-6,
+        "valve_ripple_by_axis": [
+          2.3865882654478465E-6,
+          6.9284115473412373E-7,
+          4.8976406015844315E-7
+        ],
+        "flow_utilization": 0.71598217099285066,
+        "min_pressure_ratio": 0.91804180134747038,
+        "pump_flow_residual": 0,
+        "hydraulic_activity": 1005.7006378633466,
+        "supply_pressure_upper_violation": 0,
+        "negative_supply_pressure_violation": 0,
+        "branch_pressure_envelope_violation": 0,
+        "negative_branch_flow_violation": 0,
+        "negative_pump_flow_violation": 0,
+        "pump_capacity_exceedance": 0,
+        "valve_bound_violation": 0,
+        "state_rate_residual": 2.4201833190465041E-13,
+        "zero_valve_flow_ratio": 1.990661793101032E-6,
+        "leak_conductance_gain": 1.8500139295961244,
+        "event_leak_flow_change": 7.807635257051261E-5,
+        "leak_passivity_violation": 0,
+        "event_compensation": 0.028296650157254341,
+        "event_motion_response": 0.6608528125053994,
+        "recovery_time": 0
+      }
+    ],
+    "suite_metrics": {
+      "valid": true,
+      "continuity_residual": [
+        8.6330838494702951E-14,
+        7.410326242044E-14,
+        9.1613536859759667E-14
+      ],
+      "continuity_coefficients": [
+        100.00000000000021,
+        111.1111111111111,
+        153.84615384615191
+      ],
+      "continuity_signs": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "opening_representation": "effective_opening",
+      "opening_flow_residual": [
+        0.0017444424557735046,
+        0.0039493072066691384,
+        0.0011342411153159263
+      ],
+      "opening_flow_coefficients": [
+        0.00073056883828450964,
+        0.000730555379666334,
+        0.00073056828667932179
+      ],
+      "opening_head_exponent": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "opening_flow_positive": true,
+      "zero_valve_flow_ratio": 0,
+      "pressure_torque_residual": [
+        3.3108976928327812E-16,
+        1.4707650042635851E-15,
+        6.3670490599740529E-15
+      ],
+      "pressure_torque_coefficients": [
+        [
+          0.0005669999999999998,
+          4.0599308879181238E-20,
+          5.809336751720178E-20
+        ],
+        [
+          0.00045600000000000116,
+          -4.5873805739394826E-19,
+          -2.9267495321253545E-19
+        ],
+        [
+          0.00024650000000000821,
+          2.9773611199930247E-18,
+          -6.0236051256216417E-18
+        ]
+      ],
+      "torque_sign": [
+        1,
+        1,
+        1
+      ],
+      "pressure_torque_positive": true,
+      "hydraulic_power_residual": [
+        0.0020039736844587068,
+        0.002677398936492088,
+        0.0017078924254521905
+      ],
+      "hydraulic_coefficients_physical": true,
+      "mechanical_residual": [
+        2.1372430359088943E-5,
+        4.1640968372059075E-5,
+        2.01774897674876E-5
+      ],
+      "mechanical_coefficients": [
+        [
+          1498.4885813996661,
+          1.2292647860440882,
+          3.0171084720920995,
+          0.28193017903154483,
+          -0.0016940634497087271,
+          -0.0044852431703114619,
+          1018.9737618278883,
+          -16.491399925753193,
+          null,
+          778.72654530603836,
+          null,
+          null,
+          3.339292403575596,
+          -0.0032986809636061745,
+          null,
+          -238.98169338849235,
+          104.19134896914409,
+          -6.287032027527534,
+          3.9559079047540822,
+          0.87460338904075585,
+          6.08968745545102,
+          null,
+          null,
+          null,
+          null,
+          null,
+          -91.867511772679421
+        ],
+        [
+          -5.1603181752174887,
+          1250.3945293387528,
+          0.79212252053285237,
+          0.010524087248404848,
+          0.41665928738150571,
+          0.0015312872835199342,
+          975.19003180495213,
+          0.48373758471384776,
+          null,
+          717.33197980344869,
+          null,
+          null,
+          2.8279018162005998,
+          -0.005632788379136883,
+          null,
+          -237.88259242999365,
+          -104.97507651092609,
+          -7.4999910818141329,
+          0.96061935410836874,
+          -0.44023738679489882,
+          2.0926404126991693,
+          null,
+          null,
+          null,
+          null,
+          null,
+          105.81946939469037
+        ],
+        [
+          0.88057298627951253,
+          -0.71850474835664158,
+          428.13976389496986,
+          -0.001516886329949836,
+          0.0010852425408870903,
+          0.11160413646662652,
+          252.27513073905558,
+          -2.2968537879538804,
+          null,
+          267.8139720342582,
+          null,
+          null,
+          0.8478184510620792,
+          0.00013607907628572735,
+          null,
+          0.42089515608221356,
+          0.30420350203791363,
+          -0.050415015674226085,
+          0.036793550399055824,
+          -0.24871465861350542,
+          -0.0658705877128045,
+          null,
+          null,
+          null,
+          null,
+          null,
+          1.8648360952910876
+        ]
+      ],
+      "mechanical_coefficients_physical": true,
+      "hydraulic_branch_present": [
+        true,
+        true,
+        true
+      ],
+      "mechanical_branch_present": [
+        true,
+        true,
+        true
+      ],
+      "pressure_activity_by_axis": [
+        4.5710285140846809E+6,
+        7.3030922848099861E+6,
+        2.1594669713048562E+6
+      ],
+      "flow_activity_by_axis": [
+        7.6418815883137932E-5,
+        0.00012728059096207511,
+        3.4425690269261288E-5
+      ],
+      "torque_activity_by_axis": [
+        2591.7731674860142,
+        3330.2100818733529,
+        532.30860842664708
+      ],
+      "motion_activity_by_axis": [
+        0.029679520518621827,
+        0.053837279172268895,
+        0.019337312116939717
+      ],
+      "branch_activity_present": [
+        true,
+        true,
+        true
+      ],
+      "leak_passivity_by_branch": [
+        0,
+        0,
+        0
+      ],
+      "leak_passivity_violation": 0,
+      "state_rate_residual": 2.8170107056408232E-13,
+      "leak_monotonic_violation": 0,
+      "deadband_valid": true,
+      "deadband_effect_strength": 0.0012192921329820037,
+      "deadband_opening_difference": 0.0012192921329820037,
+      "deadband_flow_difference": 0.00032807482279701046,
+      "deadband_pair_performance_good": true,
+      "deadband_compensation_credit": false,
+      "core_hydraulic_path": true,
+      "core_leak_event": true
+    }
+  },
+  "score_fields_present": false
+}

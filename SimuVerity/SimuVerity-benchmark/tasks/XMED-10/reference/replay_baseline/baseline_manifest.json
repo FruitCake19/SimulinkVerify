@@ -1,0 +1,25 @@
+{
+  "schema": "simuverity.reference-replay-baseline.v1",
+  "task_id": "XMED-10",
+  "collection": "XMED",
+  "materialization": "bundled",
+  "reference_model": "source/docs/source/matlab/simulink_examples/closed_loop_simulation/sim_closedloop.slx",
+  "exported_at": "2026-12-25T06:25:00.591373Z",
+  "elapsed_seconds": 57.67,
+  "status": "EVALUATION_INFRA_ERROR",
+  "reference_G": null,
+  "reference_total": null,
+  "reference_groups": {},
+  "failure_reasons": [
+    "REFERENCE_SETUP_FAILED:SimuVerity:ReferenceSetup:ExecutionFailed"
+  ],
+  "waveform_csv_count": 0,
+  "waveforms": [],
+  "portable_files": {
+    "evaluation_result": "evaluation_result.json",
+    "evidence": "",
+    "official_scenarios": "official_scenarios.json",
+    "public_spec": "public_spec.json",
+    "waveforms_dir": ""
+  }
+}

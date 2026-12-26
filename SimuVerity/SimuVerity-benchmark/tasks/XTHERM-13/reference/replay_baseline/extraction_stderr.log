@@ -1,0 +1,8 @@
+{错误使用 assert
+Extractor implementation not found:
+/Users/ljh/Desktop/SimulinkVerify/SimuVerity/SimuVerity-benchmark/tasks/XTHERM-13/vendor/packages/simuverity_public/tasks/XTHERM-13/policy/ext_xtherm_pvtes_extract_evidence.m
+
+出错 run (第 14 行)
+assert(isfile(implementationPath), "SimuVerity:Extractor:ImplementationMissing", ...
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+} 

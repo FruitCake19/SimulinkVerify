@@ -1,0 +1,5108 @@
+{
+  "schema": "simuverity.formal90-evidence.v1",
+  "formal_task_id": "F90-XMECH-04",
+  "source_task_id": "XMECH-04",
+  "output_compat_policy": {
+    "policy_id": "simuverity-public-output-compatibility",
+    "lossless_only": true,
+    "padding_truncation_interpolation_forbidden": true
+  },
+  "generated_at": "2026-12-25T06:12:11Z",
+  "matlab_release": "2025b",
+  "platform_valid": true,
+  "group_weights": {
+    "A": 0.2,
+    "Q": 0.1,
+    "M": 0.3,
+    "R": 0.2,
+    "D": 0.2
+  },
+  "runs": [
+    {
+      "scenario": "nominal",
+      "stage": "simulated",
+      "error": "",
+      "failure_attribution": "",
+      "inputs": {
+        "target_xyz_cm": [
+          55,
+          10,
+          35
+        ],
+        "wrist_target_deg": [
+          8,
+          -6,
+          12
+        ],
+        "move_time": 3.2,
+        "payload_mass": 1,
+        "torque_limit_scale": 1,
+        "disturbance_torque_nm": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "disturbance_start": 2.15
+      },
+      "solver": {
+        "type_at_load": "Variable-step",
+        "name_at_load": "ode15s",
+        "fixed_step": 0.002,
+        "max_step": 0.002,
+        "type_after_sim": "Variable-step",
+        "name_after_sim": "ode15s"
+      },
+      "output_adapters": {
+        "joint_state": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-public-output-compatibility",
+          "output_name": "joint_state",
+          "allowed_widths": 12,
+          "accepted": true,
+          "applied": false,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 12,
+          "target_channels": 12,
+          "actions": "none",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        },
+        "end_effector_pose": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-public-output-compatibility",
+          "output_name": "end_effector_pose",
+          "allowed_widths": 6,
+          "accepted": true,
+          "applied": true,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 6,
+          "target_channels": 6,
+          "actions": "move_unique_time_dimension_first",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        },
+        "joint_torque": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-public-output-compatibility",
+          "output_name": "joint_torque",
+          "allowed_widths": 6,
+          "accepted": true,
+          "applied": true,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 6,
+          "target_channels": 6,
+          "actions": "move_unique_time_dimension_first",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        }
+      }
+    },
+    {
+      "scenario": "heavy_corner",
+      "stage": "simulated",
+      "error": "",
+      "failure_attribution": "",
+      "inputs": {
+        "target_xyz_cm": [
+          45,
+          28,
+          48
+        ],
+        "wrist_target_deg": [
+          24,
+          -18,
+          28
+        ],
+        "move_time": 2.55,
+        "payload_mass": 2.15,
+        "torque_limit_scale": 0.76,
+        "disturbance_torque_nm": [
+          0,
+          -4.6,
+          3.5,
+          0,
+          -1.4,
+          1.1
+        ],
+        "disturbance_start": 1.47
+      },
+      "solver": {
+        "type_at_load": "Variable-step",
+        "name_at_load": "ode15s",
+        "fixed_step": 0.002,
+        "max_step": 0.002,
+        "type_after_sim": "Variable-step",
+        "name_after_sim": "ode15s"
+      },
+      "output_adapters": {
+        "joint_state": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-public-output-compatibility",
+          "output_name": "joint_state",
+          "allowed_widths": 12,
+          "accepted": true,
+          "applied": false,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 12,
+          "target_channels": 12,
+          "actions": "none",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        },
+        "end_effector_pose": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-public-output-compatibility",
+          "output_name": "end_effector_pose",
+          "allowed_widths": 6,
+          "accepted": true,
+          "applied": true,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 6,
+          "target_channels": 6,
+          "actions": "move_unique_time_dimension_first",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        },
+        "joint_torque": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-public-output-compatibility",
+          "output_name": "joint_torque",
+          "allowed_widths": 6,
+          "accepted": true,
+          "applied": true,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 6,
+          "target_channels": 6,
+          "actions": "move_unique_time_dimension_first",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        }
+      }
+    },
+    {
+      "scenario": "heavy_corner_no_disturbance",
+      "stage": "simulated",
+      "error": "",
+      "failure_attribution": "",
+      "inputs": {
+        "target_xyz_cm": [
+          45,
+          28,
+          48
+        ],
+        "wrist_target_deg": [
+          24,
+          -18,
+          28
+        ],
+        "move_time": 2.55,
+        "payload_mass": 2.15,
+        "torque_limit_scale": 0.76,
+        "disturbance_torque_nm": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "disturbance_start": 1.47
+      },
+      "solver": {
+        "type_at_load": "Variable-step",
+        "name_at_load": "ode15s",
+        "fixed_step": 0.002,
+        "max_step": 0.002,
+        "type_after_sim": "Variable-step",
+        "name_after_sim": "ode15s"
+      },
+      "output_adapters": {
+        "joint_state": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-public-output-compatibility",
+          "output_name": "joint_state",
+          "allowed_widths": 12,
+          "accepted": true,
+          "applied": false,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 12,
+          "target_channels": 12,
+          "actions": "none",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        },
+        "end_effector_pose": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-public-output-compatibility",
+          "output_name": "end_effector_pose",
+          "allowed_widths": 6,
+          "accepted": true,
+          "applied": true,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 6,
+          "target_channels": 6,
+          "actions": "move_unique_time_dimension_first",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        },
+        "joint_torque": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-public-output-compatibility",
+          "output_name": "joint_torque",
+          "allowed_widths": 6,
+          "accepted": true,
+          "applied": true,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 6,
+          "target_channels": 6,
+          "actions": "move_unique_time_dimension_first",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        }
+      }
+    },
+    {
+      "scenario": "opposite_reach",
+      "stage": "simulated",
+      "error": "",
+      "failure_attribution": "",
+      "inputs": {
+        "target_xyz_cm": [
+          48,
+          -24,
+          30
+        ],
+        "wrist_target_deg": [
+          -30,
+          18,
+          -24
+        ],
+        "move_time": 3.85,
+        "payload_mass": 1.65,
+        "torque_limit_scale": 0.84,
+        "disturbance_torque_nm": [
+          3.2,
+          0,
+          -2.8,
+          1.5,
+          0,
+          -1.2
+        ],
+        "disturbance_start": 2.73
+      },
+      "solver": {
+        "type_at_load": "Variable-step",
+        "name_at_load": "ode15s",
+        "fixed_step": 0.002,
+        "max_step": 0.002,
+        "type_after_sim": "Variable-step",
+        "name_after_sim": "ode15s"
+      },
+      "output_adapters": {
+        "joint_state": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-public-output-compatibility",
+          "output_name": "joint_state",
+          "allowed_widths": 12,
+          "accepted": true,
+          "applied": false,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 12,
+          "target_channels": 12,
+          "actions": "none",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        },
+        "end_effector_pose": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-public-output-compatibility",
+          "output_name": "end_effector_pose",
+          "allowed_widths": 6,
+          "accepted": true,
+          "applied": true,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 6,
+          "target_channels": 6,
+          "actions": "move_unique_time_dimension_first",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        },
+        "joint_torque": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-public-output-compatibility",
+          "output_name": "joint_torque",
+          "allowed_widths": 6,
+          "accepted": true,
+          "applied": true,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 6,
+          "target_channels": 6,
+          "actions": "move_unique_time_dimension_first",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        }
+      }
+    },
+    {
+      "scenario": "long_reach_fast",
+      "stage": "simulated",
+      "error": "",
+      "failure_attribution": "",
+      "inputs": {
+        "target_xyz_cm": [
+          61,
+          6,
+          28
+        ],
+        "wrist_target_deg": [
+          4,
+          22,
+          32
+        ],
+        "move_time": 2.45,
+        "payload_mass": 0.45,
+        "torque_limit_scale": 0.73,
+        "disturbance_torque_nm": [
+          -3.6,
+          3.8,
+          0,
+          -1.7,
+          1.3,
+          0
+        ],
+        "disturbance_start": 1.82
+      },
+      "solver": {
+        "type_at_load": "Variable-step",
+        "name_at_load": "ode15s",
+        "fixed_step": 0.002,
+        "max_step": 0.002,
+        "type_after_sim": "Variable-step",
+        "name_after_sim": "ode15s"
+      },
+      "output_adapters": {
+        "joint_state": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-public-output-compatibility",
+          "output_name": "joint_state",
+          "allowed_widths": 12,
+          "accepted": true,
+          "applied": false,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 12,
+          "target_channels": 12,
+          "actions": "none",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        },
+        "end_effector_pose": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-public-output-compatibility",
+          "output_name": "end_effector_pose",
+          "allowed_widths": 6,
+          "accepted": true,
+          "applied": true,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 6,
+          "target_channels": 6,
+          "actions": "move_unique_time_dimension_first",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        },
+        "joint_torque": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-public-output-compatibility",
+          "output_name": "joint_torque",
+          "allowed_widths": 6,
+          "accepted": true,
+          "applied": true,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 6,
+          "target_channels": 6,
+          "actions": "move_unique_time_dimension_first",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        }
+      }
+    },
+    {
+      "scenario": "interior_loaded",
+      "stage": "simulated",
+      "error": "",
+      "failure_attribution": "",
+      "inputs": {
+        "target_xyz_cm": [
+          51,
+          19,
+          52
+        ],
+        "wrist_target_deg": [
+          31,
+          -8,
+          -29
+        ],
+        "move_time": 3.55,
+        "payload_mass": 1.92,
+        "torque_limit_scale": 0.91,
+        "disturbance_torque_nm": [
+          1.7,
+          -3.4,
+          2.6,
+          0.8,
+          -1.1,
+          0.9
+        ],
+        "disturbance_start": 3.18
+      },
+      "solver": {
+        "type_at_load": "Variable-step",
+        "name_at_load": "ode15s",
+        "fixed_step": 0.002,
+        "max_step": 0.002,
+        "type_after_sim": "Variable-step",
+        "name_after_sim": "ode15s"
+      },
+      "output_adapters": {
+        "joint_state": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-public-output-compatibility",
+          "output_name": "joint_state",
+          "allowed_widths": 12,
+          "accepted": true,
+          "applied": false,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 12,
+          "target_channels": 12,
+          "actions": "none",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        },
+        "end_effector_pose": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-public-output-compatibility",
+          "output_name": "end_effector_pose",
+          "allowed_widths": 6,
+          "accepted": true,
+          "applied": true,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 6,
+          "target_channels": 6,
+          "actions": "move_unique_time_dimension_first",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        },
+        "joint_torque": {
+          "schema": "simuverity.unified-public-output-compat.v1",
+          "policy_id": "simuverity-public-output-compatibility",
+          "output_name": "joint_torque",
+          "allowed_widths": 6,
+          "accepted": true,
+          "applied": true,
+          "lossless": true,
+          "source_container": "Simulink.SimulationOutput",
+          "source_type": "timeseries",
+          "source_channels": 6,
+          "target_channels": 6,
+          "actions": "move_unique_time_dimension_first",
+          "failure_attribution": "",
+          "reason": "accepted_lossless_representation"
+        }
+      }
+    }
+  ],
+  "facts": {
+    "score_inputs_valid": true,
+    "diagnostics_valid": true,
+    "gate_reasons": [],
+    "scenario_rows": [
+      {
+        "scenario": "nominal",
+        "valid": true,
+        "is_no_disturbance_control": false,
+        "final_position_error_cm": 1.1829186280912212,
+        "final_wrist_error_deg": 0.11140845995424797,
+        "final_speed_rms": 2.6147693668614291E-10,
+        "tail_joint_ripple_rad": 7.302569305929062E-11,
+        "tail_torque_ripple_ratio": 2.0201245750193767E-10,
+        "torque_excess_ratio": 0,
+        "derivative_residual": 4.3793588513036586E-6,
+        "position_closure_cm": 4.31401572167365E-15,
+        "motion_activity_rad": 1.4657009756949557,
+        "actuator_activity_ratio": 0.33690626850700411
+      },
+      {
+        "scenario": "heavy_corner",
+        "valid": true,
+        "is_no_disturbance_control": false,
+        "final_position_error_cm": 1.6841639823689654,
+        "final_wrist_error_deg": 0.23952818934554898,
+        "final_speed_rms": 1.2049407239745628E-11,
+        "tail_joint_ripple_rad": 3.3767402996850871E-12,
+        "tail_torque_ripple_ratio": 1.2283710743494554E-11,
+        "torque_excess_ratio": 0,
+        "derivative_residual": 0.00032556086811479134,
+        "position_closure_cm": 4.3761504938926971E-15,
+        "motion_activity_rad": 1.3039789031439184,
+        "actuator_activity_ratio": 0.63779322941788952
+      },
+      {
+        "scenario": "heavy_corner_no_disturbance",
+        "valid": true,
+        "is_no_disturbance_control": true,
+        "final_position_error_cm": 1.6841639823689027,
+        "final_wrist_error_deg": 0.23952818934472475,
+        "final_speed_rms": 1.3697342199037932E-11,
+        "tail_joint_ripple_rad": 3.8319355821829E-12,
+        "tail_torque_ripple_ratio": 1.3939597572394339E-11,
+        "torque_excess_ratio": 0,
+        "derivative_residual": 1.0487456018097173E-5,
+        "position_closure_cm": 4.3592696697991816E-15,
+        "motion_activity_rad": 1.3039789031439126,
+        "actuator_activity_ratio": 0.638729367231414
+      },
+      {
+        "scenario": "opposite_reach",
+        "valid": true,
+        "is_no_disturbance_control": false,
+        "final_position_error_cm": 1.2521347848505331,
+        "final_wrist_error_deg": 0.18382402477689652,
+        "final_speed_rms": 2.2590300710839064E-8,
+        "tail_joint_ripple_rad": 5.8392772284147187E-9,
+        "tail_torque_ripple_ratio": 1.9223805735710939E-8,
+        "torque_excess_ratio": 0,
+        "derivative_residual": 0.00035423432458121166,
+        "position_closure_cm": 4.4667241846009312E-15,
+        "motion_activity_rad": 1.6254334637234371,
+        "actuator_activity_ratio": 0.48021519107892913
+      },
+      {
+        "scenario": "long_reach_fast",
+        "valid": true,
+        "is_no_disturbance_control": false,
+        "final_position_error_cm": 1.1235474342261027,
+        "final_wrist_error_deg": 0.050133807066401914,
+        "final_speed_rms": 8.9621660385104683E-12,
+        "tail_joint_ripple_rad": 2.5239884030122924E-12,
+        "tail_torque_ripple_ratio": 9.5672971841761846E-12,
+        "torque_excess_ratio": 0,
+        "derivative_residual": 0.00038851476400636063,
+        "position_closure_cm": 4.3152015320817323E-15,
+        "motion_activity_rad": 1.3497336569604368,
+        "actuator_activity_ratio": 0.37921959343402134
+      },
+      {
+        "scenario": "interior_loaded",
+        "valid": true,
+        "is_no_disturbance_control": false,
+        "final_position_error_cm": 1.741268872067425,
+        "final_wrist_error_deg": 0.21390432616908583,
+        "final_speed_rms": 6.1036222098799368E-8,
+        "tail_joint_ripple_rad": 1.5856714287595366E-8,
+        "tail_torque_ripple_ratio": 4.8180316315821078E-8,
+        "torque_excess_ratio": 0,
+        "derivative_residual": 0.00035033042561644718,
+        "position_closure_cm": 4.480805299445895E-15,
+        "motion_activity_rad": 1.1371784441034267,
+        "actuator_activity_ratio": 0.48809923408458106
+      }
+    ],
+    "pair_metrics": {
+      "valid": true,
+      "core_event_present": true,
+      "event_evidence": 0.10026689333501822,
+      "peak_position_divergence_cm": 0.54267643685989975,
+      "post_position_divergence_cm": 1.0666569477600157E-11,
+      "recovery_time_s": 5.4467983234829376E-8
+    },
+    "channel_activity": {
+      "schema": "simuverity.f90-xmech04-channel-activity.v1",
+      "valid": true,
+      "aggregation": "per_channel_maximum_across_locked_scenarios",
+      "joint_motion_range_rad": [
+        0.55687638622463109,
+        1.0867405889379846,
+        1.6254334637234371,
+        0.54855002466605318,
+        0.38494274855055693,
+        0.55888036063811664
+      ],
+      "actuator_activity_ratio": [
+        0.036370346450804544,
+        0.638729367231414,
+        0.21208638317356,
+        0.0953893257661279,
+        0.10984490358992441,
+        0.2048390405105073
+      ]
+    },
+    "structure_graph": {
+      "schema": "simuverity.f90-xmech04-port-graph.v1",
+      "node_identity": "opaque_index_not_display_name",
+      "capability_sources": "trusted_BlockType_resolved_library_parameters_and_public_interface",
+      "hierarchy_and_physical_signal_bridges": true,
+      "nodes": [
+        {
+          "id": "n1",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n2",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n3",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n4",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n5",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n6",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n7",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n8",
+          "capabilities": "rigid_body",
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n9",
+          "capabilities": "rigid_body",
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n10",
+          "capabilities": "rigid_body",
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n11",
+          "capabilities": "rigid_body",
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n12",
+          "capabilities": "rigid_body",
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n13",
+          "capabilities": "rigid_body",
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n14",
+          "capabilities": "rigid_body",
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n15",
+          "capabilities": [],
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n16",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n17",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n18",
+          "capabilities": [
+            "ps_to_simulink_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n19",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n20",
+          "capabilities": [
+            "ps_to_simulink_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n21",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n22",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n23",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n24",
+          "capabilities": [
+            "ps_to_simulink_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n25",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n26",
+          "capabilities": [
+            "ps_to_simulink_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n27",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n28",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n29",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n30",
+          "capabilities": [
+            "ps_to_simulink_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n31",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n32",
+          "capabilities": [
+            "ps_to_simulink_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n33",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n34",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n35",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n36",
+          "capabilities": [
+            "ps_to_simulink_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n37",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n38",
+          "capabilities": [
+            "ps_to_simulink_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n39",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n40",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n41",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n42",
+          "capabilities": [
+            "ps_to_simulink_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n43",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n44",
+          "capabilities": [
+            "ps_to_simulink_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n45",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n46",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n47",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n48",
+          "capabilities": [
+            "ps_to_simulink_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n49",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n50",
+          "capabilities": [
+            "ps_to_simulink_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n51",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n52",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n53",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n54",
+          "capabilities": [
+            "ps_to_simulink_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n55",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n56",
+          "capabilities": [
+            "ps_to_simulink_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n57",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n58",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n59",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n60",
+          "capabilities": [
+            "ps_to_simulink_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n61",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n62",
+          "capabilities": [
+            "ps_to_simulink_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n63",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n64",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n65",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n66",
+          "capabilities": [
+            "ps_to_simulink_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n67",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n68",
+          "capabilities": [
+            "ps_to_simulink_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n69",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n70",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n71",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n72",
+          "capabilities": [
+            "ps_to_simulink_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n73",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n74",
+          "capabilities": [
+            "ps_to_simulink_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n75",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n76",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n77",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n78",
+          "capabilities": [
+            "ps_to_simulink_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n79",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n80",
+          "capabilities": [
+            "ps_to_simulink_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n81",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n82",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n83",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n84",
+          "capabilities": [
+            "ps_to_simulink_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n85",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n86",
+          "capabilities": [
+            "ps_to_simulink_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n87",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n88",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n89",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n90",
+          "capabilities": [
+            "ps_to_simulink_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n91",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n92",
+          "capabilities": [
+            "ps_to_simulink_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n93",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n94",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n95",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n96",
+          "capabilities": [
+            "ps_to_simulink_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n97",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n98",
+          "capabilities": [
+            "ps_to_simulink_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n99",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n100",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n101",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n102",
+          "capabilities": [
+            "ps_to_simulink_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n103",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n104",
+          "capabilities": [
+            "ps_to_simulink_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n105",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n106",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n107",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n108",
+          "capabilities": [
+            "ps_to_simulink_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n109",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n110",
+          "capabilities": [
+            "ps_to_simulink_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n111",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n112",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n113",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n114",
+          "capabilities": [
+            "ps_to_simulink_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n115",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n116",
+          "capabilities": [
+            "ps_to_simulink_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n117",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n118",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n119",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n120",
+          "capabilities": [
+            "ps_to_simulink_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n121",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n122",
+          "capabilities": [
+            "ps_to_simulink_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n123",
+          "capabilities": [
+            "signal_router",
+            "ps_to_simulink_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n124",
+          "capabilities": [
+            "revolute_joint",
+            "computed_motion",
+            "torque_actuator",
+            "joint_position_sensor",
+            "joint_velocity_sensor"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n125",
+          "capabilities": [
+            "revolute_joint",
+            "computed_motion",
+            "torque_actuator",
+            "joint_position_sensor",
+            "joint_velocity_sensor"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n126",
+          "capabilities": [
+            "revolute_joint",
+            "computed_motion",
+            "torque_actuator",
+            "joint_position_sensor",
+            "joint_velocity_sensor"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n127",
+          "capabilities": [
+            "revolute_joint",
+            "computed_motion",
+            "torque_actuator",
+            "joint_position_sensor",
+            "joint_velocity_sensor"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n128",
+          "capabilities": [
+            "revolute_joint",
+            "computed_motion",
+            "torque_actuator",
+            "joint_position_sensor",
+            "joint_velocity_sensor"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n129",
+          "capabilities": [
+            "revolute_joint",
+            "computed_motion",
+            "torque_actuator",
+            "joint_position_sensor",
+            "joint_velocity_sensor"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n130",
+          "capabilities": [],
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n131",
+          "capabilities": [],
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n132",
+          "capabilities": [],
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n133",
+          "capabilities": [],
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n134",
+          "capabilities": [],
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n135",
+          "capabilities": [],
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n136",
+          "capabilities": [],
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n137",
+          "capabilities": [],
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n138",
+          "capabilities": [],
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n139",
+          "capabilities": [],
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n140",
+          "capabilities": [
+            "signal_router",
+            "simulink_to_ps_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n141",
+          "capabilities": [
+            "signal_router",
+            "simulink_to_ps_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n142",
+          "capabilities": [
+            "signal_router",
+            "simulink_to_ps_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n143",
+          "capabilities": [
+            "signal_router",
+            "simulink_to_ps_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n144",
+          "capabilities": [
+            "signal_router",
+            "simulink_to_ps_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n145",
+          "capabilities": [
+            "signal_router",
+            "simulink_to_ps_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n146",
+          "capabilities": [
+            "simulink_to_ps_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n147",
+          "capabilities": [
+            "simulink_to_ps_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n148",
+          "capabilities": [
+            "simulink_to_ps_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n149",
+          "capabilities": [
+            "simulink_to_ps_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n150",
+          "capabilities": [
+            "simulink_to_ps_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n151",
+          "capabilities": [
+            "simulink_to_ps_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n152",
+          "capabilities": [
+            "signal_router",
+            "simulink_to_ps_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n153",
+          "capabilities": [
+            "signal_router",
+            "simulink_to_ps_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n154",
+          "capabilities": [
+            "signal_router",
+            "simulink_to_ps_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n155",
+          "capabilities": [
+            "signal_router",
+            "simulink_to_ps_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n156",
+          "capabilities": [
+            "signal_router",
+            "simulink_to_ps_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n157",
+          "capabilities": [
+            "signal_router",
+            "simulink_to_ps_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n158",
+          "capabilities": [
+            "simulink_to_ps_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n159",
+          "capabilities": [
+            "simulink_to_ps_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n160",
+          "capabilities": [
+            "simulink_to_ps_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n161",
+          "capabilities": [
+            "simulink_to_ps_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n162",
+          "capabilities": [
+            "simulink_to_ps_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n163",
+          "capabilities": [
+            "simulink_to_ps_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n164",
+          "capabilities": [
+            "signal_router",
+            "simulink_to_ps_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n165",
+          "capabilities": [
+            "signal_router",
+            "simulink_to_ps_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n166",
+          "capabilities": [
+            "signal_router",
+            "simulink_to_ps_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n167",
+          "capabilities": [
+            "signal_router",
+            "simulink_to_ps_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n168",
+          "capabilities": [
+            "signal_router",
+            "simulink_to_ps_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n169",
+          "capabilities": [
+            "signal_router",
+            "simulink_to_ps_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n170",
+          "capabilities": [
+            "simulink_to_ps_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n171",
+          "capabilities": [
+            "simulink_to_ps_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n172",
+          "capabilities": [
+            "simulink_to_ps_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n173",
+          "capabilities": [
+            "simulink_to_ps_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n174",
+          "capabilities": [
+            "simulink_to_ps_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n175",
+          "capabilities": [
+            "simulink_to_ps_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n176",
+          "capabilities": [
+            "signal_router",
+            "simulink_to_ps_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n177",
+          "capabilities": [
+            "signal_router",
+            "simulink_to_ps_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n178",
+          "capabilities": [
+            "signal_router",
+            "simulink_to_ps_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n179",
+          "capabilities": [
+            "signal_router",
+            "simulink_to_ps_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n180",
+          "capabilities": [
+            "signal_router",
+            "simulink_to_ps_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n181",
+          "capabilities": [
+            "signal_router",
+            "simulink_to_ps_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n182",
+          "capabilities": [
+            "simulink_to_ps_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n183",
+          "capabilities": [
+            "simulink_to_ps_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n184",
+          "capabilities": [
+            "simulink_to_ps_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n185",
+          "capabilities": [
+            "simulink_to_ps_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n186",
+          "capabilities": [
+            "simulink_to_ps_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n187",
+          "capabilities": [
+            "simulink_to_ps_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n188",
+          "capabilities": [
+            "signal_router",
+            "simulink_to_ps_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n189",
+          "capabilities": [
+            "signal_router",
+            "simulink_to_ps_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n190",
+          "capabilities": [
+            "signal_router",
+            "simulink_to_ps_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n191",
+          "capabilities": [
+            "signal_router",
+            "simulink_to_ps_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n192",
+          "capabilities": [
+            "signal_router",
+            "simulink_to_ps_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n193",
+          "capabilities": [
+            "signal_router",
+            "simulink_to_ps_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n194",
+          "capabilities": [
+            "simulink_to_ps_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n195",
+          "capabilities": [
+            "simulink_to_ps_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n196",
+          "capabilities": [
+            "simulink_to_ps_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n197",
+          "capabilities": [
+            "simulink_to_ps_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n198",
+          "capabilities": [
+            "simulink_to_ps_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n199",
+          "capabilities": [
+            "simulink_to_ps_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n200",
+          "capabilities": [
+            "signal_router",
+            "simulink_to_ps_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n201",
+          "capabilities": [
+            "signal_router",
+            "simulink_to_ps_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n202",
+          "capabilities": [
+            "signal_router",
+            "simulink_to_ps_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n203",
+          "capabilities": [
+            "signal_router",
+            "simulink_to_ps_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n204",
+          "capabilities": [
+            "signal_router",
+            "simulink_to_ps_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n205",
+          "capabilities": [
+            "signal_router",
+            "simulink_to_ps_converter"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n206",
+          "capabilities": [
+            "simulink_to_ps_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n207",
+          "capabilities": [
+            "simulink_to_ps_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n208",
+          "capabilities": [
+            "simulink_to_ps_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n209",
+          "capabilities": [
+            "simulink_to_ps_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n210",
+          "capabilities": [
+            "simulink_to_ps_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n211",
+          "capabilities": [
+            "simulink_to_ps_converter",
+            "signal_router"
+          ],
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n212",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n213",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n214",
+          "capabilities": [],
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n215",
+          "capabilities": [],
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n216",
+          "capabilities": "rigid_body",
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n217",
+          "capabilities": "rigid_body",
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n218",
+          "capabilities": "rigid_body",
+          "capability_provenance": "resolved_library_link"
+        },
+        {
+          "id": "n219",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n220",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n221",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n222",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n223",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n224",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n225",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n226",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n227",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n228",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n229",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n230",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n231",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n232",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n233",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n234",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n235",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n236",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n237",
+          "capabilities": "feedback_controller",
+          "capability_provenance": "trusted_builtin"
+        },
+        {
+          "id": "n238",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n239",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n240",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n241",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n242",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n243",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n244",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n245",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n246",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n247",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n248",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n249",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n250",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n251",
+          "capabilities": [],
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n252",
+          "capabilities": [],
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n253",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n254",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n255",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n256",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n257",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n258",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n259",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n260",
+          "capabilities": [],
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n261",
+          "capabilities": [],
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n262",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n263",
+          "capabilities": [],
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n264",
+          "capabilities": [],
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n265",
+          "capabilities": [],
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n266",
+          "capabilities": [],
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n267",
+          "capabilities": [],
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n268",
+          "capabilities": [],
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n269",
+          "capabilities": [],
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n270",
+          "capabilities": "public_pose_sink",
+          "capability_provenance": "public_interface_contract"
+        },
+        {
+          "id": "n271",
+          "capabilities": "public_joint_state_sink",
+          "capability_provenance": "public_interface_contract"
+        },
+        {
+          "id": "n272",
+          "capabilities": "public_joint_torque_sink",
+          "capability_provenance": "public_interface_contract"
+        },
+        {
+          "id": "n273",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n274",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n275",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n276",
+          "capabilities": [],
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n277",
+          "capabilities": [],
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n278",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n279",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n280",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n281",
+          "capabilities": "signal_router",
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n282",
+          "capabilities": [],
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n283",
+          "capabilities": [],
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n284",
+          "capabilities": [],
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n285",
+          "capabilities": [],
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n286",
+          "capabilities": [],
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n287",
+          "capabilities": [],
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n288",
+          "capabilities": [],
+          "capability_provenance": "none"
+        },
+        {
+          "id": "n289",
+          "capabilities": [],
+          "capability_provenance": "none"
+        }
+      ],
+      "edges": [
+        {
+          "from": "n1",
+          "to": "n281",
+          "kind": "signal",
+          "from_port": "n1:outport1",
+          "to_port": "n281:inport1"
+        },
+        {
+          "from": "n1",
+          "to": "n281",
+          "kind": "signal",
+          "from_port": "n1:outport2",
+          "to_port": "n281:inport3"
+        },
+        {
+          "from": "n1",
+          "to": "n281",
+          "kind": "signal",
+          "from_port": "n1:outport3",
+          "to_port": "n281:inport4"
+        },
+        {
+          "from": "n1",
+          "to": "n281",
+          "kind": "signal",
+          "from_port": "n1:outport4",
+          "to_port": "n281:inport5"
+        },
+        {
+          "from": "n1",
+          "to": "n281",
+          "kind": "signal",
+          "from_port": "n1:outport5",
+          "to_port": "n281:inport6"
+        },
+        {
+          "from": "n1",
+          "to": "n281",
+          "kind": "signal",
+          "from_port": "n1:outport6",
+          "to_port": "n281:inport2"
+        },
+        {
+          "from": "n1",
+          "to": "n279",
+          "kind": "signal",
+          "from_port": "n1:outport7",
+          "to_port": "n279:inport1"
+        },
+        {
+          "from": "n1",
+          "to": "n279",
+          "kind": "signal",
+          "from_port": "n1:outport8",
+          "to_port": "n279:inport3"
+        },
+        {
+          "from": "n1",
+          "to": "n279",
+          "kind": "signal",
+          "from_port": "n1:outport9",
+          "to_port": "n279:inport4"
+        },
+        {
+          "from": "n1",
+          "to": "n279",
+          "kind": "signal",
+          "from_port": "n1:outport10",
+          "to_port": "n279:inport5"
+        },
+        {
+          "from": "n1",
+          "to": "n279",
+          "kind": "signal",
+          "from_port": "n1:outport11",
+          "to_port": "n279:inport6"
+        },
+        {
+          "from": "n1",
+          "to": "n279",
+          "kind": "signal",
+          "from_port": "n1:outport12",
+          "to_port": "n279:inport2"
+        },
+        {
+          "from": "n1",
+          "to": "n282",
+          "kind": "signal",
+          "from_port": "n1:outport13",
+          "to_port": "n282:inport1"
+        },
+        {
+          "from": "n1",
+          "to": "n284",
+          "kind": "signal",
+          "from_port": "n1:outport14",
+          "to_port": "n284:inport1"
+        },
+        {
+          "from": "n1",
+          "to": "n285",
+          "kind": "signal",
+          "from_port": "n1:outport15",
+          "to_port": "n285:inport1"
+        },
+        {
+          "from": "n1",
+          "to": "n286",
+          "kind": "signal",
+          "from_port": "n1:outport16",
+          "to_port": "n286:inport1"
+        },
+        {
+          "from": "n1",
+          "to": "n287",
+          "kind": "signal",
+          "from_port": "n1:outport17",
+          "to_port": "n287:inport1"
+        },
+        {
+          "from": "n1",
+          "to": "n283",
+          "kind": "signal",
+          "from_port": "n1:outport18",
+          "to_port": "n283:inport1"
+        },
+        {
+          "from": "n2",
+          "to": "n164",
+          "kind": "signal",
+          "from_port": "n2:outport1",
+          "to_port": "n164:inport1"
+        },
+        {
+          "from": "n3",
+          "to": "n152",
+          "kind": "signal",
+          "from_port": "n3:outport1",
+          "to_port": "n152:inport1"
+        },
+        {
+          "from": "n4",
+          "to": "n140",
+          "kind": "signal",
+          "from_port": "n4:outport1",
+          "to_port": "n140:inport1"
+        },
+        {
+          "from": "n5",
+          "to": "n176",
+          "kind": "signal",
+          "from_port": "n5:outport1",
+          "to_port": "n176:inport1"
+        },
+        {
+          "from": "n6",
+          "to": "n188",
+          "kind": "signal",
+          "from_port": "n6:outport1",
+          "to_port": "n188:inport1"
+        },
+        {
+          "from": "n7",
+          "to": "n200",
+          "kind": "signal",
+          "from_port": "n7:outport1",
+          "to_port": "n200:inport1"
+        },
+        {
+          "from": "n16",
+          "to": "n219",
+          "kind": "signal",
+          "from_port": "n16:outport1",
+          "to_port": "n219:inport1"
+        },
+        {
+          "from": "n17",
+          "to": "n21",
+          "kind": "signal",
+          "from_port": "n17:outport1",
+          "to_port": "n21:inport1"
+        },
+        {
+          "from": "n18",
+          "to": "n19",
+          "kind": "signal",
+          "from_port": "n18:outport1",
+          "to_port": "n19:inport1"
+        },
+        {
+          "from": "n22",
+          "to": "n221",
+          "kind": "signal",
+          "from_port": "n22:outport1",
+          "to_port": "n221:inport1"
+        },
+        {
+          "from": "n23",
+          "to": "n27",
+          "kind": "signal",
+          "from_port": "n23:outport1",
+          "to_port": "n27:inport1"
+        },
+        {
+          "from": "n24",
+          "to": "n25",
+          "kind": "signal",
+          "from_port": "n24:outport1",
+          "to_port": "n25:inport1"
+        },
+        {
+          "from": "n28",
+          "to": "n227",
+          "kind": "signal",
+          "from_port": "n28:outport1",
+          "to_port": "n227:inport1"
+        },
+        {
+          "from": "n29",
+          "to": "n33",
+          "kind": "signal",
+          "from_port": "n29:outport1",
+          "to_port": "n33:inport1"
+        },
+        {
+          "from": "n30",
+          "to": "n31",
+          "kind": "signal",
+          "from_port": "n30:outport1",
+          "to_port": "n31:inport1"
+        },
+        {
+          "from": "n34",
+          "to": "n233",
+          "kind": "signal",
+          "from_port": "n34:outport1",
+          "to_port": "n233:inport1"
+        },
+        {
+          "from": "n35",
+          "to": "n39",
+          "kind": "signal",
+          "from_port": "n35:outport1",
+          "to_port": "n39:inport1"
+        },
+        {
+          "from": "n36",
+          "to": "n37",
+          "kind": "signal",
+          "from_port": "n36:outport1",
+          "to_port": "n37:inport1"
+        },
+        {
+          "from": "n40",
+          "to": "n222",
+          "kind": "signal",
+          "from_port": "n40:outport1",
+          "to_port": "n222:inport1"
+        },
+        {
+          "from": "n41",
+          "to": "n45",
+          "kind": "signal",
+          "from_port": "n41:outport1",
+          "to_port": "n45:inport1"
+        },
+        {
+          "from": "n42",
+          "to": "n43",
+          "kind": "signal",
+          "from_port": "n42:outport1",
+          "to_port": "n43:inport1"
+        },
+        {
+          "from": "n46",
+          "to": "n228",
+          "kind": "signal",
+          "from_port": "n46:outport1",
+          "to_port": "n228:inport1"
+        },
+        {
+          "from": "n47",
+          "to": "n51",
+          "kind": "signal",
+          "from_port": "n47:outport1",
+          "to_port": "n51:inport1"
+        },
+        {
+          "from": "n48",
+          "to": "n49",
+          "kind": "signal",
+          "from_port": "n48:outport1",
+          "to_port": "n49:inport1"
+        },
+        {
+          "from": "n52",
+          "to": "n234",
+          "kind": "signal",
+          "from_port": "n52:outport1",
+          "to_port": "n234:inport1"
+        },
+        {
+          "from": "n53",
+          "to": "n57",
+          "kind": "signal",
+          "from_port": "n53:outport1",
+          "to_port": "n57:inport1"
+        },
+        {
+          "from": "n54",
+          "to": "n55",
+          "kind": "signal",
+          "from_port": "n54:outport1",
+          "to_port": "n55:inport1"
+        },
+        {
+          "from": "n58",
+          "to": "n223",
+          "kind": "signal",
+          "from_port": "n58:outport1",
+          "to_port": "n223:inport1"
+        },
+        {
+          "from": "n59",
+          "to": "n63",
+          "kind": "signal",
+          "from_port": "n59:outport1",
+          "to_port": "n63:inport1"
+        },
+        {
+          "from": "n60",
+          "to": "n61",
+          "kind": "signal",
+          "from_port": "n60:outport1",
+          "to_port": "n61:inport1"
+        },
+        {
+          "from": "n64",
+          "to": "n229",
+          "kind": "signal",
+          "from_port": "n64:outport1",
+          "to_port": "n229:inport1"
+        },
+        {
+          "from": "n65",
+          "to": "n69",
+          "kind": "signal",
+          "from_port": "n65:outport1",
+          "to_port": "n69:inport1"
+        },
+        {
+          "from": "n66",
+          "to": "n67",
+          "kind": "signal",
+          "from_port": "n66:outport1",
+          "to_port": "n67:inport1"
+        },
+        {
+          "from": "n70",
+          "to": "n235",
+          "kind": "signal",
+          "from_port": "n70:outport1",
+          "to_port": "n235:inport1"
+        },
+        {
+          "from": "n71",
+          "to": "n75",
+          "kind": "signal",
+          "from_port": "n71:outport1",
+          "to_port": "n75:inport1"
+        },
+        {
+          "from": "n72",
+          "to": "n73",
+          "kind": "signal",
+          "from_port": "n72:outport1",
+          "to_port": "n73:inport1"
+        },
+        {
+          "from": "n76",
+          "to": "n225",
+          "kind": "signal",
+          "from_port": "n76:outport1",
+          "to_port": "n225:inport1"
+        },
+        {
+          "from": "n77",
+          "to": "n81",
+          "kind": "signal",
+          "from_port": "n77:outport1",
+          "to_port": "n81:inport1"
+        },
+        {
+          "from": "n78",
+          "to": "n79",
+          "kind": "signal",
+          "from_port": "n78:outport1",
+          "to_port": "n79:inport1"
+        },
+        {
+          "from": "n82",
+          "to": "n231",
+          "kind": "signal",
+          "from_port": "n82:outport1",
+          "to_port": "n231:inport1"
+        },
+        {
+          "from": "n83",
+          "to": "n87",
+          "kind": "signal",
+          "from_port": "n83:outport1",
+          "to_port": "n87:inport1"
+        },
+        {
+          "from": "n84",
+          "to": "n85",
+          "kind": "signal",
+          "from_port": "n84:outport1",
+          "to_port": "n85:inport1"
+        },
+        {
+          "from": "n88",
+          "to": "n224",
+          "kind": "signal",
+          "from_port": "n88:outport1",
+          "to_port": "n224:inport1"
+        },
+        {
+          "from": "n89",
+          "to": "n93",
+          "kind": "signal",
+          "from_port": "n89:outport1",
+          "to_port": "n93:inport1"
+        },
+        {
+          "from": "n90",
+          "to": "n91",
+          "kind": "signal",
+          "from_port": "n90:outport1",
+          "to_port": "n91:inport1"
+        },
+        {
+          "from": "n94",
+          "to": "n230",
+          "kind": "signal",
+          "from_port": "n94:outport1",
+          "to_port": "n230:inport1"
+        },
+        {
+          "from": "n95",
+          "to": "n99",
+          "kind": "signal",
+          "from_port": "n95:outport1",
+          "to_port": "n99:inport1"
+        },
+        {
+          "from": "n96",
+          "to": "n97",
+          "kind": "signal",
+          "from_port": "n96:outport1",
+          "to_port": "n97:inport1"
+        },
+        {
+          "from": "n100",
+          "to": "n236",
+          "kind": "signal",
+          "from_port": "n100:outport1",
+          "to_port": "n236:inport1"
+        },
+        {
+          "from": "n101",
+          "to": "n105",
+          "kind": "signal",
+          "from_port": "n101:outport1",
+          "to_port": "n105:inport1"
+        },
+        {
+          "from": "n102",
+          "to": "n103",
+          "kind": "signal",
+          "from_port": "n102:outport1",
+          "to_port": "n103:inport1"
+        },
+        {
+          "from": "n106",
+          "to": "n220",
+          "kind": "signal",
+          "from_port": "n106:outport1",
+          "to_port": "n220:inport1"
+        },
+        {
+          "from": "n107",
+          "to": "n111",
+          "kind": "signal",
+          "from_port": "n107:outport1",
+          "to_port": "n111:inport1"
+        },
+        {
+          "from": "n108",
+          "to": "n109",
+          "kind": "signal",
+          "from_port": "n108:outport1",
+          "to_port": "n109:inport1"
+        },
+        {
+          "from": "n112",
+          "to": "n226",
+          "kind": "signal",
+          "from_port": "n112:outport1",
+          "to_port": "n226:inport1"
+        },
+        {
+          "from": "n113",
+          "to": "n117",
+          "kind": "signal",
+          "from_port": "n113:outport1",
+          "to_port": "n117:inport1"
+        },
+        {
+          "from": "n114",
+          "to": "n115",
+          "kind": "signal",
+          "from_port": "n114:outport1",
+          "to_port": "n115:inport1"
+        },
+        {
+          "from": "n118",
+          "to": "n232",
+          "kind": "signal",
+          "from_port": "n118:outport1",
+          "to_port": "n232:inport1"
+        },
+        {
+          "from": "n119",
+          "to": "n123",
+          "kind": "signal",
+          "from_port": "n119:outport1",
+          "to_port": "n123:inport1"
+        },
+        {
+          "from": "n120",
+          "to": "n121",
+          "kind": "signal",
+          "from_port": "n120:outport1",
+          "to_port": "n121:inport1"
+        },
+        {
+          "from": "n141",
+          "to": "n142",
+          "kind": "signal",
+          "from_port": "n141:outport1",
+          "to_port": "n142:inport1"
+        },
+        {
+          "from": "n143",
+          "to": "n146",
+          "kind": "signal",
+          "from_port": "n143:outport1",
+          "to_port": "n146:inport1"
+        },
+        {
+          "from": "n144",
+          "to": "n147",
+          "kind": "signal",
+          "from_port": "n144:outport1",
+          "to_port": "n147:inport1"
+        },
+        {
+          "from": "n145",
+          "to": "n148",
+          "kind": "signal",
+          "from_port": "n145:outport1",
+          "to_port": "n148:inport1"
+        },
+        {
+          "from": "n149",
+          "to": "n142",
+          "kind": "signal",
+          "from_port": "n149:outport1",
+          "to_port": "n142:inport2"
+        },
+        {
+          "from": "n150",
+          "to": "n142",
+          "kind": "signal",
+          "from_port": "n150:outport1",
+          "to_port": "n142:inport3"
+        },
+        {
+          "from": "n153",
+          "to": "n154",
+          "kind": "signal",
+          "from_port": "n153:outport1",
+          "to_port": "n154:inport1"
+        },
+        {
+          "from": "n155",
+          "to": "n158",
+          "kind": "signal",
+          "from_port": "n155:outport1",
+          "to_port": "n158:inport1"
+        },
+        {
+          "from": "n156",
+          "to": "n159",
+          "kind": "signal",
+          "from_port": "n156:outport1",
+          "to_port": "n159:inport1"
+        },
+        {
+          "from": "n157",
+          "to": "n160",
+          "kind": "signal",
+          "from_port": "n157:outport1",
+          "to_port": "n160:inport1"
+        },
+        {
+          "from": "n161",
+          "to": "n154",
+          "kind": "signal",
+          "from_port": "n161:outport1",
+          "to_port": "n154:inport2"
+        },
+        {
+          "from": "n162",
+          "to": "n154",
+          "kind": "signal",
+          "from_port": "n162:outport1",
+          "to_port": "n154:inport3"
+        },
+        {
+          "from": "n165",
+          "to": "n166",
+          "kind": "signal",
+          "from_port": "n165:outport1",
+          "to_port": "n166:inport1"
+        },
+        {
+          "from": "n167",
+          "to": "n170",
+          "kind": "signal",
+          "from_port": "n167:outport1",
+          "to_port": "n170:inport1"
+        },
+        {
+          "from": "n168",
+          "to": "n171",
+          "kind": "signal",
+          "from_port": "n168:outport1",
+          "to_port": "n171:inport1"
+        },
+        {
+          "from": "n169",
+          "to": "n172",
+          "kind": "signal",
+          "from_port": "n169:outport1",
+          "to_port": "n172:inport1"
+        },
+        {
+          "from": "n173",
+          "to": "n166",
+          "kind": "signal",
+          "from_port": "n173:outport1",
+          "to_port": "n166:inport2"
+        },
+        {
+          "from": "n174",
+          "to": "n166",
+          "kind": "signal",
+          "from_port": "n174:outport1",
+          "to_port": "n166:inport3"
+        },
+        {
+          "from": "n177",
+          "to": "n178",
+          "kind": "signal",
+          "from_port": "n177:outport1",
+          "to_port": "n178:inport1"
+        },
+        {
+          "from": "n179",
+          "to": "n182",
+          "kind": "signal",
+          "from_port": "n179:outport1",
+          "to_port": "n182:inport1"
+        },
+        {
+          "from": "n180",
+          "to": "n183",
+          "kind": "signal",
+          "from_port": "n180:outport1",
+          "to_port": "n183:inport1"
+        },
+        {
+          "from": "n181",
+          "to": "n184",
+          "kind": "signal",
+          "from_port": "n181:outport1",
+          "to_port": "n184:inport1"
+        },
+        {
+          "from": "n185",
+          "to": "n178",
+          "kind": "signal",
+          "from_port": "n185:outport1",
+          "to_port": "n178:inport2"
+        },
+        {
+          "from": "n186",
+          "to": "n178",
+          "kind": "signal",
+          "from_port": "n186:outport1",
+          "to_port": "n178:inport3"
+        },
+        {
+          "from": "n189",
+          "to": "n190",
+          "kind": "signal",
+          "from_port": "n189:outport1",
+          "to_port": "n190:inport1"
+        },
+        {
+          "from": "n191",
+          "to": "n194",
+          "kind": "signal",
+          "from_port": "n191:outport1",
+          "to_port": "n194:inport1"
+        },
+        {
+          "from": "n192",
+          "to": "n195",
+          "kind": "signal",
+          "from_port": "n192:outport1",
+          "to_port": "n195:inport1"
+        },
+        {
+          "from": "n193",
+          "to": "n196",
+          "kind": "signal",
+          "from_port": "n193:outport1",
+          "to_port": "n196:inport1"
+        },
+        {
+          "from": "n197",
+          "to": "n190",
+          "kind": "signal",
+          "from_port": "n197:outport1",
+          "to_port": "n190:inport2"
+        },
+        {
+          "from": "n198",
+          "to": "n190",
+          "kind": "signal",
+          "from_port": "n198:outport1",
+          "to_port": "n190:inport3"
+        },
+        {
+          "from": "n201",
+          "to": "n202",
+          "kind": "signal",
+          "from_port": "n201:outport1",
+          "to_port": "n202:inport1"
+        },
+        {
+          "from": "n203",
+          "to": "n206",
+          "kind": "signal",
+          "from_port": "n203:outport1",
+          "to_port": "n206:inport1"
+        },
+        {
+          "from": "n204",
+          "to": "n207",
+          "kind": "signal",
+          "from_port": "n204:outport1",
+          "to_port": "n207:inport1"
+        },
+        {
+          "from": "n205",
+          "to": "n208",
+          "kind": "signal",
+          "from_port": "n205:outport1",
+          "to_port": "n208:inport1"
+        },
+        {
+          "from": "n209",
+          "to": "n202",
+          "kind": "signal",
+          "from_port": "n209:outport1",
+          "to_port": "n202:inport2"
+        },
+        {
+          "from": "n210",
+          "to": "n202",
+          "kind": "signal",
+          "from_port": "n210:outport1",
+          "to_port": "n202:inport3"
+        },
+        {
+          "from": "n237",
+          "to": "n254",
+          "kind": "signal",
+          "from_port": "n237:outport1",
+          "to_port": "n254:inport1"
+        },
+        {
+          "from": "n238",
+          "to": "n237",
+          "kind": "signal",
+          "from_port": "n238:outport1",
+          "to_port": "n237:inport1"
+        },
+        {
+          "from": "n238",
+          "to": "n272",
+          "kind": "signal",
+          "from_port": "n238:outport1",
+          "to_port": "n272:inport1"
+        },
+        {
+          "from": "n239",
+          "to": "n251",
+          "kind": "signal",
+          "from_port": "n239:outport1",
+          "to_port": "n251:inport1"
+        },
+        {
+          "from": "n240",
+          "to": "n251",
+          "kind": "signal",
+          "from_port": "n240:outport1",
+          "to_port": "n251:inport2"
+        },
+        {
+          "from": "n241",
+          "to": "n251",
+          "kind": "signal",
+          "from_port": "n241:outport1",
+          "to_port": "n251:inport3"
+        },
+        {
+          "from": "n242",
+          "to": "n251",
+          "kind": "signal",
+          "from_port": "n242:outport1",
+          "to_port": "n251:inport4"
+        },
+        {
+          "from": "n243",
+          "to": "n251",
+          "kind": "signal",
+          "from_port": "n243:outport1",
+          "to_port": "n251:inport5"
+        },
+        {
+          "from": "n244",
+          "to": "n251",
+          "kind": "signal",
+          "from_port": "n244:outport1",
+          "to_port": "n251:inport6"
+        },
+        {
+          "from": "n245",
+          "to": "n251",
+          "kind": "signal",
+          "from_port": "n245:outport1",
+          "to_port": "n251:inport7"
+        },
+        {
+          "from": "n246",
+          "to": "n251",
+          "kind": "signal",
+          "from_port": "n246:outport1",
+          "to_port": "n251:inport8"
+        },
+        {
+          "from": "n247",
+          "to": "n251",
+          "kind": "signal",
+          "from_port": "n247:outport1",
+          "to_port": "n251:inport9"
+        },
+        {
+          "from": "n248",
+          "to": "n251",
+          "kind": "signal",
+          "from_port": "n248:outport1",
+          "to_port": "n251:inport10"
+        },
+        {
+          "from": "n249",
+          "to": "n251",
+          "kind": "signal",
+          "from_port": "n249:outport1",
+          "to_port": "n251:inport11"
+        },
+        {
+          "from": "n250",
+          "to": "n252",
+          "kind": "signal",
+          "from_port": "n250:outport1",
+          "to_port": "n252:inport1"
+        },
+        {
+          "from": "n251",
+          "to": "n250",
+          "kind": "signal",
+          "from_port": "n251:outport1",
+          "to_port": "n250:inport1"
+        },
+        {
+          "from": "n251",
+          "to": "n253",
+          "kind": "signal",
+          "from_port": "n251:outport2",
+          "to_port": "n253:inport1"
+        },
+        {
+          "from": "n254",
+          "to": "n1",
+          "kind": "signal",
+          "from_port": "n254:outport1",
+          "to_port": "n1:inport1"
+        },
+        {
+          "from": "n254",
+          "to": "n1",
+          "kind": "signal",
+          "from_port": "n254:outport2",
+          "to_port": "n1:inport2"
+        },
+        {
+          "from": "n254",
+          "to": "n1",
+          "kind": "signal",
+          "from_port": "n254:outport3",
+          "to_port": "n1:inport3"
+        },
+        {
+          "from": "n254",
+          "to": "n1",
+          "kind": "signal",
+          "from_port": "n254:outport4",
+          "to_port": "n1:inport4"
+        },
+        {
+          "from": "n254",
+          "to": "n1",
+          "kind": "signal",
+          "from_port": "n254:outport5",
+          "to_port": "n1:inport5"
+        },
+        {
+          "from": "n254",
+          "to": "n1",
+          "kind": "signal",
+          "from_port": "n254:outport6",
+          "to_port": "n1:inport6"
+        },
+        {
+          "from": "n255",
+          "to": "n237",
+          "kind": "signal",
+          "from_port": "n255:outport1",
+          "to_port": "n237:inport2"
+        },
+        {
+          "from": "n256",
+          "to": "n260",
+          "kind": "signal",
+          "from_port": "n256:outport1",
+          "to_port": "n260:inport1"
+        },
+        {
+          "from": "n257",
+          "to": "n260",
+          "kind": "signal",
+          "from_port": "n257:outport1",
+          "to_port": "n260:inport2"
+        },
+        {
+          "from": "n258",
+          "to": "n260",
+          "kind": "signal",
+          "from_port": "n258:outport1",
+          "to_port": "n260:inport3"
+        },
+        {
+          "from": "n259",
+          "to": "n261",
+          "kind": "signal",
+          "from_port": "n259:outport1",
+          "to_port": "n261:inport1"
+        },
+        {
+          "from": "n260",
+          "to": "n259",
+          "kind": "signal",
+          "from_port": "n260:outport1",
+          "to_port": "n259:inport1"
+        },
+        {
+          "from": "n260",
+          "to": "n262",
+          "kind": "signal",
+          "from_port": "n260:outport2",
+          "to_port": "n262:inport1"
+        },
+        {
+          "from": "n263",
+          "to": "n238",
+          "kind": "signal",
+          "from_port": "n263:outport1",
+          "to_port": "n238:inport8"
+        },
+        {
+          "from": "n263",
+          "to": "n255",
+          "kind": "signal",
+          "from_port": "n263:outport1",
+          "to_port": "n255:inport3"
+        },
+        {
+          "from": "n264",
+          "to": "n238",
+          "kind": "signal",
+          "from_port": "n264:outport1",
+          "to_port": "n238:inport7"
+        },
+        {
+          "from": "n264",
+          "to": "n255",
+          "kind": "signal",
+          "from_port": "n264:outport1",
+          "to_port": "n255:inport2"
+        },
+        {
+          "from": "n265",
+          "to": "n238",
+          "kind": "signal",
+          "from_port": "n265:outport1",
+          "to_port": "n238:inport4"
+        },
+        {
+          "from": "n266",
+          "to": "n238",
+          "kind": "signal",
+          "from_port": "n266:outport1",
+          "to_port": "n238:inport5"
+        },
+        {
+          "from": "n267",
+          "to": "n238",
+          "kind": "signal",
+          "from_port": "n267:outport1",
+          "to_port": "n238:inport2"
+        },
+        {
+          "from": "n268",
+          "to": "n238",
+          "kind": "signal",
+          "from_port": "n268:outport1",
+          "to_port": "n238:inport6"
+        },
+        {
+          "from": "n269",
+          "to": "n238",
+          "kind": "signal",
+          "from_port": "n269:outport1",
+          "to_port": "n238:inport3"
+        },
+        {
+          "from": "n273",
+          "to": "n270",
+          "kind": "signal",
+          "from_port": "n273:outport1",
+          "to_port": "n270:inport1"
+        },
+        {
+          "from": "n274",
+          "to": "n276",
+          "kind": "signal",
+          "from_port": "n274:outport1",
+          "to_port": "n276:inport1"
+        },
+        {
+          "from": "n275",
+          "to": "n277",
+          "kind": "signal",
+          "from_port": "n275:outport1",
+          "to_port": "n277:inport1"
+        },
+        {
+          "from": "n276",
+          "to": "n275",
+          "kind": "signal",
+          "from_port": "n276:outport1",
+          "to_port": "n275:inport1"
+        },
+        {
+          "from": "n276",
+          "to": "n278",
+          "kind": "signal",
+          "from_port": "n276:outport2",
+          "to_port": "n278:inport1"
+        },
+        {
+          "from": "n279",
+          "to": "n238",
+          "kind": "signal",
+          "from_port": "n279:outport1",
+          "to_port": "n238:inport10"
+        },
+        {
+          "from": "n279",
+          "to": "n280",
+          "kind": "signal",
+          "from_port": "n279:outport1",
+          "to_port": "n280:inport2"
+        },
+        {
+          "from": "n280",
+          "to": "n271",
+          "kind": "signal",
+          "from_port": "n280:outport1",
+          "to_port": "n271:inport1"
+        },
+        {
+          "from": "n281",
+          "to": "n238",
+          "kind": "signal",
+          "from_port": "n281:outport1",
+          "to_port": "n238:inport9"
+        },
+        {
+          "from": "n281",
+          "to": "n273",
+          "kind": "signal",
+          "from_port": "n281:outport1",
+          "to_port": "n273:inport1"
+        },
+        {
+          "from": "n281",
+          "to": "n280",
+          "kind": "signal",
+          "from_port": "n281:outport1",
+          "to_port": "n280:inport1"
+        },
+        {
+          "from": "n288",
+          "to": "n238",
+          "kind": "signal",
+          "from_port": "n288:outport1",
+          "to_port": "n238:inport1"
+        },
+        {
+          "from": "n288",
+          "to": "n255",
+          "kind": "signal",
+          "from_port": "n288:outport1",
+          "to_port": "n255:inport1"
+        },
+        {
+          "from": "n289",
+          "to": "n238",
+          "kind": "signal",
+          "from_port": "n289:outport1",
+          "to_port": "n238:inport11"
+        },
+        {
+          "from": "n200",
+          "to": "n128",
+          "kind": "physical",
+          "from_port": "n200:rconn1",
+          "to_port": "n128:lconn2"
+        },
+        {
+          "from": "n188",
+          "to": "n127",
+          "kind": "physical",
+          "from_port": "n188:rconn1",
+          "to_port": "n127:lconn2"
+        },
+        {
+          "from": "n176",
+          "to": "n126",
+          "kind": "physical",
+          "from_port": "n176:rconn1",
+          "to_port": "n126:lconn2"
+        },
+        {
+          "from": "n140",
+          "to": "n124",
+          "kind": "physical",
+          "from_port": "n140:rconn1",
+          "to_port": "n124:lconn2"
+        },
+        {
+          "from": "n152",
+          "to": "n125",
+          "kind": "physical",
+          "from_port": "n152:rconn1",
+          "to_port": "n125:lconn2"
+        },
+        {
+          "from": "n164",
+          "to": "n129",
+          "kind": "physical",
+          "from_port": "n164:rconn1",
+          "to_port": "n129:lconn2"
+        },
+        {
+          "from": "n131",
+          "to": "n135",
+          "kind": "physical",
+          "from_port": "n131:rconn1",
+          "to_port": "n135:lconn1"
+        },
+        {
+          "from": "n139",
+          "to": "n125",
+          "kind": "physical",
+          "from_port": "n139:rconn1",
+          "to_port": "n125:lconn1"
+        },
+        {
+          "from": "n138",
+          "to": "n13",
+          "kind": "physical",
+          "from_port": "n138:rconn1",
+          "to_port": "n13:lconn1"
+        },
+        {
+          "from": "n76",
+          "to": "n129",
+          "kind": "physical",
+          "from_port": "n76:lconn1",
+          "to_port": "n129:rconn3"
+        },
+        {
+          "from": "n70",
+          "to": "n128",
+          "kind": "physical",
+          "from_port": "n70:lconn1",
+          "to_port": "n128:rconn4"
+        },
+        {
+          "from": "n58",
+          "to": "n128",
+          "kind": "physical",
+          "from_port": "n58:lconn1",
+          "to_port": "n128:rconn2"
+        },
+        {
+          "from": "n137",
+          "to": "n12",
+          "kind": "physical",
+          "from_port": "n137:rconn1",
+          "to_port": "n12:lconn1"
+        },
+        {
+          "from": "n134",
+          "to": "n217",
+          "kind": "physical",
+          "from_port": "n134:lconn1",
+          "to_port": "n217:rconn1"
+        },
+        {
+          "from": "n134",
+          "to": "n124",
+          "kind": "physical",
+          "from_port": "n134:rconn1",
+          "to_port": "n124:lconn1"
+        },
+        {
+          "from": "n10",
+          "to": "n136",
+          "kind": "physical",
+          "from_port": "n10:rconn1",
+          "to_port": "n136:lconn1"
+        },
+        {
+          "from": "n128",
+          "to": "n138",
+          "kind": "physical",
+          "from_port": "n128:rconn1",
+          "to_port": "n138:lconn1"
+        },
+        {
+          "from": "n16",
+          "to": "n129",
+          "kind": "physical",
+          "from_port": "n16:lconn1",
+          "to_port": "n129:rconn2"
+        },
+        {
+          "from": "n106",
+          "to": "n124",
+          "kind": "physical",
+          "from_port": "n106:lconn1",
+          "to_port": "n124:rconn2"
+        },
+        {
+          "from": "n88",
+          "to": "n125",
+          "kind": "physical",
+          "from_port": "n88:lconn1",
+          "to_port": "n125:rconn2"
+        },
+        {
+          "from": "n127",
+          "to": "n137",
+          "kind": "physical",
+          "from_port": "n127:rconn1",
+          "to_port": "n137:lconn1"
+        },
+        {
+          "from": "n82",
+          "to": "n129",
+          "kind": "physical",
+          "from_port": "n82:lconn1",
+          "to_port": "n129:rconn4"
+        },
+        {
+          "from": "n129",
+          "to": "n8",
+          "kind": "physical",
+          "from_port": "n129:rconn1",
+          "to_port": "n8:lconn1"
+        },
+        {
+          "from": "n34",
+          "to": "n126",
+          "kind": "physical",
+          "from_port": "n34:lconn1",
+          "to_port": "n126:rconn4"
+        },
+        {
+          "from": "n8",
+          "to": "n216",
+          "kind": "physical",
+          "from_port": "n8:rconn1",
+          "to_port": "n216:lconn1"
+        },
+        {
+          "from": "n125",
+          "to": "n132",
+          "kind": "physical",
+          "from_port": "n125:rconn1",
+          "to_port": "n132:lconn1"
+        },
+        {
+          "from": "n46",
+          "to": "n127",
+          "kind": "physical",
+          "from_port": "n46:lconn1",
+          "to_port": "n127:rconn3"
+        },
+        {
+          "from": "n14",
+          "to": "n13",
+          "kind": "physical",
+          "from_port": "n14:lconn1",
+          "to_port": "n13:rconn1"
+        },
+        {
+          "from": "n22",
+          "to": "n126",
+          "kind": "physical",
+          "from_port": "n22:lconn1",
+          "to_port": "n126:rconn2"
+        },
+        {
+          "from": "n132",
+          "to": "n9",
+          "kind": "physical",
+          "from_port": "n132:rconn1",
+          "to_port": "n9:lconn1"
+        },
+        {
+          "from": "n218",
+          "to": "n126",
+          "kind": "physical",
+          "from_port": "n218:rconn1",
+          "to_port": "n126:lconn1"
+        },
+        {
+          "from": "n136",
+          "to": "n218",
+          "kind": "physical",
+          "from_port": "n136:rconn1",
+          "to_port": "n218:lconn1"
+        },
+        {
+          "from": "n112",
+          "to": "n124",
+          "kind": "physical",
+          "from_port": "n112:lconn1",
+          "to_port": "n124:rconn3"
+        },
+        {
+          "from": "n94",
+          "to": "n125",
+          "kind": "physical",
+          "from_port": "n94:lconn1",
+          "to_port": "n125:rconn3"
+        },
+        {
+          "from": "n126",
+          "to": "n11",
+          "kind": "physical",
+          "from_port": "n126:rconn1",
+          "to_port": "n11:lconn1"
+        },
+        {
+          "from": "n124",
+          "to": "n131",
+          "kind": "physical",
+          "from_port": "n124:rconn1",
+          "to_port": "n131:lconn1"
+        },
+        {
+          "from": "n12",
+          "to": "n128",
+          "kind": "physical",
+          "from_port": "n12:rconn1",
+          "to_port": "n128:lconn1"
+        },
+        {
+          "from": "n100",
+          "to": "n125",
+          "kind": "physical",
+          "from_port": "n100:lconn1",
+          "to_port": "n125:rconn4"
+        },
+        {
+          "from": "n133",
+          "to": "n139",
+          "kind": "physical",
+          "from_port": "n133:rconn1",
+          "to_port": "n139:lconn1"
+        },
+        {
+          "from": "n217",
+          "to": "n9",
+          "kind": "physical",
+          "from_port": "n217:lconn1",
+          "to_port": "n9:rconn1"
+        },
+        {
+          "from": "n118",
+          "to": "n124",
+          "kind": "physical",
+          "from_port": "n118:lconn1",
+          "to_port": "n124:rconn4"
+        },
+        {
+          "from": "n130",
+          "to": "n129",
+          "kind": "physical",
+          "from_port": "n130:rconn1",
+          "to_port": "n129:lconn1"
+        },
+        {
+          "from": "n52",
+          "to": "n127",
+          "kind": "physical",
+          "from_port": "n52:lconn1",
+          "to_port": "n127:rconn4"
+        },
+        {
+          "from": "n133",
+          "to": "n216",
+          "kind": "physical",
+          "from_port": "n133:lconn1",
+          "to_port": "n216:rconn1"
+        },
+        {
+          "from": "n40",
+          "to": "n127",
+          "kind": "physical",
+          "from_port": "n40:lconn1",
+          "to_port": "n127:rconn2"
+        },
+        {
+          "from": "n28",
+          "to": "n126",
+          "kind": "physical",
+          "from_port": "n28:lconn1",
+          "to_port": "n126:rconn3"
+        },
+        {
+          "from": "n135",
+          "to": "n10",
+          "kind": "physical",
+          "from_port": "n135:rconn1",
+          "to_port": "n10:lconn1"
+        },
+        {
+          "from": "n64",
+          "to": "n128",
+          "kind": "physical",
+          "from_port": "n64:lconn1",
+          "to_port": "n128:rconn3"
+        },
+        {
+          "from": "n11",
+          "to": "n127",
+          "kind": "physical",
+          "from_port": "n11:rconn1",
+          "to_port": "n127:lconn1"
+        },
+        {
+          "from": "n1",
+          "to": "n2",
+          "kind": "signal",
+          "from_port": "n1:in1",
+          "to_port": "n2:hierarchy-in1"
+        },
+        {
+          "from": "n1",
+          "to": "n3",
+          "kind": "signal",
+          "from_port": "n1:in2",
+          "to_port": "n3:hierarchy-in2"
+        },
+        {
+          "from": "n1",
+          "to": "n4",
+          "kind": "signal",
+          "from_port": "n1:in3",
+          "to_port": "n4:hierarchy-in3"
+        },
+        {
+          "from": "n1",
+          "to": "n5",
+          "kind": "signal",
+          "from_port": "n1:in4",
+          "to_port": "n5:hierarchy-in4"
+        },
+        {
+          "from": "n1",
+          "to": "n6",
+          "kind": "signal",
+          "from_port": "n1:in5",
+          "to_port": "n6:hierarchy-in5"
+        },
+        {
+          "from": "n1",
+          "to": "n7",
+          "kind": "signal",
+          "from_port": "n1:in6",
+          "to_port": "n7:hierarchy-in6"
+        },
+        {
+          "from": "n19",
+          "to": "n17",
+          "kind": "signal",
+          "from_port": "n19:hierarchy-out1",
+          "to_port": "n17:out1"
+        },
+        {
+          "from": "n21",
+          "to": "n16",
+          "kind": "signal",
+          "from_port": "n21:hierarchy-out1",
+          "to_port": "n16:out1"
+        },
+        {
+          "from": "n25",
+          "to": "n23",
+          "kind": "signal",
+          "from_port": "n25:hierarchy-out1",
+          "to_port": "n23:out1"
+        },
+        {
+          "from": "n27",
+          "to": "n22",
+          "kind": "signal",
+          "from_port": "n27:hierarchy-out1",
+          "to_port": "n22:out1"
+        },
+        {
+          "from": "n31",
+          "to": "n29",
+          "kind": "signal",
+          "from_port": "n31:hierarchy-out1",
+          "to_port": "n29:out1"
+        },
+        {
+          "from": "n33",
+          "to": "n28",
+          "kind": "signal",
+          "from_port": "n33:hierarchy-out1",
+          "to_port": "n28:out1"
+        },
+        {
+          "from": "n37",
+          "to": "n35",
+          "kind": "signal",
+          "from_port": "n37:hierarchy-out1",
+          "to_port": "n35:out1"
+        },
+        {
+          "from": "n39",
+          "to": "n34",
+          "kind": "signal",
+          "from_port": "n39:hierarchy-out1",
+          "to_port": "n34:out1"
+        },
+        {
+          "from": "n43",
+          "to": "n41",
+          "kind": "signal",
+          "from_port": "n43:hierarchy-out1",
+          "to_port": "n41:out1"
+        },
+        {
+          "from": "n45",
+          "to": "n40",
+          "kind": "signal",
+          "from_port": "n45:hierarchy-out1",
+          "to_port": "n40:out1"
+        },
+        {
+          "from": "n49",
+          "to": "n47",
+          "kind": "signal",
+          "from_port": "n49:hierarchy-out1",
+          "to_port": "n47:out1"
+        },
+        {
+          "from": "n51",
+          "to": "n46",
+          "kind": "signal",
+          "from_port": "n51:hierarchy-out1",
+          "to_port": "n46:out1"
+        },
+        {
+          "from": "n55",
+          "to": "n53",
+          "kind": "signal",
+          "from_port": "n55:hierarchy-out1",
+          "to_port": "n53:out1"
+        },
+        {
+          "from": "n57",
+          "to": "n52",
+          "kind": "signal",
+          "from_port": "n57:hierarchy-out1",
+          "to_port": "n52:out1"
+        },
+        {
+          "from": "n61",
+          "to": "n59",
+          "kind": "signal",
+          "from_port": "n61:hierarchy-out1",
+          "to_port": "n59:out1"
+        },
+        {
+          "from": "n63",
+          "to": "n58",
+          "kind": "signal",
+          "from_port": "n63:hierarchy-out1",
+          "to_port": "n58:out1"
+        },
+        {
+          "from": "n67",
+          "to": "n65",
+          "kind": "signal",
+          "from_port": "n67:hierarchy-out1",
+          "to_port": "n65:out1"
+        },
+        {
+          "from": "n69",
+          "to": "n64",
+          "kind": "signal",
+          "from_port": "n69:hierarchy-out1",
+          "to_port": "n64:out1"
+        },
+        {
+          "from": "n73",
+          "to": "n71",
+          "kind": "signal",
+          "from_port": "n73:hierarchy-out1",
+          "to_port": "n71:out1"
+        },
+        {
+          "from": "n75",
+          "to": "n70",
+          "kind": "signal",
+          "from_port": "n75:hierarchy-out1",
+          "to_port": "n70:out1"
+        },
+        {
+          "from": "n79",
+          "to": "n77",
+          "kind": "signal",
+          "from_port": "n79:hierarchy-out1",
+          "to_port": "n77:out1"
+        },
+        {
+          "from": "n81",
+          "to": "n76",
+          "kind": "signal",
+          "from_port": "n81:hierarchy-out1",
+          "to_port": "n76:out1"
+        },
+        {
+          "from": "n85",
+          "to": "n83",
+          "kind": "signal",
+          "from_port": "n85:hierarchy-out1",
+          "to_port": "n83:out1"
+        },
+        {
+          "from": "n87",
+          "to": "n82",
+          "kind": "signal",
+          "from_port": "n87:hierarchy-out1",
+          "to_port": "n82:out1"
+        },
+        {
+          "from": "n91",
+          "to": "n89",
+          "kind": "signal",
+          "from_port": "n91:hierarchy-out1",
+          "to_port": "n89:out1"
+        },
+        {
+          "from": "n93",
+          "to": "n88",
+          "kind": "signal",
+          "from_port": "n93:hierarchy-out1",
+          "to_port": "n88:out1"
+        },
+        {
+          "from": "n97",
+          "to": "n95",
+          "kind": "signal",
+          "from_port": "n97:hierarchy-out1",
+          "to_port": "n95:out1"
+        },
+        {
+          "from": "n99",
+          "to": "n94",
+          "kind": "signal",
+          "from_port": "n99:hierarchy-out1",
+          "to_port": "n94:out1"
+        },
+        {
+          "from": "n103",
+          "to": "n101",
+          "kind": "signal",
+          "from_port": "n103:hierarchy-out1",
+          "to_port": "n101:out1"
+        },
+        {
+          "from": "n105",
+          "to": "n100",
+          "kind": "signal",
+          "from_port": "n105:hierarchy-out1",
+          "to_port": "n100:out1"
+        },
+        {
+          "from": "n109",
+          "to": "n107",
+          "kind": "signal",
+          "from_port": "n109:hierarchy-out1",
+          "to_port": "n107:out1"
+        },
+        {
+          "from": "n111",
+          "to": "n106",
+          "kind": "signal",
+          "from_port": "n111:hierarchy-out1",
+          "to_port": "n106:out1"
+        },
+        {
+          "from": "n115",
+          "to": "n113",
+          "kind": "signal",
+          "from_port": "n115:hierarchy-out1",
+          "to_port": "n113:out1"
+        },
+        {
+          "from": "n117",
+          "to": "n112",
+          "kind": "signal",
+          "from_port": "n117:hierarchy-out1",
+          "to_port": "n112:out1"
+        },
+        {
+          "from": "n121",
+          "to": "n119",
+          "kind": "signal",
+          "from_port": "n121:hierarchy-out1",
+          "to_port": "n119:out1"
+        },
+        {
+          "from": "n123",
+          "to": "n118",
+          "kind": "signal",
+          "from_port": "n123:hierarchy-out1",
+          "to_port": "n118:out1"
+        },
+        {
+          "from": "n140",
+          "to": "n141",
+          "kind": "signal",
+          "from_port": "n140:in1",
+          "to_port": "n141:hierarchy-in1"
+        },
+        {
+          "from": "n142",
+          "to": "n143",
+          "kind": "signal",
+          "from_port": "n142:in1",
+          "to_port": "n143:hierarchy-in1"
+        },
+        {
+          "from": "n142",
+          "to": "n144",
+          "kind": "signal",
+          "from_port": "n142:in2",
+          "to_port": "n144:hierarchy-in2"
+        },
+        {
+          "from": "n142",
+          "to": "n145",
+          "kind": "signal",
+          "from_port": "n142:in3",
+          "to_port": "n145:hierarchy-in3"
+        },
+        {
+          "from": "n152",
+          "to": "n153",
+          "kind": "signal",
+          "from_port": "n152:in1",
+          "to_port": "n153:hierarchy-in1"
+        },
+        {
+          "from": "n154",
+          "to": "n155",
+          "kind": "signal",
+          "from_port": "n154:in1",
+          "to_port": "n155:hierarchy-in1"
+        },
+        {
+          "from": "n154",
+          "to": "n156",
+          "kind": "signal",
+          "from_port": "n154:in2",
+          "to_port": "n156:hierarchy-in2"
+        },
+        {
+          "from": "n154",
+          "to": "n157",
+          "kind": "signal",
+          "from_port": "n154:in3",
+          "to_port": "n157:hierarchy-in3"
+        },
+        {
+          "from": "n164",
+          "to": "n165",
+          "kind": "signal",
+          "from_port": "n164:in1",
+          "to_port": "n165:hierarchy-in1"
+        },
+        {
+          "from": "n166",
+          "to": "n167",
+          "kind": "signal",
+          "from_port": "n166:in1",
+          "to_port": "n167:hierarchy-in1"
+        },
+        {
+          "from": "n166",
+          "to": "n168",
+          "kind": "signal",
+          "from_port": "n166:in2",
+          "to_port": "n168:hierarchy-in2"
+        },
+        {
+          "from": "n166",
+          "to": "n169",
+          "kind": "signal",
+          "from_port": "n166:in3",
+          "to_port": "n169:hierarchy-in3"
+        },
+        {
+          "from": "n176",
+          "to": "n177",
+          "kind": "signal",
+          "from_port": "n176:in1",
+          "to_port": "n177:hierarchy-in1"
+        },
+        {
+          "from": "n178",
+          "to": "n179",
+          "kind": "signal",
+          "from_port": "n178:in1",
+          "to_port": "n179:hierarchy-in1"
+        },
+        {
+          "from": "n178",
+          "to": "n180",
+          "kind": "signal",
+          "from_port": "n178:in2",
+          "to_port": "n180:hierarchy-in2"
+        },
+        {
+          "from": "n178",
+          "to": "n181",
+          "kind": "signal",
+          "from_port": "n178:in3",
+          "to_port": "n181:hierarchy-in3"
+        },
+        {
+          "from": "n188",
+          "to": "n189",
+          "kind": "signal",
+          "from_port": "n188:in1",
+          "to_port": "n189:hierarchy-in1"
+        },
+        {
+          "from": "n190",
+          "to": "n191",
+          "kind": "signal",
+          "from_port": "n190:in1",
+          "to_port": "n191:hierarchy-in1"
+        },
+        {
+          "from": "n190",
+          "to": "n192",
+          "kind": "signal",
+          "from_port": "n190:in2",
+          "to_port": "n192:hierarchy-in2"
+        },
+        {
+          "from": "n190",
+          "to": "n193",
+          "kind": "signal",
+          "from_port": "n190:in3",
+          "to_port": "n193:hierarchy-in3"
+        },
+        {
+          "from": "n200",
+          "to": "n201",
+          "kind": "signal",
+          "from_port": "n200:in1",
+          "to_port": "n201:hierarchy-in1"
+        },
+        {
+          "from": "n202",
+          "to": "n203",
+          "kind": "signal",
+          "from_port": "n202:in1",
+          "to_port": "n203:hierarchy-in1"
+        },
+        {
+          "from": "n202",
+          "to": "n204",
+          "kind": "signal",
+          "from_port": "n202:in2",
+          "to_port": "n204:hierarchy-in2"
+        },
+        {
+          "from": "n202",
+          "to": "n205",
+          "kind": "signal",
+          "from_port": "n202:in3",
+          "to_port": "n205:hierarchy-in3"
+        },
+        {
+          "from": "n219",
+          "to": "n1",
+          "kind": "signal",
+          "from_port": "n219:hierarchy-out1",
+          "to_port": "n1:out1"
+        },
+        {
+          "from": "n220",
+          "to": "n1",
+          "kind": "signal",
+          "from_port": "n220:hierarchy-out2",
+          "to_port": "n1:out2"
+        },
+        {
+          "from": "n221",
+          "to": "n1",
+          "kind": "signal",
+          "from_port": "n221:hierarchy-out3",
+          "to_port": "n1:out3"
+        },
+        {
+          "from": "n222",
+          "to": "n1",
+          "kind": "signal",
+          "from_port": "n222:hierarchy-out4",
+          "to_port": "n1:out4"
+        },
+        {
+          "from": "n223",
+          "to": "n1",
+          "kind": "signal",
+          "from_port": "n223:hierarchy-out5",
+          "to_port": "n1:out5"
+        },
+        {
+          "from": "n224",
+          "to": "n1",
+          "kind": "signal",
+          "from_port": "n224:hierarchy-out6",
+          "to_port": "n1:out6"
+        },
+        {
+          "from": "n225",
+          "to": "n1",
+          "kind": "signal",
+          "from_port": "n225:hierarchy-out7",
+          "to_port": "n1:out7"
+        },
+        {
+          "from": "n226",
+          "to": "n1",
+          "kind": "signal",
+          "from_port": "n226:hierarchy-out8",
+          "to_port": "n1:out8"
+        },
+        {
+          "from": "n227",
+          "to": "n1",
+          "kind": "signal",
+          "from_port": "n227:hierarchy-out9",
+          "to_port": "n1:out9"
+        },
+        {
+          "from": "n228",
+          "to": "n1",
+          "kind": "signal",
+          "from_port": "n228:hierarchy-out10",
+          "to_port": "n1:out10"
+        },
+        {
+          "from": "n229",
+          "to": "n1",
+          "kind": "signal",
+          "from_port": "n229:hierarchy-out11",
+          "to_port": "n1:out11"
+        },
+        {
+          "from": "n230",
+          "to": "n1",
+          "kind": "signal",
+          "from_port": "n230:hierarchy-out12",
+          "to_port": "n1:out12"
+        },
+        {
+          "from": "n231",
+          "to": "n1",
+          "kind": "signal",
+          "from_port": "n231:hierarchy-out13",
+          "to_port": "n1:out13"
+        },
+        {
+          "from": "n232",
+          "to": "n1",
+          "kind": "signal",
+          "from_port": "n232:hierarchy-out14",
+          "to_port": "n1:out14"
+        },
+        {
+          "from": "n233",
+          "to": "n1",
+          "kind": "signal",
+          "from_port": "n233:hierarchy-out15",
+          "to_port": "n1:out15"
+        },
+        {
+          "from": "n234",
+          "to": "n1",
+          "kind": "signal",
+          "from_port": "n234:hierarchy-out16",
+          "to_port": "n1:out16"
+        },
+        {
+          "from": "n235",
+          "to": "n1",
+          "kind": "signal",
+          "from_port": "n235:hierarchy-out17",
+          "to_port": "n1:out17"
+        },
+        {
+          "from": "n236",
+          "to": "n1",
+          "kind": "signal",
+          "from_port": "n236:hierarchy-out18",
+          "to_port": "n1:out18"
+        },
+        {
+          "from": "n238",
+          "to": "n239",
+          "kind": "signal",
+          "from_port": "n238:in1",
+          "to_port": "n239:hierarchy-in1"
+        },
+        {
+          "from": "n238",
+          "to": "n240",
+          "kind": "signal",
+          "from_port": "n238:in2",
+          "to_port": "n240:hierarchy-in2"
+        },
+        {
+          "from": "n238",
+          "to": "n241",
+          "kind": "signal",
+          "from_port": "n238:in3",
+          "to_port": "n241:hierarchy-in3"
+        },
+        {
+          "from": "n238",
+          "to": "n242",
+          "kind": "signal",
+          "from_port": "n238:in4",
+          "to_port": "n242:hierarchy-in4"
+        },
+        {
+          "from": "n238",
+          "to": "n243",
+          "kind": "signal",
+          "from_port": "n238:in5",
+          "to_port": "n243:hierarchy-in5"
+        },
+        {
+          "from": "n238",
+          "to": "n244",
+          "kind": "signal",
+          "from_port": "n238:in6",
+          "to_port": "n244:hierarchy-in6"
+        },
+        {
+          "from": "n238",
+          "to": "n245",
+          "kind": "signal",
+          "from_port": "n238:in7",
+          "to_port": "n245:hierarchy-in7"
+        },
+        {
+          "from": "n238",
+          "to": "n246",
+          "kind": "signal",
+          "from_port": "n238:in8",
+          "to_port": "n246:hierarchy-in8"
+        },
+        {
+          "from": "n238",
+          "to": "n247",
+          "kind": "signal",
+          "from_port": "n238:in9",
+          "to_port": "n247:hierarchy-in9"
+        },
+        {
+          "from": "n238",
+          "to": "n248",
+          "kind": "signal",
+          "from_port": "n238:in10",
+          "to_port": "n248:hierarchy-in10"
+        },
+        {
+          "from": "n238",
+          "to": "n249",
+          "kind": "signal",
+          "from_port": "n238:in11",
+          "to_port": "n249:hierarchy-in11"
+        },
+        {
+          "from": "n253",
+          "to": "n238",
+          "kind": "signal",
+          "from_port": "n253:hierarchy-out1",
+          "to_port": "n238:out1"
+        },
+        {
+          "from": "n255",
+          "to": "n256",
+          "kind": "signal",
+          "from_port": "n255:in1",
+          "to_port": "n256:hierarchy-in1"
+        },
+        {
+          "from": "n255",
+          "to": "n257",
+          "kind": "signal",
+          "from_port": "n255:in2",
+          "to_port": "n257:hierarchy-in2"
+        },
+        {
+          "from": "n255",
+          "to": "n258",
+          "kind": "signal",
+          "from_port": "n255:in3",
+          "to_port": "n258:hierarchy-in3"
+        },
+        {
+          "from": "n262",
+          "to": "n255",
+          "kind": "signal",
+          "from_port": "n262:hierarchy-out1",
+          "to_port": "n255:out1"
+        },
+        {
+          "from": "n273",
+          "to": "n274",
+          "kind": "signal",
+          "from_port": "n273:in1",
+          "to_port": "n274:hierarchy-in1"
+        },
+        {
+          "from": "n278",
+          "to": "n273",
+          "kind": "signal",
+          "from_port": "n278:hierarchy-out1",
+          "to_port": "n273:out1"
+        },
+        {
+          "from": "n200",
+          "to": "n128",
+          "kind": "signal",
+          "from_port": "n200:rconn1",
+          "to_port": "n128:lconn2"
+        },
+        {
+          "from": "n188",
+          "to": "n127",
+          "kind": "signal",
+          "from_port": "n188:rconn1",
+          "to_port": "n127:lconn2"
+        },
+        {
+          "from": "n176",
+          "to": "n126",
+          "kind": "signal",
+          "from_port": "n176:rconn1",
+          "to_port": "n126:lconn2"
+        },
+        {
+          "from": "n140",
+          "to": "n124",
+          "kind": "signal",
+          "from_port": "n140:rconn1",
+          "to_port": "n124:lconn2"
+        },
+        {
+          "from": "n152",
+          "to": "n125",
+          "kind": "signal",
+          "from_port": "n152:rconn1",
+          "to_port": "n125:lconn2"
+        },
+        {
+          "from": "n164",
+          "to": "n129",
+          "kind": "signal",
+          "from_port": "n164:rconn1",
+          "to_port": "n129:lconn2"
+        },
+        {
+          "from": "n129",
+          "to": "n76",
+          "kind": "signal",
+          "from_port": "n129:rconn3",
+          "to_port": "n76:lconn1"
+        },
+        {
+          "from": "n128",
+          "to": "n70",
+          "kind": "signal",
+          "from_port": "n128:rconn4",
+          "to_port": "n70:lconn1"
+        },
+        {
+          "from": "n128",
+          "to": "n58",
+          "kind": "signal",
+          "from_port": "n128:rconn2",
+          "to_port": "n58:lconn1"
+        },
+        {
+          "from": "n129",
+          "to": "n16",
+          "kind": "signal",
+          "from_port": "n129:rconn2",
+          "to_port": "n16:lconn1"
+        },
+        {
+          "from": "n124",
+          "to": "n106",
+          "kind": "signal",
+          "from_port": "n124:rconn2",
+          "to_port": "n106:lconn1"
+        },
+        {
+          "from": "n125",
+          "to": "n88",
+          "kind": "signal",
+          "from_port": "n125:rconn2",
+          "to_port": "n88:lconn1"
+        },
+        {
+          "from": "n129",
+          "to": "n82",
+          "kind": "signal",
+          "from_port": "n129:rconn4",
+          "to_port": "n82:lconn1"
+        },
+        {
+          "from": "n126",
+          "to": "n34",
+          "kind": "signal",
+          "from_port": "n126:rconn4",
+          "to_port": "n34:lconn1"
+        },
+        {
+          "from": "n127",
+          "to": "n46",
+          "kind": "signal",
+          "from_port": "n127:rconn3",
+          "to_port": "n46:lconn1"
+        },
+        {
+          "from": "n126",
+          "to": "n22",
+          "kind": "signal",
+          "from_port": "n126:rconn2",
+          "to_port": "n22:lconn1"
+        },
+        {
+          "from": "n124",
+          "to": "n112",
+          "kind": "signal",
+          "from_port": "n124:rconn3",
+          "to_port": "n112:lconn1"
+        },
+        {
+          "from": "n125",
+          "to": "n94",
+          "kind": "signal",
+          "from_port": "n125:rconn3",
+          "to_port": "n94:lconn1"
+        },
+        {
+          "from": "n125",
+          "to": "n100",
+          "kind": "signal",
+          "from_port": "n125:rconn4",
+          "to_port": "n100:lconn1"
+        },
+        {
+          "from": "n124",
+          "to": "n118",
+          "kind": "signal",
+          "from_port": "n124:rconn4",
+          "to_port": "n118:lconn1"
+        },
+        {
+          "from": "n127",
+          "to": "n52",
+          "kind": "signal",
+          "from_port": "n127:rconn4",
+          "to_port": "n52:lconn1"
+        },
+        {
+          "from": "n127",
+          "to": "n40",
+          "kind": "signal",
+          "from_port": "n127:rconn2",
+          "to_port": "n40:lconn1"
+        },
+        {
+          "from": "n126",
+          "to": "n28",
+          "kind": "signal",
+          "from_port": "n126:rconn3",
+          "to_port": "n28:lconn1"
+        },
+        {
+          "from": "n128",
+          "to": "n64",
+          "kind": "signal",
+          "from_port": "n128:rconn3",
+          "to_port": "n64:lconn1"
+        }
+      ]
+    },
+    "structure_audit": {
+      "schema": "simuverity.f90-xmech04-static-audit.v1",
+      "structure_decision_deferred_to_offline_policy": true,
+      "display_names_used_for_capability_classification": false,
+      "canvas_coordinates_used": false
+    }
+  },
+  "score_fields_present": false
+}
