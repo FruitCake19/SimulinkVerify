@@ -1,0 +1,170 @@
+{
+  "passed": 15,
+  "failed": 0,
+  "total": 15,
+  "matlab_release": "2025b",
+  "models": {
+    "ITER01_bms_balancing": {
+      "case1_pack_v": 31.02,
+      "case1_bal_pwr": 1.8940060606060607,
+      "case2_bal_pwr": 1.3569121212121213,
+      "case3_pack_v": 0,
+      "summary": "packV=31.02V, balPwr=1.894->1.357W, N=0 safe",
+      "pass": true,
+      "error": ""
+    },
+    "ITER02_radar_cipv_ttc": {
+      "case1_cipv_idx": 3,
+      "case1_min_ttc": 2,
+      "case2_min_ttc": 99.9,
+      "summary": "CIPV=#3 TTC=2.00s threats=2, N=0->99.9s",
+      "pass": true,
+      "error": ""
+    },
+    "ITER03_4wd_waterfilling": {
+      "case1_T": [
+        100,
+        300,
+        300,
+        300
+      ],
+      "case2_res": 600,
+      "summary": "T=[100,300,300,300] res=0.0 sat=2",
+      "pass": true,
+      "error": ""
+    },
+    "ITER04_imu_adaptive_fir": {
+      "const_mean": 2,
+      "const_std": 0,
+      "step_ord4_t2": 2.5,
+      "step_ord4_t4": 5,
+      "summary": "const=2.00(std=0.0e+00), ord4 step@2=2.50 @4=5.00",
+      "pass": true,
+      "error": ""
+    },
+    "ITER05_eco_acc_rollout": {
+      "coast_v_final": 19.029693402479467,
+      "coast_soc_min": 49.997222222222248,
+      "regen_soc_end": 50.02843148164304,
+      "summary": "coast v=19.03m/s SOC=49.9972%, regen SOC=50.0284%",
+      "pass": true,
+      "error": ""
+    },
+    "ITER06_ipmsm_mtpa_newton": {
+      "te150_id": -77.851527019224577,
+      "te150_iq": 157.30615609008743,
+      "te150_res": 5.7682763667799009E-6,
+      "te150_iter": 3,
+      "summary": "Te=0->0it, Te=150->(id=-77.9,iq=157.3)A res=0.0000Nm (3it)",
+      "pass": true,
+      "error": ""
+    },
+    "ITER07_bms_fastcharge_bisect": {
+      "case1_I": 100,
+      "case2_I": 39.794921875,
+      "case2_V": 4.19946789896133,
+      "case2_it": 10,
+      "summary": "safe->100A(0it), bisect->39.79A V=4.1995V(10it), ov->0A(0it)",
+      "pass": true,
+      "error": ""
+    },
+    "ITER08_pacejka_slip_inv": {
+      "case1_k": 0.040283203125,
+      "case1_err": 0.43953255759038257,
+      "case2_k": -0.15,
+      "summary": "Fx=2000->k=0.0403(err=0.44N,10it), sat->k=-0.15",
+      "pass": true,
+      "error": ""
+    },
+    "ITER09_aeb_stop_distance": {
+      "v20_dist": 32.217614437373413,
+      "v20_time": 2.8438790977759667,
+      "v20_steps": 57,
+      "summary": "v=0->0steps, v=20->s=32.22m t=2.84s (57steps)",
+      "pass": true,
+      "error": ""
+    },
+    "ITER10_coolant_flow_balance": {
+      "nom_Q": 1.8505859375,
+      "cold_Q": 1.53564453125,
+      "valve03_Q": 1.240234375,
+      "nom_res": 12.257277200194949,
+      "summary": "nom Q=1.851L/s(res=12.3Pa), cold=1.536, valve0.3=1.240",
+      "pass": true,
+      "error": ""
+    },
+    "ITER11_4wd_slip_inversion": {
+      "kappa4": [
+        -0.15,
+        -0.040283203125,
+        -0.15,
+        -0.11249999999999999
+      ],
+      "fx4": [
+        -1499.5710608220895,
+        -2500.549415696988,
+        -899.74263649325371,
+        -2499.8344248030085
+      ],
+      "total_iters": 18,
+      "summary": "k=[-0.150,-0.040,-0.150,-0.112] iters=18",
+      "pass": true,
+      "error": ""
+    },
+    "ITER12_bms_pack_bottleneck": {
+      "bottleneck": 4,
+      "pack_lim": 22.265625,
+      "iters": 24,
+      "summary": "bottleneck=cell#4, Ilim=22.27A (24 iters)",
+      "pass": true,
+      "error": ""
+    },
+    "ITER13_aeb_multi_trajectory": {
+      "c1_idx": 3,
+      "c1_dist": 33.496885699027111,
+      "c2_idx": 4,
+      "c2_dist": 25.922326074140781,
+      "summary": "obs45m->cand#3(33.5m), obs22m->fallback#4(25.9m)",
+      "pass": true,
+      "error": ""
+    },
+    "ITER14_parallel_cell_sharing": {
+      "c1_vbus": 3.63201904296875,
+      "c1_i": [
+        29.996928522995223,
+        29.996928522995223,
+        29.996928522995223,
+        29.996928522995223
+      ],
+      "c2_vbus": 3.8123779296875,
+      "c2_i": [
+        7.3106326627796285,
+        -2.4515456335269827,
+        -2.4515456335269827,
+        -2.4515456335269827
+      ],
+      "summary": "120A->30Ax4(V=3.6320), rest-circ I1=+7.31A (res=0.0440A)",
+      "pass": true,
+      "error": ""
+    },
+    "ITER15_4wd_kkt_allocation": {
+      "c1_T": [
+        66.650390625,
+        66.650390625,
+        133.30078125,
+        133.30078125
+      ],
+      "c1_lam": 1.3330078125,
+      "c2_T": [
+        99.9755859375,
+        99.9755859375,
+        100,
+        100
+      ],
+      "c2_loss": 299.90235567092896,
+      "summary": "unsat=[66.7,66.7,133.3,133.3] lam=1.333, sat=[100.0,100.0,100.0,100.0]",
+      "pass": true,
+      "error": ""
+    }
+  }
+}

@@ -34,4 +34,4 @@ $$V_{\text{term}}(I) = V_{\text{ocv}} + I \cdot R_0 + V_{\text{pol}} + k_{\text{
 
 ## 验收工况
 - **工况 1**：$V_{\text{ocv}}=3.70, R_0=0.002, V_{\text{pol}}=0.02, V_{\max}=4.20, I_{\text{phys\_max}}=100$，验证满流端压 $<4.20$，`iter_count = 0`，直接输出 `100 A`。
-- **工况 2**：$V_{\text{ocv}}=4.05, R_0=0.003, V_{\text{pol}}=0.01, V_{\max}=4.20, I_{\text{phys\_max}}=250$，验证在约 10–12 次二分内收敛至 $I_{\text{chg\_limit}} \approx 40.3\,\text{A}$，且 $V_{\text{term}}(I_{\text{chg\_limit}}) \le 4.20\,\text{V}$。
+- **工况 2**：$V_{\text{ocv}}=4.05, R_0=0.003, V_{\text{pol}}=0.01, V_{\max}=4.20, I_{\text{phys\_max}}=250$，验证在约 10–12 次二分内收敛至 $I_{\text{chg\_limit}} \approx 39.9\,\text{A}$，且 $V_{\text{term}}(I_{\text{chg\_limit}}) \le 4.20\,\text{V}$。

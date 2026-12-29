@@ -8,6 +8,7 @@
 |---|---|
 | `prompts/ITER-01.md` ~ `prompts/ITER-15.md` | **15 份完全盲测的单题需求规格文件**：文件名与正文均不泄露任何循环结构或工具组件提示，可直接单独投喂给 Behavior 或其 AI 建模助手。 |
 | `tasks_full_collection.md` | 全部 15 道题目的完整合集文档（便于人工阅读与评审）。 |
+| `simulink_examples/` | **全部 15 道题目的纯原生 Simulink 参考模型（`.slx`）**、建模脚本及 R2025b 全量验收结果（`reference_results.json`），详见 [simulink_examples/README.md](simulink_examples/README.md)。 |
 
 ## 题目索引（供评测者参考）
 

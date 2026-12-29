@@ -35,5 +35,5 @@
    - 若没有任何一条策略满足安全余量，则退化为选择停车距离 $s_{\text{stop},m}$ 最短的极限避险策略，置 `collision_avoidable = false`。
 
 ## 验收工况
-- **工况 1**：平路 $v_0 = 20\,\text{m/s}$, $d_{\text{obs}} = 45\,\text{m}$，`cand_count = 4`，`cand_decel = [3.0, 5.0, 7.0, 9.0]`，`cand_delay = [0.2, 0.2, 0.15, 0.1]`，`cand_jerk = [10, 15, 25, 40]`。策略 1 停不住，策略 2/3/4 均满足余量 $\ge 2\,\text{m}$，验证选中舒适性代价最低的可行策略 `2`（`collision_avoidable = true`）。
+- **工况 1**：平路 $v_0 = 20\,\text{m/s}$, $d_{\text{obs}} = 45\,\text{m}$，`cand_count = 4`，`cand_decel = [3.0, 5.0, 7.0, 9.0]`，`cand_delay = [0.2, 0.2, 0.15, 0.1]`，`cand_jerk = [10, 15, 25, 40]`。策略 1（约 $69.7\,\text{m}$）与策略 2（约 $45.7\,\text{m}$）均无法满足 $2\,\text{m}$ 安全余量，策略 3（约 $33.5\,\text{m}$）与策略 4（约 $25.9\,\text{m}$）可行，验证选中舒适性代价最低的可行策略 `3`（`collision_avoidable = true`）。
 - **工况 2**：将 $d_{\text{obs}}$ 缩至 `22 m`（全部策略均无法完全避撞），验证 `collision_avoidable = false` 且自动退化选中停车距离最短的策略 `4`。
