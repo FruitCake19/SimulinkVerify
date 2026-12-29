@@ -10,6 +10,7 @@
 | `simulinkAI/` | MathWorks 官方 Simulink/MATLAB Agentic Toolkit（`matlab-mcp-server`、`simulink-agentic-toolkit`、`matlab-agentic-toolkit`、`polyspace-agentic-toolkit`）全量 MCP 工具、240 个 Skills（含全部 59 个 Simulink Skills）及多轮提示词体系详细总结。 |
 | `paper/` | SimuVerity 论文 PDF、LaTeX 源码及完整中英对照翻译 (`SimuVerity_中英对照.md`)。 |
 | `runs/` | 盲测实验结果与生成模型（覆盖机械系统 `XMECH-01`~`XMECH-11` 与生物医学系统 `XMED-01`~`XMED-10`）。 |
+| `iterator_benchmark/` | 面向 Behavior 的 15 道汽车领域循环迭代建模盲测题库（单层定次、单层条件收敛与双层嵌套循环，含独立单题规格文件 `prompts/ITER-01.md`~`ITER-15.md`）。 |
 | `mcp/` | 本地 Simulink MCP Server 配置文件示例 (`simuverity_mcp_config.json`)。 |
 
 ## 注意事项（Git 忽略项）
