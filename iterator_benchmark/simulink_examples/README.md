@@ -16,7 +16,9 @@
 
 | 路径 | 说明 |
 |---|---|
-| `models/ITER01_*.slx` ~ `models/ITER15_*.slx` | 全部 15 个自动排布好的原生 Simulink 参考模型 |
+| `models/ITER01_*.slx` ~ `models/ITER15_*.slx` | 全部 15 个自动排布好的原生 Simulink 参考模型（R2025b） |
+| `models_R2018b/ITER01_*.slx` ~ `models_R2018b/ITER15_*.slx` | 全部 15 个兼容 **Simulink R2018b** 的历史版本 `.slx` 导出模型（均已验证 `MDLInfo.ReleaseName = R2018b` 且编译通过） |
+| `scripts/export_all_to_r2018b.m` | 一键批量调用 `Simulink.exportToVersion(..., 'R2018b')` 导出历史版本并校验 |
 | `scripts/sl_iter_utils.m` | 公共构图工具类（封装零代数环迭代状态寄存器 `addIterState`、`For/While Iterator` 构建与自动排布） |
 | `scripts/build_group1_for.m` | 一键构建 `ITER-01` ~ `ITER-05`（For Iterator 组） |
 | `scripts/build_group2_while.m` | 一键构建 `ITER-06` ~ `ITER-10`（While Iterator 组） |
